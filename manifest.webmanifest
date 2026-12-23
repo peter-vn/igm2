@@ -1,6 +1,6 @@
 {
-  "name": "Idle Guild Master",
-  "short_name": "Guild Master",
+  "name": "Idle Lanternkeep",
+  "short_name": "Lanternkeep",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

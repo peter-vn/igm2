@@ -1,17 +1,15 @@
-# Idle Guild Master (web) — multi-file build
+# Idle Lanternkeep (web)
 
-Since 1.1.0 the game is split so that an update only downloads the small page:
+A small idle RPG that runs in the browser: hire adventurers, send them into dungeons and raids, craft, trade, promote. Everything is static files, no server and no account.
 
 | File | Purpose |
 |---|---|
-| `index.html` | the game code (small, changes with every update) |
-| `data-xxxxxxxx.json` | game data (the name changes only when the data changes) |
-| `img/sprites-xxxxxxxx.wasm` + `img/sprites-xxxxxxxx.json` | all original pictures in one pack + its index |
-| `sw.js` | offline cache: the data and pictures are kept by the browser, the page is refreshed from the network |
+| `index.html` | the game code (changes with every update) |
+| `data-xxxxxxxx.json` | game data: classes, skills, enemies, items, areas, texts (the name changes only when the data changes) |
+| `img/sprites-xxxxxxxx.wasm` + `img/sprites-xxxxxxxx.json` | all pictures in one pack + its index (temporary sprites, to be replaced) |
+| `sw.js` | offline cache |
 | `manifest.webmanifest`, `icon-*.png` | name and icon for "Add to Home Screen" |
-| `.nojekyll` | GitHub Pages only |
 
-## Upload to the repository (Cloudflare or GitHub Pages)
-1. Unzip, then upload EVERYTHING to the root of the `main` branch, including the `img` folder (drag the whole folder content into "Add file > Upload files").
-2. Files with a new name (`data-….json`, `img/sprites-…`) are added next to the old ones. The old ones are no longer used: you can delete the older `data-*.json` and `img/sprites-*` files that are not in this zip (optional, they only take space).
-3. Check the version in Help.
+Version 2.0.0 is a new game on the same engine: new world, classes, skills, monsters, items, formulas and economy. It uses its own save, so a save of version 1.x is not read and not deleted. Version 1.5.9 is kept on the branch `v1.5.9-backup`.
+
+To publish, put all files at the root of the `main` branch (GitHub Pages or Cloudflare Pages). The version number is in Help.
