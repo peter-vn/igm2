@@ -10,6 +10,8 @@ A small idle RPG that runs in the browser: hire adventurers, send them into dung
 | `sw.js` | offline cache |
 | `manifest.webmanifest`, `icon-*.png` | name and icon for "Add to Home Screen" |
 
-Version 2.0.0 is a new game on the same engine: new world, classes, skills, monsters, items, formulas and economy. It uses its own save, so a save of version 1.x is not read and not deleted. Version 1.5.9 is kept on the branch `v1.5.9-backup`.
+Version 3.0.0 has new places: 11 dungeons with a law of their own, a safe and a perilous road and three lantern settings, and 8 raids of four kinds (siege, giant hunt, two roads, elemental lock). A save of version 2.x is read: heroes, gold, items and pets stay, dungeon and raid progress starts over. A save of version 1.x is neither read nor deleted.
+
+Older versions are kept on branches: `v2.0.1-backup` and `v1.5.9-backup`.
 
 To publish, put all files at the root of the `main` branch (GitHub Pages or Cloudflare Pages). The version number is in Help.
