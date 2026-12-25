@@ -1,6 +1,6 @@
 # Idle Lanternkeep (web)
 
-A small idle RPG that runs in the browser: hire adventurers, send them into dungeons and raids, craft, trade, promote. Everything is static files, no server and no account.
+A small idle RPG that runs in the browser: hire heroes, send them into dungeons and raids, craft, trade, promote. Everything is static files, no server and no account.
 
 | File | Purpose |
 |---|---|
@@ -10,8 +10,12 @@ A small idle RPG that runs in the browser: hire adventurers, send them into dung
 | `sw.js` | offline cache |
 | `manifest.webmanifest`, `icon-*.png` | name and icon for "Add to Home Screen" |
 
-Version 3.0.0 has new places: 11 dungeons with a law of their own, a safe and a perilous road and three lantern settings, and 8 raids of four kinds (siege, giant hunt, two roads, elemental lock). A save of version 2.x is read: heroes, gold, items and pets stay, dungeon and raid progress starts over. A save of version 1.x is neither read nor deleted.
+Version 3.1.0 rewrites all game text in basic English with a new story: the Black Dragon broke the Sun Stone into 11 pieces, and your guild gets them back. Only text and the last boss picture changed; ids and numbers are the same, so 3.0.x saves still load.
 
-Older versions are kept on branches: `v2.0.1-backup` and `v1.5.9-backup`.
+Version 3.0.1 fixes a progress lock: losing to a dungeon guard no longer costs XP and sends the team back to room 0.
+
+Version 3.0.0 has new places: 11 dungeons with a law of their own, a safe and a perilous road and three light settings, and 8 raids of four kinds (siege, giant hunt, two roads, elemental lock). A save of version 2.x is read: heroes, gold, items and pets stay, dungeon and raid progress starts over. A save of version 1.x is neither read nor deleted.
+
+Older versions are kept on branches: `v3.0.0-backup`, `v2.0.1-backup` and `v1.5.9-backup`.
 
 To publish, put all files at the root of the `main` branch (GitHub Pages or Cloudflare Pages). The version number is in Help.
