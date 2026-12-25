@@ -1,4 +1,4 @@
-The battle, weather and screen effects come from pixelfx (https://github.com/patch-gg/pixelfx).
+The battle effects come from pixelfx (https://github.com/patch-gg/pixelfx).
 pixelfx adapts Sprite Fusion pixel art VFX (Hugo Duprez) and Hollow Crown (rehan-remade), both MIT.
 
 MIT License
