@@ -10,6 +10,8 @@ A small idle RPG that runs in the browser: hire heroes, send them into dungeons 
 | `sw.js` | offline cache |
 | `manifest.webmanifest`, `icon-*.png` | name and icon for "Add to Home Screen" |
 
+Version 3.1.1 lowers the Old Harbor guard's healing from 2.4% to 0.8% of max HP per turn, so early teams with crafted gear can beat it.
+
 Version 3.1.0 rewrites all game text in basic English with a new story: the Black Dragon broke the Sun Stone into 11 pieces, and your guild gets them back. Only text and the last boss picture changed; ids and numbers are the same, so 3.0.x saves still load.
 
 Version 3.0.1 fixes a progress lock: losing to a dungeon guard no longer costs XP and sends the team back to room 0.
