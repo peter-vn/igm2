@@ -1,4 +1,4 @@
-var WEB_VERSION = "1.0.0 (2026-12-28)";
+var WEB_VERSION = "1.0.1 (2026-12-28)";
 var GUIDE = [
   [
     "Playing",
