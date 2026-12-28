@@ -1,14 +1,9 @@
-var SAVE_KEY = "blank_map_save_v1";
+var SAVE_KEY = "blank_map_save_v2";
 var weekStart = (t) => {
   let d = new Date(t);
   d.setHours(0, 0, 0, 0);
   d.setDate(d.getDate() - d.getDay());
   return d.getTime();
-};
-var BASE_CLASS = {
-  type_bow: "Archer",
-  type_dagger: "Rogue",
-  type_staff: "Apprentice",
 };
 var EVO_TRAITS = [
   "EMPATHETIC",

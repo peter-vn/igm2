@@ -1,7 +1,7 @@
 var REDEEM = {
   mango7d: (g) => {
     let get = [
-        ["Intercession", 9],
+        ["PotionOfRejuvenation", 3],
         ["ScarletVeil", 3],
         ["ScarletBulwark", 3],
         ["ScarletVestment", 3],
@@ -17,14 +17,14 @@ var REDEEM = {
     g.expCut = true;
     g.redeemed.push("motti");
     for (let a of g.advs) {
-      if (a.level < a.def.maxLevel && a.exp >= expToNext(a.level, a.ascended)) {
+      if (a.level < MAX_LEVEL && a.exp >= expToNext(a.level)) {
         let x = a.exp;
         a.exp = 0;
         addExperience(a, x);
       }
     }
     return ok({
-      msg: "+9 Letter of Honor, +3 of each Thread armor, +1 Moth Swarm Knife. Heroes now need 90% less experience.",
+      msg: "+3 Potion of Starting Over, +3 of each Thread armor, +1 Moth Swarm Knife. Heroes now need 90% less experience.",
     });
   },
   gem2k: (g) => {
@@ -158,11 +158,10 @@ defineMethods(Game, {
     this.quests.syncHeroes(this.advs, this.difficulty());
   },
   doctrinePoints(a) {
-    if (!a.ascended || a.doctrine.cls === "EmptyDoctrine") {
+    if (!hasWay(a) || a.doctrine.cls === "EmptyDoctrine") {
       return 0;
     }
-    let ml = a.def.maxLevel,
-      p = Math.trunc((Math.trunc((ml - 5) * 0.5 * Math.trunc(ml / 5)) + a.level) / 15) + 3 + this.heroLP(a);
+    let p = Math.trunc((a.level - WAY_LEVEL) * 0.75) + 3 + this.heroLP(a);
     D.doc.doctrines[a.doctrine.cls].abilities.forEach((k, i) => {
       p -= (a.doctrine.levels[i] || 0) * D.doc.abilities[k].cost;
     });
@@ -170,8 +169,8 @@ defineMethods(Game, {
   },
   setDoctrine(advId, cls) {
     let a = this.advs.find((x) => x.id === advId);
-    return !a || !a.ascended
-      ? fail("Only ascended adventurers can choose a Way.")
+    return !a || !hasWay(a)
+      ? fail(`A Way opens at level ${WAY_LEVEL}.`)
       : !D.doc.doctrines[cls] || cls === "EmptyDoctrine"
         ? fail("Invalid Way.")
         : a.doctrine.cls !== "EmptyDoctrine"

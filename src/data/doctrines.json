@@ -12,7 +12,7 @@
   },
   "IMPROVED_CONSTITUTION": {
    "name": "Strong Arms",
-   "desc": "Increase Constitution by %s.",
+   "desc": "Increase Strength by %s.",
    "image": "doctrine_ability_improved_constitution",
    "cost": 1,
    "inc": 2,
@@ -42,7 +42,7 @@
   },
   "EXALTED_CONSTITUTION": {
    "name": "Mighty Arms",
-   "desc": "Increase Constitution by %s.",
+   "desc": "Increase Strength by %s.",
    "image": "doctrine_ability_exalted_constitution",
    "cost": 1,
    "inc": 3,
@@ -82,17 +82,17 @@
   },
   "EXALTED_MANA": {
    "name": "Deep Breath",
-   "desc": "Increase Mana Regeneration by %s.",
+   "desc": "%s chance each turn that the Active Skill comes back 1 turn sooner.",
    "image": "doctrine_ability_exalted_mana",
    "cost": 3,
-   "inc": 1,
-   "fmt": 1,
+   "inc": 10,
+   "fmt": 2,
    "max": 3,
    "row": 2
   },
   "LORE_MASTER": {
    "name": "Good Use of Small Things",
-   "desc": "The item in the Accessory slot grants double HP, Constitution, Dexterity, Intelligence.",
+   "desc": "The item in the Accessory slot grants double Strength, Dexterity and Intelligence.",
    "image": "doctrine_ability_lore_master",
    "cost": 10,
    "inc": 100,
@@ -182,7 +182,7 @@
   },
   "ARCANE_SUPPRESSION": {
    "name": "Slow Pressure",
-   "desc": "Deal %s magical damage per turn for each negative Status Effect inflicted by this unit.",
+   "desc": "Deal %s damage per turn for each negative Status Effect inflicted by this unit.",
    "image": "doctrine_ability_arcane_suppression",
    "cost": 6,
    "inc": 150,
@@ -202,7 +202,7 @@
   },
   "TACTICAL_KNOWLEDGE": {
    "name": "Find the Gap",
-   "desc": "Ignores %s of target's Defense and Magic Defense.",
+   "desc": "Ignores %s of target's Defense.",
    "image": "doctrine_ability_tactical_knowledge",
    "cost": 3,
    "inc": 20,
@@ -262,7 +262,7 @@
   },
   "TRUE_AGONY": {
    "name": "Sharp Paper",
-   "desc": "When Paper Double is removed by an enemy, deals %s damage to them as retaliation (magical).",
+   "desc": "When Paper Double is removed by an enemy, deals %s damage to them as retaliation.",
    "image": "doctrine_ability_true_agony",
    "cost": 3,
    "inc": 1500,
@@ -275,18 +275,18 @@
    "desc": "Increase Defense by %s.",
    "image": "doctrine_ability_troll_resistance",
    "cost": 3,
-   "inc": 1,
+   "inc": 8,
    "fmt": 1,
    "max": 2,
    "row": 2
   },
   "WARLOCK_RESILIENCE": {
    "name": "Glass Skin",
-   "desc": "Increase Magic Defense by %s.",
+   "desc": "Take %s less damage.",
    "image": "doctrine_ability_warlock_resilience",
    "cost": 3,
-   "inc": 1,
-   "fmt": 1,
+   "inc": 4,
+   "fmt": 2,
    "max": 2,
    "row": 2
   },
@@ -302,7 +302,7 @@
   },
   "MIRROR_OF_ANGUISH": {
    "name": "Sharp Edges",
-   "desc": "Gains Retaliate (Physical) equal to Defense, and Retaliate (Magical) equal to Magic Defense.",
+   "desc": "Gains Retaliate equal to half of its Defense.",
    "image": "doctrine_ability_mirror_of_anguish",
    "cost": 8,
    "inc": 1,
@@ -528,15 +528,15 @@
      "ability": "TROLL_RESISTANCE",
      "flag": false
     },
-    "bonusMagicDefense": {
-     "type": "int",
-     "ability": "WARLOCK_RESILIENCE",
-     "flag": false
-    },
     "addsDefensesToRetaliate": {
      "type": "boolean",
      "ability": "MIRROR_OF_ANGUISH",
      "flag": true
+    },
+    "bonusDamageCut": {
+     "type": "int",
+     "ability": "WARLOCK_RESILIENCE",
+     "flag": false
     }
    }
   },
@@ -666,15 +666,15 @@
      "ability": "EXALTED_INTELLIGENCE",
      "flag": false
     },
-    "bonusManaRegen": {
-     "type": "int",
-     "ability": "EXALTED_MANA",
-     "flag": false
-    },
     "doubleAccessoryStats": {
      "type": "boolean",
      "ability": "LORE_MASTER",
      "flag": true
+    },
+    "bonusHaste": {
+     "type": "int",
+     "ability": "EXALTED_MANA",
+     "flag": false
     }
    }
   },

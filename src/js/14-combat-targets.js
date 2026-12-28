@@ -69,6 +69,8 @@ defineMethods(Area, {
         return one(this.lowestHp(ent, false, false));
       case "lowest_absolute_enemy":
         return one(this.lowestHp(ent, true, true));
+      case "highest_absolute_enemy":
+        return one(this.lowestHp(ent, true, true, -1));
       case "lowest_relative_enemy":
         return one(this.lowestHp(ent, true, false));
       case "random":
@@ -156,7 +158,7 @@ defineMethods(Area, {
     let w = this.weighted(list);
     return w.length ? w[Math.floor(rnd() * w.length)] : null;
   },
-  lowestHp(ent, enemySide, absolute) {
+  lowestHp(ent, enemySide, absolute, sign = 1) {
     let adv = ent.kind === "adv",
       list = enemySide ? (adv ? this.enemies : this.party) : adv ? this.party : this.enemies;
     list = [...list];
@@ -170,7 +172,7 @@ defineMethods(Area, {
     let best = null;
     for (let e of list) {
       if (!(e.hp <= 0)) {
-        if (!best || (!absolute && best.hp / maxHp(best) > e.hp / maxHp(e)) || (absolute && best.hp > e.hp)) {
+        if (!best || (!absolute && best.hp / maxHp(best) > e.hp / maxHp(e)) || (absolute && best.hp * sign > e.hp * sign)) {
           best = e;
         }
       }

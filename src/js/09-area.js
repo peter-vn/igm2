@@ -87,8 +87,8 @@ var Area = class {
   gotUnique(id) {
     return !!this.got?.includes(id);
   }
-  hit(u, dmg, magic, flat) {
-    return applyDamage(u, dmg, magic, flat, 0);
+  hit(u, dmg) {
+    return applyDamage(u, dmg, 1, 1);
   }
   trigger(key) {
     this.script?.trigger?.(this, key);
@@ -211,14 +211,14 @@ var Area = class {
     }
     this.localDarkness = Math.max(0, this.darkness() - bright);
   }
-  resetParty(clearMana) {
+  resetParty(ready) {
     for (let a of this.party) {
       a.hp = maxHp(a);
       a.shield = 0;
       a.pos = [];
       a.neg = [];
-      if (clearMana) {
-        a.mana = 0;
+      if (ready) {
+        a.cd = 0;
       }
     }
   }

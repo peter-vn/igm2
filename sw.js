@@ -1,6 +1,6 @@
 // Offline shell for The Blank Map.
 // index.html: network first (updates arrive at once), cache when offline. Hashed assets (data-*.json, img/sprites-*, fx-*.js): cache first, they never change.
-const C = "blank-map-8c25bcf6", ASSETS = ["data-c150edbd.json", "img/sprites-b415c670.json", "img/sprites-120186ab.wasm", "fx-f15ff713.js"];
+const C = "blank-map-b97e1b33", ASSETS = ["data-de76a823.json", "img/sprites-b415c670.json", "img/sprites-120186ab.wasm", "fx-f15ff713.js"];
 const KEY = (r) => (r.mode === "navigate" ? "./index.html" : r);
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(C).then((c) => c.addAll(["./index.html", "./manifest.webmanifest", "./icon-192.png", ...ASSETS.map((a) => "./" + a)]).catch(() => {})).then(() => self.skipWaiting()));

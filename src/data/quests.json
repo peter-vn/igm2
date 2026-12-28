@@ -533,7 +533,7 @@
   "id": "Unscathed",
   "key": "unscathed",
   "name": "Did You Feel That?",
-  "desc": "Reduce to 1 the damage of %d attacks",
+  "desc": "Lose less than 3% of max HP to %d attacks",
   "rarity": 3,
   "minDiff": 3,
   "target": "((i - 3) * 25) + 50",

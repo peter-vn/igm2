@@ -524,8 +524,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 40,
-     "damage": 40,
+     "difficulty": 28,
+     "damage": 81,
      "magic": false
     }
    },
@@ -535,8 +535,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 10,
-     "damage": 150,
+     "difficulty": 7,
+     "damage": 264,
      "magic": false
     }
    },
@@ -545,9 +545,9 @@
     "chance": 0.05,
     "action": {
      "op": "trap",
-     "stat": "constitution",
-     "difficulty": 20,
-     "damage": 60,
+     "stat": "strength",
+     "difficulty": 14,
+     "damage": 106,
      "magic": true
     }
    },
@@ -557,8 +557,8 @@
     "action": {
      "op": "trap",
      "stat": "intelligence",
-     "difficulty": 20,
-     "damage": 60,
+     "difficulty": 14,
+     "damage": 116,
      "magic": false
     }
    },
@@ -916,8 +916,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 10,
-     "damage": 10,
+     "difficulty": 7,
+     "damage": 30,
      "magic": false
     }
    },
@@ -1275,8 +1275,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 7,
-     "damage": 80,
+     "difficulty": 5,
+     "damage": 159,
      "magic": false
     }
    },
@@ -1286,8 +1286,8 @@
     "action": {
      "op": "trap",
      "stat": "intelligence",
-     "difficulty": 21,
-     "damage": 30,
+     "difficulty": 15,
+     "damage": 61,
      "magic": true
     }
    },
@@ -1604,9 +1604,9 @@
     "chance": 0.04,
     "action": {
      "op": "trap",
-     "stat": "constitution",
-     "difficulty": 35,
-     "damage": 70,
+     "stat": "strength",
+     "difficulty": 25,
+     "damage": 124,
      "magic": false
     }
    },
@@ -1909,8 +1909,8 @@
     "action": {
      "op": "trap",
      "stat": "intelligence",
-     "difficulty": 50,
-     "damage": 100,
+     "difficulty": 35,
+     "damage": 141,
      "magic": true
     }
    },
@@ -3186,8 +3186,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 20,
-     "damage": 50,
+     "difficulty": 14,
+     "damage": 97,
      "magic": false
     }
    },
@@ -3535,8 +3535,8 @@
     "action": {
      "op": "trap",
      "stat": "dexterity",
-     "difficulty": 50,
-     "damage": 75,
+     "difficulty": 35,
+     "damage": 128,
      "magic": false
     }
    },
@@ -3546,8 +3546,8 @@
     "action": {
      "op": "trap",
      "stat": "intelligence",
-     "difficulty": 40,
-     "damage": 90,
+     "difficulty": 28,
+     "damage": 138,
      "magic": true
     }
    },

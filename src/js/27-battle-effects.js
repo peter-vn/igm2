@@ -49,12 +49,12 @@ var SFX = (() => {
     ["dark", /CURSE|ECLIPSE|UMBRAL|DISEMBODY|DEVOUR|HELLS|PANDEMONIUM|SACRIFICE|TERROR/],
   ];
   const BY_CLASS = [
-    ["fire", /Fire|^Red(Mage|Archmage|Elder)|Scorching|Melting|Inferno|Phoenix|Balrog/],
-    ["ice", /Cryo|Frost|Glacial|Frozen|^Ice|^Snow/],
+    ["fire", /Fire|Phoenix/],
+    ["ice", /Frost|Frozen|^Ice|^Snow/],
     ["thunder", /Storm|Thunder|^Tempest|Electric/],
-    ["earth", /^Geo|Stone|Mountain|Earth|Shahuri/],
-    ["holy", /White|Cleric|Light|Angel|Radiant/],
-    ["dark", /Dark|Lich|Necro|BlackIdol|Demon|Infernal|Void|Wraith|Decay/],
+    ["earth", /Stone|Shahuri/],
+    ["holy", /Cleric|Light|Angel/],
+    ["dark", /Lich|Necro|Void/],
   ];
   function elemOf(att, skill, magic) {
     let k = skill?.key ?? "";
@@ -607,63 +607,8 @@ var SFX = (() => {
       setTimeout(() => el.remove(), 1500);
     }
   }
-  /* the new lines: a companion lunges with its bite; a mirage is a pale copy that steps forward */
-  function bite(u) {
-    let o = U2O.get(u),
-      p = on() && o?.root.isConnected && o.spr.querySelector(".pal");
-    if (p) {
-      p.animate(
-        [
-          {
-            translate: "0 0",
-          },
-          {
-            translate: "-40% -8%",
-            offset: 0.4,
-          },
-          {
-            translate: "0 0",
-          },
-        ],
-        {
-          duration: 380,
-          easing: "ease-out",
-        },
-      );
-    }
-  }
-  function mirage(u) {
-    let o = U2O.get(u),
-      img = on() && o?.root.isConnected && o.spr.querySelector("img");
-    if (!img || recent(o, "mirage", 300)) {
-      return;
-    }
-    let g = img.cloneNode();
-    g.className = "ghost";
-    o.spr.appendChild(g);
-    g.animate(
-      [
-        {
-          translate: "0 0",
-          opacity: 0.75,
-        },
-        {
-          translate: "-45% 0",
-          opacity: 0,
-        },
-      ],
-      {
-        duration: 420,
-        delay: 140,
-        easing: "ease-out",
-        fill: "backwards",
-      },
-    ).onfinish = () => g.remove();
-  }
   return {
     U2O,
-    bite,
-    mirage,
     on,
     hit,
     miss,
@@ -677,5 +622,3 @@ var SFX = (() => {
 HOOK.hit = SFX.hit;
 HOOK.miss = SFX.miss;
 HOOK.gain = SFX.gain;
-HOOK.bite = SFX.bite;
-HOOK.mirage = SFX.mirage;

@@ -17,7 +17,7 @@ var EXTRA = {
   counterattack: ["Counterattack", "frac"],
   lifesteal: ["Lifesteal", "pct"],
   bonusExperience: ["EXP", "pct"],
-  lifestealWithMinion: ["Lifesteal with minion", "pct"],
+  skillPower: ["Skill power", "frac"],
   regeneration: ["Regen", "num"],
   regenerationBonus: ["Regen bonus", "num"],
   threat: ["Threat", "num"],
@@ -30,12 +30,14 @@ var EXTRA = {
 };
 var sgn = (v) => (v > 0 ? "+" : "");
 var BASIC_ORDER = [
+  ["attack", "attack_difference"],
   ["maxHp", "hp_difference"],
-  ["constitution", "constitution_difference"],
-  ["intelligence", "intelligence_difference"],
-  ["dexterity", "dexterity_difference"],
   ["defense", "defense_difference"],
-  ["magicDefense", "magic_defence_difference"],
+  ["crit", "crit_difference"],
+  ["speed", "speed_difference"],
+  ["strength", "constitution_difference"],
+  ["dexterity", "dexterity_difference"],
+  ["intelligence", "intelligence_difference"],
 ];
 var statBasic = (it) =>
   BASIC_ORDER.filter(([k]) => typeof it.stats?.[k] == "number" && it.stats[k])

@@ -176,26 +176,10 @@ var HERO_ACTIONS = {
         ad = g.advs.find((x) => x.id === adv),
         it = ui.oid;
       ask(
-        `Reset ${ad?.nick ?? ""} to their first class at level 1?`,
+        `Make ${ad?.nick ?? ""} a Novice again? The level stays, and you choose the classes again.`,
         () => {
           res(g.drinkPotion(adv, it));
           if (!(g.items[it] > 0)) {
-            ui.dlg = "storage";
-          }
-          render();
-        },
-        S2("yes"),
-      );
-      return;
-    }
-    if (ui.oid === "Intercession") {
-      let adv = Number(b.dataset.adv),
-        ad = g.advs.find((x) => x.id === adv);
-      ask(
-        `Ascend ${ad?.nick ?? ""} without resetting the level?`,
-        () => {
-          res(g.useIntercession(adv), "Ascended!");
-          if (!(g.items[ui.oid] > 0)) {
             ui.dlg = "storage";
           }
           render();
@@ -245,26 +229,6 @@ var HERO_ACTIONS = {
     ui.rfrom = null;
     ui.helpOn = false;
     render();
-  },
-  ascend: (b, id, g, advId, e, act) => {
-    let ad = g.advs.find((x) => x.id === advId);
-    if (!ad) {
-      return;
-    }
-    let msg = S2("adventurers_dialog_confirm_ascension_message", ad.def.name, D.advs[g.ascendTarget(ad)].name).replace(
-      /%%/g,
-      "%",
-    );
-    ask(
-      msg,
-      () => {
-        if (res(g.ascend(advId), "Ascended!") && ui.dlg === "promo") {
-          ui.dlg = "hero";
-        }
-        render();
-      },
-      S2("adventurers_dialog_confirm_ascension_ok"),
-    );
   },
   evoPick: (b, id, g, advId, e, act) => {
     res(g.useEvo(Number(ui.evoAdv), ui.oid, b.dataset.t), "Trait changed.");

@@ -8,44 +8,32 @@ var Q = (n, k) => {
   }
 };
 function rollAttackDamage(u) {
-  let [min, max] = attackRange(u),
+  let spread = u.kind === "enemy" ? (u.def.spread ?? 0.1) : (u.weapon?.weapon?.delta ?? 0.1),
     r = rnd();
-  if (u.kind === "adv" && (u.def.rollsThree || dv(u, "rollDamageThreeTimes"))) {
+  if (dv(u, "rollDamageThreeTimes")) {
     r = Math.max(r, rnd(), rnd());
   }
-  let d = r * (max - min) + min;
-  if (u.kind === "adv" && d > max - 1) {
+  if (u.kind === "adv" && r > 0.95) {
     Q("luckyRoll", 1);
   }
-  let poison = u.neg.find((e) => e.type === "POISON");
-  if (!poison) {
-    return d;
+  let k = 1 + (r * 2 - 1) * spread,
+    poison = u.neg.find((e) => e.type === "POISON");
+  if (poison) {
+    k *= 0.8 - (poison.cause ? bonus(poison.cause, "poisonBonus") * 0.01 : 0);
   }
-  let pb = 0.2 + (poison.cause ? bonus(poison.cause, "poisonBonus") * 0.01 : 0);
-  return d * (1 - pb);
+  return k;
 }
-function expToNext(level, ascended, cut = ctx.game?.expCut ? 0.1 : 1) {
-  let dPow = Math.pow(level, 1.4),
-    x = Math.trunc((3 + dPow) * 10 * dPow * EXP_RATE * cut);
-  if (ascended) {
-    x = Math.trunc(x * ASC_EXP);
-  }
-  return x >= 1e4
-    ? Math.trunc(x / 1e3) * 1e3
-    : x >= 1e3
-      ? Math.trunc(x / 100) * 100
-      : x >= 100
-        ? Math.trunc(x / 10) * 10
-        : x;
+function expToNext(level, cut = ctx.game?.expCut ? 0.1 : 1) {
+  return Math.round(100 * Math.pow(1.15, level - 1) * cut);
 }
 function addExperience(u, xp) {
   let start = u.level;
-  for (; u.level < u.def.maxLevel && xp > 0;) {
-    let need = expToNext(u.level, u.ascended),
+  for (; u.level < MAX_LEVEL && xp > 0;) {
+    let need = expToNext(u.level),
       take = Math.min(need - u.exp, xp);
     xp -= take;
     u.exp += take;
-    if (u.exp >= need) {
+    if (u.exp >= need - 1e-6) {
       u.level++;
       u.exp = 0;
       u.hp = maxHp(u);
@@ -53,22 +41,28 @@ function addExperience(u, xp) {
   }
   return u.level - start;
 }
-function applyDamage(u, dmg, magic, extraFlat, armorIgnored) {
-  if (u.kind === "enemy" && u.def.oneDamage) {
-    dmg = 1;
-    armorIgnored = 0;
+var afterDefense = (atk, def) => (atk > 0 ? (atk * atk) / (atk + def) : 0);
+function damageCut(u) {
+  let k = 1 - dnum(u, "damageCut");
+  if (hasFx(u.pos, "EXALT")) {
+    k *= 0.9;
   }
-  if (u.kind === "enemy") {
-    extraFlat = 0;
+  if (rare(u, "DRAGON_BLOOD")) {
+    k *= 0.92;
   }
-  if (QA?.ps) {
-    extraFlat += QA.ps.barrier;
+  return k * (1 - dv(u, "bonusDamageCut") * 0.01);
+}
+function applyDamage(u, atk, mult = 1, ignoreDef = 0) {
+  let final = 1;
+  if (!u.def.oneDamage) {
+    let dmg = afterDefense(atk, stat(u, "def") * (1 - ignoreDef)) * mult * damageCut(u);
+    if (u.kind === "adv" && QA?.ps) {
+      dmg -= QA.ps.barrier;
+    }
+    final = uround(Math.max(1, dmg));
   }
-  let def = magic ? stat(u, "mdef") : stat(u, "def"),
-    reduced = (1 - Math.min(1, (1 - armorIgnored) * 0.01 * def)) * dmg - flatReduction(u) - extraFlat,
-    final = uround(Math.max(1, reduced));
   if (u.kind === "adv") {
-    Q("heavyArmor", Math.trunc(dmg - final));
+    Q("heavyArmor", Math.max(0, Math.trunc(atk * mult - final)));
     Q("protector", final);
   }
   if (u.shield >= final) {
@@ -167,7 +161,7 @@ function endOfTurnActions(u) {
     keys.push("EXTRA_ATTACK");
   }
   if (u.def.eotDyn === "swarm") for (let i = 0; i < u.hp - 1; i++) keys.push("EXTRA_ATTACK_90");
-  let xa = dv(u, "extraAttackChance");
+  let xa = dv(u, "extraAttackChance") + dnum(u, "extraAttack");
   if (xa > 0 && rnd() < xa * 0.01) {
     keys.push("EXTRA_ATTACK");
   }
@@ -177,26 +171,23 @@ function endOfTurnActions(u) {
   return keys.map((k) => D.eot[k]).filter(Boolean);
 }
 var EQ_KEY = {
-  con: "constitution",
+  str: "strength",
   int: "intelligence",
   dex: "dexterity",
-  hp: "maxHp",
-  def: "defense",
-  mdef: "magicDefense",
 };
 var TRAIT_MULT = {
   BOOKWORM: {
     int: 1.1,
-    con: 0.95,
+    str: 0.95,
     dex: 0.95,
   },
   FERAL: {
     dex: 1.1,
-    con: 0.95,
+    str: 0.95,
     int: 0.95,
   },
   BRUTE: {
-    con: 1.1,
+    str: 1.1,
     int: 0.95,
     dex: 0.95,
   },
@@ -207,7 +198,7 @@ var TRAIT_MULT = {
     dex: 1.15,
   },
   BRUTE_PLUS: {
-    con: 1.15,
+    str: 1.15,
   },
 };
 var equip = (u) => (u.kind === "adv" ? SLOTS.map((s) => u[s]).filter(Boolean) : []);
@@ -231,152 +222,79 @@ function dv(u, m) {
   return b.type === "boolean" ? val > 0 : val;
 }
 var DOC_STAT = {
-  con: "bonusConstitution",
+  str: "bonusConstitution",
   int: "bonusIntelligence",
   dex: "bonusDexterity",
-  hp: "bonusHp",
-  def: "bonusDefense",
-  mdef: "bonusMagicDefense",
 };
-var ascMul = (u) => (u.ascended ? 1.5 : 1);
-var PARENT = null;
-function levelUps(u) {
-  if (GROWTH.mode === "reset") {
-    return u.level - 1;
-  }
-  if (!PARENT) {
-    PARENT = {};
-    for (let c2 of Object.values(D.advs)) {
-      for (let n of c2.nextClasses ?? []) {
-        PARENT[n] ?? (PARENT[n] = c2.id);
-      }
-    }
-  }
-  let t = u.level - 1,
-    c = PARENT[u.cls];
-  for (; c;) {
-    t += D.advs[c].maxLevel - 1;
-    c = PARENT[c];
-  }
-  return t;
-}
-var growthBonus = (u, s) => {
-  if (GROWTH.mode === "off") {
-    return 0;
-  }
-  if (GROWTH.mode === "cont" || GROWTH.mode === "contmax") {
-    if (!PARENT) {
-      PARENT = {};
-      for (let c of Object.values(D.advs)) {
-        for (let n of c.nextClasses ?? []) {
-          PARENT[n] ?? (PARENT[n] = c.id);
+var STAT_IDX = { str: 0, dex: 1, int: 2 };
+var PATHS = null;
+function classPath(cls) {
+  if (!PATHS) {
+    PATHS = {};
+    for (let root of Object.values(D.advs).filter((c) => c.level === 1)) {
+      let walk = (c, path) => {
+        PATHS[c.id] = [...path, c];
+        for (let n of c.nextClasses) {
+          walk(D.advs[n], PATHS[c.id]);
         }
-      }
-    }
-    let asc = ascMul(u),
-      r = GROWTH.rate[s] ?? 0,
-      ups = (cls, lv) => {
-        let p = PARENT[cls],
-          g = p ? D.advs[p].maxLevel : 1;
-        return Math.max(0, lv - g);
-      },
-      grow = (cls, lv) => Math.floor(ups(cls, lv) * r + 1e-9),
-      bs = (cls) => Math.trunc((D.advs[cls][s] ?? 0) * asc),
-      start = (cls) => {
-        let p = PARENT[cls];
-        if (!p) {
-          return bs(cls);
-        }
-        let pm = start(p) + grow(p, D.advs[p].maxLevel);
-        return GROWTH.mode === "cont" ? pm : Math.max(bs(cls), pm);
       };
-    return start(u.cls) + grow(u.cls, u.level) - bs(u.cls);
+      walk(root, []);
+    }
   }
-  if (GROWTH.mode === "gc") {
-    if (!PARENT) {
-      PARENT = {};
-      for (let c2 of Object.values(D.advs)) {
-        for (let n of c2.nextClasses ?? []) {
-          PARENT[n] ?? (PARENT[n] = c2.id);
-        }
-      }
-    }
-    let ups = (cls, lv) => {
-        let p = PARENT[cls],
-          g = p ? D.advs[p].maxLevel : 1;
-        return Math.max(0, lv - g);
-      },
-      t = ups(u.cls, u.level),
-      c = PARENT[u.cls];
-    for (; c;) {
-      t += ups(c, D.advs[c].maxLevel);
-      c = PARENT[c];
-    }
-    return GROWTH.rate[s] ? Math.floor(t * GROWTH.rate[s] + 1e-9) : 0;
+  return PATHS[cls];
+}
+// Attributes add up along the class line, so a class change never lowers them.
+function classStat(u, s) {
+  let i = STAT_IDX[s],
+    path = classPath(u.cls),
+    v = START_STAT;
+  path.forEach((c, k) => {
+    let end = Math.min(u.level, path[k + 1]?.level ?? u.level);
+    v += c.join[i] + c.grow[i] * Math.max(0, end - c.level);
+  });
+  return v;
+}
+function attribute(u, s) {
+  let gear = esum(u, EQ_KEY[s]);
+  if (dv(u, "doubleAccessoryStats")) {
+    gear += u.accessory?.stats?.[EQ_KEY[s]] ?? 0;
   }
-  if (GROWTH.mode === "grace") {
-    if (!PARENT) {
-      PARENT = {};
-      for (let c of Object.values(D.advs)) {
-        for (let n of c.nextClasses ?? []) {
-          PARENT[n] ?? (PARENT[n] = c.id);
-        }
-      }
-    }
-    let p = PARENT[u.cls],
-      g = p ? D.advs[p].maxLevel : 0;
-    return GROWTH.rate[s] ? Math.floor(Math.max(0, u.level - g) * GROWTH.rate[s] + 1e-9) : 0;
-  }
-  if (GROWTH.mode === "neutral") {
-    let m = u.def.maxLevel,
-      b = u.def[s] ?? 0;
-    if (m < 2 || b <= 0) {
-      return 0;
-    }
-    let r = Math.min(GROWTH.maxRate ?? 0.5, b / (m - 1)),
-      w = 0,
-      wb = 0;
-    for (let l = 1; l <= m; l++) {
-      let x = expToNext(l, false, 1);
-      w += x;
-      wb += x * r * (l - 1);
-    }
-    return r * (u.level - 1) - wb / w + 0.5;
-  }
-  return GROWTH.rate[s] ? Math.floor(levelUps(u) * GROWTH.rate[s] + 1e-9) : 0;
-};
+  let m = (TRAIT_MULT[u.traitCommon]?.[s] ?? 1) * (TRAIT_MULT[u.traitRare]?.[s] ?? 1);
+  return uround((classStat(u, s) + u.potions[STAT_IDX[s]] + dv(u, DOC_STAT[s]) + gear) * m);
+}
 function stat(u, s) {
   if (u.kind === "enemy") {
     return u.def[s] ?? 0;
   }
-  let d = u.def,
-    p = u.potions,
-    asc = ascMul(u),
-    base = 0;
-  if (s === "con") {
-    base = Math.trunc(d.con * asc) + p[0] + growthBonus(u, s);
-  } else if (s === "int") {
-    base = Math.trunc(d.int * asc) + p[2] + growthBonus(u, s);
-  } else if (s === "dex") {
-    base = Math.trunc(d.dex * asc) + p[1] + growthBonus(u, s);
-  } else if (s === "hp") {
-    base = Math.trunc((d.hp + u.level - 1) * asc) + p[3] * 5;
-  } else if (s === "def") {
-    base = d.def + p[4];
-  } else if (s === "mdef") {
-    base = d.mdef + p[5];
+  switch (s) {
+    case "hp":
+      return attribute(u, "str") * 10 + esum(u, "maxHp") + u.potions[3] * 5 + dv(u, "bonusHp");
+    case "def":
+      return uround(attribute(u, "str") * 0.5 + esum(u, "defense") + u.potions[4] + dv(u, "bonusDefense"));
+    case "spd":
+      return 5 + attribute(u, "dex") * 0.2 + esum(u, "speed") + u.potions[5] * 0.5;
+    case "atk":
+      return attackPower(u);
+    default:
+      return attribute(u, s);
   }
-  let eq = esum(u, EQ_KEY[s]);
-  if (u.accessory && dv(u, "doubleAccessoryStats") && ["con", "int", "dex", "hp"].includes(s)) {
-    let v = u.accessory.stats?.[EQ_KEY[s]];
-    if (typeof v == "number") {
-      eq += v;
-    }
-  }
-  let rm = TRAIT_MULT[u.traitRare]?.[s] ?? 1,
-    tm = (TRAIT_MULT[u.traitCommon]?.[s] ?? 1) * rm;
-  return uround((base + dv(u, DOC_STAT[s]) + eq) * tm);
 }
+function attackPower(u) {
+  let d = u.def,
+    v = (attribute(u, d.main) + (d.second ? attribute(u, d.second) * 0.5 : 0)) * d.factor + esum(u, "attack"),
+    o = u.weapon?.weapon?.damageModifier;
+  if (o?.kind === "str_threshold" && attribute(u, "str") < o.min) {
+    v *= 0.5;
+  } else if (o?.kind === "multiply") {
+    v *= o.factor;
+  }
+  if (u.weapon?.id === "SerpentBite") {
+    v *= threat(u);
+  }
+  return uround(v);
+}
+var skillPower = (u) => (u.kind === "adv" ? 1 + attribute(u, "int") * 0.01 + dnum(u, "skillPower") + esum(u, "skillPower") : 1);
+var hasWay = (u) => u.level >= WAY_LEVEL;
 var maxHp = (u) => stat(u, "hp");
 var isRanged = (u) => (u.kind === "adv" ? (u.weapon ? weaponProp(u.weapon, "ranged") : false) : !!u.def.ranged);
 var isMagic = (u) => (u.kind === "adv" ? (u.weapon ? weaponProp(u.weapon, "magic") : false) : !!u.def.magic);
@@ -393,15 +311,8 @@ var isInitiative = (u) => !!u.def.initiative || rare(u, "ALERT") || eany(u, "ini
 var alwaysHits = (u) => !!u.def.alwaysHits || eany(u, "alwaysHits");
 var isSaboteur = (u) => !!u.def.saboteur;
 var hasNightVision = (u) => !!u.def.nightVision;
-function manaRegen(u) {
-  if (u.kind === "enemy" && typeof u.def.manaRegen == "number") {
-    return u.def.manaRegen;
-  }
-  let base = Math.floor(stat(u, "int") / 10) + 10;
-  return (
-    (u.kind === "adv" && u.traitRare === "GIFTED" ? base + 2 : base) + dv(u, "bonusManaRegen") + (u.def.manaBonus ?? 0)
-  );
-}
+var skillCooldown = (u) => (u.kind === "enemy" ? u.def.cooldown : D.skills[u.def.active]?.cooldown) ?? 1;
+var skillHaste = (u) => (rare(u, "GIFTED") ? 0.2 : 0) + dv(u, "bonusHaste") * 0.01;
 function counterChance(u) {
   return u.kind === "enemy"
     ? dnum(u, "counterattack")
@@ -410,16 +321,20 @@ function counterChance(u) {
         (rare(u, "REACTIVE") ? 0.1 : 0) +
         dv(u, "bonusCounterattack") * 0.01;
 }
+var CRIT_MAX = 0.5;
 function critChance(u) {
-  if (u.kind === "enemy" && u.def.fixedCrit != null) {
-    return u.def.fixedCrit;
+  if (u.kind === "enemy") {
+    return u.def.crit ?? 0.05;
   }
-  let main = isMagic(u) ? stat(u, "int") : stat(u, "dex"),
-    c = Math.min(0.4, main * 0.004);
-  if (u.kind === "adv") {
-    c += u.potions[6] * 0.01 + esum(u, "criticalChance") + dv(u, "bonusCritChance") * 0.01;
-  }
-  return c;
+  let c =
+    5 +
+    attribute(u, "dex") * 0.2 +
+    esum(u, "crit") +
+    dnum(u, "critBonus") +
+    u.potions[6] +
+    esum(u, "criticalChance") * 100 +
+    dv(u, "bonusCritChance");
+  return Math.min(CRIT_MAX, c * 0.01);
 }
 function critDamage(u) {
   if (u.kind === "enemy") {
@@ -473,7 +388,7 @@ function regeneration(u) {
   }
   let r = dnum(u, "regeneration") + esum(u, "regeneration");
   if (rare(u, "TROLL_BLOOD")) {
-    r += Math.floor(u.def.maxLevel / 5) + (u.ascended ? 9 : 0);
+    r += uround(maxHp(u) * 0.02);
   }
   return r;
 }
@@ -489,26 +404,13 @@ function darknessAmp(u) {
 function darknessReduction(u) {
   return dnum(u, "darknessReduction") + esum(u, "darknessReduction") + (rare(u, "BLESSED") ? 8 : 0);
 }
-var retPhys = (u) =>
+var retaliation = (u) =>
   dnum(u, "retaliationPhysicalDamage") +
   esum(u, "retaliationPhysicalDamage") +
-  (dv(u, "addsDefensesToRetaliate") ? stat(u, "def") : 0);
-var retMag = (u) =>
-  dnum(u, "retaliationMagicalDamage") +
-  esum(u, "retaliationMagicalDamage") +
-  (dv(u, "addsDefensesToRetaliate") ? stat(u, "mdef") : 0);
+  (dv(u, "addsDefensesToRetaliate") ? uround(stat(u, "def") * 0.5) : 0);
+var retMag = (u) => dnum(u, "retaliationMagicalDamage") + esum(u, "retaliationMagicalDamage");
 var bonus = (u, k) => dnum(u, k) + esum(u, k);
 var expMultiplier = (u) => esum(u, "bonusExperience") / 100 + 1;
-function flatReduction(u) {
-  let r =
-    (u.kind === "enemy" ? (u.def.flatRed ?? 0) : 0) +
-    u.pos.filter((e) => e.type === "EXALT").length * 5 +
-    Math.floor(stat(u, "con") / 8);
-  if (rare(u, "DRAGON_BLOOD")) {
-    r += Math.floor(u.def.maxLevel / 5) + (u.ascended ? 9 : 0);
-  }
-  return r;
-}
 function decay(u) {
   let mh = maxHp(u),
     d = esum(u, "decay");
@@ -520,64 +422,28 @@ function decay(u) {
   }
   return uround(d);
 }
-function attackRange(u) {
-  if (u.kind === "enemy") {
-    return [u.def.minDamage ?? 1, u.def.maxDamage ?? 1];
-  }
-  let w = u.weapon;
-  if (!w) {
-    return [1, 1];
-  }
-  let con = stat(u, "con"),
-    int = stat(u, "int"),
-    dex = stat(u, "dex"),
-    kind = w.weaponKind,
-    mod = kind === "sword" ? con : kind === "bow" ? dex : kind === "dagger" ? con + dex : int,
-    o = w.weapon?.damageModifier;
-  if (o) {
-    if (o.kind === "con_threshold") {
-      mod = con >= o.min ? con : Math.trunc(con / o.belowDivisor);
-    } else if (o.kind === "multiply") {
-      mod *= o.factor;
-    } else if (o.kind === "multiply_floor") {
-      mod = Math.trunc(mod * o.factor);
-    }
-  }
-  if (w.id === "SerpentBite") {
-    mod *= threat(u);
-  }
-  let delta = w.weapon?.delta ?? 0.1;
-  return [uround(mod * (1 - delta)), uround(mod * (delta + 1))];
-}
 function potionMax(a, i) {
-  let t = D.potion.types[a.def.potionDrinker] ?? D.potion.types.NONE,
-    k = D.potion.potionIndex[i],
-    st = D.potion.STANDARD_STEP,
-    pre = (t[k] ?? 0) * a.def.maxLevel * st;
-  if (!a.ascended) {
-    return Math.trunc(pre + 1e-9);
-  }
-  let half = i >= 6 ? 0.5 : 1,
-    post = i === 4 || i === 5 ? 1 : pre * half;
-  return Math.trunc(pre + post + 1e-9);
+  let t = D.potion.types[a.def.potionDrinker] ?? D.potion.types.NONE;
+  return Math.trunc((t[D.potion.potionIndex[i]] ?? 0) * a.level * D.potion.STANDARD_STEP + 1e-9);
 }
 // Fighting power used by Equip Best: damage x toughness, with rough weights for special effects.
 function gearScore(u) {
-  let [mn, mx] = attackRange(u),
+  let atk = stat(u, "atk"),
     tank = u.def.armorType === "type_armor_heavy",
-    crit = Math.min(1, critChance(u)),
-    extra = endOfTurnActions(u).length,
+    extra = equip(u).filter((e) => e.stats?.endOfTurnAction).length,
     dmg =
-      ((mn + mx) / 2) *
-      (1 + crit * (critDamage(u) - 1)) *
+      atk *
+      (1 + critChance(u) * (critDamage(u) - 1)) *
+      (0.5 + 0.5 * skillPower(u)) *
       (1 + counterChance(u) * 0.5 + extra * 0.4 + onTargetHitEffects(u).length * 0.1) *
       (alwaysHits(u) && !isHealer(u) ? 1.1 : 1) *
       (isHealer(u) ? Math.max(0.1, healingMod(u)) : 1),
-    guard = 1 + (stat(u, "def") + stat(u, "mdef")) / 200 + flatReduction(u) / 60,
     hp =
-      (maxHp(u) * guard * (1 + Math.min(1, immunity(u)) * 0.2) * (1 + lifesteal(u) / 100 + regeneration(u) / 100)) /
-      (1 - Math.min(0.7, flatDodge(u) * 0.8));
-  return Math.log(Math.max(1, dmg)) * (tank ? 0.4 : 0.6) + Math.log(Math.max(1, hp)) * (tank ? 0.6 : 0.4);
+      ((maxHp(u) * (atk + stat(u, "def"))) / atk) *
+      (1 + Math.min(1, immunity(u)) * 0.2) *
+      (1 + lifesteal(u) / 100 + regeneration(u) / 100) *
+      (1 + stat(u, "spd") * 0.01 + flatDodge(u) * 0.8);
+  return Math.log(Math.max(1, dmg)) * (tank ? 0.4 : 0.7) + Math.log(Math.max(1, hp)) * (tank ? 0.6 : 0.3);
 }
 function newFx(type, cause, turns, prob = 1) {
   return {
@@ -609,7 +475,6 @@ function makeAdv(cls, o = {}) {
     nick: o.nick ?? randomName(),
     level: o.level ?? 1,
     exp: o.exp ?? 0,
-    ascended: !!o.ascended,
     doctrine: o.doctrine ?? {
       cls: "EmptyDoctrine",
       levels: [0, 0, 0, 0, 0, 0],
@@ -620,7 +485,7 @@ function makeAdv(cls, o = {}) {
     row: o.row,
     potions: o.potions ?? new Array(11).fill(0),
     hp: 0,
-    mana: o.mana ?? 0,
+    cd: o.cd ?? 0,
     shield: 0,
     pos: [],
     neg: [],
@@ -641,7 +506,7 @@ function makeEnemy(cls) {
     cls,
     def,
     hp: 0,
-    mana: def.currentMana ?? 0,
+    cd: def.firstCast ?? 0,
     shield: 0,
     pos: [],
     neg: [],

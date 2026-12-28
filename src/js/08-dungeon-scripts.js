@@ -450,7 +450,7 @@ var SCRIPTS = {
         a.event.progress += step;
         let left = Math.trunc((SCRIPTS.TheSouthernGrove.WURM - a.event.progress) / step) + 1;
         return a.event.progress >= SCRIPTS.TheSouthernGrove.WURM
-          ? (a.trapEncounter("log_the_southern_grove_wurm_trap", "dexterity", 80, 1e3, !1), !0)
+          ? (a.trapEncounter("log_the_southern_grove_wurm_trap", "dexterity", 60, 1e3, !1), !0)
           : (a.sig(S("log_the_southern_grove_wurm_chase").replace("%d", avg).replace("%d", left)), !1);
       }
       if (a.event.key === 2) {
@@ -676,10 +676,10 @@ SCRIPTS.DivineArcheology = {
           let con = 0;
           for (let p of a.party) {
             if (p.hp > 0) {
-              con += stat(p, "con");
+              con += stat(p, "str");
             }
           }
-          if (con >= 200) {
+          if (con >= 130) {
             room("10b", true);
             a.ev("pyramid_door_open");
           } else {
@@ -1089,10 +1089,9 @@ SCRIPTS.TheLostExpedition = {
         let q = a.event.progress;
         if (q === 1) {
           R("12a", true);
-          let barrier = a.pet?.barrier ?? 0;
           for (let p of a.party) {
             if (p.hp > 0) {
-              let d = a.hit(p, 40, false, barrier);
+              let d = a.hit(p, maxHp(p) * 0.1);
               a.bad(
                 S("log_the_lost_expedition_fall_damage")
                   .replace("%s", p.def?.name ?? "")

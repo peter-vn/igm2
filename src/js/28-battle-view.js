@@ -111,7 +111,7 @@ function fieldUpdate(a, f) {
       o.sh.style.transform = `scaleX(${sw / 100})`;
     }
     if (o.hasMp) {
-      o.mp.style.transform = `scaleX(${Math.min(100, u.mana) / 100})`;
+      o.mp.style.transform = `scaleX(${1 - Math.min(1, u.cd / Math.max(1, skillCooldown(u) - 1))})`;
     }
     o.root.classList.toggle("dead", u.hp <= 0);
     if (d < 0 && o.last > 0 && fx) {
@@ -124,7 +124,7 @@ function fieldUpdate(a, f) {
       SFX.death(o);
     }
     if (o.hasMp) {
-      o.mp.parentNode.classList.toggle("full", u.mana >= 100);
+      o.mp.parentNode.classList.toggle("full", u.cd <= 0);
     }
     SFX.unit(o, u, d);
     o.last = u.hp;

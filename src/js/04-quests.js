@@ -135,7 +135,7 @@ var Quests = class {
     }
     for (let a of advs) {
       let d = (a.doctrine?.cls || "").replace("DoctrineOf", "");
-      if (!a.ascended || !POOLS[d]) {
+      if (!hasWay(a) || !POOLS[d]) {
         continue;
       }
       let h = (this.hero[a.id] ??= {

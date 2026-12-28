@@ -1,13 +1,7 @@
-var GROWTH = {
-  mode: "contmax",
-  rate: {
-    con: 0.5,
-    int: 0.5,
-    dex: 0.5,
-  },
-};
-var ASC_EXP = 1.5;
-var EXP_RATE = 0.7;
+var MAX_LEVEL = 50;
+var WAY_LEVEL = 30;
+var START_STAT = 10;
+var HEAL_FACTOR = 1.2;
 var HOUSE_RATE = 0.7;
 var EPIC_RESET_MS = 7 * 864e5;
 var ENCOUNTER_SCALE = {
@@ -29,7 +23,6 @@ var STORE_EXTRA = {
   Evo23Vial: 500,
   Dreamcatcher: 750,
   Evo12Vial: 2500,
-  Intercession: 2500,
 };
 var STORE_RISING = {};
 var storePrice = (g, id) =>
@@ -38,4 +31,3 @@ var MINION_CAP = {
   dungeon: 2,
   raid: 3,
 };
-var MINION_GEAR = new Set(["DecomposedLimb", "SerpentJaws", "SpikedSkeleton", "EyeOfUr", "AncientEye"]);

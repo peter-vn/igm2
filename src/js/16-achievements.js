@@ -11,7 +11,7 @@ var DUN_ACH = [
   ["THE_LOST_LANDS", "LostLands"],
 ];
 var seenAny = (g, ids) => ids.some((x) => g.seen.includes(x));
-var tierMax = (g) => Math.max(1, ...g.advs.map((a) => Math.trunc(a.def.maxLevel / 5)));
+var tierMax = (g) => Math.max(1, ...g.advs.map((a) => a.def.tier));
 var ACHIEVEMENTS = [
   ["GUILD_MANAGEMENT_101", "First Day at the Harbor", "Complete the tutorial.", (g) => g.tutorial >= 8],
   ["SMALL_GUILD", "Small Guild", "Own 5 adventurers.", (g) => g.advs.length >= 5],
@@ -27,20 +27,19 @@ var ACHIEVEMENTS = [
   ["LEGENDARY_BLACKSMITH", "Legendary Blacksmith", "Craft 10,000 items.", (g) => g.counts.crafted >= 1e4],
   ["BUSY", "Busy", "Complete 25 quests.", (g) => g.counts.quests >= 25],
   ["WORKAHOLIC", "Never Sits Down", "Complete 150 quests.", (g) => g.counts.quests >= 150],
-  ["NOVICE", "First Class", "Promote an adventurer to tier 2.", (g) => tierMax(g) > 1],
-  ["SKILLED", "Skilled", "Promote an adventurer to tier 3.", (g) => tierMax(g) > 2],
-  ["EXPERT", "Expert", "Promote an adventurer to tier 4.", (g) => tierMax(g) > 3],
-  ["VETERAN", "Veteran", "Promote an adventurer to tier 5.", (g) => tierMax(g) > 4],
-  ["LEGENDARY", "Legendary", "Promote an adventurer to tier 6.", (g) => tierMax(g) > 5],
-  ["MYTHIC", "Mythic", "Promote an adventurer to tier 7.", (g) => tierMax(g) > 6],
-  ["FABLED", "Fabled", "Promote an adventurer to tier 8.", (g) => tierMax(g) > 7],
-  ["DIVINE", "Top Class", "Promote an adventurer to tier 9.", (g) => tierMax(g) > 8],
-  ["ASCENDED", "Ascended", "Ascend an adventurer.", (g) => g.advs.some((a) => a.ascended)],
+  ["NOVICE", "First Class", "Choose a line for a Novice.", (g) => tierMax(g) > 1],
+  ["SKILLED", "Skilled", "Bring an adventurer to a level 20 class.", (g) => tierMax(g) > 2],
+  ["EXPERT", "Expert", "Bring an adventurer to a final class.", (g) => tierMax(g) > 3],
+  ["VETERAN", "Veteran", "Reach level 40 with an adventurer.", (g) => g.advs.some((a) => a.level >= 40)],
+  ["DIVINE", "Top of the World", "Reach level 50 with an adventurer.", (g) => g.advs.some((a) => a.level >= MAX_LEVEL)],
   [
     "HEAVY_DRINKER",
     "Heavy Drinker",
     "Drink every potion to its limit on one adventurer.",
-    (g) => g.advs.some((a) => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].every((i) => (a.potions[i] ?? 0) >= potionMax(a, i))),
+    (g) =>
+      g.advs.some(
+        (a) => a.def.tier > 1 && [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].every((i) => (a.potions[i] ?? 0) >= potionMax(a, i)),
+      ),
   ],
   [
     "JACK_OF_ONE_TRADE",

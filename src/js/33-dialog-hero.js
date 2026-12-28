@@ -5,7 +5,7 @@ var docAbilityText = (k, lv, pm = 1) => {
   return (ab.desc || "").replace(/^"|"$/g, "").replace("%s", v).replace(/%%/g, "%");
 };
 function doctrineSlot(a) {
-  if (!a.ascended) {
+  if (!hasWay(a)) {
     return "";
   }
   let hasDoc = a.doctrine.cls !== "EmptyDoctrine",
@@ -40,9 +40,9 @@ function doctrineView(a) {
     body: `<p class="dim">${pts} Loyalty Points available</p><div class="docbody">${rows}</div>`,
   };
 }
+var nextOpen = (a) => a.def.nextClasses.filter((c) => a.level >= D.advs[c].level);
 function promoHtml(a) {
-  let g = ctx.game,
-    can = (a.level >= a.def.maxLevel && a.def.nextClasses.length) || g.canAscend(a);
+  let can = nextOpen(a).length;
   return can
     ? `<button class="o-lvlup o-box o-brass" data-open="promo" data-id="${a.id}" aria-label="Promote">${pic("arrow_up_brass_multiple")}</button>`
     : "";
@@ -52,7 +52,7 @@ var DOC_ICON = {
 };
 var docIcon = (cls) => DOC_ICON[cls] ?? snake(cls);
 function heroRow(a, attrs = "", gear = false, mode = 0, pos = 0, total = 0) {
-  let hasDoc = a.ascended && a.doctrine.cls !== "EmptyDoctrine",
+  let hasDoc = hasWay(a) && a.doctrine.cls !== "EmptyDoctrine",
     pts = hasDoc ? Math.max(0, ctx.game.doctrinePoints(a)) : 0,
     chev = (d, up) =>
       `<span class="rmv" ${(d < 0 ? pos === 0 : pos === total - 1) ? "hidden" : ""} data-act="hmove" data-id="${a.id}" data-d="${d}" role="button"><svg viewBox="0 0 24 24"><path d="${up ? "M5 15l7-7 7 7" : "M5 9l7 7 7-7"}" fill="none" stroke="#eee" stroke-width="3"/></svg></span>`,
@@ -68,7 +68,7 @@ function heroRow(a, attrs = "", gear = false, mode = 0, pos = 0, total = 0) {
       : "",
     traits = heroTraits(a).join(", "),
     gb = (s) => `<span class="gb">${a[s] ? sprite(a[s].image, a[s].name) : pic("empty_equipment")}</span>`;
-  return `<button class="hrow ${a.ascended ? "asc" : ""}" ${attrs}><span class="hpt">${sprite(a.def.image, a.def.name)}<i${a.level >= a.def.maxLevel ? ' class="mx"' : ""}>${a.level}</i>${dbw}</span>
+  return `<button class="hrow ${a.def.tier === 4 ? "asc" : ""}" ${attrs}><span class="hpt">${sprite(a.def.image, a.def.name)}<i${a.level >= MAX_LEVEL || nextOpen(a).length ? ' class="mx"' : ""}>${a.level}</i>${dbw}</span>
     <span class="hmid"><b class="cn"><span class="cnm">${esc(a.def.name)}</span></b><span class="hn">${esc(a.nick)}</span>${traits ? `<em>${esc(traits)}</em>` : ""}</span>${icon}${gear ? `<span class="hgear">${SLOTS.map(gb).join("")}</span>` : ""}</button>`;
 }
 var CHEV = (up) =>
@@ -89,12 +89,14 @@ function viewHeroes() {
   return `<div class="hlist">${list}</div><div class="hbar"><button class="hmenu" data-act="hmenu" aria-label="Menu">${CHEV(!open)}</button>${open || mode ? `<div class="hcmd">${cmds}</div>` : ""}</div>`;
 }
 var GAIN_STATS = [
+  ["attack", "Atk"],
   ["maxHp", "HP"],
-  ["constitution", "Con"],
-  ["intelligence", "Int"],
-  ["dexterity", "Dex"],
   ["defense", "Def"],
-  ["magicDefense", "MDef"],
+  ["crit", "Crit"],
+  ["speed", "Spd"],
+  ["strength", "Str"],
+  ["dexterity", "Dex"],
+  ["intelligence", "Int"],
 ];
 function equipPicker(a, slot) {
   let g = ctx.game,
@@ -151,35 +153,18 @@ var POT_HELP = {
   2: "intelligence",
   3: "health",
   4: "defense",
-  5: "magic_defense",
+  5: "speed",
   6: "precision",
   7: "viciousness",
   8: "darkness",
   9: "immunity",
   10: "agility",
 };
-var WEAPON_HELP = {
-  sword: "help_attack_swords",
-  bow: "help_attack_bows",
-  dagger: "help_attack_daggers",
-  staff: "help_attack_staffs",
-};
-var EQ_DIFF = [
-  ["hp_difference", "maxHp"],
-  ["constitution_difference", "constitution"],
-  ["intelligence_difference", "intelligence"],
-  ["dexterity_difference", "dexterity"],
-  ["defense_difference", "defense"],
-  ["magic_defence_difference", "magicDefense"],
-];
 var eqHelp = (it) => {
   if (!it) {
     return "";
   }
-  let st = EQ_DIFF.map(([k, f]) => {
-    let v = it.stats?.[f] ?? 0;
-    return v ? S2(k, v > 0 ? "+" : "", v) + " " : "";
-  }).join("");
+  let st = statBasic(it);
   return (
     it.name +
     `
@@ -210,31 +195,16 @@ function heroHelp(a, k) {
     }
     case "active":
       return sk(a.def.active);
-    case "passive": {
-      let am = a.def.spellAmp ? `Arcane Mastery: deals +${Math.round((a.def.spellAmp - 1) * 100)}% damage.` : "",
-        p = sk(a.def.passive);
-      return p && am
-        ? p +
-            `
-
-` +
-            am
-        : p || am;
-    }
+    case "passive":
+      return sk(a.def.passive);
     case "level":
       return S2("help_level");
     case "exp":
       return S2("help_experience");
     case "type":
-      return S2(
-        "attack_type_description",
-        S2(isRanged(a) ? "ranged_description" : "melee_description"),
-        S2(isMagic(a) ? "magic_description" : "physical_description"),
-      );
-    case "mana":
-      return S2("help_mana", 100);
-    case "attack":
-      return S2("help_attack", S2(WEAPON_HELP[a.weapon?.weaponKind] ?? "help_attack_swords"));
+      return S2(isRanged(a) ? "ranged_description" : "melee_description");
+    case "cooldown":
+      return S2("help_cooldown", skillCooldown(a));
     default:
       if (SLOTS.includes(k)) {
         return eqHelp(a[k]);
@@ -247,7 +217,7 @@ var hhb = (k, cls, inner) =>
 var HERO_DLG = {
   doctrine() {
     let a = ctx.game.advs.find((x) => x.id === Number(ui.oid));
-    if (!a || !a.ascended) {
+    if (!a || !hasWay(a)) {
       ui.dlg = null;
       return {
         title: "",
@@ -273,41 +243,41 @@ var HERO_DLG = {
         body: "",
       };
     }
-    let need = expToNext(a.level, a.ascended);
+    let need = expToNext(a.level);
     if (ui.hpick && !isG) {
       return equipPicker(a, ui.hpick);
     }
-    let [mn, mx] = attackRange(a),
-      pg = ui.hpage ?? 0,
+    let pg = ui.hpage ?? 0,
       slot = (s) =>
         `<span class="slotc"><button class="slotb" ${isG ? "disabled" : `data-act="hpick" data-slot="${s}"`} aria-label="${esc(S2("type_" + s))}">${a[s] ? sprite(a[s].image, a[s].name) : pic("empty_equipment")}</button><small>${esc(S2("slot_" + s))}</small></span>`,
       c = (k, t) => hhb(k, "", t),
       P1 = [
         ["hp", `HP: ${maxHp(a)}`],
-        ["mana", `Mana gain: ${manaRegen(a)}`],
-        ["constitution", `Constitution: ${stat(a, "con")}`],
+        ["attack", `Attack: ${stat(a, "atk")}`],
         ["defense", `Defense: ${stat(a, "def")}`],
-        ["dexterity", `Dexterity: ${stat(a, "dex")}`],
-        ["magic_defense", `Magic Defense: ${stat(a, "mdef")}`],
-        ["intelligence", `Intelligence: ${stat(a, "int")}`],
-        ["heal_modifier", `Healing: ${Math.round(healingMod(a) * 100)}%`],
-        ["attack", `Attack dmg: ${mn} - ${mx}`],
-        ["type", `${isRanged(a) ? "Ranged" : "Melee"}, ${isMagic(a) ? "Magical" : "Physical"}`],
+        ["speed", `Speed: ${Math.round(stat(a, "spd") * 10) / 10}`],
+        ["crit_chance", `Crit chance: ${Math.round(critChance(a) * 100)}%`],
+        ["skill_power", `Skill power: ${Math.round(skillPower(a) * 100)}%`],
+        ["strength", `Strength: ${attribute(a, "str")}`],
+        ["cooldown", a.def.active === "ACTIVE_NONE" ? "No skill yet" : `Skill every ${skillCooldown(a)} turns`],
+        ["dexterity", `Dexterity: ${attribute(a, "dex")}`],
         ["threat", `Threat: ${threat(a)}`],
-        ["exp_bonus", `Experience: ${Math.round(expMultiplier(a) * 100)}%`],
+        ["intelligence", `Intelligence: ${attribute(a, "int")}`],
+        ["type", isRanged(a) ? "Ranged" : "Melee"],
       ],
       P2 = [
         ["counterattack", `Counterattack: ${Math.round(counterChance(a) * 100)}%`],
         ["dodge", `Bonus dodge: ${Math.round(flatDodge(a) * 100)}%`],
         ["lifesteal", `Lifesteal: ${Math.round(lifesteal(a))}%`],
-        ["crit_chance", `Crit chance: ${Math.round(critChance(a) * 100)}%`],
-        ["retaliation", `Retaliation: ${retPhys(a)}/${retMag(a)}`],
+        ["heal_modifier", `Healing: ${Math.round(healingMod(a) * 100)}%`],
+        ["retaliation", `Retaliation: ${retaliation(a) + retMag(a)}`],
         ["crit_damage", `Crit damage: ${Math.round(critDamage(a) * 100)}%`],
         ["regeneration", `Regeneration: ${regeneration(a)}`],
         ["status_immunity", `Status immunity: ${Math.round(immunity(a) * 100)}%`],
         ["darkness_damage", `Dark. dmg: ${(darknessAmp(a) * 100).toFixed(1)}%`],
         ["darkness_reduction", `Dark. reduction: ${darknessReduction(a)}`],
         ["decay", `Decay: ${decay(a)}`],
+        ["exp_bonus", `Experience: ${Math.round(expMultiplier(a) * 100)}%`],
       ];
     let pages = [
         `<div class="sgrid">${P1.map(([k, t]) => c(k, t)).join("")}</div>`,
@@ -328,8 +298,8 @@ var HERO_DLG = {
     return {
       title: a.nick,
       foot: "",
-      body: `<div class="hp"><div class="hport hh ${a.ascended ? "asc" : ""} ${ui.hh === "img" ? "sel" : ""}" data-act="hh" data-k="img">${sprite(a.def.image, a.def.name)}</div>${promoHtml(a)}<div class="hinfo">
-        <div>${esc(a.def.name)}</div><div>${hhb("level", "", `Level: ${a.level}/${a.def.maxLevel}`)}</div><div>${hhb("exp", "", a.level >= a.def.maxLevel ? "Exp: MAX" : `Exp: ${a.exp}/${kf(need)}`)}</div>
+      body: `<div class="hp"><div class="hport hh ${a.def.tier === 4 ? "asc" : ""} ${ui.hh === "img" ? "sel" : ""}" data-act="hh" data-k="img">${sprite(a.def.image, a.def.name)}</div>${promoHtml(a)}<div class="hinfo">
+        <div>${esc(a.def.name)}</div><div>${hhb("level", "", `Level: ${a.level}/${MAX_LEVEL}`)}</div><div>${hhb("exp", "", a.level >= MAX_LEVEL ? "Exp: MAX" : `Exp: ${Math.trunc(a.exp)}/${kf(need)}`)}</div>
         <div class="orange" style="margin-top:6px">${hhb("traits", "", esc(heroTraits(a).join(", ")))}</div></div>${doctrineSlot(a)}</div>
       <div class="slots">${SLOTS.map(slot).join("")}</div>${isG ? "" : `<button class="wide eqbest" data-act="equipBest" data-id="${a.id}">${esc(S2("equip_best"))}</button>`}
       <div class="row skr"><div class="skb hh ${ui.hh === "active" ? "sel" : ""}" data-act="hh" data-k="active">Active Skill<small>${esc(nm(String(a.def.active || "").toLowerCase() + "_name"))}</small></div><div class="skb hh ${ui.hh === "passive" ? "sel" : ""}" data-act="hh" data-k="passive">Passive Skill<small>${esc(nm(String(a.def.passive || "").toLowerCase() + "_name"))}</small></div></div>
@@ -349,23 +319,17 @@ var HERO_DLG = {
         body: "",
       };
     }
-    let tr = esc(heroTraits(a).join(", ")),
-      row = (img, name, act, asc) =>
-        `<div class="o-prow o-box ${asc ? "o-asc" : ""}"><span class="o-pimg">${pic(img)}</span><span class="o-amid"><b class="${asc ? "o-ascn" : ""}">${esc(name)}</b><span>${tr}</span></span><button class="o-pchk ${asc ? "o-ascb" : ""}" ${act}>${vec("check_brass")}</button></div>`,
-      rows =
-        (a.level >= a.def.maxLevel ? a.def.nextClasses : [])
-          .map((c) =>
-            row(D.advs[c]?.image, D.advs[c]?.name ?? c, `data-act="promote" data-id="${a.id}" data-to="${c}"`, false),
-          )
-          .join("") +
-        (!a.ascended && g.canAscend(a)
-          ? row(
-              D.advs[g.ascendTarget(a)]?.image,
-              D.advs[g.ascendTarget(a)]?.name ?? "",
-              `data-act="ascend" data-id="${a.id}"`,
-              true,
-            )
-          : "");
+    let role = (c) => {
+        let d = D.advs[c],
+          sk = D.skills[d.active];
+        return `${[d.main, d.second].filter(Boolean).join(" + ").toUpperCase()}. ${sk.name}: ${sk.desc.split("\n")[0]}`;
+      },
+      rows = nextOpen(a)
+        .map(
+          (c) =>
+            `<div class="o-prow o-box"><span class="o-pimg">${pic(D.advs[c].image)}</span><span class="o-amid"><b>${esc(D.advs[c].name)}</b><span>${esc(role(c))}</span></span><button class="o-pchk" data-act="promote" data-id="${a.id}" data-to="${c}">${vec("check_brass")}</button></div>`,
+        )
+        .join("");
     return {
       title: S2("adventurers_dialog_promote_title"),
       body: `<div class="o-plist">${rows}</div>`,

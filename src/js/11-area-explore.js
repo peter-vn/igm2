@@ -26,13 +26,13 @@ defineMethods(Area, {
     ) {
       return;
     }
-    let f = ps.fighter * (1 + dv(this.acting, "livingCompanionBonusDamage") * 0.01),
+    let f = ps.fighter * (1 + bonus(this.acting, "livingCompanionBonusDamage") * 0.01),
       w = this.weighted([...this.enemies]),
       t = w[Math.floor(rnd() * w.length)];
     if (!t) {
       return;
     }
-    let d = applyDamage(t, uround(Math.max(1, 0.9 * f + rnd() * f * 0.2)), false, 0, 0);
+    let d = applyDamage(t, Math.max(1, 0.9 * f + rnd() * f * 0.2));
     this.fl("log_damage_dealt", [this.petName(), d, nameOf(t)], "v");
     this.checkDeath(t);
     this.retaliate(null, t, true);
@@ -102,7 +102,7 @@ defineMethods(Area, {
     } else if (r < 0.9) {
       type = "FROZEN";
     } else {
-      type = ps.statusChance < 15 ? "LESSER_CURSE" : ps.statusChance < 30 ? "CURSE" : "GREATER_CURSE";
+      type = "CURSE";
       for (let a of this.party) {
         if (a.hp > 0 && (!cause || stat(a, "int") > stat(cause, "int"))) {
           cause = a;
@@ -195,7 +195,7 @@ defineMethods(Area, {
       r = rnd() * 1e3;
     if (id === "BarrenWastelands") {
       if (r < 20) {
-        this.trapEncounter("log_barren_wastelands_finding_1", "dexterity", 30, 70, false);
+        this.trapEncounter("log_barren_wastelands_finding_1", "dexterity", 20, 70, false);
       } else {
         nothing();
       }
@@ -212,7 +212,7 @@ defineMethods(Area, {
         return nothing();
       }
       let dex = stat(best, "dex"),
-        pc = Math.trunc(dex / 2);
+        pc = Math.min(95, dex);
       this.fl("log_frostbite_peaks_finding_1a", [dex, nameOf(best), pc]);
       if (rnd() * 100 < pc) {
         this.fl("log_frostbite_peaks_finding_1c", [nameOf(best)]);
@@ -260,7 +260,7 @@ defineMethods(Area, {
           for (let p of this.party) {
             if (p.hp > 0) {
               p.hp = Math.min(maxHp(p), p.hp + 10);
-              p.mana = Math.min(100, p.mana + 10);
+              p.cd = Math.max(0, p.cd - 1);
             }
           }
           this.good(T("log_the_desert_finding_2"));
@@ -275,7 +275,7 @@ defineMethods(Area, {
       case "mana_full_party":
         for (let p of this.party) {
           if (p.hp > 0) {
-            p.mana = 100;
+            p.cd = 0;
           }
         }
         this.good(T("log_enchanted_forest_finding_2").replace(/^"|"$/g, ""));
@@ -306,8 +306,7 @@ defineMethods(Area, {
           this.bad(T("log_the_golden_city_finding_2"));
           for (let p of this.party) {
             if (p.hp > 0) {
-              let d = Math.max(1, 40 - stat(p, "con")),
-                x = applyDamage(p, d, true, 0, 0);
+              let x = applyDamage(p, Math.max(5, 60 - stat(p, "str")), 1, 1);
               this.log(String(T("log_the_golden_city_finding_2a")).replace("%s", x).replace("%s", nameOf(p)));
               this.checkDeath(p);
             }
@@ -323,7 +322,7 @@ defineMethods(Area, {
   trap(a) {
     let order = [...this.party].sort((x, y) => (isSaboteur(y) ? 1 : 0) - (isSaboteur(x) ? 1 : 0)),
       key = {
-        constitution: "con",
+        strength: "str",
         dexterity: "dex",
         intelligence: "int",
       }[a.stat];
@@ -350,7 +349,7 @@ defineMethods(Area, {
           return;
         }
       } else {
-        let d = applyDamage(p, uround((a.magic ? this.magicAmp() : 1) * a.damage), a.magic, 0, 0);
+        let d = applyDamage(p, a.damage, a.magic ? this.magicAmp() : 1);
         (this.log(
           String(T("log_trap_not_avoided"))
             .replace(/^"|"$/g, "")
@@ -366,14 +365,14 @@ defineMethods(Area, {
     this.bad(D.strings[textKey] ?? "A trap!");
     let sn =
       {
-        constitution: "Constitution",
+        strength: "Strength",
         dexterity: "Dexterity",
         intelligence: "Intelligence",
       }[statName] ?? statName;
     this.log(String(T("log_trap_roll_description")).replace("%s", sn).replace("%s", difficulty));
     this.trap({
       stat: {
-        constitution: "constitution",
+        strength: "strength",
         dexterity: "dexterity",
         intelligence: "intelligence",
       }[statName],
@@ -418,7 +417,7 @@ defineMethods(Area, {
       each = total / alive;
     for (let a of this.party) {
       if (a.hp > 0 && !a.isMinion) {
-        let xp = uround(each * expMultiplier(a) * (this.ps ? 1 + this.ps.experience / 100 : 1));
+        let xp = Math.round(each * expMultiplier(a) * (this.ps ? 1 + this.ps.experience / 100 : 1) * 10) / 10;
         if (expMultiplier(a) >= 1.5) {
           this.quest("fastLearner", 1);
         }

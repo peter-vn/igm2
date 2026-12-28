@@ -4,7 +4,7 @@ defineMethods(Area, {
       return;
     }
     if (u.def.passive === "PASSIVE_BEND_REALITY") {
-      if (["TAUNT", "LESSER_CURSE", "CURSE", "GREATER_CURSE", "OMINOUS_CURSE", "ABHORRENT_CURSE"].includes(fx.type)) {
+      if (["TAUNT", "CURSE"].includes(fx.type)) {
         return;
       }
       if (fx.cause) {
@@ -57,7 +57,7 @@ defineMethods(Area, {
           this.fxTurn(e, fx);
           break;
         case "FROZEN": {
-          let x = applyDamage(e, (fx.cause ? bonus(fx.cause, "freezeBonusDamage") : 0) + 10, false, 0, 0);
+          let x = applyDamage(e, (fx.cause ? bonus(fx.cause, "freezeBonusDamage") : 0) + 10, 1, 1);
           if (e.kind !== "adv") {
             this.quest("slowBurn", x);
           }
@@ -81,10 +81,9 @@ defineMethods(Area, {
           {
             let x = applyDamage(
               e,
-              uround(((fx.cause ? bonus(fx.cause, "onFireBonusDamage") : 0) * 0.01 + 0.05) * maxH * this.magicAmp()),
-              true,
-              0,
-              0,
+              ((fx.cause ? bonus(fx.cause, "onFireBonusDamage") : 0) * 0.01 + 0.05) * maxH,
+              this.magicAmp(),
+              1,
             );
             if (e.kind !== "adv") {
               this.quest("slowBurn", x);
@@ -94,7 +93,7 @@ defineMethods(Area, {
           hurt = true;
           break;
         case "TERRIFY": {
-          let x = applyDamage(e, uround(maxH * 0.2 * this.magicAmp()), true, 0, 0);
+          let x = applyDamage(e, maxH * 0.2, this.magicAmp(), 1);
           this.fxDmg(e, fx, x);
           hurt = true;
           result = 2;
@@ -111,14 +110,6 @@ defineMethods(Area, {
             this.quest("slowBurn", fx.turnsLeft + 1);
           }
           hurt = true;
-          break;
-        case "FEEBLE_TETHER":
-          if (e.mana < 100 && !e.def.fullMana) {
-            this.fl("status_effect_log_feeble_tether", [nameOf(e)], "vr");
-            e.hp = 0;
-            e.shield = 0;
-            hurt = true;
-          }
           break;
         default:
           break;
@@ -141,7 +132,7 @@ defineMethods(Area, {
       }
     }
     if (dpps > 0) {
-      let x = applyDamage(e, dpps * this.magicAmp(), true, 0, 0);
+      let x = applyDamage(e, dpps, this.magicAmp());
       this.fl("log_arcane_suppression", [nameOf(e), x, T("doctrine_ability_arcane_suppression_name")]);
       hurt = true;
     }
@@ -178,11 +169,10 @@ defineMethods(Area, {
     if (u.hp !== 0) {
       return;
     }
-    let hadTether = u.pos.some((e) => e.type === "FEEBLE_TETHER");
     if (u.kind === "enemy") {
       if (u.def.passive === "PASSIVE_ABSURD_GENEALOGY" && rnd() < 0.65) {
         u.hp = maxHp(u);
-        u.mana = 100;
+        u.cd = 0;
         u.neg = [];
         return;
       }
@@ -217,11 +207,10 @@ defineMethods(Area, {
       if (u.accessory?.id === "AmuletOfResurrection" && rnd() < 0.4) {
         u.hp = maxHp(u);
         u.neg = [];
-        u.pos = u.pos.filter((e) => e.type !== "FEEBLE_TETHER");
         this.fl("log_amulet_of_resurrection", [nameOf(u)], "g");
         return;
       }
-      let lost = u.level >= u.def.maxLevel ? 0 : Math.trunc(u.exp / 5);
+      let lost = u.def.tier === 1 || u.level >= MAX_LEVEL ? 0 : Math.trunc(u.exp / 5);
       this.quest("theEnd", 1);
       if (this.isDungeon) {
         this.fl("log_adventurer_death", [nameOf(u), lost], "x");
@@ -238,14 +227,6 @@ defineMethods(Area, {
       }
       u.pos = [];
       u.neg = [];
-    }
-    if (!hadTether) {
-      if (u.cls === "EldritchAlchemist") {
-        u.hp = maxHp(u);
-        u.mana = 100;
-        this.applyStatus(u, newFx("FEEBLE_TETHER", u, 999, 1), 0);
-      }
-      this.applyOnDeath(u);
     }
   },
   healingNova() {
@@ -271,55 +252,9 @@ defineMethods(Area, {
       );
     }
   },
-  applyOnDeath(u) {
-    let onE = u.def.onDeathEffectsOnEnemies ?? [],
-      onA = u.def.onDeathEffectsOnAllies ?? [];
-    if (!onE.length && !onA.length) {
-      return;
-    }
-    let foes = this.selectTargets(u, "all_enemies") ?? [],
-      allies = this.selectTargets(u, "all_allies") ?? [];
-    for (let s of onA) {
-      for (let t of allies) {
-        if (t.hp > 0) {
-          this.applyStatus(t, newFx(s.type, u, s.turns, s.prob), 0);
-        }
-      }
-    }
-    for (let s of onE) {
-      for (let t of foes) {
-        if (t.hp > 0) {
-          this.applyStatus(t, newFx(s.type, u, s.turns, s.prob), 0);
-        }
-      }
-    }
-  },
   reanimate(enemy) {
-    let owner = null,
-      cls = null;
-    for (let fx of enemy.neg) {
-      if (fx.type === "ABHORRENT_CURSE") {
-        owner = fx.cause;
-        cls = "BoneHydra";
-        break;
-      }
-      if (fx.type === "OMINOUS_CURSE") {
-        owner = fx.cause;
-        cls = "BoneNightmare";
-        break;
-      }
-      if (fx.type === "GREATER_CURSE") {
-        owner = fx.cause;
-        cls = "BoneHorror";
-      } else if (fx.type === "CURSE" && cls !== "BoneHorror") {
-        owner = fx.cause;
-        cls = "Skeleton";
-      } else if (fx.type === "LESSER_CURSE" && !cls) {
-        owner = fx.cause;
-        cls = "Zombie";
-      }
-    }
-    if (!cls || !owner || owner.hp <= 0 || !D.advs[cls]) {
+    let owner = enemy.neg.find((e) => e.type === "CURSE")?.cause;
+    if (!owner || owner.hp <= 0) {
       return;
     }
     let drop = (x) => {
@@ -329,13 +264,9 @@ defineMethods(Area, {
           x.summoner.minion = this.party.find((a) => a.isMinion && a.summoner === x.summoner) ?? null;
         }
       },
-      ownCap = D.skills[owner.def.active]?.steps?.[0]?.target?.random_distinct_enemies ?? 1;
-    for (
-      let own = this.party.filter((a) => a.isMinion && a.summoner === owner);
-      own.length >= ownCap;
-      own = this.party.filter((a) => a.isMinion && a.summoner === owner)
-    ) {
-      drop(own[0]);
+      own = this.party.find((a) => a.isMinion && a.summoner === owner);
+    if (own) {
+      drop(own);
     }
     let cap2 = this.isDungeon ? MINION_CAP.dungeon : MINION_CAP.raid;
     for (
@@ -345,24 +276,17 @@ defineMethods(Area, {
     ) {
       drop(mins[0]);
     }
-    let hydra = cls === "BoneHydra",
-      ow = owner.weapon?.id;
     this.minionSeq = (this.minionSeq ?? 0) + 1;
-    let m = makeAdv(cls, {
+    let m = makeAdv("Skeleton", {
       id: -100 - this.minionSeq,
-      nick: D.advs[cls].name,
-      weapon: hydra || cls === "BoneNightmare" ? "SerpentJaws" : "DecomposedLimb",
-      armor: hydra ? "SpikedSkeleton" : null,
-      accessory: ow === "WickedScepter" ? "EyeOfUr" : ow === "CursedScepter" ? "AncientEye" : null,
+      nick: D.advs.Skeleton.name,
+      level: owner.level,
     });
     owner.minion = m;
     m.summoner = owner;
-    if (owner.accessory?.id === "SkeletonKey") {
-      this.applyStatus(m, newFx("SKELETON_KEY", owner, 999, 1), 0);
-    }
     let i = this.fighting.indexOf(owner);
     this.fighting.splice(i + 1, 0, m);
     this.party.push(m);
-    this.fl("log_reanimate_corpse", [D.advs[cls].name, nameOf(owner)]);
+    this.fl("log_reanimate_corpse", [m.nick, nameOf(owner)]);
   },
 });

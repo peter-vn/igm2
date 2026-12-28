@@ -2,21 +2,21 @@ var ehb = (k, inner, cls = "") =>
   `<span class="hh ${cls} ${ui.eh === k ? "sel" : ""}" data-act="eh" data-k="${k}">${inner}</span>`;
 var HELP_KEY = {
   HP: "help_hp",
-  "Mana gain": "help_mana",
-  Constitution: "help_constitution",
+  Strength: "help_strength",
   Defense: "help_defense",
   Dexterity: "help_dexterity",
-  "Magic Defense": "help_magic_defense",
   Intelligence: "help_intelligence",
+  Speed: "help_speed",
+  "Crit chance": "help_crit_chance",
+  "Skill every": "help_cooldown",
   Threat: "help_threat",
-  "Attack dmg": "help_attack_enemy",
   Decay: "help_decay",
 };
-var statHelp = (k) =>
+var statHelp = (k, n) =>
   k === "Experience"
     ? "Experience shared by the team when this enemy is slain."
     : HELP_KEY[k] && D.strings[HELP_KEY[k]]
-      ? S2(HELP_KEY[k], 100)
+      ? S2(HELP_KEY[k], n)
       : "";
 var skillName = (k) =>
   k && k !== "ACTIVE_NONE" && k !== "PASSIVE_NONE"
@@ -36,9 +36,7 @@ function sheet(title2, img, top, active, passive, stats, base, mid = "") {
           ? lootHelp(ui.eh.slice(5))
           : ui.eh.startsWith("gear:")
             ? gearHelp(ui.eh.slice(5))
-            : ui.eh === "type"
-              ? S2("attack_type_description", "", "") || base
-              : statHelp(ui.eh.slice(5)) || base
+            : statHelp(ui.eh.slice(5), ui.eh === "stat:Skill every" ? parseInt(stats.find(([k]) => k === "Skill every")?.[1] ?? 1) : 0) || base
     : base;
   return `<div class="edet"><div class="hport">${img}</div>${top}</div>${mid}
     <div class="row skr"><div class="skb hh ${ui.eh === "active" ? "sel" : ""}" data-act="eh" data-k="active">Active Skill<small>${esc(skillName(active))}</small></div><div class="skb hh ${ui.eh === "passive" ? "sel" : ""}" data-act="eh" data-k="passive">Passive Skill<small>${esc(skillName(passive))}</small></div></div>
@@ -105,19 +103,17 @@ var BESTIARY_DLG = {
           ),
         )
         .join(""),
-      mana = typeof e.manaRegen == "number" ? e.manaRegen : Math.floor(e.int / 10) + 10,
       st = [
         ["HP", e.hp],
-        ["Mana gain", mana],
-        ["Constitution", e.con],
+        ["Attack", e.atk],
         ["Defense", e.def],
-        ["Dexterity", e.dex],
-        ["Magic Defense", e.mdef],
-        ["Intelligence", e.int],
+        ["Speed", e.spd],
+        ["Crit chance", `${Math.round(e.crit * 100)}%`],
+        ["Threat", e.threat ?? 1],
         ["Experience", e.exp],
-        ["Attack dmg", `${e.minDamage} - ${e.maxDamage}`],
+        ["Skill every", e.active === "ACTIVE_NONE" ? "" : `${e.everyTurn ? 1 : e.cooldown} turns`],
         ["", `${e.ranged ? "Ranged" : "Melee"}, ${e.magic ? "Magical" : "Physical"}`],
-      ],
+      ].filter(([k, v]) => v !== ""),
       top = `<div class="eloot"><b>Loot:</b><div>${loot || '<span class="dim">None</span>'}</div></div>`;
     return {
       title: e.name,
@@ -141,24 +137,16 @@ var BESTIARY_DLG = {
       };
     }
     let d = m.def,
-      [mn, mx] = attackRange(m),
       st = [
         ["HP", `${m.hp}/${maxHp(m)}`],
         ["Decay", `${decay(m)} per turn`],
-        ["Constitution", stat(m, "con")],
+        ["Attack", stat(m, "atk")],
         ["Defense", stat(m, "def")],
-        ["Dexterity", stat(m, "dex")],
-        ["Magic Defense", stat(m, "mdef")],
-        ["Intelligence", stat(m, "int")],
+        ["Speed", Math.round(stat(m, "spd"))],
         ["Threat", threat(m)],
-        ["Attack dmg", `${mn} - ${mx}`],
-        ["", `${isRanged(m) ? "Ranged" : "Melee"}, ${isMagic(m) ? "Magical" : "Physical"}`],
       ],
-      gear = equip(m)
-        .map((it) => ehb("gear:" + it.id, sprite(it.image, it.name), "lt"))
-        .join(""),
       who = m.summoner ? nameOf(m.summoner) : "a mage",
-      top = `<div class="eloot msum"><div class="msl"><small>Summoned by</small><b>${esc(who)}</b></div><div class="msl"><small>Gear</small><div class="mgr">${gear || '<span class="dim">None</span>'}</div></div></div>`;
+      top = `<div class="eloot msum"><div class="msl"><small>Summoned by</small><b>${esc(who)}</b></div></div>`;
     return {
       title: d.name,
       body: sheet(

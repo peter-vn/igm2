@@ -88,17 +88,6 @@
   "desc": "regenerating"
  },
  {
-  "key": "LESSER_CURSE",
-  "ordinal": 8,
-  "nameKey": "status_effect_lesser_curse",
-  "descKey": "status_effect_lesser_curse_description",
-  "icon": "icon_effect_curse",
-  "negative": true,
-  "serialized": false,
-  "name": "Black Mark",
-  "desc": "marked in black"
- },
- {
   "key": "CURSE",
   "ordinal": 9,
   "nameKey": "status_effect_curse",
@@ -106,40 +95,7 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Second Black Mark",
-  "desc": "marked in black"
- },
- {
-  "key": "GREATER_CURSE",
-  "ordinal": 10,
-  "nameKey": "status_effect_greater_curse",
-  "descKey": "status_effect_greater_curse_description",
-  "icon": "icon_effect_curse",
-  "negative": true,
-  "serialized": false,
-  "name": "Third Black Mark",
-  "desc": "marked in black"
- },
- {
-  "key": "OMINOUS_CURSE",
-  "ordinal": 11,
-  "nameKey": "status_effect_ominous_curse",
-  "descKey": "status_effect_ominous_curse_description",
-  "icon": "icon_effect_curse",
-  "negative": true,
-  "serialized": false,
-  "name": "Fourth Black Mark",
-  "desc": "marked in black"
- },
- {
-  "key": "ABHORRENT_CURSE",
-  "ordinal": 12,
-  "nameKey": "status_effect_abhorrent_curse",
-  "descKey": "status_effect_abhorrent_curse_description",
-  "icon": "icon_effect_curse",
-  "negative": true,
-  "serialized": false,
-  "name": "Fifth Black Mark",
+  "name": "Black Mark",
   "desc": "marked in black"
  },
  {
@@ -185,28 +141,6 @@
   "serialized": true,
   "name": "Anointed",
   "desc": "anointed"
- },
- {
-  "key": "SKELETON_KEY",
-  "ordinal": 17,
-  "nameKey": "status_effect_skeleton_key",
-  "descKey": "status_effect_skeleton_key_description",
-  "icon": "skeleton_key",
-  "negative": false,
-  "serialized": false,
-  "name": "Skull Key",
-  "desc": "stronger because of the Skull Key"
- },
- {
-  "key": "FEEBLE_TETHER",
-  "ordinal": 18,
-  "nameKey": "status_effect_feeble_tether",
-  "descKey": "status_effect_feeble_tether_description",
-  "icon": "feeble_tether",
-  "negative": false,
-  "serialized": true,
-  "name": "White Thread",
-  "desc": "tied to a white thread"
  },
  {
   "key": "INSPIRE",

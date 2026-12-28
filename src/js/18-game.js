@@ -259,13 +259,12 @@ var Game = class {
       nick: a.nick,
       level: a.level,
       exp: a.exp,
-      ascended: a.ascended,
       ...bySlot((s) => a[s]?.id ?? null),
       traitCommon: a.traitCommon,
       traitRare: a.traitRare,
       potions: a.potions,
       hp: a.hp,
-      mana: a.mana,
+      cd: a.cd,
       doctrine: a.doctrine,
       row: a.row,
     };
@@ -288,7 +287,7 @@ var Game = class {
       };
     }
     return {
-      version: 1,
+      version: 2,
       lastAccess: this.lastAccess,
       money: this.money,
       items: this.items,
@@ -332,7 +331,7 @@ var Game = class {
     };
   }
   load(s) {
-    if (!s || s.version !== 1) {
+    if (!s || s.version !== 2) {
       return false;
     }
     this.reset();
@@ -344,20 +343,10 @@ var Game = class {
     this.advs = s.advs.map(mk);
     for (let a of this.advs) {
       a.hp = Math.min(a.hp, maxHp(a));
-      if (a.level < a.def.maxLevel && a.exp >= expToNext(a.level, a.ascended)) {
+      if (a.level < MAX_LEVEL && a.exp >= expToNext(a.level)) {
         let x = a.exp;
         a.exp = 0;
         addExperience(a, x);
-      }
-    }
-    for (let id of MINION_GEAR) {
-      delete this.items[id];
-    }
-    for (let a of this.advs) {
-      for (let sl of SLOTS) {
-        if (a[sl] && MINION_GEAR.has(a[sl].id)) {
-          a[sl] = sl === "weapon" ? (D.items[DEFAULT_WEAPON[a.def.weaponType]] ?? null) : null;
-        }
       }
     }
     this.tavern = {
@@ -412,10 +401,6 @@ var Game = class {
       ...(s.counts ?? {}),
     };
     this.shopBought = s.shopBought ?? {};
-    if (this.items.ParagonScroll) {
-      this.items.Intercession = (this.items.Intercession ?? 0) + this.items.ParagonScroll;
-      delete this.items.ParagonScroll;
-    }
     if (this.items.Evo23Vial2) {
       this.items.Evo23Vial = (this.items.Evo23Vial ?? 0) + this.items.Evo23Vial2;
       delete this.items.Evo23Vial2;

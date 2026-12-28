@@ -9,9 +9,6 @@ defineMethods(Game, {
     if (id === "Evo23Vial2") {
       id = "Evo23Vial";
     }
-    if (id === "ParagonScroll") {
-      id = "Intercession";
-    }
     return D.items[id]
       ? !(id in this.items) && this.spaceLeft() <= 0
         ? fail("Storage is full.")

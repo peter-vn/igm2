@@ -36,13 +36,12 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
+   "defense": 133,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
     "prob": 1
-   },
-   "maxHp": 248,
-   "defense": 16
+   }
   },
   "idEffect": "armor_heavy_absolute_zero_effect",
   "desc": "Even the word \"warm\" sounds wrong near it."
@@ -57,7 +56,7 @@
   "price": 375,
   "sources": [],
   "stats": {
-   "intelligence": 10
+   "intelligence": 4
   },
   "desc": "The pages are wet, but the ink is fine."
  },
@@ -72,15 +71,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 24
+   "attack": 32
   },
   "desc": "There is always a drop of water on the blade."
  },
@@ -130,22 +126,17 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
+   "attack": 38,
    "onTargetHit": {
     "type": "TAUNT",
     "turns": 2,
     "prob": 1
-   },
-   "maxHp": 60,
-   "defense": 10,
-   "magicDefense": 10
+   }
   },
   "idEffect": "weapon_sword_aegis_effect",
   "desc": "The enemy forgets that you have friends."
@@ -161,22 +152,17 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 84,
    "onTargetHit": {
     "type": "TAUNT",
     "turns": 2,
     "prob": 1
-   },
-   "maxHp": 85,
-   "defense": 10,
-   "magicDefense": 10
+   }
   },
   "idEffect": "weapon_sword_aegis_mechanica_effect",
   "desc": "It reaches far, and it ticks loudly on purpose."
@@ -257,7 +243,8 @@
   "price": 7425,
   "sources": [],
   "idEffect": "accessory_amulet_of_resurrection_effect",
-  "desc": "It works less than half of the time. That is still a lot."
+  "desc": "It works less than half of the time. That is still a lot.",
+  "stats": {}
  },
  {
   "id": "AmuletOfTheSwordsman",
@@ -270,7 +257,7 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 17,
+   "strength": 9,
    "counterattack": 0.25,
    "alwaysHits": true
   },
@@ -302,8 +289,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 264,
-   "constitution": 11
+   "defense": 71
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -317,27 +303,9 @@
   "price": 465,
   "sources": [],
   "stats": {
-   "dexterity": 8,
-   "constitution": 3
+   "speed": 8
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
- },
- {
-  "id": "AncientEye",
-  "name": "First Eye",
-  "type": "accessory",
-  "nameKey": "accessory_ancient_eye_name",
-  "descKey": "accessory_ancient_eye_description",
-  "image": "ancient_eye",
-  "price": 1,
-  "sources": [],
-  "stats": {
-   "immunityToStatus": 1,
-   "constitution": 35,
-   "dexterity": 35
-  },
-  "idEffect": "accessory_ancient_eye_effect",
-  "desc": "It lets a sketch see everything."
  },
  {
   "id": "AncientGloves",
@@ -349,8 +317,7 @@
   "price": 468,
   "sources": [],
   "stats": {
-   "constitution": 6,
-   "dexterity": 6
+   "crit": 12
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -378,9 +345,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 154,
-   "constitution": 6,
-   "dexterity": 6
+   "defense": 55
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -408,8 +373,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 44,
-   "intelligence": 27
+   "defense": 36
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -437,16 +401,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 30,
-   "intelligence": 10
+   "attack": 47
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -460,7 +420,7 @@
   "price": 500,
   "sources": [],
   "stats": {
-   "constitution": 20
+   "strength": 12
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -475,8 +435,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 240,
-   "constitution": 10
+   "defense": 58
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -491,17 +450,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 30,
-   "dexterity": 30
+   "attack": 47
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -515,7 +469,7 @@
   "price": 471,
   "sources": [],
   "stats": {
-   "maxHp": 90
+   "maxHp": 117
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -554,15 +508,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 40
+   "attack": 47
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -577,16 +528,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 30,
-   "dexterity": 10
+   "attack": 47
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -627,18 +574,13 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": true,
    "ranged": false
   },
   "stats": {
-   "intelligence": 24,
-   "dexterity": 12,
-   "constitution": 12
+   "attack": 26,
+   "skillPower": 0.1
   },
   "idEffect": "weapon_dagger_arcane_dagger_effect",
   "desc": "It cuts armor as if it were not there."
@@ -653,8 +595,8 @@
   "price": 806,
   "sources": [],
   "stats": {
-   "livingCompanionBonusDamage": 40,
-   "maxHp": 93
+   "strength": 4,
+   "livingCompanionBonusDamage": 40
   },
   "idEffect": "accessory_archaic_amulet_effect",
   "desc": "It belonged to a very good animal."
@@ -671,7 +613,7 @@
    "dungeon_name_hidden_city_of_larox"
   ],
   "stats": {
-   "intelligence": 12,
+   "maxHp": 210,
    "criticalDamage": 0.07
   },
   "idEffect": "accessory_archmage_hat_effect",
@@ -688,12 +630,12 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
+   "defense": 39,
    "onSelfHit": {
     "type": "REGENERATION",
     "turns": 1,
     "prob": 1
-   },
-   "maxHp": 192
+   }
   },
   "idEffect": "armor_heavy_armor_of_the_dryad_effect",
   "desc": "It grows back. It helps you do the same."
@@ -709,12 +651,12 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
+   "defense": 128,
    "onSelfHit": {
     "type": "REGENERATION",
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 280,
    "regenerationBonus": 5
   },
   "idEffect": "armor_heavy_armor_of_the_undying_effect",
@@ -731,21 +673,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 11,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.075
-   },
-   "dexterity": 8,
-   "intelligence": 6
+   }
   },
   "idEffect": "weapon_bow_ascended_bow_effect",
   "desc": "Some arrows land with a clap of thunder."
@@ -844,16 +782,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 28,
-   "intelligence": 8
+   "attack": 41
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -881,17 +815,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 28,
-   "dexterity": 28
+   "attack": 41
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -905,8 +834,7 @@
   "price": 468,
   "sources": [],
   "stats": {
-   "constitution": 5,
-   "dexterity": 5
+   "crit": 10
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -934,9 +862,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 126,
-   "constitution": 5,
-   "dexterity": 5
+   "defense": 37
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -964,17 +890,13 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "criticalChance": 0.1,
-   "dexterity": 38,
-   "intelligence": 12
+   "attack": 79,
+   "criticalChance": 0.1
   },
   "idEffect": "weapon_bow_banshee_scream_effect",
   "desc": "The bow string howls like the beast it came from."
@@ -1029,9 +951,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 154,
-   "constitution": 5,
-   "dexterity": 5,
+   "defense": 53,
    "livingCompanionBonusDamage": 50
   },
   "idEffect": "armor_medium_beastmaster_jacket_effect",
@@ -1048,9 +968,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 56,
-   "constitution": 2,
-   "dexterity": 2
+   "defense": 13
   },
   "desc": "Made from the belts of the Town Watch."
  },
@@ -1078,8 +996,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 120,
-   "constitution": 5
+   "defense": 22
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1094,16 +1011,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 15,
-   "dexterity": 5
+   "attack": 18
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1118,17 +1031,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 14,
-   "constitution": 14
+   "attack": 16
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1142,8 +1050,7 @@
   "price": 278,
   "sources": [],
   "stats": {
-   "constitution": 3,
-   "dexterity": 3
+   "crit": 6
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1157,7 +1064,7 @@
   "price": 279,
   "sources": [],
   "stats": {
-   "maxHp": 45
+   "maxHp": 44
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1183,15 +1090,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 20
+   "attack": 18
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1232,9 +1136,8 @@
   "price": 2016,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.07,
-   "dexterity": 8,
-   "constitution": 3
+   "speed": 7,
+   "flatDodgeChance": 0.07
   },
   "idEffect": "accessory_bleak_boots_effect",
   "desc": "Cut from drowned cloth. Eyes slide past the person wearing it."
@@ -1249,9 +1152,8 @@
   "price": 1584,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.07,
-   "constitution": 4,
-   "dexterity": 5
+   "crit": 11,
+   "flatDodgeChance": 0.07
   },
   "idEffect": "accessory_bleak_gloves_effect",
   "desc": "Cut from drowned cloth. Eyes slide past the person wearing it."
@@ -1357,13 +1259,12 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
+   "defense": 29,
    "onSelfHit": {
     "type": "SILENCE",
     "turns": 2,
     "prob": 1
-   },
-   "maxHp": 40,
-   "intelligence": 19
+   }
   },
   "idEffect": "armor_light_breathtaking_robe_effect",
   "desc": "Hit it and lose your words."
@@ -1378,7 +1279,7 @@
   "price": 564,
   "sources": [],
   "stats": {
-   "intelligence": 8,
+   "intelligence": 4,
    "darknessReduction": 10,
    "healingModifier": 0.2
   },
@@ -1395,9 +1296,7 @@
   "price": 43598,
   "sources": [],
   "stats": {
-   "constitution": 23,
-   "defense": 9,
-   "magicDefense": 9,
+   "strength": 25,
    "threat": 3
   },
   "idEffect": "accessory_burning_effigy_effect",
@@ -1426,15 +1325,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 1
+   "attack": 2
   },
   "desc": "It holds you up, and it points at things."
  },
@@ -1449,8 +1345,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 216,
-   "constitution": 9
+   "defense": 48
   },
   "desc": "Brass from the measuring machines, bent into a better use."
  },
@@ -1464,7 +1359,7 @@
   "price": 438,
   "sources": [],
   "stats": {
-   "maxHp": 81
+   "maxHp": 96
   },
   "desc": "Brass from the measuring machines, bent into a better use."
  },
@@ -1479,18 +1374,14 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
+   "attack": 41,
    "darknessReduction": 12,
-   "alwaysHits": true,
-   "constitution": 28,
-   "dexterity": 8
+   "alwaysHits": true
   },
   "idEffect": "weapon_sword_celestial_mercy_effect",
   "desc": "Its light never misses what it points at."
@@ -1530,7 +1421,7 @@
   "price": 473,
   "sources": [],
   "stats": {
-   "constitution": 18
+   "strength": 10
   },
   "desc": "Brass from the measuring machines, bent into a better use."
  },
@@ -1545,16 +1436,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 28,
-   "dexterity": 8
+   "attack": 41
   },
   "desc": "Brass from the measuring machines, bent into a better use."
  },
@@ -1581,17 +1468,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 8,
-   "intelligence": 8,
+   "attack": 32,
    "healingModifier": 0.4
   },
   "idEffect": "weapon_dagger_ceremonial_dagger_effect",
@@ -1632,8 +1514,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 96,
-   "constitution": 28,
+   "defense": 95,
    "counterattack": 0.4
   },
   "idEffect": "armor_heavy_champion_armor_effect",
@@ -1703,8 +1584,8 @@
   ],
   "armorKind": "light",
   "stats": {
-   "healingModifier": 0.25,
-   "intelligence": 64
+   "defense": 58,
+   "healingModifier": 0.25
   },
   "idEffect": "armor_light_chief_scientist_coat_effect",
   "desc": "It has eleven pockets, and there is thread in all of them."
@@ -1746,10 +1627,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "onFireBonusDamage": 2,
-   "maxHp": 44,
-   "defense": 20,
-   "magicDefense": 10
+   "defense": 36,
+   "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_cloak_of_redemption_effect",
   "desc": "Fire respects it."
@@ -1778,8 +1657,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 4,
-   "intelligence": 3
+   "defense": 5
   },
   "desc": "Soft Harbor cloth with deep pockets for books."
  },
@@ -1837,20 +1715,16 @@
   ],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false,
    "damageModifier": {
-    "kind": "con_threshold",
-    "min": 120,
-    "belowDivisor": 2
+    "kind": "str_threshold",
+    "min": 80
    }
   },
   "stats": {
-   "constitution": 50
+   "attack": 151
   },
   "idEffect": "weapon_sword_colossal_sword_effect",
   "desc": "Only a very strong hand can use all of it."
@@ -1918,8 +1792,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 24,
-   "constitution": 1
+   "defense": 10
   },
   "desc": "Simple gear for the first week on the island."
  },
@@ -1933,7 +1806,7 @@
   "price": 24,
   "sources": [],
   "stats": {
-   "maxHp": 9
+   "maxHp": 20
   },
   "desc": "Simple gear for the first week on the island."
  },
@@ -1972,16 +1845,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 3,
-   "dexterity": 1
+   "attack": 8
   },
   "desc": "Plain iron, made well."
  },
@@ -1998,16 +1867,12 @@
   ],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 1
+   "attack": 2
   },
   "desc": "Something went wrong at the Workshop."
  },
@@ -2024,7 +1889,7 @@
    "raid_name_imperial_rescue"
   ],
   "stats": {
-   "constitution": 1
+   "strength": 2
   },
   "desc": "This was not what you wanted to make."
  },
@@ -2042,15 +1907,12 @@
   ],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 1
+   "attack": 2
   },
   "desc": "Something went wrong at the Workshop."
  },
@@ -2077,10 +1939,10 @@
    "raid_name_the_lost_expedition"
   ],
   "stats": {
-   "exaltInspireBonusTurns": 3,
-   "constitution": 17,
-   "dexterity": 17,
-   "intelligence": 17
+   "strength": 10,
+   "dexterity": 10,
+   "intelligence": 10,
+   "exaltInspireBonusTurns": 3
   },
   "idEffect": "accessory_cosmic_violin_effect",
   "desc": "The violin is gone. The music is still inside."
@@ -2109,9 +1971,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 14,
-   "constitution": 1,
-   "dexterity": 1,
+   "defense": 8,
    "bonusExperience": 35
   },
   "idEffect": "armor_medium_cottontail_jacket_effect",
@@ -2139,16 +1999,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 16,
-   "constitution": 4,
+   "attack": 14,
    "lifesteal": 20
   },
   "idEffect": "weapon_staff_crimson_leech_effect",
@@ -2178,21 +2034,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 38,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.1
-   },
-   "dexterity": 18,
-   "intelligence": 13
+   }
   },
   "idEffect": "weapon_bow_crushing_depth_effect",
   "desc": "The arrow lands like a wave."
@@ -2208,17 +2060,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 17,
-   "constitution": 17,
+   "attack": 20,
    "criticalDamage": 0.3
   },
   "idEffect": "weapon_dagger_crystal_dagger_effect",
@@ -2235,15 +2082,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 26,
+   "attack": 23,
    "immunityToStatus": 0.25
   },
   "idEffect": "weapon_staff_crystal_staff_effect",
@@ -2260,14 +2104,12 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
+   "defense": 71,
    "onTargetHit": {
     "type": "SILENCE",
     "turns": 1,
     "prob": 0.125
-   },
-   "maxHp": 112,
-   "constitution": 3,
-   "dexterity": 3
+   }
   },
   "idEffect": "armor_medium_cunning_demise_effect",
   "desc": "Now even the wind stops talking."
@@ -2283,14 +2125,12 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
+   "defense": 44,
    "onTargetHit": {
     "type": "SILENCE",
     "turns": 1,
     "prob": 0.1
-   },
-   "maxHp": 98,
-   "constitution": 2,
-   "dexterity": 2
+   }
   },
   "idEffect": "armor_medium_cunning_downfall_effect",
   "desc": "The enemy opens his mouth, and nothing comes out."
@@ -2306,16 +2146,13 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK",
-   "dexterity": 26
+   "attack": 63,
+   "endOfTurnAction": "EXTRA_ATTACK"
   },
   "idEffect": "weapon_bow_cursed_bow_effect",
   "desc": "It shoots again before you ask."
@@ -2330,9 +2167,9 @@
   "price": 1920,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "BLEED_POKE",
-   "dexterity": 8,
-   "constitution": 8
+   "strength": 3,
+   "dexterity": 3,
+   "endOfTurnAction": "BLEED_POKE"
   },
   "idEffect": "accessory_cursed_claws_effect",
   "desc": "It scratches by itself."
@@ -2347,7 +2184,7 @@
   "price": 2880,
   "sources": [],
   "stats": {
-   "maxHp": 47,
+   "maxHp": 79,
    "retaliationPhysicalDamage": 5
   },
   "idEffect": "accessory_cursed_helm_effect",
@@ -2364,8 +2201,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 70,
-   "constitution": 5,
+   "defense": 16,
    "criticalDamage": 0.5
   },
   "idEffect": "armor_medium_cursed_jacket_effect",
@@ -2382,15 +2218,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 55
+   "attack": 90,
+   "skillPower": 0.3
   },
   "idEffect": "weapon_staff_cursed_scepter_effect",
   "desc": "Your sketches open their first eye."
@@ -2419,42 +2253,16 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "alwaysHits": true,
-   "intelligence": 40
+   "attack": 47,
+   "alwaysHits": true
   },
   "idEffect": "weapon_staff_death_ray_scepter_effect",
   "desc": "It hits what you look at, and then it is gone."
- },
- {
-  "id": "DecomposedLimb",
-  "name": "Loose Line",
-  "type": "weapon",
-  "nameKey": "weapon_sword_decomposed_limb_name",
-  "descKey": "weapon_sword_decomposed_limb_description",
-  "image": "decomposed_limb",
-  "price": 0,
-  "sources": [],
-  "weaponKind": "sword",
-  "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
-   "magic": false,
-   "ranged": false
-  },
-  "stats": {
-   "constitution": 1
-  },
-  "desc": "It is an arm. Or the sketch of one."
  },
  {
   "id": "DeepSeaJacket",
@@ -2467,9 +2275,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 70,
-   "constitution": 3,
-   "dexterity": 3,
+   "defense": 59,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_medium_deep_sea_jacket_effect",
@@ -2486,8 +2292,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 20,
-   "intelligence": 12,
+   "defense": 39,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_light_deep_sea_robe_effect",
@@ -2539,8 +2344,8 @@
   "price": 7503,
   "sources": [],
   "stats": {
-   "bonusExperience": 55,
-   "maxHp": 117
+   "strength": 4,
+   "bonusExperience": 55
   },
   "idEffect": "accessory_diamond_amulet_effect",
   "desc": "Clear thoughts, quick lessons."
@@ -2570,9 +2375,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 13,
-   "dexterity": 13,
-   "intelligence": 13,
+   "strength": 6,
+   "dexterity": 6,
+   "intelligence": 6,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineZygote",
@@ -2590,9 +2395,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 17,
-   "dexterity": 17,
-   "intelligence": 17,
+   "strength": 10,
+   "dexterity": 10,
+   "intelligence": 10,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineEmbryo",
@@ -2612,9 +2417,9 @@
   ],
   "notSellable": true,
   "stats": {
-   "constitution": 5,
-   "dexterity": 5,
-   "intelligence": 5,
+   "strength": 2,
+   "dexterity": 2,
+   "intelligence": 2,
    "immunityToStatus": 1
   },
   "uniqueOrigin": {
@@ -2633,9 +2438,8 @@
   "price": 233,
   "sources": [],
   "stats": {
-   "maxHp": 10,
-   "constitution": 3,
-   "intelligence": 3,
+   "strength": 2,
+   "intelligence": 2,
    "immunityToStatus": 0.2
   },
   "idEffect": "accessory_djinn_tonic_effect",
@@ -2654,21 +2458,17 @@
   ],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
+   "attack": 86,
    "onTargetHit": {
     "type": "TERRIFY",
     "turns": 1,
     "prob": 0.18
-   },
-   "constitution": 40,
-   "dexterity": 10
+   }
   },
   "idEffect": "weapon_sword_dreadful_morningstar_effect",
   "desc": "It once belonged on a pair of shoulders."
@@ -2684,9 +2484,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 2,
-   "dexterity": 2,
-   "intelligence": 2,
+   "strength": 1,
+   "dexterity": 1,
+   "intelligence": 1,
    "bonusExperience": 50
   },
   "idEffect": "accessory_dreamcatcher_effect",
@@ -2703,8 +2503,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 270,
-   "constitution": 26
+   "defense": 112
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2718,8 +2517,7 @@
   "price": 789,
   "sources": [],
   "stats": {
-   "dexterity": 10,
-   "constitution": 4
+   "speed": 9
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2734,16 +2532,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 39,
-   "intelligence": 13
+   "attack": 84
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2757,8 +2551,7 @@
   "price": 884,
   "sources": [],
   "stats": {
-   "constitution": 7,
-   "dexterity": 7
+   "crit": 14
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2786,9 +2579,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 146,
-   "constitution": 19,
-   "dexterity": 19
+   "defense": 94
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2829,8 +2620,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 18,
-   "intelligence": 52
+   "defense": 52
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2856,15 +2646,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 52
+   "attack": 84
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2892,16 +2679,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "healingModifier": 0.23,
-   "intelligence": 22
+   "attack": 19,
+   "healingModifier": 0.23
   },
   "idEffect": "weapon_staff_dryads_blessing_effect",
   "desc": "Flowers grow where it touches the ground."
@@ -2917,18 +2701,13 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": true,
    "ranged": false
   },
   "stats": {
-   "intelligence": 30,
-   "dexterity": 18,
-   "constitution": 18
+   "attack": 38,
+   "skillPower": 0.15
   },
   "idEffect": "weapon_dagger_dryads_curse_effect",
   "desc": "A small cut with a big spell in it."
@@ -2944,8 +2723,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 60,
-   "constitution": 20,
+   "defense": 58,
    "counterattack": 0.25
   },
   "idEffect": "armor_heavy_duelist_armor_effect",
@@ -2977,8 +2755,7 @@
   "price": 312,
   "sources": [],
   "stats": {
-   "dexterity": 6,
-   "constitution": 3
+   "speed": 6
   },
   "desc": "Rubber skin that bends and never breaks."
  },
@@ -3007,8 +2784,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 36,
-   "intelligence": 22
+   "defense": 24
   },
   "desc": "Rubber skin that bends and never breaks."
  },
@@ -3022,8 +2798,7 @@
   "price": 2255,
   "sources": [],
   "stats": {
-   "maxHp": 23,
-   "intelligence": 15,
+   "maxHp": 117,
    "healingModifier": -0.33
   },
   "idEffect": "accessory_eldritch_mitre_effect",
@@ -3152,8 +2927,8 @@
   "price": 147,
   "sources": [],
   "stats": {
-   "initiative": true,
-   "magicDefense": 10
+   "strength": 2,
+   "initiative": true
   },
   "idEffect": "accessory_emerald_ring_effect",
   "desc": "Green, quick and hard."
@@ -3169,15 +2944,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 4
+   "attack": 8
   },
   "desc": "It hums when you are close to something odd."
  },
@@ -3191,9 +2963,8 @@
   "price": 28425,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK_200_MAGIC",
-   "maxHp": 100,
-   "constitution": 27
+   "strength": 32,
+   "endOfTurnAction": "EXTRA_ATTACK_200_MAGIC"
   },
   "idEffect": "accessory_enlighted_servant_effect",
   "desc": "It has started to give advice."
@@ -3253,7 +3024,7 @@
    "raid_name_the_cultist_rebels"
   ],
   "stats": {
-   "intelligence": 3,
+   "intelligence": 2,
    "lifesteal": 50
   },
   "idEffect": "accessory_eternal_hunger_effect",
@@ -3310,8 +3081,7 @@
   "price": 396,
   "sources": [],
   "stats": {
-   "dexterity": 4,
-   "constitution": 2
+   "speed": 4
   },
   "desc": "Trade velvet from a ship with no known port."
  },
@@ -3338,8 +3108,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 20,
-   "intelligence": 12
+   "defense": 11
   },
   "desc": "Trade velvet from a ship with no known port."
  },
@@ -3370,23 +3139,6 @@
   "desc": "It was round, it was floating, and it blinked."
  },
  {
-  "id": "EyeOfUr",
-  "name": "Second Eye",
-  "type": "accessory",
-  "nameKey": "accessory_eye_of_ur_name",
-  "descKey": "accessory_eye_of_ur_description",
-  "image": "eye_of_ur",
-  "price": 0,
-  "sources": [],
-  "stats": {
-   "immunityToStatus": 1,
-   "constitution": 15,
-   "dexterity": 15
-  },
-  "idEffect": "accessory_eye_of_ur_effect",
-  "desc": "It lets a sketch see clearly."
- },
- {
   "id": "EyesOfTheSwordsman",
   "name": "Eyes of Akir",
   "type": "material",
@@ -3414,17 +3166,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 2,
-   "dexterity": 2
+   "attack": 7
   },
   "desc": "Made from the biggest tooth in the woods."
  },
@@ -3452,8 +3199,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 8,
-   "intelligence": 5
+   "defense": 6
   },
   "desc": "Light, warm and a little ticklish."
  },
@@ -3505,10 +3251,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "flatDodgeChance": 0.12,
-   "maxHp": 192,
-   "constitution": 5,
-   "dexterity": 1
+   "defense": 39,
+   "flatDodgeChance": 0.12
   },
   "idEffect": "armor_heavy_fleetfoot_armor_effect",
   "desc": "Lightstep cloth. You leave no footprints."
@@ -3523,9 +3267,8 @@
   "price": 999,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.05,
-   "dexterity": 4,
-   "constitution": 2
+   "speed": 5,
+   "flatDodgeChance": 0.05
   },
   "idEffect": "accessory_fleetfoot_boots_effect",
   "desc": "Lightstep cloth. You leave no footprints."
@@ -3553,9 +3296,8 @@
   "price": 1031,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.05,
-   "constitution": 2,
-   "dexterity": 3
+   "crit": 8,
+   "flatDodgeChance": 0.05
   },
   "idEffect": "accessory_fleetfoot_gloves_effect",
   "desc": "Lightstep cloth. You leave no footprints."
@@ -3571,10 +3313,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "flatDodgeChance": 0.2,
-   "maxHp": 112,
-   "constitution": 1,
-   "dexterity": 4
+   "defense": 30,
+   "flatDodgeChance": 0.2
   },
   "idEffect": "armor_medium_fleetfoot_jacket_effect",
   "desc": "Lightstep cloth. You leave no footprints."
@@ -3590,10 +3330,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "flatDodgeChance": 0.24,
-   "maxHp": 32,
-   "intelligence": 8,
-   "dexterity": 4
+   "defense": 29,
+   "flatDodgeChance": 0.24
   },
   "idEffect": "armor_light_fleetfoot_robe_effect",
   "desc": "Lightstep cloth. You leave no footprints."
@@ -3610,10 +3348,10 @@
    "dungeon_name_the_golden_city"
   ],
   "stats": {
-   "exaltInspireBonusTurns": 1,
-   "constitution": 3,
-   "dexterity": 3,
-   "intelligence": 3
+   "strength": 1,
+   "dexterity": 1,
+   "intelligence": 1,
+   "exaltInspireBonusTurns": 1
   },
   "idEffect": "accessory_flute_effect",
   "desc": "Three notes, and everyone feels better."
@@ -3643,17 +3381,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 20,
-   "constitution": 15
+   "attack": 47
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "It comes back most of the time."
@@ -3669,16 +3402,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "alwaysHits": true,
-   "intelligence": 24
+   "attack": 21,
+   "alwaysHits": true
   },
   "idEffect": "weapon_staff_focused_scepter_effect",
   "desc": "It always hits what you look at."
@@ -3748,8 +3478,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 144,
-   "constitution": 5,
+   "defense": 27,
    "regeneration": 6
   },
   "idEffect": "armor_heavy_frostmetal_armor_effect",
@@ -3766,17 +3495,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 17,
-   "constitution": 17
+   "attack": 20
   },
   "desc": "A thin line of frost follows the blade."
  },
@@ -3815,16 +3539,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 18,
-   "dexterity": 6
+   "attack": 21
   },
   "desc": "A thin line of frost follows the blade."
  },
@@ -3863,9 +3583,8 @@
   "price": 341,
   "sources": [],
   "stats": {
-   "freezeBonusDamage": 40,
-   "maxHp": 60,
-   "defense": 7
+   "strength": 5,
+   "freezeBonusDamage": 40
   },
   "idEffect": "accessory_frozen_egg_pendant_effect",
   "desc": "It makes cold things crack."
@@ -3881,13 +3600,12 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
+   "defense": 66,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
     "prob": 1
-   },
-   "maxHp": 160,
-   "defense": 12
+   }
   },
   "idEffect": "armor_heavy_frozen_embrace_effect",
   "desc": "Do not hug anyone while you wear it."
@@ -3928,17 +3646,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 5,
-   "dexterity": 5,
+   "attack": 9,
    "lifesteal": 15
   },
   "idEffect": "weapon_dagger_fullmoon_dagger_effect",
@@ -3980,9 +3693,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 72,
-   "constitution": 6,
-   "magicDefense": 10,
+   "defense": 58,
    "threat": 1
   },
   "idEffect": "armor_heavy_ghastly_cuirass_effect",
@@ -3999,16 +3710,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 16,
-   "magicDefense": 10,
+   "attack": 19,
    "counterattack": 0.2
   },
   "idEffect": "weapon_sword_ghastly_scimitar_effect",
@@ -4024,9 +3731,7 @@
   "price": 155,
   "sources": [],
   "stats": {
-   "maxHp": 17,
-   "constitution": 6,
-   "magicDefense": 8,
+   "strength": 3,
    "retaliationMagicalDamage": 10
   },
   "idEffect": "accessory_ghastly_shield_effect",
@@ -4043,8 +3748,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 12,
-   "intelligence": 8,
+   "defense": 8,
    "bonusExperience": 35
   },
   "idEffect": "armor_light_ghost_rabbit_cloak_effect",
@@ -4074,16 +3778,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 4,
-   "dexterity": 16
+   "attack": 19
   },
   "desc": "Pale wood that bends without a sound."
  },
@@ -4097,7 +3797,7 @@
   "price": 203,
   "sources": [],
   "stats": {
-   "constitution": 10
+   "strength": 4
   },
   "desc": "It floats, which may help one day."
  },
@@ -4175,17 +3875,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 5,
-   "dexterity": 5
+   "attack": 9
   },
   "desc": "Very sharp, and it knows that."
  },
@@ -4237,8 +3932,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 96,
-   "constitution": 4
+   "defense": 18
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4252,8 +3946,7 @@
   "price": 312,
   "sources": [],
   "stats": {
-   "dexterity": 3,
-   "constitution": 1
+   "speed": 3
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4267,8 +3960,7 @@
   "price": 228,
   "sources": [],
   "stats": {
-   "constitution": 2,
-   "dexterity": 2
+   "crit": 5
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4296,7 +3988,7 @@
   "price": 414,
   "sources": [],
   "stats": {
-   "constitution": 8
+   "strength": 4
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4311,16 +4003,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 12,
-   "dexterity": 4
+   "attack": 14
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4439,13 +4127,12 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
+   "defense": 95,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
     "prob": 1
-   },
-   "maxHp": 172,
-   "defense": 16
+   }
   },
   "idEffect": "armor_heavy_ice_cage_effect",
   "desc": "Whoever hits it stays for a while."
@@ -4485,22 +4172,17 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
+   "attack": 47,
    "onTargetHit": {
     "type": "FROZEN",
     "turns": 1,
     "prob": 1
-   },
-   "intelligence": 26,
-   "constitution": 10,
-   "dexterity": 10
+   }
   },
   "idEffect": "weapon_staff_icicle_effect",
   "desc": "Cold enough to stop a heart for a moment."
@@ -4515,9 +4197,8 @@
   "price": 657,
   "sources": [],
   "stats": {
-   "onFireBonusDamage": 2,
-   "maxHp": 47,
-   "intelligence": 5
+   "intelligence": 4,
+   "onFireBonusDamage": 2
   },
   "idEffect": "accessory_ignition_orb_effect",
   "desc": "Keep it away from maps."
@@ -4532,9 +4213,8 @@
   "price": 564,
   "sources": [],
   "stats": {
-   "constitution": 11,
-   "dexterity": 3,
-   "defense": 15
+   "strength": 14,
+   "dexterity": 4
   },
   "desc": "Heavy, bright and very well kept."
  },
@@ -4549,17 +4229,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 26,
-   "constitution": 8,
-   "dexterity": 8
+   "attack": 23
   },
   "desc": "It hums before a storm."
  },
@@ -4587,16 +4262,13 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK",
-   "dexterity": 38
+   "attack": 79,
+   "endOfTurnAction": "EXTRA_ATTACK"
   },
   "idEffect": "weapon_bow_infernal_bow_effect",
   "desc": "Two arrows, one string, a lot of smoke."
@@ -4612,16 +4284,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 50
+   "attack": 47
   },
   "idEffect": "weapon_dagger_infernal_chakram_effect",
   "desc": "It comes back, burning."
@@ -4650,17 +4318,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 60,
-   "dexterity": 60,
+   "attack": 155,
    "decay": 60,
    "criticalDamage": 1
   },
@@ -4679,8 +4342,7 @@
    "raid_name_sleeping_planet"
   ],
   "stats": {
-   "maxHp": 27,
-   "intelligence": 12,
+   "maxHp": 231,
    "criticalDamage": 0.08
   },
   "idEffect": "accessory_infinity_hat_effect",
@@ -4696,7 +4358,7 @@
   "price": 38,
   "sources": [],
   "stats": {
-   "constitution": 1,
+   "strength": 1,
    "dexterity": 1,
    "intelligence": 1,
    "bonusExperience": 10
@@ -4745,19 +4407,6 @@
   "desc": "An insect will hatch from it. Insects bite enemies and protect the team."
  },
  {
-  "id": "Intercession",
-  "name": "Letter of Honor",
-  "type": "consumable",
-  "nameKey": "consumable_intercession_name",
-  "descKey": "consumable_intercession_description",
-  "image": "intercession",
-  "price": 10,
-  "sources": [],
-  "notSellable": true,
-  "consumable": true,
-  "desc": "A letter from the King. The adventurer ascends without going back to level 1.\n\nAscended adventurers can follow a Way, and they get higher base stats and higher potion limits. They need more experience for each level."
- },
- {
   "id": "InvisibleServant",
   "name": "Unseen Helper",
   "type": "accessory",
@@ -4767,9 +4416,8 @@
   "price": 16200,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK_140_MAGIC",
-   "maxHp": 90,
-   "constitution": 23
+   "strength": 26,
+   "endOfTurnAction": "EXTRA_ATTACK_140_MAGIC"
   },
   "idEffect": "accessory_invisible_servant_effect",
   "desc": "It fights beside you and never asks for pay."
@@ -4785,8 +4433,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 48,
-   "constitution": 2
+   "defense": 12
   },
   "desc": "Plain iron, made well."
  },
@@ -4800,7 +4447,7 @@
   "price": 39,
   "sources": [],
   "stats": {
-   "maxHp": 18
+   "maxHp": 24
   },
   "desc": "Plain iron, made well."
  },
@@ -4840,9 +4487,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 63,
-   "constitution": 4,
-   "dexterity": 1,
+   "defense": 15,
    "criticalChance": 0.12
   },
   "idEffect": "armor_medium_ivory_jacket_effect",
@@ -4858,10 +4503,9 @@
   "price": 2790,
   "sources": [],
   "stats": {
+   "strength": 4,
    "initiative": true,
-   "alwaysHits": true,
-   "defense": 10,
-   "magicDefense": 10
+   "alwaysHits": true
   },
   "idEffect": "accessory_jeweled_crown_effect",
   "desc": "Too small for a head, just right for a coat."
@@ -4877,8 +4521,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 84,
-   "constitution": 20,
+   "defense": 58,
    "darknessReduction": 20
   },
   "idEffect": "armor_heavy_kabelian_armor_effect",
@@ -4894,9 +4537,9 @@
   "price": 6720,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "BLEED_POKE_II",
-   "dexterity": 11,
-   "constitution": 10
+   "strength": 4,
+   "dexterity": 4,
+   "endOfTurnAction": "BLEED_POKE_II"
   },
   "idEffect": "accessory_kabelian_claws_effect",
   "desc": "It scratches by itself, and it enjoys it."
@@ -4938,8 +4581,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 122,
-   "intelligence": 12
+   "defense": 45
   },
   "desc": "The Torn King's guests wore these to dinner."
  },
@@ -4979,8 +4621,7 @@
   "price": 447,
   "sources": [],
   "stats": {
-   "dexterity": 7,
-   "constitution": 3
+   "speed": 7
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -5007,8 +4648,7 @@
   "price": 393,
   "sources": [],
   "stats": {
-   "constitution": 5,
-   "dexterity": 5
+   "crit": 11
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -5023,8 +4663,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 40,
-   "intelligence": 24
+   "defense": 28
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -5049,7 +4688,7 @@
   "price": 27,
   "sources": [],
   "stats": {
-   "dexterity": 1
+   "speed": 2
   },
   "desc": "Light, cheap and quick to repair."
  },
@@ -5063,8 +4702,7 @@
   "price": 41,
   "sources": [],
   "stats": {
-   "dexterity": 1,
-   "constitution": 1
+   "crit": 2
   },
   "desc": "Light, cheap and quick to repair."
  },
@@ -5079,9 +4717,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 14,
-   "constitution": 1,
-   "dexterity": 1
+   "defense": 8
   },
   "desc": "Light, cheap and quick to repair."
  },
@@ -5123,16 +4759,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 10,
-   "magicDefense": 5,
+   "attack": 13,
    "counterattack": 0.1
   },
   "idEffect": "weapon_sword_living_scimitar_effect",
@@ -5162,21 +4794,17 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 21,
    "onTargetHit": {
     "type": "TAUNT",
     "turns": 1,
     "prob": 0.65
-   },
-   "maxHp": 40,
-   "dexterity": 12
+   }
   },
   "idEffect": "weapon_sword_living_whip_effect",
   "desc": "It reaches out and makes them look at you."
@@ -5281,8 +4909,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 112,
-   "constitution": 5,
+   "defense": 21,
    "retaliationPhysicalDamage": 10
   },
   "idEffect": "armor_heavy_metamorphic_armor_effect",
@@ -5312,7 +4939,7 @@
   "price": 143,
   "sources": [],
   "stats": {
-   "constitution": 5,
+   "strength": 3,
    "retaliationPhysicalDamage": 6
   },
   "idEffect": "accessory_metamorphic_shield_effect",
@@ -5370,16 +4997,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 33,
-   "intelligence": 11
+   "attack": 57
   },
   "desc": "Sky silver, light as paper and hard as a promise."
  },
@@ -5394,17 +5017,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 33,
-   "dexterity": 33
+   "attack": 57
   },
   "desc": "Sky silver, light as paper and hard as a promise."
  },
@@ -5418,7 +5036,7 @@
   "price": 750,
   "sources": [],
   "stats": {
-   "maxHp": 99
+   "maxHp": 142
   },
   "desc": "Sky silver, light as paper and hard as a promise."
  },
@@ -5432,7 +5050,7 @@
   "price": 810,
   "sources": [],
   "stats": {
-   "constitution": 22
+   "strength": 14
   },
   "desc": "Sky silver, light as paper and hard as a promise."
  },
@@ -5447,16 +5065,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 33,
-   "dexterity": 11
+   "attack": 57
   },
   "desc": "Sky silver, light as paper and hard as a promise."
  },
@@ -5472,8 +5086,7 @@
    "dungeon_name_the_golden_city"
   ],
   "stats": {
-   "maxHp": 27,
-   "intelligence": 3,
+   "maxHp": 44,
    "healingModifier": 0.07
   },
   "idEffect": "accessory_mitre_hat_effect",
@@ -5490,15 +5103,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 14
+   "attack": 13
   },
   "desc": "The end of it never stops dripping."
  },
@@ -5526,9 +5136,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 70,
-   "constitution": 3,
-   "dexterity": 3
+   "defense": 17
   },
   "desc": "The Ship Monkeys give you strange looks."
  },
@@ -5543,8 +5151,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 32,
-   "intelligence": 20
+   "defense": 20
   },
   "desc": "Woven from moth wings. The dust never fully comes out."
  },
@@ -5559,18 +5166,13 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK_HP_TO_DAMAGE",
-   "maxHp": 25,
-   "dexterity": 10
+   "attack": 32,
+   "endOfTurnAction": "EXTRA_ATTACK_HP_TO_DAMAGE"
   },
   "idEffect": "weapon_dagger_mottiphobia_effect",
   "desc": "The healthier you are, the more moths there are."
@@ -5635,9 +5237,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 232,
-   "constitution": 1,
-   "dexterity": 1
+   "defense": 108
   },
   "desc": "Four kinds of skin, one good jacket."
  },
@@ -5652,17 +5252,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 30,
-   "dexterity": 30,
+   "attack": 76,
    "decay": 20,
    "criticalDamage": 0.65
   },
@@ -5706,9 +5301,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 98,
-   "constitution": 4,
-   "dexterity": 4
+   "defense": 25
   },
   "desc": "Soft batwing leather that makes no noise."
  },
@@ -5734,9 +5327,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 280,
-   "defense": 15,
-   "magicDefense": 15
+   "defense": 145
   },
   "desc": "There is nothing inside it that can be hurt."
  },
@@ -5766,21 +5357,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 184,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.14
-   },
-   "dexterity": 70,
-   "intelligence": 42
+   }
   },
   "idEffect": "weapon_bow_oblivion_effect",
   "desc": "The enemy forgets what he was doing."
@@ -5796,16 +5383,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 6,
-   "dexterity": 22
+   "attack": 28
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5834,8 +5417,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 168,
-   "constitution": 7
+   "defense": 32
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5850,17 +5432,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 20,
-   "constitution": 20
+   "attack": 24
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5874,7 +5451,7 @@
   "price": 270,
   "sources": [],
   "stats": {
-   "maxHp": 63
+   "maxHp": 65
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5889,15 +5466,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 28
+   "attack": 26
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5911,7 +5485,7 @@
   "price": 252,
   "sources": [],
   "stats": {
-   "constitution": 14
+   "strength": 6
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5926,16 +5500,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 21,
-   "dexterity": 7
+   "attack": 26
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5963,7 +5533,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 358
+   "defense": 124
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -5978,17 +5548,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 39,
-   "dexterity": 39
+   "attack": 84
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -6002,7 +5567,7 @@
   "price": 1755,
   "sources": [],
   "stats": {
-   "maxHp": 126
+   "maxHp": 229
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -6040,7 +5605,7 @@
   "price": 1440,
   "sources": [],
   "stats": {
-   "constitution": 28
+   "strength": 23
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -6055,16 +5620,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 39,
-   "dexterity": 13
+   "attack": 84
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -6079,15 +5640,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 32,
+   "attack": 32,
    "darknessReduction": 16
   },
   "idEffect": "weapon_staff_panopticon_staff_effect",
@@ -6128,8 +5686,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 96,
-   "constitution": 4,
+   "defense": 18,
    "bonusExperience": 35
   },
   "idEffect": "armor_heavy_patrician_armor_effect",
@@ -6219,7 +5776,7 @@
   "price": 10100,
   "sources": [],
   "stats": {
-   "maxHp": 53,
+   "strength": 3,
    "regenerationBonus": 5
   },
   "idEffect": "accessory_phylactery_effect",
@@ -6263,9 +5820,7 @@
   "price": 14600,
   "sources": [],
   "stats": {
-   "maxHp": 45,
-   "dexterity": 5,
-   "intelligence": 3,
+   "maxHp": 142,
    "criticalDamage": 0.17
   },
   "idEffect": "accessory_pirate_king_tricorn_effect",
@@ -6354,7 +5909,7 @@
  },
  {
   "id": "PotionOfConstitution",
-  "name": "Potion of Constitution",
+  "name": "Potion of Strength",
   "type": "potion",
   "nameKey": "consumable_potion_of_constitution_name",
   "descKey": "consumable_potion_of_constitution_description",
@@ -6365,7 +5920,7 @@
    "raid_name_ancient_grave_digging"
   ],
   "potionType": 0,
-  "desc": "Permanently increases Constitution by 1."
+  "desc": "Permanently increases Strength by 1."
  },
  {
   "id": "PotionOfDarkness",
@@ -6455,7 +6010,7 @@
  },
  {
   "id": "PotionOfMagicDefense",
-  "name": "Potion of Magic Defense",
+  "name": "Potion of Speed",
   "type": "potion",
   "nameKey": "consumable_potion_of_magic_defense_name",
   "descKey": "consumable_potion_of_magic_defense_description",
@@ -6465,7 +6020,7 @@
    "raid_name_the_cultist_rebels"
   ],
   "potionType": 5,
-  "desc": "Permanently increases Magic Defense by 1."
+  "desc": "Permanently increases Speed by 0.5."
  },
  {
   "id": "PotionOfPrecision",
@@ -6491,7 +6046,7 @@
   "price": 26,
   "sources": [],
   "consumable": true,
-  "desc": "Sends an adventurer back to the first class of their line. An ascended adventurer stays ascended.\nUse it when you chose the wrong class. It gives no other bonus."
+  "desc": "Sends an adventurer back to Novice, so you can choose their classes again. The level, the experience and the potions stay."
  },
  {
   "id": "PotionOfViciousness",
@@ -6531,9 +6086,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 216,
-   "constitution": 9,
-   "defense": 15
+   "defense": 115
   },
   "desc": "One scale of the Old Worm made all of this."
  },
@@ -6547,8 +6100,7 @@
   "price": 1020,
   "sources": [],
   "stats": {
-   "maxHp": 81,
-   "defense": 4
+   "maxHp": 129
   },
   "desc": "One scale of the Old Worm made all of this."
  },
@@ -6575,8 +6127,7 @@
   "price": 675,
   "sources": [],
   "stats": {
-   "constitution": 18,
-   "defense": 12
+   "strength": 23
   },
   "desc": "One scale of the Old Worm made all of this."
  },
@@ -6604,9 +6155,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 184,
-   "defense": 15,
-   "magicDefense": 15
+   "defense": 98
   },
   "desc": "Three colors keep three kinds of trouble away."
  },
@@ -6701,11 +6250,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
+   "defense": 59,
    "immunityToStatus": 0.3,
-   "regeneration": 40,
-   "maxHp": 140,
-   "constitution": 18,
-   "dexterity": 1
+   "regeneration": 40
   },
   "idEffect": "armor_medium_reassembling_jacket_effect",
   "desc": "It sews itself, and then it sews you."
@@ -6776,16 +6323,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 4,
-   "dexterity": 12
+   "attack": 14
   },
   "desc": "Made from a door in Gold Leaf City."
  },
@@ -6844,17 +6387,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 12,
-   "intelligence": 16,
+   "attack": 69,
    "healingModifier": 0.6
   },
   "idEffect": "weapon_dagger_ritual_blade_effect",
@@ -6871,9 +6409,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 48,
-   "intelligence": 32,
-   "magicDefense": 6
+   "defense": 53
   },
   "desc": "The hem always points north."
  },
@@ -6890,9 +6426,8 @@
   ],
   "armorKind": "light",
   "stats": {
-   "maxHp": 30,
-   "intelligence": 22,
-   "lifestealWithMinion": 35
+   "defense": 64,
+   "lifesteal": 25
   },
   "idEffect": "armor_light_robe_of_the_lich_effect",
   "desc": "It shares what your sketches take."
@@ -6921,8 +6456,8 @@
   "price": 147,
   "sources": [],
   "stats": {
-   "initiative": true,
-   "defense": 10
+   "strength": 4,
+   "initiative": true
   },
   "idEffect": "accessory_ruby_ring_effect",
   "desc": "Red, quick and hard."
@@ -6952,10 +6487,9 @@
    "raid_name_kaunis"
   ],
   "stats": {
-   "endOfTurnAction": "EXTRA_ATTACK_MELEE",
-   "maxHp": 13,
-   "constitution": 3,
-   "dexterity": 3
+   "strength": 2,
+   "dexterity": 2,
+   "endOfTurnAction": "EXTRA_ATTACK_MELEE"
   },
   "idEffect": "accessory_spider_effect",
   "desc": "It climbs down your arm and helps."
@@ -6971,8 +6505,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 168,
-   "constitution": 7,
+   "defense": 58,
    "bonusExperience": 60
   },
   "idEffect": "armor_heavy_sage_armor_effect",
@@ -6989,8 +6522,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 28,
-   "intelligence": 17,
+   "defense": 29,
    "bonusExperience": 60
   },
   "idEffect": "armor_light_sage_cloak_effect",
@@ -7007,9 +6539,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 98,
-   "constitution": 4,
-   "dexterity": 4,
+   "defense": 44,
    "bonusExperience": 60
   },
   "idEffect": "armor_medium_sage_jacket_effect",
@@ -7118,9 +6648,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 216,
-   "constitution": 43,
-   "dexterity": 33,
+   "defense": 172,
    "criticalChance": 0.21,
    "criticalDamage": 0.21
   },
@@ -7149,9 +6677,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 189,
-   "constitution": 23,
-   "dexterity": 17,
+   "defense": 121,
    "criticalChance": 0.18
   },
   "idEffect": "armor_medium_scarlet_veil_effect",
@@ -7168,16 +6694,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 6,
-   "dexterity": 2
+   "attack": 10
   },
   "desc": "A curved sword from the sand city."
  },
@@ -7220,8 +6742,8 @@
    "raid_name_the_slime_pond"
   ],
   "stats": {
-   "alwaysHits": true,
-   "intelligence": 17
+   "intelligence": 9,
+   "alwaysHits": true
   },
   "idEffect": "accessory_seeking_glass_effect",
   "desc": "It shows where the enemy will be."
@@ -7253,48 +6775,19 @@
   "notSellable": true,
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "threat": -4,
-   "constitution": 30,
-   "dexterity": 10
+   "attack": 76,
+   "threat": -4
   },
   "uniqueOrigin": {
    "_raw": "getTrueClass()"
   },
   "idEffect": "weapon_sword_serpent_bite_effect",
   "desc": "The less they notice you, the less it cares."
- },
- {
-  "id": "SerpentJaws",
-  "name": "Snapping Lines",
-  "type": "weapon",
-  "nameKey": "weapon_sword_serpent_jaws_name",
-  "descKey": "weapon_sword_serpent_jaws_description",
-  "image": "serpent_jaws",
-  "price": 0,
-  "sources": [],
-  "weaponKind": "sword",
-  "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
-   "magic": false,
-   "ranged": false
-  },
-  "stats": {
-   "counterattack": 0.35,
-   "dexterity": 5
-  },
-  "idEffect": "weapon_sword_serpent_jaws_effect",
-  "desc": "Two lines that close fast."
  },
  {
   "id": "SerpentLunge",
@@ -7310,18 +6803,13 @@
   "notSellable": true,
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "flatDodgeChance": 0.1,
-   "dexterity": 25,
-   "constitution": 25
+   "attack": 76,
+   "flatDodgeChance": 0.1
   },
   "uniqueOrigin": {
    "_raw": "getTrueClass()"
@@ -7343,20 +6831,17 @@
   "notSellable": true,
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
+   "attack": 76,
    "onTargetHit": {
     "type": "FRENZY",
     "turns": 3,
     "prob": 1
    },
-   "intelligence": 40,
    "healingModifier": -0.5
   },
   "uniqueOrigin": {
@@ -7379,9 +6864,6 @@
   "notSellable": true,
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true,
@@ -7391,8 +6873,8 @@
    }
   },
   "stats": {
-   "endOfTurnAction": "STUN_SELF_NOT_CLEANSABLE",
-   "dexterity": 40
+   "attack": 86,
+   "endOfTurnAction": "STUN_SELF_NOT_CLEANSABLE"
   },
   "uniqueOrigin": {
    "_raw": "getTrueClass()"
@@ -7411,9 +6893,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 27,
-   "dexterity": 27,
-   "intelligence": 27,
+   "strength": 20,
+   "dexterity": 20,
+   "intelligence": 20,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineLarvae",
@@ -7431,16 +6913,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 6,
-   "dexterity": 22,
+   "attack": 28,
    "darknessDamageAmplification": 0.005
   },
   "idEffect": "weapon_bow_shadow_bow_effect",
@@ -7457,17 +6935,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 20,
-   "constitution": 20,
+   "attack": 24,
    "darknessDamageAmplification": 0.005
   },
   "idEffect": "weapon_dagger_shadow_dagger_effect",
@@ -7508,7 +6981,7 @@
   "price": 93,
   "sources": [],
   "stats": {
-   "dexterity": 16,
+   "dexterity": 8,
    "initiative": true,
    "criticalChance": 0.12
   },
@@ -7526,21 +6999,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 10,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.05
-   },
-   "dexterity": 6,
-   "intelligence": 2
+   }
   },
   "idEffect": "weapon_bow_shahuri_bow_effect",
   "desc": "The wind of the desert helps the arrow."
@@ -7583,9 +7052,7 @@
   "price": 26500,
   "sources": [],
   "stats": {
-   "constitution": 15,
-   "defense": 8,
-   "magicDefense": 8,
+   "strength": 13,
    "threat": 2
   },
   "idEffect": "accessory_shield_of_the_martyr_effect",
@@ -7601,9 +7068,7 @@
   "price": 2700,
   "sources": [],
   "stats": {
-   "constitution": 11,
-   "defense": 5,
-   "magicDefense": 5,
+   "strength": 7,
    "threat": 1
   },
   "idEffect": "accessory_shield_of_the_titan_effect",
@@ -7620,9 +7085,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "immunityToStatus": 0.3,
-   "maxHp": 240,
-   "constitution": 15
+   "defense": 69,
+   "immunityToStatus": 0.3
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
   "desc": "A Guard Gem is sewn inside."
@@ -7637,9 +7101,8 @@
   "price": 797,
   "sources": [],
   "stats": {
-   "immunityToStatus": 0.08,
-   "maxHp": 90,
-   "constitution": 1
+   "maxHp": 117,
+   "immunityToStatus": 0.08
   },
   "idEffect": "accessory_shielding_helm_effect",
   "desc": "A Guard Gem is sewn inside."
@@ -7655,10 +7118,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "immunityToStatus": 0.3,
-   "maxHp": 140,
-   "constitution": 8,
-   "dexterity": 3
+   "defense": 45,
+   "immunityToStatus": 0.3
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
   "desc": "A Guard Gem is sewn inside."
@@ -7673,8 +7134,8 @@
   "price": 705,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "STUN_FLAT",
-   "dexterity": 17
+   "dexterity": 9,
+   "endOfTurnAction": "STUN_FLAT"
   },
   "idEffect": "accessory_short_circuit_effect",
   "desc": "It gives a small shock to whoever stands closest."
@@ -7690,17 +7151,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 1,
-   "constitution": 1
+   "attack": 2
   },
   "desc": "Made for grass. Not only for grass."
  },
@@ -7726,8 +7182,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 16,
-   "intelligence": 10
+   "defense": 9
   },
   "desc": "Smooth silk from old city curtains."
  },
@@ -7758,8 +7213,8 @@
    "raid_name_imperial_rescue"
   ],
   "stats": {
-   "initiative": true,
-   "defense": 1
+   "strength": 2,
+   "initiative": true
   },
   "idEffect": "accessory_silver_ring_effect",
   "desc": "It gives you a head start."
@@ -7788,7 +7243,8 @@
   ],
   "notSellable": true,
   "stats": {
-   "intelligence": 24
+   "intelligence": 17,
+   "skillPower": 0.2
   },
   "uniqueOrigin": {
    "_raw": "getTrueClass()"
@@ -7806,10 +7262,10 @@
   "price": 987,
   "sources": [],
   "stats": {
+   "strength": 8,
+   "dexterity": 6,
    "criticalChance": 0.15,
-   "criticalDamage": 0.15,
-   "constitution": 16,
-   "dexterity": 13
+   "criticalDamage": 0.15
   },
   "idEffect": "accessory_skin_blender_effect",
   "desc": "Nobody sees the hand that hits them."
@@ -7824,7 +7280,7 @@
   "price": 69,
   "sources": [],
   "stats": {
-   "intelligence": 3,
+   "intelligence": 2,
    "darknessReduction": 10
   },
   "idEffect": "accessory_skull_candle_effect",
@@ -7841,8 +7297,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 120,
-   "defense": 5
+   "defense": 30
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7857,8 +7312,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 91,
-   "defense": 5
+   "defense": 22
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7874,6 +7328,7 @@
    "raid_name_the_slime_pond"
   ],
   "stats": {
+   "maxHp": 44,
    "bonusExperience": 12
   },
   "idEffect": "accessory_slime_kings_crown_effect",
@@ -7890,8 +7345,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 32,
-   "defense": 5
+   "defense": 11
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7920,15 +7374,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 1
+   "attack": 2
   },
   "desc": "For digging, and for whatever comes out of the hole."
  },
@@ -7956,8 +7407,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 12,
-   "intelligence": 8
+   "defense": 8
   },
   "desc": "Faded cloth from the old battle. It weighs nothing."
  },
@@ -7973,7 +7423,7 @@
    "dungeon_name_hidden_city_of_larox"
   ],
   "stats": {
-   "intelligence": 20
+   "intelligence": 12
   },
   "desc": "It falls open at the one you need."
  },
@@ -8001,9 +7451,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 140,
-   "constitution": 5,
-   "dexterity": 5
+   "defense": 44
   },
   "desc": "The small signs on it move when you are in danger."
  },
@@ -8042,8 +7490,7 @@
   "price": 378,
   "sources": [],
   "stats": {
-   "dexterity": 5,
-   "constitution": 2
+   "speed": 5
   },
   "desc": "Spider silk, stronger than rope and lighter than hair."
  },
@@ -8057,8 +7504,7 @@
   "price": 378,
   "sources": [],
   "stats": {
-   "constitution": 4,
-   "dexterity": 4
+   "crit": 8
   },
   "desc": "Spider silk, stronger than rope and lighter than hair."
  },
@@ -8086,8 +7532,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 28,
-   "intelligence": 17
+   "defense": 16
   },
   "desc": "Spider silk, stronger than rope and lighter than hair."
  },
@@ -8112,29 +7557,11 @@
   "price": 1499,
   "sources": [],
   "stats": {
-   "retaliationPhysicalDamage": 25,
-   "constitution": 18,
-   "defense": 12
+   "strength": 23,
+   "retaliationPhysicalDamage": 25
   },
   "idEffect": "accessory_spiked_primeval_shield_effect",
   "desc": "One scale of the Old Worm made all of this."
- },
- {
-  "id": "SpikedSkeleton",
-  "name": "Spiky Outline",
-  "type": "armor",
-  "nameKey": "armor_heavy_spiked_skeleton_name",
-  "descKey": "armor_heavy_spiked_skeleton_description",
-  "image": "spiked_skeleton",
-  "price": 0,
-  "sources": [],
-  "armorKind": "heavy",
-  "stats": {
-   "retaliationPhysicalDamage": 50,
-   "constitution": 8
-  },
-  "idEffect": "armor_heavy_spiked_skeleton_effect",
-  "desc": "Drawn with too many corners."
  },
  {
   "id": "SpikedTortoiseShield",
@@ -8146,8 +7573,8 @@
   "price": 846,
   "sources": [],
   "stats": {
-   "retaliationPhysicalDamage": 25,
-   "constitution": 16
+   "strength": 8,
+   "retaliationPhysicalDamage": 25
   },
   "idEffect": "accessory_spiked_tortoise_shield_effect",
   "desc": "Cut from a tortoise shell as thick as a door."
@@ -8177,7 +7604,7 @@
    "dungeon_name_eternal_battlefield"
   ],
   "stats": {
-   "intelligence": 6
+   "intelligence": 3
   },
   "desc": "It turns its own pages."
  },
@@ -8192,9 +7619,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 112,
-   "constitution": 4,
-   "dexterity": 4
+   "defense": 30
   },
   "desc": "Green scales that sit close together."
  },
@@ -8222,19 +7647,16 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.11935110081112399,
+   "delta": 0.1,
    "magic": true,
    "ranged": true,
    "damageModifier": {
-    "kind": "multiply_floor",
-    "factor": 1.07875
+    "kind": "multiply",
+    "factor": 1.07
    }
   },
   "stats": {
-   "intelligence": 40
+   "attack": 47
   },
   "idEffect": "weapon_staff_staff_of_the_archmage_effect",
   "desc": "Sometimes it is stronger than you planned."
@@ -8262,7 +7684,7 @@
   "price": 31500,
   "sources": [],
   "stats": {
-   "intelligence": 3,
+   "intelligence": 2,
    "lifesteal": 75
   },
   "idEffect": "accessory_starvation_effect",
@@ -8315,21 +7737,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 134,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.13
-   },
-   "dexterity": 55,
-   "intelligence": 34
+   }
   },
   "idEffect": "weapon_bow_stellar_flare_effect",
   "desc": "Some arrows land like falling stars."
@@ -8345,18 +7763,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "onFireBonusDamage": 3,
-   "intelligence": 25,
-   "constitution": 10,
-   "dexterity": 10
+   "attack": 63,
+   "onFireBonusDamage": 3
   },
   "idEffect": "weapon_staff_stellar_staff_effect",
   "desc": "It makes fire paint burn like a star."
@@ -8422,18 +7835,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "onFireBonusDamage": 2,
-   "intelligence": 13,
-   "constitution": 2,
-   "dexterity": 2
+   "attack": 47,
+   "onFireBonusDamage": 2
   },
   "idEffect": "weapon_staff_sun_staff_effect",
   "desc": "It makes fire paint burn hotter."
@@ -8473,9 +7881,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "retaliationMagicalDamage": 100,
-   "maxHp": 312,
-   "constitution": 13
+   "defense": 105,
+   "retaliationMagicalDamage": 100
   },
   "idEffect": "armor_heavy_swarmkeeper_armor_effect",
   "desc": "Something lives in it. It protects its home."
@@ -8503,16 +7910,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "healingModifier": 0.4,
-   "intelligence": 45
+   "attack": 76,
+   "healingModifier": 0.4
   },
   "idEffect": "weapon_staff_sylvan_blessing_effect",
   "desc": "Whole trees grow where it touches the ground."
@@ -8529,10 +7933,10 @@
    "dungeon_name_the_southern_grove"
   ],
   "stats": {
-   "exaltInspireBonusTurns": 2,
-   "constitution": 7,
-   "dexterity": 7,
-   "intelligence": 7
+   "strength": 2,
+   "dexterity": 2,
+   "intelligence": 2,
+   "exaltInspireBonusTurns": 2
   },
   "idEffect": "accessory_sylvan_flute_effect",
   "desc": "The birds join in."
@@ -8548,18 +7952,13 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": true,
    "ranged": false
   },
   "stats": {
-   "intelligence": 50,
-   "dexterity": 30,
-   "constitution": 30
+   "attack": 113,
+   "skillPower": 0.25
   },
   "idEffect": "weapon_dagger_sylvan_mandate_effect",
   "desc": "The whole forest stands behind this one thorn."
@@ -8600,9 +7999,8 @@
   "price": 1152,
   "sources": [],
   "stats": {
-   "darknessDamageAmplification": 0.0017,
-   "maxHp": 54,
-   "dexterity": 4
+   "maxHp": 53,
+   "darknessDamageAmplification": 0.0017
   },
   "idEffect": "accessory_tactical_helmet_effect",
   "desc": "It sees better when the lamp is out."
@@ -8668,21 +8066,17 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
+   "attack": 76,
    "onTargetHit": {
     "type": "STUN",
     "turns": 1,
     "prob": 0.11
-   },
-   "dexterity": 32,
-   "intelligence": 20
+   }
   },
   "idEffect": "weapon_bow_titanic_might_effect",
   "desc": "It takes two people to pull it, or one like you."
@@ -8712,8 +8106,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 192,
-   "constitution": 8
+   "defense": 39
   },
   "desc": "Cut from a tortoise shell as thick as a door."
  },
@@ -8727,7 +8120,7 @@
   "price": 240,
   "sources": [],
   "stats": {
-   "constitution": 16
+   "strength": 8
   },
   "desc": "Cut from a tortoise shell as thick as a door."
  },
@@ -8754,9 +8147,8 @@
   "price": 654,
   "sources": [],
   "stats": {
-   "poisonBonus": 4,
-   "maxHp": 60,
-   "intelligence": 10
+   "intelligence": 7,
+   "poisonBonus": 4
   },
   "idEffect": "accessory_toxin_pouch_effect",
   "desc": "Close it well."
@@ -8772,15 +8164,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "dexterity": 1
+   "attack": 2
   },
   "desc": "The Harbor lends one to everybody."
  },
@@ -8808,9 +8197,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 84,
-   "constitution": 2,
-   "dexterity": 2,
+   "defense": 20,
    "regeneration": 6
   },
   "idEffect": "armor_medium_trollskin_jacket_effect",
@@ -8851,9 +8238,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "onFireBonusDamage": 2,
-   "maxHp": 40,
-   "defense": 10
+   "defense": 29,
+   "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_tunica_ignis_effect",
   "desc": "Still warm from the brush."
@@ -8869,10 +8255,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "onFireBonusDamage": 2,
-   "maxHp": 66,
-   "defense": 20,
-   "magicDefense": 12
+   "defense": 54,
+   "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_tunica_infernalis_effect",
   "desc": "It puts itself out politely when you go to bed."
@@ -8887,7 +8271,7 @@
   "price": 15,
   "sources": [],
   "stats": {
-   "constitution": 1,
+   "strength": 1,
    "dexterity": 1,
    "intelligence": 1
   },
@@ -8904,8 +8288,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 72,
-   "constitution": 3
+   "defense": 15
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8919,8 +8302,7 @@
   "price": 75,
   "sources": [],
   "stats": {
-   "constitution": 1,
-   "dexterity": 2
+   "crit": 4
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8934,8 +8316,7 @@
   "price": 75,
   "sources": [],
   "stats": {
-   "dexterity": 2,
-   "constitution": 1
+   "speed": 3
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8949,7 +8330,7 @@
   "price": 42,
   "sources": [],
   "stats": {
-   "maxHp": 27
+   "maxHp": 30
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8964,9 +8345,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 42,
-   "constitution": 2,
-   "dexterity": 2
+   "defense": 11
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8981,17 +8360,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 7,
-   "dexterity": 7,
+   "attack": 10,
    "criticalChance": 0.06
   },
   "idEffect": "weapon_dagger_undead_knife_effect",
@@ -9007,7 +8381,7 @@
   "price": 53,
   "sources": [],
   "stats": {
-   "constitution": 6
+   "strength": 3
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -9022,15 +8396,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 12
+   "attack": 12
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -9045,16 +8416,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 9,
-   "dexterity": 3
+   "attack": 12
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -9069,8 +8436,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 184,
-   "constitution": 8,
+   "defense": 58,
    "retaliationMagicalDamage": 15
   },
   "idEffect": "armor_heavy_unholy_cuirass_effect",
@@ -9098,8 +8464,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 256,
-   "constitution": 9,
+   "defense": 66,
    "retaliationMagicalDamage": 60
   },
   "idEffect": "armor_heavy_unholy_spellcage_effect",
@@ -9116,16 +8481,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 27,
-   "dexterity": 5,
+   "attack": 38,
    "retaliationMagicalDamage": 15
   },
   "idEffect": "weapon_sword_unholy_sword_effect",
@@ -9155,15 +8516,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
    "delta": 0.8,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 40
+   "attack": 47
   },
   "idEffect": "weapon_staff_unstable_staff_effect",
   "desc": "Nobody can say what it will do next."
@@ -9305,16 +8663,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 6,
-   "dexterity": 22,
+   "attack": 28,
    "lifesteal": 20
   },
   "idEffect": "weapon_bow_vampire_bow_effect",
@@ -9331,17 +8685,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 20,
-   "constitution": 20,
+   "attack": 24,
    "lifesteal": 20
   },
   "idEffect": "weapon_dagger_vampire_dagger_effect",
@@ -9358,15 +8707,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 28,
+   "attack": 26,
    "lifesteal": 20
   },
   "idEffect": "weapon_staff_vampire_scepter_effect",
@@ -9383,16 +8729,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "constitution": 21,
-   "dexterity": 7,
+   "attack": 26,
    "lifesteal": 20
   },
   "idEffect": "weapon_sword_vampire_sword_effect",
@@ -9433,17 +8775,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": false
   },
   "stats": {
-   "dexterity": 23,
-   "constitution": 23
+   "attack": 30
   },
   "desc": "Greenheart wood. Small leaves still grow on it."
  },
@@ -9457,8 +8794,7 @@
   "price": 477,
   "sources": [],
   "stats": {
-   "dexterity": 6,
-   "constitution": 2
+   "speed": 6
   },
   "desc": "Greenheart wood. Small leaves still grow on it."
  },
@@ -9473,16 +8809,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 8,
-   "dexterity": 24
+   "attack": 32
   },
   "desc": "Greenheart wood. Small leaves still grow on it."
  },
@@ -9496,8 +8828,7 @@
   "price": 498,
   "sources": [],
   "stats": {
-   "constitution": 4,
-   "dexterity": 4
+   "crit": 9
   },
   "desc": "Greenheart wood. Small leaves still grow on it."
  },
@@ -9511,7 +8842,7 @@
   "price": 372,
   "sources": [],
   "stats": {
-   "maxHp": 72
+   "maxHp": 79
   },
   "desc": "Greenheart wood. Small leaves still grow on it."
  },
@@ -9541,9 +8872,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 224,
-   "defense": 15,
-   "magicDefense": 15
+   "defense": 118
   },
   "desc": "Spells fall in and do not come out."
  },
@@ -9571,20 +8900,16 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": false,
    "damageModifier": {
-    "kind": "con_threshold",
-    "min": 275,
-    "belowDivisor": 2
+    "kind": "str_threshold",
+    "min": 105
    }
   },
   "stats": {
-   "constitution": 100
+   "attack": 272
   },
   "idEffect": "weapon_sword_void_crusher_effect",
   "desc": "Only the strongest hand on the island can lift it well."
@@ -9614,9 +8939,9 @@
   "price": 4058,
   "sources": [],
   "stats": {
-   "endOfTurnAction": "STUN_FLAT_II",
-   "dexterity": 20,
-   "intelligence": 7
+   "dexterity": 9,
+   "intelligence": 3,
+   "endOfTurnAction": "STUN_FLAT_II"
   },
   "idEffect": "accessory_voltaic_shock_effect",
   "desc": "It gives a large shock to whoever stands closest."
@@ -9712,15 +9037,13 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 45
+   "attack": 60,
+   "skillPower": 0.2
   },
   "idEffect": "weapon_staff_wicked_scepter_effect",
   "desc": "Your sketches open their second eye."
@@ -9787,9 +9110,8 @@
   "price": 204,
   "sources": [],
   "stats": {
-   "dexterity": 4,
-   "regeneration": 1,
-   "constitution": 2
+   "speed": 5,
+   "regeneration": 1
   },
   "idEffect": "accessory_winter_boots_effect",
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
@@ -9805,8 +9127,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 24,
-   "intelligence": 15
+   "defense": 14
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9820,8 +9141,7 @@
   "price": 264,
   "sources": [],
   "stats": {
-   "constitution": 3,
-   "dexterity": 3,
+   "crit": 7,
    "regeneration": 1
   },
   "idEffect": "accessory_winter_gloves_effect",
@@ -9837,7 +9157,7 @@
   "price": 378,
   "sources": [],
   "stats": {
-   "maxHp": 54
+   "maxHp": 53
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9851,7 +9171,7 @@
   "price": 261,
   "sources": [],
   "stats": {
-   "constitution": 12
+   "strength": 5
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9890,16 +9210,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "intelligence": 5,
-   "dexterity": 19
+   "attack": 23
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9914,15 +9230,12 @@
   "sources": [],
   "weaponKind": "staff",
   "weapon": {
-   "mainStat": [
-    "int"
-   ],
-   "delta": 0.05,
+   "delta": 0.1,
    "magic": true,
    "ranged": true
   },
   "stats": {
-   "intelligence": 24
+   "attack": 21
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9950,16 +9263,12 @@
   "sources": [],
   "weaponKind": "bow",
   "weapon": {
-   "mainStat": [
-    "dex"
-   ],
    "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 1,
-   "dexterity": 3
+   "attack": 8
   },
   "desc": "Straight, simple and honest."
  },
@@ -9973,7 +9282,7 @@
   "price": 9,
   "sources": [],
   "stats": {
-   "constitution": 2
+   "strength": 2
   },
   "desc": "A round board with a handle."
  },
@@ -10041,8 +9350,7 @@
   "price": 30,
   "sources": [],
   "stats": {
-   "dexterity": 1,
-   "constitution": 1
+   "speed": 2
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -10056,8 +9364,7 @@
   "price": 36,
   "sources": [],
   "stats": {
-   "constitution": 1,
-   "dexterity": 1
+   "crit": 3
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -10072,9 +9379,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 28,
-   "constitution": 1,
-   "dexterity": 1
+   "defense": 9
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -10088,7 +9393,7 @@
   "price": 35,
   "sources": [],
   "stats": {
-   "constitution": 4
+   "strength": 2
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -10103,8 +9408,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 32,
-   "intelligence": 11,
+   "defense": 10,
    "healingModifier": 0.15
   },
   "idEffect": "armor_light_wyvern_cape_effect",
@@ -10147,10 +9451,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 256,
-   "constitution": 46,
-   "defense": 11,
-   "magicDefense": 11
+   "defense": 198
   },
   "desc": "One of the three great threads runs through it."
  },
@@ -10165,9 +9466,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 116,
-   "intelligence": 42,
-   "dexterity": 10,
+   "defense": 76,
    "healingModifier": 0.25
   },
   "desc": "One of the three great threads runs through it."
@@ -10183,10 +9482,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 284,
-   "constitution": 70,
-   "defense": 14,
-   "magicDefense": 14,
+   "defense": 230,
    "counterattack": 0.3
   },
   "desc": "The island itself would have to push you over.",
@@ -10203,9 +9499,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 141,
-   "intelligence": 67,
-   "dexterity": 16,
+   "defense": 115,
    "healingModifier": 0.32,
    "immunityToStatus": 0.25
   },
@@ -10252,19 +9546,6 @@
   "notSellable": true
  },
  {
-  "id": "ParagonScroll",
-  "name": "Old Letter",
-  "type": "consumable",
-  "nameKey": "",
-  "descKey": "",
-  "image": "paragon_scroll",
-  "price": 10,
-  "sources": [],
-  "consumable": true,
-  "desc": "It does nothing any more.",
-  "notSellable": true
- },
- {
   "type": "material",
   "price": 20000,
   "sources": [],
@@ -10297,16 +9578,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 5,
-   "dexterity": 2
+   "attack": 9
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "Long enough to reach things that fly."
@@ -10322,17 +9599,12 @@
   "sources": [],
   "weaponKind": "dagger",
   "weapon": {
-   "mainStat": [
-    "con",
-    "dex"
-   ],
-   "delta": 0.25,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 2,
-   "dexterity": 3
+   "attack": 8
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "It comes back if you are polite."
@@ -10348,16 +9620,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 22,
-   "dexterity": 7
+   "attack": 28
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "Made from a tortoise thorn, balanced for throwing."
@@ -10373,16 +9641,12 @@
   "sources": [],
   "weaponKind": "sword",
   "weapon": {
-   "mainStat": [
-    "con"
-   ],
-   "delta": 0.15,
+   "delta": 0.1,
    "magic": false,
    "ranged": true
   },
   "stats": {
-   "constitution": 30,
-   "dexterity": 10
+   "attack": 47
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "The blade is still glowing."
@@ -10397,7 +9661,7 @@
   "price": 54,
   "sources": [],
   "stats": {
-   "intelligence": 1
+   "crit": 2
   },
   "desc": "Soft Harbor cloth with deep pockets for books."
  },
@@ -10411,7 +9675,7 @@
   "price": 41,
   "sources": [],
   "stats": {
-   "intelligence": 1
+   "speed": 2
   },
   "desc": "Soft Harbor cloth with deep pockets for books."
  },
@@ -10425,7 +9689,7 @@
   "price": 99,
   "sources": [],
   "stats": {
-   "intelligence": 2
+   "crit": 4
   },
   "desc": "Faded cloth from the old battle. It weighs nothing."
  },
@@ -10439,7 +9703,7 @@
   "price": 90,
   "sources": [],
   "stats": {
-   "intelligence": 2
+   "speed": 3
   },
   "desc": "Faded cloth from the old battle. It weighs nothing."
  },
@@ -10453,7 +9717,7 @@
   "price": 162,
   "sources": [],
   "stats": {
-   "intelligence": 3
+   "crit": 5
   },
   "desc": "Smooth silk from old city curtains."
  },
@@ -10467,7 +9731,7 @@
   "price": 153,
   "sources": [],
   "stats": {
-   "intelligence": 3
+   "speed": 3
   },
   "desc": "Smooth silk from old city curtains."
  },
@@ -10481,7 +9745,7 @@
   "price": 351,
   "sources": [],
   "stats": {
-   "intelligence": 5
+   "crit": 7
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -10495,7 +9759,7 @@
   "price": 294,
   "sources": [],
   "stats": {
-   "intelligence": 5
+   "speed": 5
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -10509,7 +9773,7 @@
   "price": 540,
   "sources": [],
   "stats": {
-   "intelligence": 6
+   "crit": 9
   },
   "desc": "Woven from moth wings. The dust never fully comes out."
  },
@@ -10523,7 +9787,7 @@
   "price": 513,
   "sources": [],
   "stats": {
-   "intelligence": 6
+   "speed": 6
   },
   "desc": "Woven from moth wings. The dust never fully comes out."
  },
@@ -10537,7 +9801,7 @@
   "price": 345,
   "sources": [],
   "stats": {
-   "intelligence": 8
+   "crit": 11
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -10551,7 +9815,7 @@
   "price": 336,
   "sources": [],
   "stats": {
-   "intelligence": 8
+   "speed": 7
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -10565,7 +9829,7 @@
   "price": 690,
   "sources": [],
   "stats": {
-   "intelligence": 11
+   "crit": 14
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -10579,7 +9843,7 @@
   "price": 621,
   "sources": [],
   "stats": {
-   "intelligence": 11
+   "speed": 9
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -10593,8 +9857,8 @@
   "price": 36,
   "sources": [],
   "stats": {
-   "constitution": 3,
-   "dexterity": 3
+   "strength": 2,
+   "dexterity": 2
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -10608,8 +9872,8 @@
   "price": 278,
   "sources": [],
   "stats": {
-   "constitution": 6,
-   "dexterity": 6
+   "strength": 2,
+   "dexterity": 2
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -10623,8 +9887,8 @@
   "price": 240,
   "sources": [],
   "stats": {
-   "constitution": 8,
-   "dexterity": 8
+   "strength": 3,
+   "dexterity": 3
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -10638,8 +9902,8 @@
   "price": 351,
   "sources": [],
   "stats": {
-   "constitution": 10,
-   "dexterity": 10
+   "strength": 4,
+   "dexterity": 4
   },
   "desc": "Soft batwing leather that makes no noise."
  },
@@ -10653,8 +9917,8 @@
   "price": 468,
   "sources": [],
   "stats": {
-   "constitution": 13,
-   "dexterity": 13
+   "strength": 6,
+   "dexterity": 6
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -10668,8 +9932,8 @@
   "price": 465,
   "sources": [],
   "stats": {
-   "constitution": 15,
-   "dexterity": 15
+   "strength": 8,
+   "dexterity": 8
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -10683,8 +9947,8 @@
   "price": 858,
   "sources": [],
   "stats": {
-   "constitution": 20,
-   "dexterity": 20
+   "strength": 14,
+   "dexterity": 14
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  }

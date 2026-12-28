@@ -22,16 +22,14 @@ defineMethods(Game, {
       return this.addGuest("Footman", null);
     }
     if (this.tutorial === 6) {
-      return this.addGuest("LightDisciple", "BOOKWORM");
+      return this.addGuest("Footman", "BOOKWORM");
     }
     if (this.tutorial === 7) {
       this.tutorial = 8;
       this.world().ach("GUILD_MANAGEMENT_101");
-      return this.addGuest("Archer", "FERAL");
+      return this.addGuest("Footman", "FERAL");
     }
-    let r = Math.random(),
-      cls = r < 0.25 ? "Footman" : r < 0.5 ? "Rogue" : r < 0.75 ? "Archer" : "Apprentice",
-      rc = Math.random(),
+    let rc = Math.random(),
       MAINS = ["BOOKWORM", "BRUTE", "FERAL"],
       common =
         rc < 6 / 15
@@ -41,7 +39,7 @@ defineMethods(Game, {
             : null,
       u = Math.floor(Math.random() * 210),
       rare2 = u < 42 ? RARE_TRAITS[Math.floor(u / 3)] : u < 56 ? RARE_TRAITS[u - 42] : null;
-    return this.addGuest(cls, common, rare2);
+    return this.addGuest("Footman", common, rare2);
   },
   progressTavern(sec) {
     if (this.tavern.locked) {
@@ -138,7 +136,7 @@ defineMethods(Game, {
       ? slot === "weapon"
         ? item.type === "weapon" && (item.weaponKind === WEAPON_KIND[adv.def.weaponType] || dv(adv, "canUseAllWeapons"))
         : slot === "armor"
-          ? item.type === "armor" && item.armorKind === ARMOR_KIND[adv.def.armorType]
+          ? item.type === "armor" && (adv.def.tier === 1 || item.armorKind === ARMOR_KIND[adv.def.armorType])
           : item.type === slot
       : true;
   },
@@ -249,17 +247,7 @@ defineMethods(Game, {
       return fail("No Potion of Agility has been drunk.");
     }
     if (itemId === "PotionOfRejuvenation") {
-      let root = a.cls;
-      for (let c; (c = Object.values(D.advs).find((d) => d.nextClasses.includes(root)));) {
-        root = c.id;
-      }
-      a.cls = root;
-      a.def = D.advs[root];
-      a.level = 1;
-      a.exp = 0;
-      if (!a.weapon) {
-        a.weapon = D.items[DEFAULT_WEAPON[a.def.weaponType]] ?? null;
-      }
+      this.changeClass(a, "Footman");
       a.hp = maxHp(a);
       this.removeItem(itemId, 1);
       return ok();
@@ -286,55 +274,21 @@ defineMethods(Game, {
     if (!a) {
       return fail("Not found.");
     }
-    if (a.level < a.def.maxLevel) {
-      return fail("The class max level has not been reached.");
-    }
     if (!a.def.nextClasses.includes(toCls)) {
       return fail("Invalid class.");
     }
+    if (a.level < D.advs[toCls].level) {
+      return fail(`This class opens at level ${D.advs[toCls].level}.`);
+    }
     this.interruptExploration(a.id);
-    let nd = D.advs[toCls];
-    a.cls = toCls;
-    a.def = nd;
-    a.level = 1;
-    a.exp = 0;
-    for (let s of SLOTS) {
-      if (a[s] && !this.canEquip(a, a[s], s)) {
-        this.addItem(a[s].id, 1);
-        a[s] = null;
-      }
-    }
-    if (!a.weapon) {
-      a.weapon = D.items[DEFAULT_WEAPON[nd.weaponType]] ?? null;
-    }
+    this.changeClass(a, toCls);
     a.hp = maxHp(a);
     return ok();
   },
-  ascendTarget(a) {
-    return BASE_CLASS[a.def.weaponType] ?? "Footman";
-  },
-  canAscend(a) {
-    return !!a && a.def.maxLevel >= 45 && a.level >= a.def.maxLevel && !a.ascended;
-  },
-  ascend(advId) {
-    let a = this.advs.find((x) => x.id === advId);
-    if (!a) {
-      return fail("Adventurer not found.");
-    }
-    if (!this.canAscend(a)) {
-      return fail(
-        a.ascended
-          ? "This adventurer has already ascended."
-          : "Only a level 45 adventurer of a final class can ascend.",
-      );
-    }
-    this.interruptExploration(a.id);
-    let to = this.ascendTarget(a);
-    a.cls = to;
-    a.def = D.advs[to];
-    a.level = 1;
-    a.exp = 0;
-    a.ascended = true;
+  changeClass(a, cls) {
+    a.cls = cls;
+    a.def = D.advs[cls];
+    a.cd = 0;
     for (let s of SLOTS) {
       if (a[s] && !this.canEquip(a, a[s], s)) {
         this.addItem(a[s].id, 1);
@@ -344,26 +298,6 @@ defineMethods(Game, {
     if (!a.weapon) {
       a.weapon = D.items[DEFAULT_WEAPON[a.def.weaponType]] ?? null;
     }
-    a.hp = maxHp(a);
-    if (!this.quests.seen) {
-      this.extractQuests();
-    }
-    this.world().ach("ASCENDED");
-    return ok();
-  },
-  useIntercession(advId) {
-    let a = this.advs.find((x) => x.id === advId);
-    return a
-      ? this.items.Intercession > 0
-        ? a.ascended
-          ? fail("This adventurer has already ascended.")
-          : ((a.ascended = true),
-            (a.hp = maxHp(a)),
-            this.removeItem("Intercession", 1),
-            this.quests.seen || this.extractQuests(),
-            ok())
-        : fail("You do not have a Letter of Honor.")
-      : fail("Adventurer not found.");
   },
   useEvo(advId, itemId, choice) {
     let a = this.advs.find((x) => x.id === advId);

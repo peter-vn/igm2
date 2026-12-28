@@ -58,7 +58,7 @@ function itemBody(id, n, o = {}) {
       ((it.type === "potion" && POTION_ITEMS.includes(id)) ||
         id === "PotionOfClumsiness" ||
         id === "PotionOfRejuvenation"),
-    isUse = !o.offer && ["Intercession", "Evo01Vial", "Evo12Vial", "Evo23Vial", "Evo23Vial2"].includes(id),
+    isUse = !o.offer && ["Evo01Vial", "Evo12Vial", "Evo23Vial", "Evo23Vial2"].includes(id),
     drink = o.gone
       ? ""
       : isPot
@@ -284,9 +284,6 @@ var ITEM_DLG = {
     }
     let rows = (id === "PotionOfClumsiness" ? g.advs.filter((a) => (a.potions[10] ?? 0) !== 0) : g.advs)
       .map((a) => {
-        if (id === "Intercession" && a.ascended) {
-          return "";
-        }
         let val =
             pi >= 0
               ? `${a.potions[pi] ?? 0}/${potionMax(a, pi)}`
@@ -295,7 +292,7 @@ var ITEM_DLG = {
                 : `L${a.level}`,
           full = pi >= 0 && (a.potions[pi] ?? 0) >= potionMax(a, pi),
           ex = false;
-        return `<button class="grow ${a.ascended ? "asc" : ""} ${full || ex ? "dis" : ""}" data-act="drink" data-adv="${a.id}"><span class="gp">${sprite(a.def.image, a.def.name)}<i>${a.level}</i></span>
+        return `<button class="grow ${a.def.tier === 4 ? "asc" : ""} ${full || ex ? "dis" : ""}" data-act="drink" data-adv="${a.id}"><span class="gp">${sprite(a.def.image, a.def.name)}<i>${a.level}</i></span>
       <span class="gnm"><b>${esc(a.nick)}</b><small>${esc(a.def.name)}</small><small class="orange">${esc(heroTraits(a).join(", "))}</small></span><span class="gct ${full ? "orange" : ""}">${val}${ex ? "<small>Exploring</small>" : ""}</span></button>`;
       })
       .join("");

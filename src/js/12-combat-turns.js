@@ -2,7 +2,7 @@ defineMethods(Area, {
   decideOrder() {
     this.fighting = [...this.party, ...this.enemies].filter(Boolean);
     this.fighting.sort((a, b) =>
-      isInitiative(a) !== isInitiative(b) ? (isInitiative(a) ? -1 : 1) : stat(b, "dex") - stat(a, "dex"),
+      isInitiative(a) !== isInitiative(b) ? (isInitiative(a) ? -1 : 1) : stat(b, "spd") - stat(a, "spd"),
     );
   },
   selectNextActing() {
@@ -29,17 +29,20 @@ defineMethods(Area, {
         ? "lowest_relative_enemy"
         : "random_enemy";
   },
-  increaseMana(u) {
+  skillReady(u) {
     let sk = u.def.active;
     if (sk && sk !== "ACTIVE_NONE") {
-      if (u.mana >= 100 || u.def.fullMana) {
-        u.mana = u.def.fullMana ? 100 : 0;
+      if (u.cd <= 0 || u.def.everyTurn) {
+        u.cd = skillCooldown(u) - 1;
         u.lastCast = this.castSeq = (this.castSeq ?? 0) + 1;
         return true;
       }
-      u.mana = Math.min(100, u.mana + manaRegen(u));
+      this.coolDown(u);
     }
     return false;
+  },
+  coolDown(u) {
+    u.cd = Math.max(0, u.cd - 1 - (rnd() < skillHaste(u) ? 1 : 0));
   },
   needsHeal(a) {
     return this.party.some((u) => u.hp > 0 && (u.hp < maxHp(u) || (isCleanser(a) && u.neg.length > 0)));
@@ -50,21 +53,8 @@ defineMethods(Area, {
     if (!steps.length || revive || !steps.every((s) => s.healing && !s.status && !s.reviveProbability)) {
       return false;
     }
-    a.mana = Math.min(100, a.mana + manaRegen(a));
+    this.coolDown(a);
     return true;
-  },
-  mirageHit(a, t, loss) {
-    let d = uround(loss * a.def.mirage);
-    if (!(d > 0 && t.hp > 0 && a.hp > 0)) {
-      return;
-    }
-    let s = Math.min(t.shield, d);
-    t.shield -= s;
-    t.hp = Math.max(0, t.hp - d + s);
-    HOOK.mirage?.(a);
-    HOOK.dmg?.(a, t, d);
-    this.log(F("log_mirage_attack", nameOf(a), d, nameOf(t)));
-    this.checkDeath(t);
   },
   fightTurn() {
     this.turnEndRequested = false;
@@ -85,7 +75,7 @@ defineMethods(Area, {
     if (a.hp <= 0 || st === 2) return;
     let targets,
       idle = a.kind === "adv" && isHealer(a) && !this.needsHeal(a);
-    if (st !== 1 && !(idle && this.holdHeal(a)) && this.increaseMana(a)) {
+    if (st !== 1 && !(idle && this.holdHeal(a)) && this.skillReady(a)) {
       targets = this.cast(a);
     } else if (isHealer(a) && !idle) {
       targets = this.selectTargets(a, "lowest_relative_ally");
@@ -94,12 +84,7 @@ defineMethods(Area, {
     } else {
       targets = this.selectTargets(a, this.attackStrategy(a));
       if (!targets) return;
-      let t0 = targets[0],
-        hp0 = t0.hp + t0.shield;
-      this.dealDamage(a, t0, null, null);
-      if (a.def.mirage) {
-        this.mirageHit(a, t0, hp0 - t0.hp - t0.shield);
-      }
+      this.dealDamage(a, targets[0], null, null);
       if (a.def.staticChain) {
         let foes = (a.kind === "adv" ? this.enemies : this.party).filter((e) => e.hp > 0 && e !== targets[0]);
         foes.length &&
@@ -134,26 +119,16 @@ defineMethods(Area, {
             }
             done.add(e);
             let before = e.shield,
-              amt = eot.pctMaxHp ? maxHp(a) * eot.pctMaxHp : eot.damage;
+              amt = maxHp(a) * eot.pctMaxHp;
             e.shield = Math.min(uround(amt * healingMod(a)) + before, Math.trunc(maxHp(e) * 0.2));
             if (e.shield - before > 0) {
               this.fl("log_shielding", [nameOf(a), nameOf(e), e.shield - before]);
-            }
-            if (eot.effect) {
-              this.applyStatus(
-                e,
-                newFx(eot.effect.type, a, eot.effect.turns + esum(a, "exaltInspireBonusTurns"), eot.effect.prob),
-                0,
-              );
             }
           }
         } else if (eot.procsOnMelee == null || eot.procsOnMelee !== isRanged(a)) {
           let t = this.selectTargets(a, this.attackStrategy(a));
           if (t && t[0].hp > 0) {
             this.dealDamage(a, t[0], null, eot);
-            if (eot.fromLivingCompanion) {
-              HOOK.bite?.(a);
-            }
           }
         }
       }
@@ -242,7 +217,11 @@ defineMethods(Area, {
         ? {
             ...step.status,
           }
-        : null;
+        : null,
+      power = step.statusOnly ? 1 : skillPower(caster);
+    if (status && (status.type === "INSPIRE" || status.type === "EXALT")) {
+      status.turns += esum(caster, "exaltInspireBonusTurns");
+    }
     if (status && typeof status.prob == "object") {
       status.prob = (status.prob.dark_prob ?? 0) * dark;
     }
@@ -251,7 +230,7 @@ defineMethods(Area, {
       healing: step.healing,
       status,
       applyEffectOnDodge: step.applyEffectOnDodge,
-      damageAmp: ampOf(step.damageAmp),
+      damageAmp: ampOf(step.damageAmp) * power,
       critAmp: ampOf(step.critAmp) || 1,
       forceRanged: step.forceRanged,
       executionThreshold: step.executionThreshold ?? 0,
@@ -259,10 +238,6 @@ defineMethods(Area, {
       reviveProbability: step.reviveProbability ?? 0,
       noLog: step.noLog,
     };
-    if (sk.damage_amp_if) {
-      let c = sk.damage_amp_if;
-      skill.damageAmp = caster.cls === c.class && hasFx(caster.pos, c.has_status) ? c.then : c.else;
-    }
     let targets = this.selectTargets(caster, step.target);
     if (!targets) {
       return null;
@@ -278,7 +253,7 @@ defineMethods(Area, {
     }
     for (let [ti, t] of targets.entries()) {
       if (step.sideAmp != null) {
-        skill.damageAmp = ti ? step.sideAmp : step.damageAmp;
+        skill.damageAmp = (ti ? step.sideAmp : step.damageAmp) * power;
       }
       let revive = skill.reviveProbability + dv(caster, "bonusResurrectionChance") * 0.01;
       if (skill.healing && !step.statusOnly && t.hp <= 0 && rnd() < revive) {
@@ -327,9 +302,7 @@ defineMethods(Area, {
     if (alwaysHits(att) || hasFx(tgt.neg, "FROZEN")) {
       hit = 1;
     } else {
-      let a = isMagic(att) ? stat(att, "int") : stat(att, "dex"),
-        b = isMagic(att) ? stat(tgt, "int") : stat(tgt, "dex");
-      hit = a / (b / 5 + a);
+      hit = 1 - Math.min(30, Math.max(0, 5 + stat(tgt, "spd") - stat(att, "spd") + flatDodge(tgt) * 100)) * 0.01;
       let attEnemy = att.kind === "enemy";
       if (this.localDarkness > 0 && !(attEnemy && tgt.kind === "enemy")) {
         let night = attEnemy ? (hasNightVision(tgt) ? 0 : 1) : hasNightVision(att) ? 1 : 0;
@@ -338,7 +311,7 @@ defineMethods(Area, {
       if (att.kind === "adv" && att.traitRare === "FOCUSED") {
         hit += 0.15;
       }
-      hit = Math.max(0.1, hit - flatDodge(tgt));
+      hit = Math.max(0.1, hit);
     }
     let miss = rnd() > hit;
     if (miss && tgt.kind === "adv") {
@@ -393,13 +366,13 @@ defineMethods(Area, {
         let back = dv(tgt, "damageOnFalseLifeRemoval");
         if (back > 0 && att.hp > 0 && !ranged) {
           this.quest("activeDeterrent", 1);
-          let d = applyDamage(att, uround(this.magicAmp() * back), !0, 0, dv(tgt, "ignoreArmorPercentage") * 0.01);
+          let d = applyDamage(att, back, this.magicAmp(), dv(tgt, "ignoreArmorPercentage") * 0.01);
           (this.fl("log_damage_received_retaliation", [nameOf(att), d], "v"), this.checkDeath(att));
         }
       }
     } else {
       let flat = !!eot?.flatDamage,
-        amp = skill ? skill.damageAmp : !eot && att.def.basicAmp ? att.def.basicAmp : 1;
+        amp = skill ? skill.damageAmp : 1;
       if (eot?.fromLivingCompanion) {
         amp = 1 + bonus(att, "livingCompanionBonusDamage") * 0.01;
       }
@@ -408,7 +381,7 @@ defineMethods(Area, {
         dark = flat ? 1 : darknessAmp(att) * this.localDarkness + 1,
         st = 1;
       for (let e of att.pos) {
-        if (e.type === "DELIRIUM" || e.type === "SKELETON_KEY") {
+        if (e.type === "DELIRIUM") {
           st *= 2;
         } else if (e.type === "FRENZY") {
           st *= 1.3;
@@ -421,9 +394,6 @@ defineMethods(Area, {
       }
       if (dv(att, "moreDamageWhenHalfLife") && att.hp <= maxHp(att) * 0.5) {
         st *= 1.5;
-      }
-      if (att.def.spellAmp) {
-        st *= att.def.spellAmp;
       }
       {
         let fz = tgt.neg.find((e) => e.type === "FROZEN");
@@ -438,16 +408,16 @@ defineMethods(Area, {
         st *= 1.35;
       }
       let magic = eot?.forceMagic ?? isMagic(att),
-        raw = flat ? eot.damage : rollAttackDamage(att);
+        atk = flat ? (att.def.eotDamage ?? eot.damage) : stat(att, "atk"),
+        roll = flat ? 1 : rollAttackDamage(att);
       if (eot?.key === "EXTRA_ATTACK_HP_TO_DAMAGE") {
-        raw = att.hp;
+        atk = att.hp;
       }
       dmg = applyDamage(
         tgt,
-        raw * crit * amp * dark * st * (magic ? this.magicAmp() : 1),
-        magic,
-        0,
-        dv(att, "ignoreArmorPercentage") * 0.01,
+        atk,
+        roll * crit * amp * dark * st * (magic ? this.magicAmp() : 1),
+        Math.min(1, dnum(att, "ignoreArmor") + dv(att, "ignoreArmorPercentage") * 0.01),
       );
       HOOK.dmg?.(att, tgt, dmg);
       HOOK.hit?.(att, tgt, crit > 1, ranged, magic, skill);
@@ -460,7 +430,7 @@ defineMethods(Area, {
           this.quest("warrior", 1);
         }
       }
-      if (tgt.kind === "adv" && dmg <= 1) {
+      if (tgt.kind === "adv" && dmg < maxHp(tgt) * 0.03) {
         this.quest("unscathed", 1);
       }
       this.log(
@@ -490,24 +460,16 @@ defineMethods(Area, {
         ov = dv(att, "maxLifestealOverheal");
       ov > 0 && over > 0 && (att.shield = Math.max(att.shield, Math.min(att.shield + over, uround(mhA * 0.01 * ov))));
       let hb = att.hp;
-      if (
-        ((att.hp = Math.min(maxHp(att), att.hp + ls)),
-        HOOK.gain?.(att, "steal", att.hp - hb, tgt),
-        this.log(String(T("log_lifesteal")).replace("%s", nameOf(att)).replace("%s", ls), "h"),
-        att.kind === "adv" && this.quest("vampiricThirst", att.hp - hb),
-        att.def.healsMinionBound)
-      )
-        for (let mn of this.party.filter((x) => x.isMinion && x.summoner === att && x.hp > 0))
-          ((mn.hp = Math.min(maxHp(mn), mn.hp + ls)),
-            this.log(String(T("log_lifesteal")).replace("%s", nameOf(mn)).replace("%s", ls), "h"));
+      att.hp = Math.min(maxHp(att), att.hp + ls);
+      HOOK.gain?.(att, "steal", att.hp - hb, tgt);
+      this.log(String(T("log_lifesteal")).replace("%s", nameOf(att)).replace("%s", ls), "h");
+      if (att.kind === "adv") {
+        this.quest("vampiricThirst", att.hp - hb);
+      }
     }
     if (!eot || eot.replicatesBasicAttack) {
       for (let fx of onTargetHitEffects(att)) {
         this.applyStatus(tgt, fx, 0);
-      }
-      let sc = dnum(att, "stunChanceOnLowerHp");
-      if (tgt.hp < att.hp && sc > 0) {
-        this.applyStatus(tgt, newFx("STUN", att, 1, sc), 0);
       }
     }
     this.checkDeath(tgt);
@@ -518,10 +480,10 @@ defineMethods(Area, {
   retaliate(att, def, ranged) {
     if (def.hp > 0 && (!ranged || BALANCE.rangedRet > 0)) {
       let rk2 = ranged ? BALANCE.rangedRet : 1,
-        phys = uround(retPhys(def) * rk2),
+        phys = uround(retaliation(def) * rk2),
         mag = uround(retMag(def) * rk2);
       if (phys > 0) {
-        let x = applyDamage(att, phys, false, 0, dv(def, "ignoreArmorPercentage") * 0.01);
+        let x = applyDamage(att, phys, 1, dv(def, "ignoreArmorPercentage") * 0.01);
         HOOK.dmg?.(def, att, x);
         if (def.kind === "adv") {
           this.quest("spiky", x);
@@ -529,7 +491,7 @@ defineMethods(Area, {
         this.fl("log_damage_received_retaliation", [nameOf(att), x], "v");
       }
       if (mag > 0) {
-        let x = applyDamage(att, uround(this.magicAmp() * mag), true, 0, dv(def, "ignoreArmorPercentage") * 0.01);
+        let x = applyDamage(att, mag, this.magicAmp(), dv(def, "ignoreArmorPercentage") * 0.01);
         if (def.kind === "adv") {
           this.quest("spiky", x);
           this.quest("activeDeterrent", 1);
@@ -571,7 +533,10 @@ defineMethods(Area, {
     if (iha && target.cls === iha.target) {
       mod *= iha.multiplier;
     }
-    let amount = Math.max(1, uround(rollAttackDamage(caster) * crit * mod * 0.5)),
+    let amount = Math.max(
+        1,
+        uround(stat(caster, "atk") * rollAttackDamage(caster) * crit * mod * (caster.kind === "adv" ? HEAL_FACTOR : 0.5)),
+      ),
       before = target.hp,
       max = maxHp(target);
     target.hp = Math.min(max, before + amount);
