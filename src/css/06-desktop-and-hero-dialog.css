@@ -1,0 +1,216 @@
+/* 06-desktop-and-hero-dialog.css: desktop three panes, tablet, sprites, hero dialog, Shelter, equipment picker, Adventurers bar. Files load in the order of _order.txt; a later file wins over an earlier one. */
+/* ===== desktop: three app-like panes side by side (>= 1000px); mobile keeps the single-screen app layout ===== */
+.panes { display: none; }
+@media (min-width: 1000px) {
+  body.desk { height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  body.desk .tabs, body.desk main#view { display: none; }
+  body.desk .top { display: flex; align-items: center; gap: 24px; padding: 8px 16px; flex: none; }
+  body.desk .top .r1 { flex: 1; }
+  body.desk .top .r2 { order: 2; margin: 0; }
+  body.desk .top .r3 { order: 1; margin: 0; }
+  body.desk .panes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding: 12px 16px;
+    flex: 1;
+    min-height: 0;
+    max-width: 1600px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .pane {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    background: #1b1b1b;
+    border: 1px solid #444;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .pane-h { flex: none; padding: 8px 10px; background: #2b2b2b; border-bottom: 1px solid #444; }
+  .pane-sel { width: 100%; font-size: var(--fs-lg); font-weight: 700; padding: 6px 8px; background: #151515; }
+  .pane-b { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; }
+  .pane-b .hq { max-width: none; }
+  .pane-b .dt { font-size: var(--fs-xl); margin: 0 0 10px; }
+  .pane-b .dlg-foot { display: flex; justify-content: flex-end; gap: 12px; margin-top: 12px; }
+}
+/* ===== tablet (640 to 999px): header and tab bar follow the centered content column ===== */
+@media (min-width: 640px) and (max-width: 999px) {
+  .top { padding-inline: max(14px, calc((100vw - 640px) / 2 + 12px)); }
+  .tabs { left: max(0px, calc((100vw - 640px) / 2)); right: max(0px, calc((100vw - 640px) / 2)); border-radius: 14px 14px 0 0; }
+}
+/* sprites keep their aspect ratio inside square frames (no squashing) */
+.sp-img img { object-fit: contain; }
+.gb img { object-fit: contain; }
+.hport img { object-fit: contain; }
+.itile img { object-fit: contain; }
+/* recipe rows in item dialogs are buttons that open the workshop window */
+.grow-1 { flex: 1; min-width: 0; }
+/* hero dialog: Doctrine slot sits top right, level with the portrait */
+.hp { align-items: flex-start; }
+.docslot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #aaa;
+  border-radius: 14px;
+  background: #585858;
+  color: #eee;
+  line-height: 1.15;
+  flex: none;
+  flex-direction: column;
+  gap: 2px;
+  text-align: center;
+  position: relative;
+  width: 6.286rem;
+  height: 6.286rem;
+  padding: 0;
+}
+.docslot b { font-size: var(--fs-sm); overflow-wrap: anywhere; }
+.docslot small { font-size: var(--fs-xs); color: #e8c27a; }
+.docslot .docic { image-rendering: pixelated; object-fit: contain; width: 60px; height: 60px; }
+.docbody { margin: 6px 0 4px; padding: 8px 10px; border: 2px solid #8d8d8d; border-radius: 12px; background: #3f3f3f; }
+/* hero dialog page buttons must not wrap their labels */
+/* Shelter: the Spaces button stays on the left; Auto Feed sits on the right until bought */
+.upg.left { grid-template-columns: 1fr 1fr; }
+.upg.left .ubtn { grid-column: auto; }
+/* adventurer list: doctrine icon on the right of the row, notice dot when loyalty points are unspent */
+.notice {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #f0a020;
+  border: 2px solid #2b2b2b;
+}
+/* hero dialog: portrait and doctrine slot share size and top line; ascended heroes get an orange-gold portrait border */
+.hport.asc { border-color: #e6a23c; box-shadow: 0 0 0 1px #e6a23c inset; }
+.docq { font-size: 2.429rem; font-weight: 700; color: #bbb; }
+.hp .docslot { margin-left: auto; }
+/* Workshop / Market queue rows: tile, name with COMPLETE or timer, action box */
+.wq { display: flex; align-items: stretch; min-height: 76px; border: 2px solid #aaa; border-radius: 14px; background: #5a5a5a; overflow: hidden; }
+.wq .qi { position: relative; width: 68px; flex: none; border-right: 2px solid #8d8d8d; background: #5e5e5e; }
+.wq .qi .sp-img { width: 100%; height: 100%; border: 0; border-radius: 0; background: transparent; }
+.wqm { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 6px 12px; font-size: var(--fs-lg); gap: 5px; }
+.wqm b { font-weight: 700; color: #f2f2f2; overflow-wrap: anywhere; }
+.wqdone { font-weight: 700; letter-spacing: .02em; }
+.wqa {
+  flex: none;
+  width: 64px;
+  border: 0;
+  border-left: 2px solid #8d8d8d;
+  border-radius: 0;
+  background: #646464;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  min-height: 0;
+}
+.wqa svg { width: 40px; height: 40px; }
+.wqa:active { background: #727272; }
+/* in-game confirmation box */
+.cfm {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,.6);
+  padding: 16px;
+}
+.cfm-box {
+  width: fit-content;
+  min-width: min(272px, 100%);
+  max-width: min(420px, 100%);
+  background: #4a4a4a;
+  border: 2px solid #999;
+  border-radius: 16px;
+  padding: 18px 20px 12px;
+}
+.cfm-box h2 { margin: 0 0 10px; font-size: var(--fs-xl); }
+.cfm-box p { margin: 0 0 14px; white-space: pre-line; font-size: var(--fs-lg); }
+.cfm-act { display: flex; justify-content: flex-end; gap: 22px; }
+/* hero dialog: smaller stat text (-10%), 3 pages */
+.d-hero .hpage .sgrid { font-size: var(--fs-sm); }
+.d-hero .hpage .pgrid { font-size: var(--fs-sm); }
+/* equipment picker */
+.eqrow {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: 76px;
+  padding: 0;
+  text-align: left;
+  border: 2px solid #aaa;
+  border-radius: 14px;
+  background: #5a5a5a;
+  color: #eee;
+  overflow: hidden;
+}
+.eqrow.cur { margin-bottom: 12px; }
+.eqrow .qi { position: relative; width: 68px; flex: none; border-right: 2px solid #8d8d8d; background: #5e5e5e; }
+.eqrow .qi .sp-img { width: 100%; height: 100%; border: 0; border-radius: 0; background: transparent; }
+.eqm {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+  padding: 5px 12px;
+  font-size: var(--fs-md);
+  line-height: 1.2;
+}
+.eqm b { font-weight: 700; font-size: var(--fs-lg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.eqm .gn { color: #4cd05a; font-weight: 600; }
+.eqm .ls { color: #ff5a4f; font-weight: 600; }
+.eqm .gn:empty, .eqm .ls:empty { display: none; }
+.eqm small { font-size: var(--fs-md); color: #eee; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-height: 1.2em; }
+.eqm > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.eqlist { padding: 8px; }
+.eqrow:active:not(.cur) { background: #686868; }
+/* Adventurers tab: sticky Order / Dismiss bar and order / dismiss controls on the rows */
+.hbar { position: sticky; bottom: 76px; margin-top: 12px; background: #2b2b2b; border-radius: 12px 12px 0 0; padding-bottom: 6px; z-index: 3; }
+body.desk .hbar { bottom: -12px; }
+.hmenu { display: block; width: 100%; height: 34px; padding: 0; border: 0; border-radius: 12px 12px 0 0; background: #555; }
+.hmenu svg { display: block; margin: 0 auto; }
+.hcmd { display: flex; justify-content: center; gap: 12px; }
+.rctl { display: flex; gap: 8px; align-items: center; align-self: center; margin-right: 10px; }
+.rmv {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #aaa;
+  border-radius: 12px;
+  background: #5a5a5a;
+}
+.rmv[hidden] { display: flex; visibility: hidden; }
+.rmv svg { width: 28px; height: 28px; }
+.hrow:has(.rctl) { grid-template-columns: 74px minmax(0, 1fr) auto; }
+/* adventurer rows: fixed height, compact one-line texts so class + name + traits always fit */
+.hmid b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.2; }
+.hmid b { font-size: var(--fs-md); }
+.hrow:has(.hgear) .gb { width: 34px; height: 34px; }
+.hrow.guest { background: #4a4a4a; border-color: #aaa; grid-template-columns: 74px minmax(0, 1fr) auto; }
+.hrow.guest .hpt { background: #5e5e5e; }
+/* storage / shelter tiles: same size as the Workshop icons */
+.glist .igrid { display: grid; grid-template-columns: repeat(auto-fill, 68px); justify-content: space-between; gap: 10px 8px; }
+.igrid { justify-content: start; gap: 8px; }
+.igrid .itile { width: 68px; height: 68px; aspect-ratio: auto; }
+.ll.yel { color: #f0c84a; }
+/* Adventurers row as in the original: doctrine badge on the portrait corner, gear on the right, Paragon after the class name */
+.hpt .dbw .docic { width: 80%; height: 80%; }
+.hpt .notice.dn { left: 17px; bottom: 19px; right: auto; top: auto; width: 12px; height: 12px; }
+.hmid b.cn { display: flex; align-items: baseline; gap: 5px; }
+.hmid .cnm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hmid 
+/* the class name is cut, the Paragon tag never is */
+

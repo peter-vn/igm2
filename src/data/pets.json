@@ -1,0 +1,170 @@
+{
+ "Beetle": {
+  "id": "Beetle",
+  "type": "insect",
+  "nameKey": "pet_beetle_name",
+  "descKey": "pet_beetle_description",
+  "image": "pet_beetle",
+  "abilities": 3
+ },
+ "Crocodile": {
+  "id": "Crocodile",
+  "type": "reptile",
+  "nameKey": "pet_crocodile_name",
+  "descKey": "pet_crocodile_description",
+  "image": "pet_crocodile",
+  "abilities": 4
+ },
+ "Dove": {
+  "id": "Dove",
+  "type": "avian",
+  "nameKey": "pet_dove_name",
+  "descKey": "pet_dove_description",
+  "image": "pet_dove",
+  "abilities": 2
+ },
+ "Eagle": {
+  "id": "Eagle",
+  "type": "avian",
+  "nameKey": "pet_eagle_name",
+  "descKey": "pet_eagle_description",
+  "image": "pet_eagle",
+  "abilities": 4
+ },
+ "FloatingEye": {
+  "id": "FloatingEye",
+  "type": "esoteric",
+  "nameKey": "pet_floating_eye_name",
+  "descKey": "pet_floating_eye_description",
+  "image": "pet_floating_eye",
+  "abilities": 2
+ },
+ "FloatingSeed": {
+  "id": "FloatingSeed",
+  "type": "wooden",
+  "nameKey": "pet_floating_seed_name",
+  "descKey": "pet_floating_seed_description",
+  "image": "pet_floating_seed",
+  "abilities": 2
+ },
+ "Golem": {
+  "id": "Golem",
+  "type": "construct",
+  "nameKey": "pet_golem_name",
+  "descKey": "pet_golem_description",
+  "image": "pet_golem",
+  "abilities": 3
+ },
+ "HolyTree": {
+  "id": "HolyTree",
+  "type": "wooden",
+  "nameKey": "pet_holy_tree_name",
+  "descKey": "pet_holy_tree_description",
+  "image": "pet_holy_tree",
+  "abilities": 4
+ },
+ "Lizard": {
+  "id": "Lizard",
+  "type": "reptile",
+  "nameKey": "pet_lizard_name",
+  "descKey": "pet_lizard_description",
+  "image": "pet_lizard",
+  "abilities": 2
+ },
+ "Mosquito": {
+  "id": "Mosquito",
+  "type": "insect",
+  "nameKey": "pet_mosquito_name",
+  "descKey": "pet_mosquito_description",
+  "image": "pet_mosquito",
+  "abilities": 2
+ },
+ "Owl": {
+  "id": "Owl",
+  "type": "avian",
+  "nameKey": "pet_owl_name",
+  "descKey": "pet_owl_description",
+  "image": "pet_owl",
+  "abilities": 3
+ },
+ "Rat": {
+  "id": "Rat",
+  "type": "wild",
+  "nameKey": "pet_rat_name",
+  "descKey": "pet_rat_description",
+  "image": "pet_rat",
+  "abilities": 2
+ },
+ "RedWolf": {
+  "id": "RedWolf",
+  "type": "wild",
+  "nameKey": "pet_red_wolf_name",
+  "descKey": "pet_red_wolf_description",
+  "image": "pet_red_wolf",
+  "abilities": 4
+ },
+ "Rockling": {
+  "id": "Rockling",
+  "type": "construct",
+  "nameKey": "pet_rockling_name",
+  "descKey": "pet_rockling_description",
+  "image": "pet_rockling",
+  "abilities": 2
+ },
+ "Squirrel": {
+  "id": "Squirrel",
+  "type": "wild",
+  "nameKey": "pet_squirrel_name",
+  "descKey": "pet_squirrel_description",
+  "image": "pet_squirrel",
+  "abilities": 3
+ },
+ "Tarantula": {
+  "id": "Tarantula",
+  "type": "insect",
+  "nameKey": "pet_tarantula_name",
+  "descKey": "pet_tarantula_description",
+  "image": "pet_tarantula",
+  "abilities": 4
+ },
+ "TentacleTangle": {
+  "id": "TentacleTangle",
+  "type": "esoteric",
+  "nameKey": "pet_tentacle_tangle_name",
+  "descKey": "pet_tentacle_tangle_description",
+  "image": "pet_tentacle_tangle",
+  "abilities": 3
+ },
+ "Tesseract": {
+  "id": "Tesseract",
+  "type": "construct",
+  "nameKey": "pet_tesseract_name",
+  "descKey": "pet_tesseract_description",
+  "image": "pet_tesseract",
+  "abilities": 4
+ },
+ "ThingFromTheAbyss": {
+  "id": "ThingFromTheAbyss",
+  "type": "esoteric",
+  "nameKey": "pet_thing_from_the_abyss_name",
+  "descKey": "pet_thing_from_the_abyss_description",
+  "image": "pet_thing_from_the_abyss",
+  "abilities": 4
+ },
+ "TreeFrog": {
+  "id": "TreeFrog",
+  "type": "reptile",
+  "nameKey": "pet_tree_frog_name",
+  "descKey": "pet_tree_frog_description",
+  "image": "pet_tree_frog",
+  "abilities": 3
+ },
+ "WalkingBush": {
+  "id": "WalkingBush",
+  "type": "wooden",
+  "nameKey": "pet_walking_bush_name",
+  "descKey": "pet_walking_bush_description",
+  "image": "pet_walking_bush",
+  "abilities": 3
+ }
+}

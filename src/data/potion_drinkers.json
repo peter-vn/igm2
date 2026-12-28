@@ -1,0 +1,83 @@
+{
+ "STANDARD_STEP": 0.02857142857142857,
+ "potionIndex": [
+  "constitution",
+  "dexterity",
+  "intelligence",
+  "health",
+  "defense",
+  "magicDefense",
+  "precision",
+  "viciousness",
+  "darkness",
+  "immunity",
+  "agility"
+ ],
+ "types": {
+  "NONE": {
+   "constitution": 0,
+   "dexterity": 0,
+   "intelligence": 0,
+   "health": 0,
+   "defense": 0,
+   "magicDefense": 0,
+   "precision": 0,
+   "viciousness": 0,
+   "darkness": 0,
+   "immunity": 0,
+   "agility": 0
+  },
+  "WARRIOR": {
+   "constitution": 9,
+   "dexterity": 3,
+   "intelligence": 1,
+   "health": 10,
+   "defense": 5,
+   "magicDefense": 5,
+   "precision": 2,
+   "viciousness": 2,
+   "darkness": 3,
+   "immunity": 15,
+   "agility": 3
+  },
+  "ARCHER": {
+   "constitution": 4,
+   "dexterity": 10,
+   "intelligence": 4,
+   "health": 5,
+   "defense": 3,
+   "magicDefense": 3,
+   "precision": 6,
+   "viciousness": 6,
+   "darkness": 4,
+   "immunity": 3,
+   "agility": 6
+  },
+  "THIEF": {
+   "constitution": 7,
+   "dexterity": 7,
+   "intelligence": 4,
+   "health": 5,
+   "defense": 3,
+   "magicDefense": 3,
+   "precision": 8,
+   "viciousness": 4,
+   "darkness": 6,
+   "immunity": 1,
+   "agility": 6
+  },
+  "MAGE": {
+   "constitution": 3,
+   "dexterity": 3,
+   "intelligence": 14,
+   "health": 3,
+   "defense": 1,
+   "magicDefense": 5,
+   "precision": 2,
+   "viciousness": 6,
+   "darkness": 4,
+   "immunity": 10,
+   "agility": 3
+  }
+ }
+}

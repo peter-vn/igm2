@@ -1,0 +1,782 @@
+{
+ "abilities": {
+  "IMPROVED_HEALTH": {
+   "name": "Improved Health",
+   "desc": "Increase HP by %s.",
+   "image": "doctrine_ability_improved_health",
+   "cost": 1,
+   "inc": 15,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "IMPROVED_CONSTITUTION": {
+   "name": "Improved Constitution",
+   "desc": "Increase Constitution by %s.",
+   "image": "doctrine_ability_improved_constitution",
+   "cost": 1,
+   "inc": 2,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "IMPROVED_DEXTERITY": {
+   "name": "Improved Dexterity",
+   "desc": "Increase Dexterity by %s.",
+   "image": "doctrine_ability_improved_dexterity",
+   "cost": 1,
+   "inc": 2,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "IMPROVED_INTELLIGENCE": {
+   "name": "Improved Intelligence",
+   "desc": "Increase Intelligence by %s.",
+   "image": "doctrine_ability_improved_intelligence",
+   "cost": 1,
+   "inc": 2,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "EXALTED_CONSTITUTION": {
+   "name": "Exalted Constitution",
+   "desc": "Increase Constitution by %s.",
+   "image": "doctrine_ability_exalted_constitution",
+   "cost": 1,
+   "inc": 3,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "EXALTED_DEXTERITY": {
+   "name": "Exalted Dexterity",
+   "desc": "Increase Dexterity by %s.",
+   "image": "doctrine_ability_exalted_dexterity",
+   "cost": 1,
+   "inc": 3,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "EXALTED_INTELLIGENCE": {
+   "name": "Exalted Intelligence",
+   "desc": "Increase Intelligence by %s.",
+   "image": "doctrine_ability_exalted_intelligence",
+   "cost": 1,
+   "inc": 3,
+   "fmt": 1,
+   "max": 5,
+   "row": 1
+  },
+  "EXALTED_HEALTH": {
+   "name": "Exalted Health",
+   "desc": "Increase HP by %s.",
+   "image": "doctrine_ability_exalted_health",
+   "cost": 1,
+   "inc": 25,
+   "fmt": 1,
+   "max": 5,
+   "row": 2
+  },
+  "EXALTED_MANA": {
+   "name": "Exalted Mana",
+   "desc": "Increase Mana Regeneration by %s.",
+   "image": "doctrine_ability_exalted_mana",
+   "cost": 3,
+   "inc": 1,
+   "fmt": 1,
+   "max": 3,
+   "row": 2
+  },
+  "LORE_MASTER": {
+   "name": "Lore Master",
+   "desc": "Accessories grant double HP, Constitution, Dexterity, Intelligence.",
+   "image": "doctrine_ability_lore_master",
+   "cost": 10,
+   "inc": 100,
+   "fmt": 0,
+   "max": 1,
+   "row": 3
+  },
+  "SERVUS_SANGUINIS": {
+   "name": "Servus Sanguinis",
+   "desc": "Increase lifesteal by %s.",
+   "image": "doctrine_ability_servus_sanguinis",
+   "cost": 2,
+   "inc": 8,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "SERVUS_UMBRAE": {
+   "name": "Servus Umbrae",
+   "desc": "Increase damage by %s per point of Darkness.",
+   "image": "doctrine_ability_servus_umbrae",
+   "cost": 2,
+   "inc": 2,
+   "fmt": 3,
+   "max": 3,
+   "row": 2
+  },
+  "NECROSIS_PORPHYRICA": {
+   "name": "Necrosis Porphyrica",
+   "desc": "Ignores %s of extra damage from critical hits.",
+   "image": "doctrine_ability_necrosis_porphyrica",
+   "cost": 3,
+   "inc": 25,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "GENUS_VAMPYRI": {
+   "name": "Genus Vampyri",
+   "desc": "Lifesteal can overheal, granting a shield of up to %s the max HP value.",
+   "image": "doctrine_ability_genus_vampyri",
+   "cost": 5,
+   "inc": 20,
+   "fmt": 2,
+   "max": 1,
+   "row": 3
+  },
+  "IMPENETRABLE_WILLPOWER": {
+   "name": "Impenetrable Willpower",
+   "desc": "Status immunity %s.",
+   "image": "doctrine_ability_impenetrable_willpower",
+   "cost": 2,
+   "inc": 20,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "CHILLING_FLOW": {
+   "name": "Chilling Flow",
+   "desc": "%s FREEZE for 1 turn on hit.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.",
+   "image": "doctrine_ability_chilling_flow",
+   "cost": 3,
+   "inc": 30,
+   "fmt": 2,
+   "max": 2,
+   "row": 2
+  },
+  "MIND_BENDER": {
+   "name": "Mind Bender",
+   "desc": "%s to ignore status immunities when applying Status Effects.",
+   "image": "doctrine_ability_mind_bender",
+   "cost": 2,
+   "inc": 5,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "STAR_GAZE": {
+   "name": "Star Gaze",
+   "desc": "%s PETRIFY for 1 turn on hit.\nPETRIFY: This unit can't dodge, takes 15%% increased damage and skips its turn.",
+   "image": "doctrine_ability_star_gaze",
+   "cost": 4,
+   "inc": 5,
+   "fmt": 2,
+   "max": 2,
+   "row": 3
+  },
+  "ARCANE_SUPPRESSION": {
+   "name": "Arcane Suppression",
+   "desc": "Deal %s magical damage per turn for each negative Status Effect inflicted by this unit.",
+   "image": "doctrine_ability_arcane_suppression",
+   "cost": 6,
+   "inc": 150,
+   "fmt": 1,
+   "max": 1,
+   "row": 3
+  },
+  "CONDITIONED_REFLEXES": {
+   "name": "Conditioned Reflexes",
+   "desc": "Increase counterattack chance by %s.",
+   "image": "doctrine_ability_conditioned_reflexes",
+   "cost": 2,
+   "inc": 10,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "TACTICAL_KNOWLEDGE": {
+   "name": "Tactical Knowledge",
+   "desc": "Ignores %s of target's Defense and Magic Defense.",
+   "image": "doctrine_ability_tactical_knowledge",
+   "cost": 3,
+   "inc": 20,
+   "fmt": 2,
+   "max": 2,
+   "row": 2
+  },
+  "RELENTLESS_ASSAULT": {
+   "name": "Relentless Assault",
+   "desc": "Force its target to counterattack.",
+   "image": "doctrine_ability_relentless_assault",
+   "cost": 7,
+   "inc": 1,
+   "fmt": 0,
+   "max": 1,
+   "row": 3
+  },
+  "WEAPON_MASTER": {
+   "name": "Weapon Master",
+   "desc": "Can equip any weapon.",
+   "image": "doctrine_ability_weapon_master",
+   "cost": 10,
+   "inc": 1,
+   "fmt": 0,
+   "max": 1,
+   "row": 3
+  },
+  "EPHEMERAL_PRESENCE": {
+   "name": "Ephemeral Presence",
+   "desc": "Increase Dodge chance by %s.",
+   "image": "doctrine_ability_ephemeral_presence",
+   "cost": 2,
+   "inc": 3,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "BEAT_THE_ODDS": {
+   "name": "Beat the Odds",
+   "desc": "Rolls three times for damage and uses the best result.",
+   "image": "doctrine_ability_beat_the_odds",
+   "cost": 3,
+   "inc": 1,
+   "fmt": 0,
+   "max": 1,
+   "row": 3
+  },
+  "FALSE_LIFE": {
+   "name": "False Life",
+   "desc": "After each turn, %s chance to gain the Status False Life. The next time the unit would receive damage, it takes none and this effect is removed.",
+   "image": "doctrine_ability_false_life",
+   "cost": 4,
+   "inc": 4,
+   "fmt": 2,
+   "max": 2,
+   "row": 3
+  },
+  "TRUE_AGONY": {
+   "name": "True Agony",
+   "desc": "When False Life is removed by an enemy, deals %s damage to them as retaliation (magical).",
+   "image": "doctrine_ability_true_agony",
+   "cost": 3,
+   "inc": 1500,
+   "fmt": 1,
+   "max": 1,
+   "row": 3
+  },
+  "TROLL_RESISTANCE": {
+   "name": "Troll's Resistance",
+   "desc": "Increase Defense by %s.",
+   "image": "doctrine_ability_troll_resistance",
+   "cost": 3,
+   "inc": 1,
+   "fmt": 1,
+   "max": 2,
+   "row": 2
+  },
+  "WARLOCK_RESILIENCE": {
+   "name": "Warlock's Resilience",
+   "desc": "Increase Magic Defense by %s.",
+   "image": "doctrine_ability_warlock_resilience",
+   "cost": 3,
+   "inc": 1,
+   "fmt": 1,
+   "max": 2,
+   "row": 2
+  },
+  "MANIFEST_DANGER": {
+   "name": "Manifest Danger",
+   "desc": "Increases Threat by %s.",
+   "image": "doctrine_ability_manifest_danger",
+   "cost": 4,
+   "inc": 1,
+   "fmt": 1,
+   "max": 1,
+   "row": 2
+  },
+  "MIRROR_OF_ANGUISH": {
+   "name": "Mirror of Anguish",
+   "desc": "Gains Retaliate (Physical) equal to Defense, and Retaliate (Magical) equal to Magic Defense.",
+   "image": "doctrine_ability_mirror_of_anguish",
+   "cost": 8,
+   "inc": 1,
+   "fmt": 0,
+   "max": 1,
+   "row": 3
+  },
+  "EXPOSE_WEAKNESS": {
+   "name": "Expose Weakness",
+   "desc": "Gains %s critical chance.",
+   "image": "doctrine_ability_expose_weakness",
+   "cost": 2,
+   "inc": 8,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "EXPLOIT_WEAKNESS": {
+   "name": "Exploit Weakness",
+   "desc": "Gains %s critical damage.",
+   "image": "doctrine_ability_exploit_weakness",
+   "cost": 2,
+   "inc": 12,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "LIGHTNING_SPEED": {
+   "name": "Lightning Speed",
+   "desc": "%s chance to perform an additional attack at the end of the turn.",
+   "image": "doctrine_ability_lightning_speed",
+   "cost": 3,
+   "inc": 15,
+   "fmt": 2,
+   "max": 3,
+   "row": 3
+  },
+  "EYE_FOR_AN_EYE": {
+   "name": "Eye for an Eye",
+   "desc": "When below 50%% HP, gain %s damage.",
+   "image": "doctrine_ability_eye_for_an_eye",
+   "cost": 4,
+   "inc": 50,
+   "fmt": 2,
+   "max": 1,
+   "row": 3
+  },
+  "RAGEBOUND": {
+   "name": "Ragebound",
+   "desc": "%s damage dealt and taken.",
+   "image": "doctrine_ability_ragebound",
+   "cost": 4,
+   "inc": 35,
+   "fmt": 2,
+   "max": 1,
+   "row": 3
+  },
+  "DIVINE_INTERVENTION": {
+   "name": "Divine Intervention",
+   "desc": "Healing abilities that target all allies have an increased %s chance (additive) of reviving them.",
+   "image": "doctrine_ability_divine_intervention",
+   "cost": 2,
+   "inc": 1,
+   "fmt": 2,
+   "max": 3,
+   "row": 2
+  },
+  "SELFLESS_SPIRIT": {
+   "name": "Selfless Spirit",
+   "desc": "%s healing.",
+   "image": "doctrine_ability_selfless_spirit",
+   "cost": 2,
+   "inc": 10,
+   "fmt": 2,
+   "max": 4,
+   "row": 2
+  },
+  "OVERHEAL": {
+   "name": "Overheal",
+   "desc": "If the target is healed beyond their maximum HP, a shield is applied, capped at %s HP.",
+   "image": "doctrine_ability_overheal",
+   "cost": 3,
+   "inc": 5,
+   "fmt": 2,
+   "max": 2,
+   "row": 3
+  },
+  "HEALING_NOVA": {
+   "name": "Healing Nova",
+   "desc": "On every enemy death, heal every ally by %s of their missing health.",
+   "image": "doctrine_ability_healing_nova",
+   "cost": 5,
+   "inc": 7,
+   "fmt": 2,
+   "max": 1,
+   "row": 3
+  }
+ },
+ "doctrines": {
+  "DoctrineOfAffliction": {
+   "name": "Doctrine of Affliction",
+   "desc": "Followers of this doctrine believe that suffering is synonymous with strength. They willingly inject themselves with an unknown pathogen that brings unrelenting agony and an insatiable thirst for blood. Over time, they have adapted to endure—and even revel in—the torment of their decaying flesh.",
+   "short": "Lifesteal, damage in Darkness, shielding.",
+   "abilities": [
+    "IMPROVED_HEALTH",
+    "IMPROVED_DEXTERITY",
+    "NECROSIS_PORPHYRICA",
+    "SERVUS_SANGUINIS",
+    "SERVUS_UMBRAE",
+    "GENUS_VAMPYRI"
+   ],
+   "lp": "Affliction",
+   "bonuses": {
+    "bonusHp": {
+     "type": "int",
+     "ability": "IMPROVED_HEALTH",
+     "flag": false
+    },
+    "bonusDexterity": {
+     "type": "int",
+     "ability": "IMPROVED_DEXTERITY",
+     "flag": false
+    },
+    "reduceCriticalBonusDamage": {
+     "type": "int",
+     "ability": "NECROSIS_PORPHYRICA",
+     "flag": false
+    },
+    "bonusLifesteal": {
+     "type": "int",
+     "ability": "SERVUS_SANGUINIS",
+     "flag": false
+    },
+    "darknessDamageIncrease": {
+     "type": "int",
+     "ability": "SERVUS_UMBRAE",
+     "flag": false
+    },
+    "maxLifestealOverheal": {
+     "type": "int",
+     "ability": "GENUS_VAMPYRI",
+     "flag": false
+    }
+   }
+  },
+  "DoctrineOfControl": {
+   "name": "Doctrine of Control",
+   "desc": "Adherents of the Doctrine of Control seek absolute dominance over themselves and others. They refine techniques to manipulate their enemies by commanding the elements and wield powerful abilities that grant them access to even the most guarded minds.",
+   "short": "Status Effects and Status Effects resistance.",
+   "abilities": [
+    "IMPROVED_INTELLIGENCE",
+    "IMPENETRABLE_WILLPOWER",
+    "MIND_BENDER",
+    "CHILLING_FLOW",
+    "STAR_GAZE",
+    "ARCANE_SUPPRESSION"
+   ],
+   "lp": "Control",
+   "bonuses": {
+    "bonusIntelligence": {
+     "type": "int",
+     "ability": "IMPROVED_INTELLIGENCE",
+     "flag": false
+    },
+    "bonusStatusImmunity": {
+     "type": "int",
+     "ability": "IMPENETRABLE_WILLPOWER",
+     "flag": false
+    },
+    "ignoreEnemyImmunities": {
+     "type": "int",
+     "ability": "MIND_BENDER",
+     "flag": false
+    },
+    "freezeOnHit": {
+     "type": "int",
+     "ability": "CHILLING_FLOW",
+     "flag": false
+    },
+    "petrifyOnHit": {
+     "type": "int",
+     "ability": "STAR_GAZE",
+     "flag": false
+    },
+    "damagePerTurnPerStatus": {
+     "type": "int",
+     "ability": "ARCANE_SUPPRESSION",
+     "flag": false
+    }
+   }
+  },
+  "DoctrineOfFortitude": {
+   "name": "Doctrine of Fortitude",
+   "desc": "Adherents of the Doctrine of Fortitude regard resilience as the ultimate virtue. They subject their bodies to relentless physical trials, pushing themselves to the brink of destruction and beyond. Through sheer determination and unyielding discipline, they transform pain and exhaustion into unshakable strength, forging a will as unbreakable as steel.",
+   "short": "Damage resistance, protecting allies, retaliation.",
+   "abilities": [
+    "IMPROVED_HEALTH",
+    "IMPROVED_CONSTITUTION",
+    "MANIFEST_DANGER",
+    "TROLL_RESISTANCE",
+    "WARLOCK_RESILIENCE",
+    "MIRROR_OF_ANGUISH"
+   ],
+   "lp": "Fortitude",
+   "bonuses": {
+    "bonusConstitution": {
+     "type": "int",
+     "ability": "IMPROVED_CONSTITUTION",
+     "flag": false
+    },
+    "bonusHp": {
+     "type": "int",
+     "ability": "IMPROVED_HEALTH",
+     "flag": false
+    },
+    "bonusThreat": {
+     "type": "int",
+     "ability": "MANIFEST_DANGER",
+     "flag": false
+    },
+    "bonusDefense": {
+     "type": "int",
+     "ability": "TROLL_RESISTANCE",
+     "flag": false
+    },
+    "bonusMagicDefense": {
+     "type": "int",
+     "ability": "WARLOCK_RESILIENCE",
+     "flag": false
+    },
+    "addsDefensesToRetaliate": {
+     "type": "boolean",
+     "ability": "MIRROR_OF_ANGUISH",
+     "flag": true
+    }
+   }
+  },
+  "DoctrineOfGrace": {
+   "name": "Doctrine of Grace",
+   "desc": "Followers of the Doctrine of Grace are devoted to aiding the injured and the afflicted. They reject violence as a path to power, dedicating themselves instead to alleviating pain and suffering and bringing comfort to those around them.",
+   "short": "Healing, protection, shielding.",
+   "abilities": [
+    "IMPROVED_HEALTH",
+    "IMPROVED_INTELLIGENCE",
+    "SELFLESS_SPIRIT",
+    "DIVINE_INTERVENTION",
+    "OVERHEAL",
+    "HEALING_NOVA"
+   ],
+   "lp": "Grace",
+   "bonuses": {
+    "bonusHp": {
+     "type": "int",
+     "ability": "IMPROVED_HEALTH",
+     "flag": false
+    },
+    "bonusIntelligence": {
+     "type": "int",
+     "ability": "IMPROVED_INTELLIGENCE",
+     "flag": false
+    },
+    "bonusResurrectionChance": {
+     "type": "int",
+     "ability": "DIVINE_INTERVENTION",
+     "flag": false
+    },
+    "bonusHealingModifier": {
+     "type": "int",
+     "ability": "SELFLESS_SPIRIT",
+     "flag": false
+    },
+    "maxOverheal": {
+     "type": "int",
+     "ability": "OVERHEAL",
+     "flag": false
+    },
+    "healingNova": {
+     "type": "int",
+     "ability": "HEALING_NOVA",
+     "flag": false
+    }
+   }
+  },
+  "DoctrineOfIllusion": {
+   "name": "Doctrine of Illusion",
+   "desc": "Adherents of the Doctrine of Illusion devote themselves to mastering the art of deception. They see reality as malleable, shaped not by truth but by perception. To them, control over one's subjective judgment is the key to true power.",
+   "short": "Dodging, redirecting attacks, cheating.",
+   "abilities": [
+    "IMPROVED_DEXTERITY",
+    "IMPROVED_INTELLIGENCE",
+    "EPHEMERAL_PRESENCE",
+    "BEAT_THE_ODDS",
+    "FALSE_LIFE",
+    "TRUE_AGONY"
+   ],
+   "lp": "Illusion",
+   "bonuses": {
+    "bonusDexterity": {
+     "type": "int",
+     "ability": "IMPROVED_DEXTERITY",
+     "flag": false
+    },
+    "bonusIntelligence": {
+     "type": "int",
+     "ability": "IMPROVED_INTELLIGENCE",
+     "flag": false
+    },
+    "bonusDodgeChance": {
+     "type": "int",
+     "ability": "EPHEMERAL_PRESENCE",
+     "flag": false
+    },
+    "rollDamageThreeTimes": {
+     "type": "boolean",
+     "ability": "BEAT_THE_ODDS",
+     "flag": true
+    },
+    "falseLifeChance": {
+     "type": "int",
+     "ability": "FALSE_LIFE",
+     "flag": false
+    },
+    "damageOnFalseLifeRemoval": {
+     "type": "int",
+     "ability": "TRUE_AGONY",
+     "flag": false
+    }
+   }
+  },
+  "DoctrineOfKnowledge": {
+   "name": "Doctrine of Knowledge",
+   "desc": "Followers of this doctrine are jack-of-all-trades, seeking to gain expertise in as many fields as possible. They believe that true power lies in the pursuit of pure knowledge, with its practical application being a secondary—though undeniably valuable—tool.",
+   "short": "Dynamic stat increase.",
+   "abilities": [
+    "EXALTED_CONSTITUTION",
+    "EXALTED_DEXTERITY",
+    "EXALTED_INTELLIGENCE",
+    "EXALTED_HEALTH",
+    "EXALTED_MANA",
+    "LORE_MASTER"
+   ],
+   "lp": "Knowledge",
+   "bonuses": {
+    "bonusConstitution": {
+     "type": "int",
+     "ability": "EXALTED_CONSTITUTION",
+     "flag": false
+    },
+    "bonusHp": {
+     "type": "int",
+     "ability": "EXALTED_HEALTH",
+     "flag": false
+    },
+    "bonusDexterity": {
+     "type": "int",
+     "ability": "EXALTED_DEXTERITY",
+     "flag": false
+    },
+    "bonusIntelligence": {
+     "type": "int",
+     "ability": "EXALTED_INTELLIGENCE",
+     "flag": false
+    },
+    "bonusManaRegen": {
+     "type": "int",
+     "ability": "EXALTED_MANA",
+     "flag": false
+    },
+    "doubleAccessoryStats": {
+     "type": "boolean",
+     "ability": "LORE_MASTER",
+     "flag": true
+    }
+   }
+  },
+  "DoctrineOfRuin": {
+   "name": "Doctrine of Ruin",
+   "desc": "\"Attack is the best defense\" is the creed of those who follow the Doctrine of Ruin. They swiftly unleash the full potential of their destructive power, paying little to no regards to their own safety.",
+   "short": "Damage at the expense of safety.",
+   "abilities": [
+    "IMPROVED_DEXTERITY",
+    "EXPOSE_WEAKNESS",
+    "EXPLOIT_WEAKNESS",
+    "LIGHTNING_SPEED",
+    "EYE_FOR_AN_EYE",
+    "RAGEBOUND"
+   ],
+   "lp": "Ruin",
+   "bonuses": {
+    "bonusDexterity": {
+     "type": "int",
+     "ability": "IMPROVED_DEXTERITY",
+     "flag": false
+    },
+    "bonusCritChance": {
+     "type": "int",
+     "ability": "EXPOSE_WEAKNESS",
+     "flag": false
+    },
+    "bonusCritDamage": {
+     "type": "int",
+     "ability": "EXPLOIT_WEAKNESS",
+     "flag": false
+    },
+    "extraAttackChance": {
+     "type": "int",
+     "ability": "LIGHTNING_SPEED",
+     "flag": false
+    },
+    "moreDamageWhenHalfLife": {
+     "type": "boolean",
+     "ability": "EYE_FOR_AN_EYE",
+     "flag": true
+    },
+    "moreDamageDealtAndTaken": {
+     "type": "boolean",
+     "ability": "RAGEBOUND",
+     "flag": true
+    }
+   }
+  },
+  "DoctrineOfWar": {
+   "name": "Doctrine of War",
+   "desc": "Adherents of the Doctrine of War revere conflict as the ultimate crucible for growth and dominance. They dedicate their lives to mastering the art of combat, honing their bodies into lethal weapons. For them, battle is not just a means to an end but a sacred pursuit where strength, strategy, and unrelenting willpower define one's worth.",
+   "short": "Dueling, weapon expertise.",
+   "abilities": [
+    "IMPROVED_CONSTITUTION",
+    "IMPROVED_DEXTERITY",
+    "CONDITIONED_REFLEXES",
+    "TACTICAL_KNOWLEDGE",
+    "RELENTLESS_ASSAULT",
+    "WEAPON_MASTER"
+   ],
+   "lp": "War",
+   "bonuses": {
+    "bonusConstitution": {
+     "type": "int",
+     "ability": "IMPROVED_CONSTITUTION",
+     "flag": false
+    },
+    "bonusDexterity": {
+     "type": "int",
+     "ability": "IMPROVED_DEXTERITY",
+     "flag": false
+    },
+    "bonusCounterattack": {
+     "type": "int",
+     "ability": "CONDITIONED_REFLEXES",
+     "flag": false
+    },
+    "ignoreArmorPercentage": {
+     "type": "int",
+     "ability": "TACTICAL_KNOWLEDGE",
+     "flag": false
+    },
+    "forcesCounterattack": {
+     "type": "boolean",
+     "ability": "RELENTLESS_ASSAULT",
+     "flag": true
+    },
+    "canUseAllWeapons": {
+     "type": "boolean",
+     "ability": "WEAPON_MASTER",
+     "flag": true
+    }
+   }
+  },
+  "EmptyDoctrine": {
+   "name": "",
+   "desc": "",
+   "short": "",
+   "abilities": [],
+   "lp": null,
+   "bonuses": {}
+  }
+ }
+}

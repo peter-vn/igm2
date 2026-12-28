@@ -1,0 +1,4866 @@
+[
+ {
+  "id": "Abomination",
+  "name": "Abomination",
+  "nameKey": "enemy_abomination_name",
+  "descKey": "enemy_abomination_description",
+  "image": "unit_abomination",
+  "hp": 1000,
+  "con": 20,
+  "int": 1,
+  "dex": 2,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 30,
+  "maxDamage": 35,
+  "magic": false,
+  "ranged": false,
+  "exp": 196,
+  "rarity": 1,
+  "passive": "PASSIVE_MASSIVE",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "STUN",
+   "turns": 2,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "SoulShard",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "BoneFragment",
+    "stack": 3,
+    "weight": 946
+   },
+   {
+    "item": "PotionOfConstitution",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "desc": "Defying all the laws of basic biology, this monstrosity of connected tissues and nervous dead ends displays the strength of the many body it is made of. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "AmanitaObscura",
+  "name": "Amanita Obscura",
+  "nameKey": "enemy_amanita_obscura_name",
+  "descKey": "enemy_amanita_obscura_description",
+  "image": "unit_amanita_obscura",
+  "hp": 450,
+  "con": 14,
+  "int": 1,
+  "dex": 4,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 150,
+  "maxDamage": 190,
+  "magic": false,
+  "ranged": false,
+  "exp": 188,
+  "rarity": 1,
+  "passive": "PASSIVE_NEUROTOXICITY",
+  "active": "ACTIVE_NONE",
+  "onTargetHitList": [
+   {
+    "type": "POISON",
+    "turns": 3,
+    "prob": 1
+   },
+   {
+    "type": "STUN",
+    "turns": 1,
+    "prob": 1
+   }
+  ],
+  "drops": [
+   {
+    "item": "PoisonousFlesh",
+    "stack": 1,
+    "weight": 10
+   }
+  ],
+  "desc": "Purple fungus with white grains. Its flesh contains a paralyzing agent capable of halting respiratory functions in nearly every living creature. It moves slowly but with a rhythmic pattern, hinting at a form of sentience."
+ },
+ {
+  "id": "AncientEnt",
+  "name": "Ancient Ent",
+  "nameKey": "enemy_ancient_ent_name",
+  "descKey": "enemy_ancient_ent_description",
+  "image": "unit_ancient_ent",
+  "hp": 3200,
+  "con": 130,
+  "int": 48,
+  "dex": 27,
+  "def": 10,
+  "mdef": 10,
+  "minDamage": 140,
+  "maxDamage": 195,
+  "magic": false,
+  "ranged": false,
+  "exp": 240,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_FLEECE",
+  "drops": [
+   {
+    "item": "ElysianWood",
+    "stack": 3,
+    "weight": 460
+   },
+   {
+    "item": "LivingVine",
+    "stack": 1,
+    "weight": 80
+   },
+   {
+    "item": "Avocado",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "WoodenEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Left undisturbed for millennia, this living tree grew to a massive size. Its body is covered in spikes, a mighty weapon along with its size to keep the forest safe against harmful intruders."
+ },
+ {
+  "id": "ArcaneAssassin",
+  "name": "Arcane Assassin",
+  "nameKey": "enemy_arcane_assassin_name",
+  "descKey": "enemy_arcane_assassin_description",
+  "image": "unit_arcane_assassin",
+  "hp": 300,
+  "con": 15,
+  "int": 20,
+  "dex": 84,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 30,
+  "maxDamage": 60,
+  "magic": true,
+  "ranged": false,
+  "exp": 92,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_ARCANE_STRIKE",
+  "drops": [
+   {
+    "item": "GoldScraps",
+    "stack": 1,
+    "weight": 400
+   },
+   {
+    "item": "CorruptedDagger",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedDagger\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "The Arcane Assassins were a special operation group under direct command of the Seer, Kasimir, employed across the realms to take out targets that aimed to deteriorate the fragile peace among the various factions. They wield magical daggers gifted by the Seer, whose origin is a mystery.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "ArchmageOfLarox",
+  "name": "Archmage of Larox",
+  "nameKey": "enemy_archmage_of_larox_name",
+  "descKey": "enemy_archmage_of_larox_description",
+  "image": "unit_archmage_of_larox",
+  "hp": 770,
+  "con": 4,
+  "int": 245,
+  "dex": 34,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 180,
+  "maxDamage": 195,
+  "magic": true,
+  "ranged": true,
+  "exp": 330,
+  "rarity": 1,
+  "passive": "PASSIVE_ELEMENTAL_MASTERY",
+  "active": "ACTIVE_RAYS_OF_DESTRUCTION",
+  "drops": [
+   {
+    "item": "LaroxianFabric",
+    "stack": 1,
+    "weight": 275
+   },
+   {
+    "item": "Pumpkin",
+    "stack": 1,
+    "weight": 35
+   },
+   {
+    "item": "SpellCompendium",
+    "stack": 1,
+    "weight": 3
+   },
+   {
+    "item": "RuneOfPower",
+    "stack": 1,
+    "weight": 3
+   },
+   {
+    "item": "ArchmageHat",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Extremely powerful and dangerous, Archmage is the title conferred upon the brightest mages in the city. They participate in the city's Higher Council, overseeing every major development.",
+  "randomOnHit": 4
+ },
+ {
+  "id": "AvatarOfTheAncient",
+  "name": "Avatar of the Ancient",
+  "nameKey": "enemy_avatar_of_the_ancient_name",
+  "descKey": "enemy_avatar_of_the_ancient_description",
+  "image": "unit_avatar_of_the_ancient",
+  "hp": 6000,
+  "con": 1,
+  "int": 999,
+  "dex": 24,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 610,
+  "maxDamage": 650,
+  "magic": true,
+  "ranged": false,
+  "exp": 10000,
+  "rarity": 1,
+  "passive": "PASSIVE_COSMIC_PROJECTION",
+  "active": "ACTIVE_NONE",
+  "flatDodgeChance": 0.6,
+  "immunityToStatus": 1,
+  "drops": [
+   {
+    "item": "StarFragment",
+    "stack": 1,
+    "weight": 325
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A frail and feeble manifestation of an aspect of the Outer God. If the rituals were to be completed, it would bring dramatic and irreversible changes to life across the realms."
+ },
+ {
+  "id": "Banshee",
+  "name": "Banshee",
+  "nameKey": "enemy_banshee_name",
+  "descKey": "enemy_banshee_description",
+  "image": "unit_banshee",
+  "hp": 1400,
+  "con": 250,
+  "int": 5,
+  "dex": 85,
+  "def": 35,
+  "mdef": 35,
+  "minDamage": 153,
+  "maxDamage": 205,
+  "magic": false,
+  "ranged": false,
+  "exp": 250,
+  "rarity": 1,
+  "passive": "PASSIVE_TERRITORIAL",
+  "active": "ACTIVE_NONE",
+  "team": 2,
+  "threat": 3,
+  "drops": [
+   {
+    "item": "BansheeScale",
+    "stack": 1,
+    "weight": 600
+   },
+   {
+    "item": "BansheeClaw",
+    "stack": 1,
+    "weight": 18
+   },
+   {
+    "item": "BansheeHorn",
+    "stack": 1,
+    "weight": 2
+   },
+   {
+    "item": "ReptileEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A terrifying breed of armored beasts that roam the Barren Wastelands. Due to their presence, this area was uninhabited since the beginning of recorder history, but fortunately they keep to their hunting grounds."
+ },
+ {
+  "id": "Beholder",
+  "name": "Beholder",
+  "nameKey": "enemy_beholder_name",
+  "descKey": "enemy_beholder_description",
+  "image": "unit_beholder",
+  "hp": 1100,
+  "con": 2,
+  "int": 100,
+  "dex": 15,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 38,
+  "maxDamage": 46,
+  "magic": true,
+  "ranged": true,
+  "exp": 125,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_ARCANE_BARRAGE",
+  "drops": [
+   {
+    "item": "EldritchTendril",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "LargeIris",
+    "stack": 1,
+    "weight": 60
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Extremely smart but evil creatures only found in the depth of the earth, beholder will smite their opponents with their eldritch powers."
+ },
+ {
+  "id": "Berserker",
+  "name": "Berserker",
+  "nameKey": "enemy_berserker_name",
+  "descKey": "enemy_berserker_description",
+  "image": "unit_berserker",
+  "hp": 1880,
+  "con": 60,
+  "int": 8,
+  "dex": 40,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 390,
+  "maxDamage": 450,
+  "magic": false,
+  "ranged": false,
+  "exp": 175,
+  "rarity": 1,
+  "passive": "PASSIVE_BERSERKER_RAGE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "Mithril",
+    "stack": 1,
+    "weight": 350
+   }
+  ],
+  "desc": "An ancient warrior armed with twin mithril axes, his fury intensifies with every blow he endures, turning him into an unstoppable force as the battle rages on.",
+  "eotDyn": "berserker"
+ },
+ {
+  "id": "BleakDeacon",
+  "name": "Bleak Deacon",
+  "nameKey": "enemy_bleak_deacon_name",
+  "descKey": "enemy_bleak_deacon_description",
+  "image": "unit_bleak_deacon",
+  "hp": 1700,
+  "con": 24,
+  "int": 215,
+  "dex": 76,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 200,
+  "maxDamage": 350,
+  "magic": true,
+  "ranged": true,
+  "exp": 1000,
+  "rarity": 1,
+  "passive": "PASSIVE_TERATOGEN",
+  "active": "ACTIVE_MASS_HEAL_I",
+  "currentMana": 100,
+  "healer": true,
+  "onTargetHit": {
+   "type": "ANOINTED",
+   "turns": 5,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "EldritchShred",
+    "stack": 1,
+    "weight": 350
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A corrupted bishop of an eldritch deity, wielding a grotesque form of magic gifted by their malevolent god. This power can heal extraordinary wounds but exacts a terrible price."
+ },
+ {
+  "id": "BleakDisciple",
+  "name": "Bleak Disciple",
+  "nameKey": "enemy_bleak_disciple_name",
+  "descKey": "enemy_bleak_disciple_description",
+  "image": "unit_bleak_disciple",
+  "hp": 1490,
+  "con": 9,
+  "int": 158,
+  "dex": 62,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 160,
+  "maxDamage": 380,
+  "magic": true,
+  "ranged": true,
+  "exp": 360,
+  "rarity": 1,
+  "passive": "PASSIVE_NIGHT_HUNTER",
+  "active": "ACTIVE_INSTILL_TERROR",
+  "initiative": true,
+  "currentMana": 100,
+  "darknessDamageAmplification": 0.01,
+  "drops": [
+   {
+    "item": "AbherrantFabric",
+    "stack": 1,
+    "weight": 440
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "This humanoid of unknown origin, warped beyond recognition, has dwelled beneath these caverns for millennia. It toils ceaselessly to bring its long-forgotten god back into existence."
+ },
+ {
+  "id": "Boar",
+  "name": "Boar",
+  "nameKey": "enemy_boar_name",
+  "descKey": "enemy_boar_description",
+  "image": "unit_boar",
+  "hp": 100,
+  "con": 10,
+  "int": 2,
+  "dex": 2,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1,
+  "maxDamage": 3,
+  "magic": false,
+  "ranged": false,
+  "exp": 12,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BoarTusk",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "BeastPelt",
+    "stack": 1,
+    "weight": 450
+   },
+   {
+    "item": "MeatChop",
+    "stack": 1,
+    "weight": 12
+   },
+   {
+    "item": "WildEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Wild boars are omnivorous animals commonly found in the forest. They can be hard to kill due to their thick skin."
+ },
+ {
+  "id": "CelestialDestroyer",
+  "name": "Celestial Destroyer",
+  "nameKey": "enemy_celestial_destroyer_name",
+  "descKey": "enemy_celestial_destroyer_description",
+  "image": "unit_celestial_destroyer",
+  "hp": 4000,
+  "con": 200,
+  "int": 1,
+  "dex": 62,
+  "def": 20,
+  "mdef": 20,
+  "minDamage": 100,
+  "maxDamage": 120,
+  "magic": false,
+  "ranged": true,
+  "exp": 2400,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING_FORTRESS",
+  "active": "ACTIVE_NONE",
+  "team": 1,
+  "flying": true,
+  "endOfTurnActions": [
+   "EXTRA_ATTACK_90",
+   "EXTRA_ATTACK_90",
+   "EXTRA_ATTACK_90",
+   "EXTRA_ATTACK_90",
+   "EXTRA_ATTACK_90"
+  ],
+  "drops": [
+   {
+    "item": "CelestialScraps",
+    "stack": 3,
+    "weight": 600
+   },
+   {
+    "item": "AetherIgnis",
+    "stack": 1,
+    "weight": 400
+   }
+  ],
+  "desc": "Only a handful of these flying fortresses are sent with the first wave to limit the risks associated with their loss, but as the campaign advances they slowly cover the target world's surface to assist the ground troops in the eradication of any form of life present."
+ },
+ {
+  "id": "CelestialLancer",
+  "name": "Celestial Lancer",
+  "nameKey": "enemy_celestial_lancer_name",
+  "descKey": "enemy_celestial_lancer_description",
+  "image": "unit_celestial_lancer",
+  "hp": 2280,
+  "con": 120,
+  "int": 95,
+  "dex": 75,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 130,
+  "maxDamage": 170,
+  "magic": false,
+  "ranged": false,
+  "exp": 200,
+  "rarity": 1,
+  "passive": "PASSIVE_THREATENING_II",
+  "active": "ACTIVE_NONE",
+  "threat": 3,
+  "team": 1,
+  "drops": [
+   {
+    "item": "CelestialScraps",
+    "stack": 1,
+    "weight": 550
+   },
+   {
+    "item": "Synapse",
+    "stack": 1,
+    "weight": 15
+   }
+  ],
+  "desc": "The backbone of the Celestial Army. These fearless soldiers push through foreign worlds animated by unwavering loyalty, counting on a supernatural agility despite their large size."
+ },
+ {
+  "id": "Centaur",
+  "name": "Centaur",
+  "nameKey": "enemy_centaur_name",
+  "descKey": "enemy_centaur_description",
+  "image": "unit_centaur",
+  "hp": 80,
+  "con": 12,
+  "int": 10,
+  "dex": 22,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 8,
+  "maxDamage": 15,
+  "magic": false,
+  "ranged": true,
+  "exp": 24,
+  "rarity": 1,
+  "passive": "PASSIVE_INITIATIVE",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "drops": [
+   {
+    "item": "PlantFiber",
+    "stack": 1,
+    "weight": 450
+   },
+   {
+    "item": "CopperOre",
+    "stack": 1,
+    "weight": 450
+   },
+   {
+    "item": "Cheese",
+    "stack": 1,
+    "weight": 25
+   }
+  ],
+  "desc": "Half men and half horses, these magical creatures are skilled hunters that used to live in harmony within the forest."
+ },
+ {
+  "id": "Cerebrum",
+  "name": "Cerebrum",
+  "nameKey": "enemy_cerebrum_name",
+  "descKey": "enemy_cerebrum_description",
+  "image": "unit_cerebrum",
+  "hp": 3250,
+  "con": 100,
+  "int": 250,
+  "dex": 1,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 325,
+  "maxDamage": 520,
+  "magic": true,
+  "ranged": true,
+  "exp": 860,
+  "rarity": 1,
+  "passive": "PASSIVE_MIND_FLAY",
+  "active": "ACTIVE_NONE",
+  "endOfTurnAction": "EXTRA_ATTACK",
+  "onTargetHit": {
+   "type": "PETRIFY",
+   "turns": 2,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "AbioticCore",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "A sentient brain encased in nearly indestructible glass. It cannot move, but can manipulate the surrounding world in other ways."
+ },
+ {
+  "id": "ChiefScientistAva",
+  "name": "Chief Scientist Ava",
+  "nameKey": "enemy_chief_scientist_ava_name",
+  "descKey": "enemy_chief_scientist_ava_description",
+  "image": "unit_chief_scientist_ava",
+  "hp": 9750,
+  "con": 18,
+  "int": 375,
+  "dex": 12,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 488,
+  "maxDamage": 1625,
+  "magic": false,
+  "ranged": false,
+  "exp": 4000,
+  "rarity": 1,
+  "passive": "PASSIVE_UNETHICAL_CONDUCT",
+  "active": "ACTIVE_LIVE_TEST",
+  "poisonBonus": 30,
+  "immunityToStatus": 0.8,
+  "healer": true,
+  "cleanser": true,
+  "drops": [
+   {
+    "item": "KaunianFabric",
+    "stack": 1,
+    "weight": 830
+   },
+   {
+    "item": "PotionOfClumsiness",
+    "stack": 1,
+    "weight": 120
+   },
+   {
+    "item": "ChiefScientistCoat",
+    "stack": 1,
+    "weight": 50
+   }
+  ],
+  "desc": "A pale girl draped in a grimy white coat. Her modest appearance betrays the enormous knowledge she possesses."
+ },
+ {
+  "id": "CityWarden",
+  "name": "City Warden",
+  "nameKey": "enemy_city_warden_name",
+  "descKey": "enemy_city_warden_description",
+  "image": "unit_city_warden",
+  "hp": 300,
+  "con": 20,
+  "int": 8,
+  "dex": 16,
+  "def": 15,
+  "mdef": 0,
+  "minDamage": 26,
+  "maxDamage": 31,
+  "magic": false,
+  "ranged": false,
+  "exp": 35,
+  "rarity": 1,
+  "passive": "PASSIVE_THREATENING_I",
+  "active": "ACTIVE_RESTORE_ORDER",
+  "threat": 2,
+  "drops": [
+   {
+    "item": "WardenBelt",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "SilkThread",
+    "stack": 1,
+    "weight": 200
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"WardenBelt\", 1), 50);\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 200);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "A law enforcement unit operating in the Capital. They are not part of the Imperial Army, and their responsibility is to maintain order and catch criminals.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "Claris",
+  "name": "Claris",
+  "nameKey": "enemy_claris_name",
+  "descKey": "enemy_claris_description",
+  "image": "unit_claris",
+  "hp": 3200,
+  "con": 6,
+  "int": 84,
+  "dex": 26,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 182,
+  "maxDamage": 188,
+  "magic": true,
+  "ranged": true,
+  "exp": 540,
+  "rarity": 1,
+  "passive": "PASSIVE_STATIC_AFFINITY",
+  "active": "ACTIVE_ARCANE_DIFFUSION",
+  "onTargetHit": {
+   "type": "STUN",
+   "turns": 3,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "SealOfClaris",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "ElixirOfLearning",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "PotionOfMagicDefense",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "One of the three cultist rebels. An extremely powerful mage, still couldn't manage to make the Primordial corruption-proof."
+ },
+ {
+  "id": "Crusader",
+  "name": "Crusader",
+  "nameKey": "enemy_crusader_name",
+  "descKey": "enemy_crusader_description",
+  "image": "unit_crusader",
+  "hp": 940,
+  "con": 16,
+  "int": 4,
+  "dex": 19,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 55,
+  "maxDamage": 80,
+  "magic": false,
+  "ranged": false,
+  "exp": 72,
+  "rarity": 1,
+  "passive": "PASSIVE_LESSER_PSYONIC",
+  "active": "ACTIVE_NONE",
+  "retaliationMagicalDamage": 20,
+  "drops": [
+   {
+    "item": "KabelianMetal",
+    "stack": 1,
+    "weight": 150
+   },
+   {
+    "item": "CrusaderInsigna",
+    "stack": 1,
+    "weight": 20
+   }
+  ],
+  "desc": "A member of one of the many crusades from the eastern cities to eradicate the evil that has been abducting their citizen. They wander the halls aimlessly, having lost their ego over time to the magical influences.\nPeople from these lands seem to naturally display psyonic capabilities, and could present a formidable menace in large numbers."
+ },
+ {
+  "id": "DeathHound",
+  "name": "Death Hound",
+  "nameKey": "enemy_death_hound_name",
+  "descKey": "enemy_death_hound_description",
+  "image": "unit_death_hound",
+  "hp": 70,
+  "con": 8,
+  "int": 1,
+  "dex": 20,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 17,
+  "maxDamage": 28,
+  "magic": false,
+  "ranged": false,
+  "exp": 36,
+  "rarity": 1,
+  "passive": "PASSIVE_INITIATIVE",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "drops": [
+   {
+    "item": "TatteredHide",
+    "stack": 1,
+    "weight": 800
+   },
+   {
+    "item": "ElongatedBone",
+    "stack": 1,
+    "weight": 40
+   }
+  ],
+  "desc": "A war hound employed by the Imperial Army, reanimated by the corruption after falling in battle. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "Deckhand",
+  "name": "Deckhand",
+  "nameKey": "enemy_deckhand_name",
+  "descKey": "enemy_deckhand_description",
+  "image": "unit_deckhand",
+  "hp": 320,
+  "con": 16,
+  "int": 4,
+  "dex": 74,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 24,
+  "maxDamage": 28,
+  "magic": false,
+  "ranged": false,
+  "exp": 30,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "MonkeyHide",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "AbyssalSeashell",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "Banana",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "WildEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A capuchin colored monkey commonly found in the exotic Skull Island, home of the pirates. It has been trained to perform the lowliest duties of a pirate crew, like cleaning the decks and bringing the rum. It has also been trained in using the knife, and is a surprisingly strong adversary."
+ },
+ {
+  "id": "Djinn",
+  "name": "Djinn",
+  "nameKey": "enemy_djinn_name",
+  "descKey": "enemy_djinn_description",
+  "image": "unit_djinn",
+  "hp": 500,
+  "con": 16,
+  "int": 20,
+  "dex": 15,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 27,
+  "maxDamage": 33,
+  "magic": false,
+  "ranged": false,
+  "exp": 142,
+  "rarity": null,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_SANDSTORM",
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "BottledSandSpirit",
+    "stack": 1,
+    "weight": 30
+   },
+   {
+    "item": "PotionOfPrecision",
+    "stack": 1,
+    "weight": 11
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Powerful, benevolent desert spirit said to grand a wish to lucky travelers. After he became corrupt, he unleashes his wrath on every poor soul he crosses."
+ },
+ {
+  "id": "DreamwroughtBeast",
+  "name": "Dreamwrought Beast",
+  "nameKey": "enemy_dreamwrought_beast_name",
+  "descKey": "enemy_dreamwrought_beast_description",
+  "image": "unit_dreamwrought_beast",
+  "hp": 4500,
+  "con": 120,
+  "int": 120,
+  "dex": 140,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 412,
+  "maxDamage": 600,
+  "magic": false,
+  "ranged": false,
+  "exp": 400,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "DreamwroughtMane",
+    "stack": 1,
+    "weight": 700
+   }
+  ],
+  "desc": "An incorporeal creature resembling a horse, with a single horn on its forehead."
+ },
+ {
+  "id": "DreamwroughtDragon",
+  "name": "Dreamwrought Dragon",
+  "nameKey": "enemy_dreamwrought_dragon_name",
+  "descKey": "enemy_dreamwrought_dragon_description",
+  "image": "unit_dreamwrought_dragon",
+  "hp": 9375,
+  "con": 315,
+  "int": 100,
+  "dex": 400,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 675,
+  "maxDamage": 862,
+  "magic": true,
+  "ranged": false,
+  "exp": 550,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING",
+  "active": "ACTIVE_NONE",
+  "flying": true,
+  "drops": [
+   {
+    "item": "DreamwroughtHide",
+    "stack": 1,
+    "weight": 900
+   }
+  ],
+  "desc": "This majestic, incorporeal dragon flies in hypnotic, looping patterns before striking with fierce power."
+ },
+ {
+  "id": "DreamwroughtForge",
+  "name": "Dreamwrought Forge",
+  "nameKey": "enemy_dreamwrought_forge_name",
+  "descKey": "enemy_dreamwrought_forge_description",
+  "image": "unit_dreamwrought_forge",
+  "hp": 12000,
+  "con": 700,
+  "int": 250,
+  "dex": 5,
+  "def": 10,
+  "mdef": 10,
+  "minDamage": 750,
+  "maxDamage": 862,
+  "magic": true,
+  "ranged": false,
+  "exp": 625,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_DREAM_FORGE",
+  "drops": [
+   {
+    "item": "DreamwroughtSteel",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "A mysterious, incorporeal figure seated behind an arcane instrument. Unfazed by the surrounding chaos, it is fully focused on its task."
+ },
+ {
+  "id": "DreamwroughtSwarm",
+  "name": "Dreamwrought Swarm",
+  "nameKey": "enemy_dreamwrought_swarm_name",
+  "descKey": "enemy_dreamwrought_swarm_description",
+  "image": "unit_dreamwrought_swarm",
+  "hp": 22,
+  "con": 1,
+  "int": 50,
+  "dex": 65,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 206,
+  "maxDamage": 214,
+  "magic": true,
+  "ranged": false,
+  "exp": 500,
+  "rarity": 1,
+  "passive": "PASSIVE_SWARM",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "BLEED",
+   "STUN",
+   "PETRIFY"
+  ],
+  "drops": [
+   {
+    "item": "DreamwroughtLarva",
+    "stack": 1,
+    "weight": 334
+   },
+   {
+    "item": "DreamwroughtLarva",
+    "stack": 2,
+    "weight": 333
+   },
+   {
+    "item": "DreamwroughtLarva",
+    "stack": 3,
+    "weight": 333
+   }
+  ],
+  "desc": "An endless multitude of spectral, ravenous insects that tear their prey apart in seconds.",
+  "oneDamage": true,
+  "eotDyn": "swarm"
+ },
+ {
+  "id": "Dryad",
+  "name": "Dryad",
+  "nameKey": "enemy_dryad_name",
+  "descKey": "enemy_dryad_description",
+  "image": "unit_dryad",
+  "hp": 670,
+  "con": 4,
+  "int": 150,
+  "dex": 60,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 150,
+  "maxDamage": 280,
+  "magic": true,
+  "ranged": true,
+  "exp": 200,
+  "rarity": 1,
+  "passive": "PASSIVE_HEALER_I",
+  "active": "ACTIVE_DAZE",
+  "healer": true,
+  "drops": [
+   {
+    "item": "FleetfootFabric",
+    "stack": 1,
+    "weight": 350
+   },
+   {
+    "item": "BagOfChokingPowder",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "WhiteHair",
+    "stack": 1,
+    "weight": 15
+   },
+   {
+    "item": "SylvanFlute",
+    "stack": 1,
+    "weight": 10
+   },
+   {
+    "item": "MeatyMushroom",
+    "stack": 1,
+    "weight": 120
+   },
+   {
+    "item": "PotionOfAgility",
+    "stack": 1,
+    "weight": 2
+   }
+  ],
+  "desc": "Elusive magical creature found in the southern woods. Its origin is unknown, but the travelers that spotted it before the corruption struck reported a timid but kind temperament."
+ },
+ {
+  "id": "EldritchHound",
+  "name": "Eldritch Hound",
+  "nameKey": "enemy_eldritch_hound_name",
+  "descKey": "enemy_eldritch_hound_description",
+  "image": "unit_eldritch_hound",
+  "hp": 1046,
+  "con": 22,
+  "int": 1,
+  "dex": 128,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 178,
+  "maxDamage": 252,
+  "magic": false,
+  "ranged": false,
+  "exp": 326,
+  "rarity": 1,
+  "passive": "PASSIVE_WICKED_APPETITE",
+  "active": "ACTIVE_NONE",
+  "darknessDamageAmplification": 0.01,
+  "drops": [
+   {
+    "item": "BlackHide",
+    "stack": 1,
+    "weight": 340
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "These twisted, wolf-like creatures relentlessly hunt any creature that dares to approach the underground temple."
+ },
+ {
+  "id": "ElectricSlime",
+  "name": "Electric Slime",
+  "nameKey": "enemy_electric_slime_name",
+  "descKey": "enemy_electric_slime_description",
+  "image": "unit_electric_slime",
+  "hp": 100,
+  "con": 40,
+  "int": 2,
+  "dex": 6,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 26,
+  "maxDamage": 35,
+  "magic": true,
+  "ranged": false,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_POSITIVE_CHARGE",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "STUN",
+   "turns": 2,
+   "prob": 1
+  },
+  "onSelfHit": {
+   "type": "STUN",
+   "turns": 2,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 530
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 2,
+    "weight": 200
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 50
+   },
+   {
+    "item": "StaticCore",
+    "stack": 1,
+    "weight": 120
+   },
+   {
+    "item": "PotionOfImmunity",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "Electric charge flows through this slime body, threatening to shock anyone getting close enough."
+ },
+ {
+  "id": "EmperorClovisXXVIII",
+  "name": "Emperor Clovis XXVIII",
+  "nameKey": "enemy_emperor_clovis_xxviii_name",
+  "descKey": "enemy_emperor_clovis_xxviii_description",
+  "image": "unit_emperor_clovis_xxviii",
+  "hp": 6800,
+  "con": 18,
+  "int": 1,
+  "dex": 48,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 115,
+  "maxDamage": 140,
+  "magic": false,
+  "ranged": false,
+  "exp": 9600,
+  "rarity": 1,
+  "passive": "PASSIVE_ENHANCED_IMMUNITY",
+  "active": "ACTIVE_PANDEMONIUM",
+  "initiative": true,
+  "currentMana": 100,
+  "immunityToStatus": 0.75,
+  "drops": [
+   {
+    "item": "SkeletonKey",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "Once the most powerful man of the entire world, now twisted by corrupted rituals into a hideous mockery of his former self. He display the strength of a thousand men, and his expression, oddly enough, doesn't convey hate but only fear and confusion."
+ },
+ {
+  "id": "Enforcer",
+  "name": "Enforcer",
+  "nameKey": "enemy_enforcer_name",
+  "descKey": "enemy_enforcer_description",
+  "image": "unit_enforcer",
+  "hp": 11700,
+  "con": 400,
+  "int": 1,
+  "dex": 35,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 536,
+  "maxDamage": 715,
+  "magic": false,
+  "ranged": false,
+  "exp": 575,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_SMASH",
+  "currentMana": 80,
+  "drops": [
+   {
+    "item": "MutantHide",
+    "stack": 1,
+    "weight": 800
+   }
+  ],
+  "desc": "A warrior grotesquely altered through agonizing experiments, gifted with immense strength and a towering size."
+ },
+ {
+  "id": "Ent",
+  "name": "Ent",
+  "nameKey": "enemy_ent_name",
+  "descKey": "enemy_ent_description",
+  "image": "unit_ent",
+  "hp": 300,
+  "con": 20,
+  "int": 20,
+  "dex": 3,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 11,
+  "maxDamage": 14,
+  "magic": false,
+  "ranged": false,
+  "exp": 120,
+  "rarity": 3,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_STOMP",
+  "drops": [
+   {
+    "item": "Wood",
+    "stack": 1,
+    "weight": 499
+   },
+   {
+    "item": "AncientSeed",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "Apple",
+    "stack": 1,
+    "weight": 250
+   },
+   {
+    "item": "WoodenEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Ancient guardians of the forest, these massive trees possess enormous strength."
+ },
+ {
+  "id": "EtherealSoul",
+  "name": "Ethereal Soul",
+  "nameKey": "enemy_ethereal_soul_name",
+  "descKey": "enemy_ethereal_soul_description",
+  "image": "unit_ethereal_soul",
+  "hp": 3180,
+  "con": 20,
+  "int": 1,
+  "dex": 23,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 112,
+  "maxDamage": 138,
+  "magic": false,
+  "ranged": false,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [],
+  "desc": "A fallen soldier of the Imperial Army, died during the last ditch effort of the Empire to stop the treacherous Seer.\n\nIt feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "FireSlime",
+  "name": "Fire Slime",
+  "nameKey": "enemy_fire_slime_name",
+  "descKey": "enemy_fire_slime_description",
+  "image": "unit_fire_slime",
+  "hp": 100,
+  "con": 40,
+  "int": 2,
+  "dex": 6,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 26,
+  "maxDamage": 35,
+  "magic": true,
+  "ranged": false,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_RED_HOT",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "ABLAZE",
+   "turns": 3,
+   "prob": 1
+  },
+  "onSelfHit": {
+   "type": "ABLAZE",
+   "turns": 3,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 530
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 2,
+    "weight": 200
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 50
+   },
+   {
+    "item": "SunfireCore",
+    "stack": 1,
+    "weight": 120
+   },
+   {
+    "item": "PotionOfImmunity",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "This slime is engulfed by flames, but it seems okay with this condition."
+ },
+ {
+  "id": "FirstMinisterAtos",
+  "name": "First Minister Atos",
+  "nameKey": "enemy_first_minister_atos_name",
+  "descKey": "enemy_first_minister_atos_description",
+  "image": "unit_first_minister_atos",
+  "hp": 12025,
+  "con": 75,
+  "int": 5,
+  "dex": 190,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 780,
+  "maxDamage": 1235,
+  "magic": false,
+  "ranged": false,
+  "exp": 4000,
+  "rarity": 1,
+  "passive": "PASSIVE_ABLAZE",
+  "active": "ACTIVE_AT_THE_STAKE",
+  "statusImmunities": [
+   "ABLAZE"
+  ],
+  "currentMana": 80,
+  "onTargetHit": {
+   "type": "ABLAZE",
+   "turns": 3,
+   "prob": 1
+  },
+  "onSelfHit": {
+   "type": "ABLAZE",
+   "turns": 3,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "KaunianFabric",
+    "stack": 1,
+    "weight": 650
+   },
+   {
+    "item": "FireproofOil",
+    "stack": 1,
+    "weight": 350
+   }
+  ],
+  "desc": "A powerful figure in the Kaunian hierarchy, who gained terrible powers through the manipulation of its own body."
+ },
+ {
+  "id": "ForestSpirit",
+  "name": "Forest Spirit",
+  "nameKey": "enemy_forest_spirit_name",
+  "descKey": "enemy_forest_spirit_description",
+  "image": "unit_forest_spirit",
+  "hp": 2000,
+  "con": 34,
+  "int": 40,
+  "dex": 35,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 72,
+  "maxDamage": 92,
+  "magic": true,
+  "ranged": true,
+  "exp": 600,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_SOOTHING_WINDS",
+  "drops": [
+   {
+    "item": "PrimordialEssence",
+    "stack": 1,
+    "weight": 250
+   }
+  ],
+  "desc": "A sacred protector of the forest, who guarded it against external forces for millennia."
+ },
+ {
+  "id": "FrozenSlime",
+  "name": "Frozen Slime",
+  "nameKey": "enemy_frozen_slime_name",
+  "descKey": "enemy_frozen_slime_description",
+  "image": "unit_frozen_slime",
+  "hp": 100,
+  "con": 40,
+  "int": 2,
+  "dex": 6,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 26,
+  "maxDamage": 35,
+  "magic": true,
+  "ranged": false,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_SUB_ZERO",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "FROZEN",
+   "turns": 4,
+   "prob": 1
+  },
+  "onSelfHit": {
+   "type": "FROZEN",
+   "turns": 4,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 530
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 2,
+    "weight": 200
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 50
+   },
+   {
+    "item": "PermafrostCore",
+    "stack": 1,
+    "weight": 120
+   },
+   {
+    "item": "PotionOfImmunity",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "An extremely cold slime. Maintained the jelly-like texture despite the frozen coating, somehow."
+ },
+ {
+  "id": "Gcss",
+  "name": "G.C.S.S.",
+  "nameKey": "enemy_gcss_name",
+  "descKey": "enemy_gcss_description",
+  "image": "unit_gcss",
+  "hp": 5000,
+  "con": 400,
+  "int": 1,
+  "dex": 45,
+  "def": 35,
+  "mdef": 0,
+  "minDamage": 600,
+  "maxDamage": 900,
+  "magic": false,
+  "ranged": true,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "Synapse",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "Gaussian Coil Security Station. Accelerates a giant metal projectile through a mysterious field, reaching incredible speeds and causing devastating damage upon impact. It's heavily armored, to sustain a prolonged assault."
+ },
+ {
+  "id": "Ghoul",
+  "name": "Ghoul",
+  "nameKey": "enemy_ghoul_name",
+  "descKey": "enemy_ghoul_description",
+  "image": "unit_ghoul",
+  "hp": 150,
+  "con": 20,
+  "int": 1,
+  "dex": 42,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 18,
+  "maxDamage": 32,
+  "magic": false,
+  "ranged": false,
+  "exp": 90,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "InfectedBlood",
+    "stack": 1,
+    "weight": 50
+   }
+  ],
+  "desc": "For unknown reasons, sometimes undead are animated by a strong urge to feed on other dead bodies. These creatures often develop a more feral appearance, with longer teeth and sharper nails, and after some time they lose all of their similarity with human beings. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "GiantMoth",
+  "name": "Giant Moth",
+  "nameKey": "enemy_giant_moth_name",
+  "descKey": "enemy_giant_moth_description",
+  "image": "unit_giant_moth",
+  "hp": 480,
+  "con": 7,
+  "int": 2,
+  "dex": 42,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 70,
+  "maxDamage": 95,
+  "magic": false,
+  "ranged": false,
+  "exp": 70,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING",
+  "active": "ACTIVE_CHOKING_POWDER",
+  "currentMana": 100,
+  "flying": true,
+  "drops": [
+   {
+    "item": "GiantMothWing",
+    "stack": 1,
+    "weight": 550
+   },
+   {
+    "item": "InsectEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Flies thanks to a magic powder that covers its wings. This powder is known to irritate the airways of many other creatures, including humans."
+ },
+ {
+  "id": "GiantSpider",
+  "name": "Giant Spider",
+  "nameKey": "enemy_giant_spider_name",
+  "descKey": "enemy_giant_spider_description",
+  "image": "unit_giant_spider",
+  "hp": 600,
+  "con": 10,
+  "int": 2,
+  "dex": 35,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 30,
+  "maxDamage": 60,
+  "magic": false,
+  "ranged": false,
+  "exp": 58,
+  "rarity": 1,
+  "passive": "PASSIVE_VENOMOUS_BITE",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "POISON",
+   "turns": 10,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "CobwebBundle",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "SpiderLeg",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "InsectEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "This kind of spider is usually found in much smaller sizes around the northern kingdoms. Left undisturbed for decades in the darkness of the Obsidian Mines, it reached the size of a grown man."
+ },
+ {
+  "id": "GiantTortoise",
+  "name": "Giant Tortoise",
+  "nameKey": "enemy_giant_tortoise_name",
+  "descKey": "enemy_giant_tortoise_description",
+  "image": "unit_giant_tortoise",
+  "hp": 1400,
+  "con": 60,
+  "int": 2,
+  "dex": 1,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 40,
+  "maxDamage": 55,
+  "magic": false,
+  "ranged": false,
+  "exp": 70,
+  "rarity": 1,
+  "passive": "PASSIVE_SHARP_SPIKES",
+  "active": "ACTIVE_NONE",
+  "onSelfHit": {
+   "type": "BLEED",
+   "turns": 25,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "GiantShellFragment",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "TortoiseThorn",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "Egg",
+    "stack": 1,
+    "weight": 25
+   },
+   {
+    "item": "ReptileEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A huge tortoise weighting several tons, with a very hard shell covered in sharp spikes."
+ },
+ {
+  "id": "GoldenRabbit",
+  "name": "Golden Rabbit",
+  "nameKey": "enemy_golden_rabbit_name",
+  "descKey": "enemy_golden_rabbit_description",
+  "image": "unit_golden_rabbit",
+  "hp": 40,
+  "con": 3,
+  "int": 2,
+  "dex": 42,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1,
+  "maxDamage": 2,
+  "magic": false,
+  "ranged": false,
+  "exp": 120,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_ESCAPE",
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "CottontailFur",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "MeatChop",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "WildEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Old legends speak of the pet of a forest spirit in the form of a golden rabbit, but despite a few sighting its presence was never confirmed."
+ },
+ {
+  "id": "GreenSpitfang",
+  "name": "Green Spitfang",
+  "nameKey": "enemy_green_spitfang_name",
+  "descKey": "enemy_green_spitfang_description",
+  "image": "unit_green_spitfang",
+  "hp": 520,
+  "con": 15,
+  "int": 3,
+  "dex": 55,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 105,
+  "maxDamage": 150,
+  "magic": false,
+  "ranged": true,
+  "exp": 92,
+  "rarity": 1,
+  "passive": "PASSIVE_INITIATIVE",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "drops": [
+   {
+    "item": "SpitfangScale",
+    "stack": 1,
+    "weight": 400
+   },
+   {
+    "item": "LongSerpentFang",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "ReptileEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Large snake found in the southern regions that hunts by hurling saliva at its enemies at tremendous speed."
+ },
+ {
+  "id": "HeadlessKnight",
+  "name": "Headless Knight",
+  "nameKey": "enemy_healdess_knight_name",
+  "descKey": "enemy_healdess_knight_description",
+  "image": "unit_headless_knight",
+  "hp": 22500,
+  "con": 200,
+  "int": 120,
+  "dex": 170,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1650,
+  "maxDamage": 1800,
+  "magic": false,
+  "ranged": false,
+  "exp": 10000,
+  "rarity": 1,
+  "passive": "PASSIVE_BLIND_RAGE",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "STUN",
+   "PETRIFY"
+  ],
+  "endOfTurnActions": [
+   "EXTRA_ATTACK",
+   "EXTRA_ATTACK"
+  ],
+  "drops": [
+   {
+    "item": "DreadfulMorningstar",
+    "stack": 1,
+    "weight": 75
+   }
+  ],
+  "desc": "This nightmarish knight radiates an evil that defies imagination. Its own burning head, brandished as a morning star, grins malevolently as it is hurled at its foes.",
+  "fixedCrit": 1
+ },
+ {
+  "id": "HeraldKali",
+  "name": "Herald Kali",
+  "nameKey": "enemy_herald_kali_name",
+  "descKey": "enemy_herald_kali_description",
+  "image": "unit_herald_kali",
+  "hp": 4500,
+  "con": 500,
+  "int": 500,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 305,
+  "magic": true,
+  "ranged": true,
+  "exp": 9600,
+  "rarity": 1,
+  "passive": "PASSIVE_CLAIRVOYANCE",
+  "active": "ACTIVE_SACRIFICE",
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "SerpentStaff",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "The true form of the being once known as the Seer Kasimir. An eldritch being from another dimension, impervious to any form of mercy and loyal only to its God.",
+  "manaRegen": 10
+ },
+ {
+  "id": "HeraldMaya",
+  "name": "Herald Maya",
+  "nameKey": "enemy_herald_maya_name",
+  "descKey": "enemy_herald_maya_description",
+  "image": "unit_herald_maya",
+  "hp": 4500,
+  "con": 500,
+  "int": 500,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 305,
+  "magic": true,
+  "ranged": true,
+  "exp": 9600,
+  "rarity": 1,
+  "passive": "PASSIVE_CLAIRVOYANCE",
+  "active": "ACTIVE_BOTCHED_SACRIFICE",
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "SerpentSting",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "manaRegen": 0
+ },
+ {
+  "id": "HeraldShoran",
+  "name": "Herald Shoran",
+  "nameKey": "enemy_herald_shoran_name",
+  "descKey": "enemy_herald_shoran_description",
+  "image": "unit_herald_shoran",
+  "hp": 4500,
+  "con": 500,
+  "int": 500,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 305,
+  "magic": true,
+  "ranged": true,
+  "exp": 9600,
+  "rarity": 1,
+  "passive": "PASSIVE_CLAIRVOYANCE",
+  "active": "ACTIVE_BOTCHED_SACRIFICE",
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "SerpentBite",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "manaRegen": 0
+ },
+ {
+  "id": "HeraldXavi",
+  "name": "Herald Xavi",
+  "nameKey": "enemy_herald_xavi_name",
+  "descKey": "enemy_herald_xavi_description",
+  "image": "unit_herald_xavi",
+  "hp": 4500,
+  "con": 500,
+  "int": 500,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 305,
+  "magic": true,
+  "ranged": true,
+  "exp": 9600,
+  "rarity": 1,
+  "passive": "PASSIVE_CLAIRVOYANCE",
+  "active": "ACTIVE_BOTCHED_SACRIFICE",
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "SerpentLunge",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "manaRegen": 0
+ },
+ {
+  "id": "IceElemental",
+  "name": "Ice Elemental",
+  "nameKey": "enemy_ice_elemental_name",
+  "descKey": "enemy_ice_elemental_description",
+  "image": "unit_ice_elemental",
+  "hp": 2000,
+  "con": 3,
+  "int": 33,
+  "dex": 3,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 20,
+  "maxDamage": 55,
+  "magic": true,
+  "ranged": true,
+  "exp": 280,
+  "rarity": 1,
+  "passive": "PASSIVE_SUB_ZERO",
+  "active": "ACTIVE_ICE_TOMB",
+  "onSelfHit": {
+   "type": "FROZEN",
+   "turns": 4,
+   "prob": 1
+  },
+  "onTargetHit": {
+   "type": "FROZEN",
+   "turns": 4,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "FrostmetalOre",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "FrostCrystal",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "FrostNucleus",
+    "stack": 1,
+    "weight": 5
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A mysterious creature that takes the form of extremely cold, inanimate rocks arranged in strange patterns. It appears to have complete mastery over the ice around, manipulating it offensively to dissuade attackers."
+ },
+ {
+  "id": "Iconoclast",
+  "name": "Iconoclast",
+  "nameKey": "enemy_iconoclast_name",
+  "descKey": "enemy_iconoclast_description",
+  "image": "unit_iconoclast",
+  "hp": 820,
+  "con": 15,
+  "int": 32,
+  "dex": 22,
+  "def": 30,
+  "mdef": 30,
+  "minDamage": 80,
+  "maxDamage": 82,
+  "magic": true,
+  "ranged": true,
+  "exp": 80,
+  "rarity": 1,
+  "passive": "PASSIVE_PURIFIER",
+  "active": "ACTIVE_NONE",
+  "team": 1,
+  "endOfTurnAction": "EXTRA_ATTACK",
+  "onTargetHit": {
+   "type": "ABLAZE",
+   "turns": 3,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "ChainLink",
+    "stack": 1,
+    "weight": 40
+   },
+   {
+    "item": "CharredHeart",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Slaves to the Celestial Goddess, abducted from the worlds she destroyed. Their bodies are modified to allow them to live through raging flames, and their mission is to cleanse the lands designated for the Cleansing."
+ },
+ {
+  "id": "Imp",
+  "name": "Imp",
+  "nameKey": "enemy_imp_name",
+  "descKey": "enemy_imp_description",
+  "image": "unit_imp",
+  "hp": 440,
+  "con": 50,
+  "int": 1,
+  "dex": 94,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 130,
+  "maxDamage": 180,
+  "magic": false,
+  "ranged": false,
+  "exp": 116,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING_DISEASE",
+  "active": "ACTIVE_NONE",
+  "onTargetHitList": [
+   {
+    "type": "POISON",
+    "turns": 12,
+    "prob": 1
+   },
+   {
+    "type": "BLEED",
+    "turns": 12,
+    "prob": 1
+   }
+  ],
+  "flying": true,
+  "drops": [
+   {
+    "item": "SpellwovenHide",
+    "stack": 1,
+    "weight": 400
+   }
+  ],
+  "desc": "A small, winged servant of the Wizards of Larox, summoned through magic and lacking any will of its own. It is typically used for simple tasks but can also assist in defending the city when needed."
+ },
+ {
+  "id": "ImperialGuard",
+  "name": "Imperial Guard",
+  "nameKey": "enemy_imperial_guard_name",
+  "descKey": "enemy_imperial_guard_description",
+  "image": "unit_imperial_guard",
+  "hp": 600,
+  "con": 35,
+  "int": 10,
+  "dex": 25,
+  "def": 30,
+  "mdef": 0,
+  "minDamage": 30,
+  "maxDamage": 34,
+  "magic": false,
+  "ranged": false,
+  "exp": 92,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_PROTECT_THE_WEAK",
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "GoldScraps",
+    "stack": 1,
+    "weight": 400
+   },
+   {
+    "item": "CorruptedShield",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedShield\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "A member of a special division of the Imperial Army appointed to the defense of the Imperial Palace and the many decentralized Imperial institutions. They are experts at protecting vulnerable targets, and can be formidable opponents even in their unhinged state.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "ImperialMage",
+  "name": "Imperial Mage",
+  "nameKey": "enemy_imperial_mage_name",
+  "descKey": "enemy_imperial_mage_description",
+  "image": "unit_imperial_mage",
+  "hp": 300,
+  "con": 15,
+  "int": 40,
+  "dex": 20,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 26,
+  "maxDamage": 29,
+  "magic": true,
+  "ranged": true,
+  "exp": 92,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_STATIC_SURGE",
+  "drops": [
+   {
+    "item": "GoldScraps",
+    "stack": 1,
+    "weight": 400
+   },
+   {
+    "item": "CorruptedStaff",
+    "stack": 1,
+    "weight": 1
+   },
+   {
+    "item": "PotionOfIntelligence",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedStaff\", 1), 1);\n        r0.put(ItemWrapper.getInstance(\"PotionOfIntelligence\", 1), 4);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "Strategically crucial in every Imperial Army division, these highly trained mages conjure thunders above the enemy ranks, dealing substantial damage and disrupting their strategy.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "InsaneCitizen",
+  "name": "Insane Citizen",
+  "nameKey": "enemy_insane_citizen_name",
+  "descKey": "enemy_insane_citizen_description",
+  "image": "unit_insane_citizen",
+  "hp": 200,
+  "con": 16,
+  "int": 8,
+  "dex": 5,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 23,
+  "maxDamage": 27,
+  "magic": false,
+  "ranged": false,
+  "exp": 19,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "SilverRing",
+    "stack": 1,
+    "weight": 5
+   },
+   {
+    "item": "SilkThread",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "Potato",
+    "stack": 1,
+    "weight": 25
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"SilverRing\", 1), 5);\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 100);\n        r0.put(ItemWrapper.getInstance(\"Potato\", 1), 25);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "A citizen of the Empire Capital, who lived among luxury and wealth, never knowing any real hardship. The eye's appearance stole their sanity, and now they wander the streets in a feral state.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "InsaneMerchant",
+  "name": "Insane Merchant",
+  "nameKey": "enemy_insane_merchant_name",
+  "descKey": "enemy_insane_merchant_description",
+  "image": "unit_insane_merchant",
+  "hp": 180,
+  "con": 16,
+  "int": 20,
+  "dex": 5,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 23,
+  "maxDamage": 27,
+  "magic": false,
+  "ranged": false,
+  "exp": 19,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "Emerald",
+    "stack": 1,
+    "weight": 40
+   },
+   {
+    "item": "Ruby",
+    "stack": 1,
+    "weight": 40
+   },
+   {
+    "item": "Redwood",
+    "stack": 10,
+    "weight": 180
+   },
+   {
+    "item": "Flute",
+    "stack": 1,
+    "weight": 8
+   },
+   {
+    "item": "Chocolate",
+    "stack": 1,
+    "weight": null
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"Emerald\", 1), 40);\n        r0.put(ItemWrapper.getInstance(\"Ruby\", 1), 40);\n        ItemWrapper r1 = ItemWrapper.getInstance(\"Ivory\", 1);\n        Integer r3 = Integer.valueOf(Logger.BARD_SHIELD);\n        r0.put(r1, r3);\n        r0.put(ItemWrapper.getInstance(\"Redwood\", 10), 180);\n        r0.put(ItemWrapper.getInstance(\"Flute\", 1), 8);\n        r0.put(ItemWrapper.getInstance(\"Chocolate\", 1), r3);\n        if (r6 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "Merchants from distant lands often stopped by in the Golden City to sell exotic goods. They pose no greater danger than a normal citizen, but may carry more valuable resources.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "InsanePriest",
+  "name": "Insane Priest",
+  "nameKey": "enemy_insane_priest_name",
+  "descKey": "enemy_insane_priest_description",
+  "image": "unit_insane_priest",
+  "hp": 200,
+  "con": 12,
+  "int": 30,
+  "dex": 12,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 40,
+  "maxDamage": 42,
+  "magic": true,
+  "ranged": true,
+  "exp": 35,
+  "rarity": 1,
+  "passive": "PASSIVE_HEALER_I",
+  "active": "ACTIVE_NONE",
+  "healer": true,
+  "drops": [
+   {
+    "item": "SilkThread",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "GoldScraps",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "HolyWater",
+    "stack": 1,
+    "weight": 2
+   },
+   {
+    "item": "MitreHat",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "dropsConditional": true,
+  "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 300);\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 100);\n        r0.put(ItemWrapper.getInstance(\"HolyWater\", 1), 2);\n        r0.put(ItemWrapper.getInstance(\"MitreHat\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
+  "desc": "A priest of one of the many places of worship in the city, used to offer guidance to the poor and the miserables. His strong faith granted him healing powers, that remained even after the loss of his sanity.",
+  "eventDrops": {
+   "1": [
+    {
+     "item": "BlackOoze",
+     "stack": 1,
+     "weight": 200
+    }
+   ]
+  }
+ },
+ {
+  "id": "KabarTheRotten",
+  "name": "Ka'Bar, the Rotten",
+  "nameKey": "enemy_kabar_the_rotten_name",
+  "descKey": "enemy_kabar_the_rotten_description",
+  "image": "unit_kabar_the_rotten",
+  "hp": 900,
+  "con": 14,
+  "int": 34,
+  "dex": 8,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 130,
+  "maxDamage": 150,
+  "magic": true,
+  "ranged": true,
+  "exp": 360,
+  "rarity": 1,
+  "passive": "PASSIVE_LICH_CURSE",
+  "active": "ACTIVE_NONE",
+  "baseLifesteal": 25,
+  "drops": [
+   {
+    "item": "PhylacteryFragment",
+    "stack": 1,
+    "weight": 666
+   },
+   {
+    "item": "CursedSilver",
+    "stack": 3,
+    "weight": 309
+   },
+   {
+    "item": "RobeOfTheLich",
+    "stack": 1,
+    "weight": 25
+   }
+  ],
+  "desc": "A powerful mage devoted to the forbidden arts who successfully completed the transformation into a lich. It remained well hidden into the catacombs for centuries, taking advantages of the large number of fallen soldiers to build a huge army. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "KasimirTheSeer",
+  "name": "Kasimir, the Seer",
+  "nameKey": "enemy_kasimir_the_seer_name",
+  "descKey": "enemy_kasimir_the_seer_description",
+  "image": "unit_kasimir_the_seer",
+  "hp": 4500,
+  "con": 500,
+  "int": 500,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 305,
+  "magic": true,
+  "ranged": true,
+  "exp": 5000,
+  "rarity": 1,
+  "passive": "PASSIVE_CLAIRVOYANCE",
+  "active": "ACTIVE_NONE",
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "drops": [],
+  "desc": "The eternal Seer who served the Emperor family for generations. Was considered an skilled advisor able to bring an age of peace and prosperity upon the Realms, he revealed his true intentions when he manifested the Great Serpent above the world."
+ },
+ {
+  "id": "KingAino",
+  "name": "King Aino",
+  "nameKey": "enemy_king_aino_name",
+  "descKey": "enemy_king_aino_description",
+  "image": "unit_king_aino",
+  "hp": 16250,
+  "con": 200,
+  "int": 2,
+  "dex": 200,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1625,
+  "maxDamage": 2275,
+  "magic": false,
+  "ranged": false,
+  "exp": 5500,
+  "rarity": 1,
+  "passive": "PASSIVE_GARGANTUAN",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "STUN",
+   "turns": 4,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "OrichalcumScraps",
+    "stack": 5,
+    "weight": 950
+   },
+   {
+    "item": "SPIDER",
+    "stack": 1,
+    "weight": 50
+   }
+  ],
+  "desc": "The enormous shell of what was once a man. Wheter its current state is the result of external deception or its own hubris remains unknown."
+ },
+ {
+  "id": "Lazarus",
+  "name": "Lazarus",
+  "nameKey": "enemy_lazarus_name",
+  "descKey": "enemy_lazarus_description",
+  "image": "unit_lazarus",
+  "hp": 28500,
+  "con": 80,
+  "int": 200,
+  "dex": 250,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 2800,
+  "maxDamage": 4000,
+  "magic": false,
+  "ranged": false,
+  "exp": 5000,
+  "rarity": 1,
+  "passive": "PASSIVE_TRUE_LIFESTEAL",
+  "active": "ACTIVE_NONE",
+  "baseLifesteal": 200,
+  "drops": [
+   {
+    "item": "AncestralBlood",
+    "stack": 1,
+    "weight": 400
+   }
+  ],
+  "desc": "This elegant, charismatic man conceals a dreadful curse behind his blood red eyes."
+ },
+ {
+  "id": "LegateHadrian",
+  "name": "Legate Hadrian",
+  "nameKey": "enemy_legate_hadrian_name",
+  "descKey": "enemy_legate_hadrian_description",
+  "image": "unit_legate_hadrian",
+  "hp": 6400,
+  "con": 120,
+  "int": 80,
+  "dex": 96,
+  "def": 20,
+  "mdef": 20,
+  "minDamage": 700,
+  "maxDamage": 950,
+  "magic": false,
+  "ranged": false,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_BIOENHANCED",
+  "active": "ACTIVE_NONE",
+  "threat": 3,
+  "alwaysHits": true,
+  "baseLifesteal": 20,
+  "counterattack": 0.5,
+  "darknessDamageAmplification": 0.01,
+  "immunityToStatus": 0.8,
+  "regeneration": 75,
+  "flatDodgeChance": 0.2,
+  "criticalDamage": 2,
+  "initiative": true,
+  "drops": [
+   {
+    "item": "Evo12Vial",
+    "stack": 3,
+    "weight": 1000
+   }
+  ],
+  "desc": "One of the Celestial Army's high generals, sworn directly to the Celestial Goddess. His body has undergone extensive modifications to create the perfect warrior, and surviving this process is an exceptional achievement on its own. He is tasked with the purification of our world, and will stop at nothing to complete it.",
+  "flatRed": 15
+ },
+ {
+  "id": "LesserTitan",
+  "name": "Lesser Titan",
+  "nameKey": "enemy_lesser_titan_name",
+  "descKey": "enemy_lesser_titan_description",
+  "image": "unit_lesser_titan",
+  "hp": 4150,
+  "con": 40,
+  "int": 1,
+  "dex": 16,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 220,
+  "maxDamage": 300,
+  "magic": false,
+  "ranged": false,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "AlchemicPowder",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "SentientSlab",
+    "stack": 1,
+    "weight": 150
+   },
+   {
+    "item": "ConstructEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "The result of a botched conjuring ritual. It possesses great strength, but it's existence is suffering."
+ },
+ {
+  "id": "LostMiner",
+  "name": "Lost Miner",
+  "nameKey": "enemy_lost_miner_name",
+  "descKey": "enemy_lost_miner_description",
+  "image": "unit_lost_miner",
+  "hp": 790,
+  "con": 8,
+  "int": 20,
+  "dex": 40,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 88,
+  "maxDamage": 162,
+  "magic": false,
+  "ranged": false,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_NIGHT_HUNTER",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "darknessDamageAmplification": 0.01,
+  "drops": [
+   {
+    "item": "ObsidianChunk",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "ShadowGem",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "PotionOfDarkness",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "desc": "Clad in a broken brass diving gear, barely producing any noise despite their limping gait, they can be rarely spotted in the obsidian mines. Their origins and purpose are unknown, but they appear to come from the lowest levels of the mine."
+ },
+ {
+  "id": "MagicArmor",
+  "name": "Magic Armor",
+  "nameKey": "enemy_magic_armor_name",
+  "descKey": "enemy_magic_armor_description",
+  "image": "unit_magic_armor",
+  "hp": 400,
+  "con": 68,
+  "int": 1,
+  "dex": 54,
+  "def": 75,
+  "mdef": 75,
+  "minDamage": 120,
+  "maxDamage": 135,
+  "magic": false,
+  "ranged": false,
+  "exp": 116,
+  "rarity": 1,
+  "passive": "PASSIVE_ANIMATED_GUARDIAN",
+  "active": "ACTIVE_DISASSEMBLE",
+  "retaliationMagicalDamage": 105,
+  "threat": 2,
+  "drops": [
+   {
+    "item": "AnimatedScraps",
+    "stack": 1,
+    "weight": 375
+   },
+   {
+    "item": "RadiatingNucleus",
+    "stack": 1,
+    "weight": 2
+   },
+   {
+    "item": "ConstructEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Armor crafted from a unique metal and brought to life through a blend of technology and magic. The city is teeming with these constructs, ever vigilant and prepared to fend off any potential invasion."
+ },
+ {
+  "id": "Mimic",
+  "name": "Mimic",
+  "nameKey": "enemy_mimic_name",
+  "descKey": "enemy_mimic_description",
+  "image": "unit_mimic",
+  "hp": 236,
+  "con": 25,
+  "int": 1,
+  "dex": 18,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 42,
+  "maxDamage": 78,
+  "magic": false,
+  "ranged": false,
+  "exp": 132,
+  "rarity": 1,
+  "passive": "PASSIVE_INITIATIVE",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "drops": [
+   {
+    "item": "GhostwoodStump",
+    "stack": 3,
+    "weight": 666
+   },
+   {
+    "item": "CoinPurse",
+    "stack": 1,
+    "weight": 333
+   },
+   {
+    "item": "ConstructEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Not unlike a usual old, worn out chest filled with treasures (or spiderwebs), the Mimic true nature emerges when a poor soul tries to reach for its contents, often leaving more than they can retrieve. They are rarely found in the places under the control of the Skull Island pirates, and no one knows exactly what animates them."
+ },
+ {
+  "id": "MysteriousTentacle",
+  "name": "Mysterious Tentacle",
+  "nameKey": "enemy_mysterious_tentacle_name",
+  "descKey": "enemy_mysterious_tentacle_description",
+  "image": "unit_mysterious_tentacle",
+  "hp": 800,
+  "con": 52,
+  "int": 1,
+  "dex": 3,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 21,
+  "maxDamage": 24,
+  "magic": false,
+  "ranged": false,
+  "exp": 132,
+  "rarity": 1,
+  "passive": "PASSIVE_REGENERATION_III",
+  "active": "ACTIVE_NONE",
+  "regeneration": 50,
+  "drops": [
+   {
+    "item": "MysteriousAppendage",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Viscid, lined with suction cups, and with a tendency to sink random ships passing by. The only scarier thing than this tentacle is the creature it is attached to."
+ },
+ {
+  "id": "Necrobot",
+  "name": "Necrobot",
+  "nameKey": "enemy_necrobot_name",
+  "descKey": "enemy_necrobot_description",
+  "image": "unit_necrobot",
+  "hp": 6500,
+  "con": 140,
+  "int": 1,
+  "dex": 140,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 390,
+  "maxDamage": 488,
+  "magic": false,
+  "ranged": false,
+  "exp": 480,
+  "rarity": 1,
+  "passive": "PASSIVE_SHARP_BLADES",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "BLEED",
+   "turns": 40,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "OrichalcumScraps",
+    "stack": 1,
+    "weight": 750
+   }
+  ],
+  "desc": "A soldier resurrected not by magic but through unknown technology, bound to carry out the commands of its masters."
+ },
+ {
+  "id": "Necrolith",
+  "name": "Necrolith",
+  "nameKey": "enemy_necrolith_name",
+  "descKey": "enemy_necrolith_description",
+  "image": "unit_necrolith",
+  "hp": 1000000,
+  "con": 500,
+  "int": 1,
+  "dex": 1,
+  "def": 100,
+  "mdef": 100,
+  "minDamage": 1,
+  "maxDamage": 2,
+  "magic": true,
+  "ranged": true,
+  "exp": 10,
+  "rarity": 1,
+  "passive": "PASSIVE_THREATENING_I",
+  "active": "ACTIVE_NONE",
+  "threat": 2,
+  "drops": [],
+  "desc": "A colossal bone construct animated by forbidden magic. Bones are calcified together, therefore it can't move, but it's surface is harder than the hardest stone."
+ },
+ {
+  "id": "NexusResearcher",
+  "name": "Nexus Researcher",
+  "nameKey": "enemy_nexus_researcher_name",
+  "descKey": "enemy_nexus_researcher_description",
+  "image": "unit_nexus_researcher",
+  "hp": 735,
+  "con": 22,
+  "int": 154,
+  "dex": 15,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 225,
+  "maxDamage": 240,
+  "magic": true,
+  "ranged": true,
+  "exp": 140,
+  "rarity": 1,
+  "passive": "PASSIVE_REVERSE_ENTROPY",
+  "active": "ACTIVE_OVERDRIVE",
+  "healer": true,
+  "increaseHealingAgainst": {
+   "target": "MagicArmor",
+   "multiplier": 2
+  },
+  "drops": [
+   {
+    "item": "Pumpkin",
+    "stack": 1,
+    "weight": 25
+   },
+   {
+    "item": "VeilBreaker",
+    "stack": 1,
+    "weight": 3
+   },
+   {
+    "item": "UnstableGem",
+    "stack": 1,
+    "weight": 3
+   }
+  ],
+  "desc": "Lacking any magical power themselves, they work together to complete the Nexus of Larox and to discover new types of spells."
+ },
+ {
+  "id": "ObsidianGolem",
+  "name": "Obsidian Golem",
+  "nameKey": "enemy_obsidian_golem_name",
+  "descKey": "enemy_obsidian_golem_description",
+  "image": "unit_obsidian_golem",
+  "hp": 1200,
+  "con": 30,
+  "int": 1,
+  "dex": 1,
+  "def": 0,
+  "mdef": 100,
+  "minDamage": 20,
+  "maxDamage": 25,
+  "magic": false,
+  "ranged": false,
+  "exp": 84,
+  "rarity": 1,
+  "passive": "PASSIVE_DEFLECT_MAGIC",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "ObsidianChunk",
+    "stack": 1,
+    "weight": 600
+   },
+   {
+    "item": "ConstructEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Animated by unknown forces, this massive obsidian creature is impervious to any magic damage thanks to this element's properties. While hard to take down without a strategy, the massive size hinders it's offensive capabilities."
+ },
+ {
+  "id": "Oculus",
+  "name": "Oculus",
+  "nameKey": "enemy_oculus_name",
+  "descKey": "enemy_oculus_description",
+  "image": "unit_oculus",
+  "hp": 1100,
+  "con": 55,
+  "int": 65,
+  "dex": 36,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 110,
+  "maxDamage": 135,
+  "magic": true,
+  "ranged": true,
+  "exp": 80,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING",
+  "active": "ACTIVE_NONE",
+  "team": 1,
+  "flying": true,
+  "drops": [
+   {
+    "item": "ElasticMembrane",
+    "stack": 1,
+    "weight": 400
+   },
+   {
+    "item": "FluxLimiter",
+    "stack": 1,
+    "weight": 3
+   },
+   {
+    "item": "Scanner",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "desc": "Flying organic-machine hybrid used to map terrain, find enemy locations and generally gathering information on the battlefield. Equipped with a small but powerful magic cannon that allows, through unknown technology, to replicate a destructive spell usually casted by mages through their rituals."
+ },
+ {
+  "id": "PaleHermit",
+  "name": "Pale Hermit",
+  "nameKey": "enemy_pale_hermit_name",
+  "descKey": "enemy_pale_hermit_description",
+  "image": "unit_pale_hermit",
+  "hp": 3500,
+  "con": 8,
+  "int": 40,
+  "dex": 60,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 112,
+  "maxDamage": 218,
+  "magic": false,
+  "ranged": false,
+  "exp": 2500,
+  "rarity": 1,
+  "passive": "PASSIVE_NIGHT_HUNTER",
+  "active": "ACTIVE_NONE",
+  "initiative": true,
+  "darknessDamageAmplification": 0.01,
+  "drops": [
+   {
+    "item": "VoodooDoll",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "Lurking in the depths of the Obsidian Mines, this ancient horror made the original miners flee for their lives when it was mistakenly awaken. It strikes from the dark, leaving no chance to the unaware explorer."
+ },
+ {
+  "id": "Phantasm",
+  "name": "Phantasm",
+  "nameKey": "enemy_phantasm_name",
+  "descKey": "enemy_phantasm_description",
+  "image": "unit_phantasm",
+  "hp": 292,
+  "con": 22,
+  "int": 165,
+  "dex": 500,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 649,
+  "maxDamage": 650,
+  "magic": false,
+  "ranged": false,
+  "exp": 900,
+  "rarity": 1,
+  "passive": "PASSIVE_ELUSIVE",
+  "active": "ACTIVE_LIGHTS_OUT",
+  "currentMana": 100,
+  "flatDodgeChance": 0.5,
+  "drops": [
+   {
+    "item": "KaunianFabric",
+    "stack": 1,
+    "weight": 500
+   }
+  ],
+  "desc": "Almost imperceptible to the naked eye, this extremely fast assassin will meet unprepared victims with a tremendous fate."
+ },
+ {
+  "id": "Phoenix",
+  "name": "Phoenix",
+  "nameKey": "enemy_phoenix_name",
+  "descKey": "enemy_phoenix_description",
+  "image": "unit_phoenix",
+  "hp": 12000,
+  "con": 50,
+  "int": 125,
+  "dex": 210,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1250,
+  "maxDamage": 1350,
+  "magic": true,
+  "ranged": false,
+  "exp": 7500,
+  "rarity": 1,
+  "passive": "PASSIVE_ABSURD_GENEALOGY",
+  "active": "ACTIVE_TABULA_RASA",
+  "flying": true,
+  "drops": [
+   {
+    "item": "PhoenixFeather",
+    "stack": 1,
+    "weight": 260
+   }
+  ],
+  "desc": "A massive bird resembling an eagle, with shimmering golden feathers and a gaze that burns like fire."
+ },
+ {
+  "id": "Pirate",
+  "name": "Pirate",
+  "nameKey": "enemy_pirate_name",
+  "descKey": "enemy_pirate_description",
+  "image": "unit_pirate",
+  "hp": 380,
+  "con": 25,
+  "int": 4,
+  "dex": 20,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 28,
+  "maxDamage": 35,
+  "magic": false,
+  "ranged": false,
+  "exp": 30,
+  "rarity": 1,
+  "passive": "PASSIVE_RETALIATE",
+  "active": "ACTIVE_FLINTLOCK_SHOT",
+  "counterattack": 0.5,
+  "drops": [
+   {
+    "item": "GhostwoodStump",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "BlackIronScraps",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "FreshSalmon",
+    "stack": 1,
+    "weight": 12
+   }
+  ],
+  "desc": "The most common member of a pirate ship crew, Skull Island pirates are feared all over the realms. Trained in the use of the Cutlass, a traditional piratesque sword, they also have access to an exclusive technology capable of shooting iron projectiles with incredible force."
+ },
+ {
+  "id": "PirateCaptain",
+  "name": "Pirate Captain",
+  "nameKey": "enemy_pirate_captain_name",
+  "descKey": "enemy_pirate_captain_description",
+  "image": "unit_pirate_captain",
+  "hp": 800,
+  "con": 40,
+  "int": 8,
+  "dex": 35,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 40,
+  "maxDamage": 54,
+  "magic": false,
+  "ranged": false,
+  "exp": 264,
+  "rarity": 1,
+  "passive": "PASSIVE_RETALIATE",
+  "active": "ACTIVE_FLINTLOCK_SHOT",
+  "currentMana": 50,
+  "counterattack": 0.5,
+  "drops": [
+   {
+    "item": "GhostwoodStump",
+    "stack": 1,
+    "weight": 375
+   },
+   {
+    "item": "BlackIronScraps",
+    "stack": 1,
+    "weight": 378
+   },
+   {
+    "item": "ExoticVelvet",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "FreshTuna",
+    "stack": 1,
+    "weight": 23
+   },
+   {
+    "item": "PotionOfDexterity",
+    "stack": 1,
+    "weight": 2
+   }
+  ],
+  "desc": "Only the most fearsome and ruthless pirates are given the command of a galleon. The pirate captains are formidable warriors, well versed in the art of diplomacy and rum drinking. They are in charge of some of the most difficult missions around the Realms."
+ },
+ {
+  "id": "PirateLieutenant",
+  "name": "Pirate Lieutenant",
+  "nameKey": "enemy_pirate_lieutenant_name",
+  "descKey": "enemy_pirate_lieutenant_description",
+  "image": "unit_pirate_lieutenant",
+  "hp": 600,
+  "con": 30,
+  "int": 8,
+  "dex": 25,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 30,
+  "maxDamage": 43,
+  "magic": false,
+  "ranged": false,
+  "exp": 132,
+  "rarity": 1,
+  "passive": "PASSIVE_RETALIATE",
+  "active": "ACTIVE_FLINTLOCK_SHOT",
+  "counterattack": 0.5,
+  "drops": [
+   {
+    "item": "GhostwoodStump",
+    "stack": 1,
+    "weight": 375
+   },
+   {
+    "item": "BlackIronScraps",
+    "stack": 1,
+    "weight": 379
+   },
+   {
+    "item": "ExoticVelvet",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "FreshTuna",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "PotionOfDexterity",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Higher in the Skull Island pirate's hierarchy than the regular pirate, this seasoned lieutenant commands small crews in their plunders."
+ },
+ {
+  "id": "PrimevalWurm",
+  "name": "Primeval Wurm",
+  "nameKey": "enemy_primeval_wurm_name",
+  "descKey": "enemy_primeval_wurm_description",
+  "image": "unit_primeval_wurm",
+  "hp": 16000,
+  "con": 215,
+  "int": 1,
+  "dex": 70,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 540,
+  "maxDamage": 595,
+  "magic": false,
+  "ranged": false,
+  "exp": 4000,
+  "rarity": 1,
+  "passive": "PASSIVE_BEHEMOTH",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "STUN",
+   "PETRIFY"
+  ],
+  "drops": [
+   {
+    "item": "PrimevalScale",
+    "stack": 1,
+    "weight": 999
+   },
+   {
+    "item": "InsectEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "An ancient being of terrifying size, capable of devouring entire villages in a single bite. One of them is said to roam the ground below the Southern Grove, roaming in circle and unable to leave due to the rocky terrain surrounding the area."
+ },
+ {
+  "id": "PrimordialTitan",
+  "name": "Primordial Titan",
+  "nameKey": "enemy_primordial_titan_name",
+  "descKey": "enemy_primordial_titan_description",
+  "image": "unit_primordial_titan",
+  "hp": 15000,
+  "con": 200,
+  "int": 1,
+  "dex": 80,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 280,
+  "maxDamage": 330,
+  "magic": false,
+  "ranged": false,
+  "exp": 1200,
+  "rarity": 1,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_FRAGMENTATION",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "ExaltedPowder",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "ColossalSword",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "PotionOfDefense",
+    "stack": 1,
+    "weight": 160
+   },
+   {
+    "item": "ConstructEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "An ancient construct locked in the extensive halls below the Frostbite Peaks. Possesses a strength similar to that of a god, but since the ritual for it's creation involves mortal souls he is not impervious to the effects of the corruption."
+ },
+ {
+  "id": "Pterodactyl",
+  "name": "Pterodactyl",
+  "nameKey": "enemy_pterodactyl_name",
+  "descKey": "enemy_pterodactyl_description",
+  "image": "unit_pterodactyl",
+  "hp": 775,
+  "con": 15,
+  "int": 1,
+  "dex": 126,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 415,
+  "maxDamage": 495,
+  "magic": false,
+  "ranged": false,
+  "exp": 175,
+  "rarity": 1,
+  "passive": "PASSIVE_PREHISTORIC_AVIAN",
+  "active": "ACTIVE_NONE",
+  "flying": true,
+  "drops": [
+   {
+    "item": "AncientMembrane",
+    "stack": 1,
+    "weight": 325
+   },
+   {
+    "item": "PterodactylClaw",
+    "stack": 1,
+    "weight": 1
+   },
+   {
+    "item": "DinoRibs",
+    "stack": 1,
+    "weight": 67
+   },
+   {
+    "item": "AvianEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A massive, flying living fossil from the dawn of this world. Remarkably strong, yet astonishingly agile in the air."
+ },
+ {
+  "id": "ReinforcedDoor",
+  "name": "Reinforced Door",
+  "nameKey": "enemy_reinforced_door_name",
+  "descKey": "enemy_reinforced_door_description",
+  "image": "unit_reinforced_door",
+  "hp": 3000,
+  "con": 400,
+  "int": 1,
+  "dex": 15,
+  "def": 20,
+  "mdef": 0,
+  "minDamage": 200,
+  "maxDamage": 300,
+  "magic": false,
+  "ranged": true,
+  "exp": 300,
+  "rarity": 1,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "CelestialScraps",
+    "stack": 50,
+    "weight": 1000
+   }
+  ],
+  "desc": "A large, imposing door. Attacks through a smaller Gaussian Coil fixed above, and the system that powers the room is reliant on its integrity."
+ },
+ {
+  "id": "SandDemon",
+  "name": "Sand Demon",
+  "nameKey": "enemy_sand_demon_name",
+  "descKey": "enemy_sand_demon_description",
+  "image": "unit_sand_demon",
+  "hp": 950,
+  "con": 46,
+  "int": 2,
+  "dex": 16,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 30,
+  "maxDamage": 46,
+  "magic": false,
+  "ranged": false,
+  "exp": 36,
+  "rarity": null,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "MetamorphicSand",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "The last resort of the Sha'huri defense system. When invaders threaten the safety of their God, the defense system draws upon all its energy to conjure these fearsome warriors, capable of defeating large armies by themselves. Due to the immense energy cost these assaults should be short timed, albeit overwhelming."
+ },
+ {
+  "id": "SandStatue",
+  "name": "Sand Statue",
+  "nameKey": "enemy_sand_statue_name",
+  "descKey": "enemy_sand_statue_description",
+  "image": "unit_sand_statue",
+  "hp": 120,
+  "con": 12,
+  "int": 2,
+  "dex": 10,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 5,
+  "maxDamage": 8,
+  "magic": false,
+  "ranged": false,
+  "exp": 29,
+  "rarity": null,
+  "passive": "PASSIVE_INORGANIC",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE",
+   "BLEED",
+   "POISON"
+  ],
+  "drops": [
+   {
+    "item": "MetamorphicSand",
+    "stack": 1,
+    "weight": 300
+   }
+  ],
+  "desc": "A sand warrior summoned by the legendary Sha'huri defense system, the last resort against external invaders to protect the core of their empire and their god. While not particularly strong by itself, they present a mortal threat by swarming the invaders in large numbers."
+ },
+ {
+  "id": "SandVulture",
+  "name": "Sand Vulture",
+  "nameKey": "enemy_sand_vulture_name",
+  "descKey": "enemy_sand_vulture_description",
+  "image": "unit_sand_vulture",
+  "hp": 90,
+  "con": 10,
+  "int": 2,
+  "dex": 27,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 6,
+  "maxDamage": 12,
+  "magic": false,
+  "ranged": false,
+  "exp": 14,
+  "rarity": null,
+  "passive": "PASSIVE_FLYING",
+  "active": "ACTIVE_NONE",
+  "flying": true,
+  "drops": [
+   {
+    "item": "Feather",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "Egg",
+    "stack": 1,
+    "weight": 30
+   },
+   {
+    "item": "AvianEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Birds of prey that scavenge on carrion. Not very dangerous alone, but ranged units are required to take them down."
+ },
+ {
+  "id": "ShaKireFirstSwordsman",
+  "name": "Sha'kire, First Swordsman",
+  "nameKey": "enemy_sha_kire_first_swordsman_name",
+  "descKey": "enemy_sha_kire_first_swordsman_description",
+  "image": "unit_sha_kire_first_swordsman",
+  "hp": 3500,
+  "con": 24,
+  "int": 36,
+  "dex": 42,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 75,
+  "maxDamage": 104,
+  "magic": false,
+  "ranged": false,
+  "exp": 600,
+  "rarity": null,
+  "passive": "PASSIVE_RETALIATE_II",
+  "active": "ACTIVE_DESERT_JUDGEMENT",
+  "counterattack": 1,
+  "drops": [
+   {
+    "item": "EyesOfTheSwordsman",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "The legendary Guardian of the Sha'huri God, last line of defense between the invaders and the secret of the pyramid. His strength is legendary, and is the reason why the Sha'huri God remained unseen by anyone from outside the desert for thousands of years."
+ },
+ {
+  "id": "ShaTheHiddenGod",
+  "name": "Sha, the Hidden God",
+  "nameKey": "enemy_sha_the_hidden_god_name",
+  "descKey": "enemy_sha_the_hidden_god_description",
+  "image": "unit_sha_the_hidden_god",
+  "hp": 7777,
+  "con": 7,
+  "int": 7,
+  "dex": 7,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 7,
+  "maxDamage": 7,
+  "magic": true,
+  "ranged": true,
+  "exp": 9600,
+  "rarity": null,
+  "passive": "PASSIVE_PERFECT_IMMUNITY",
+  "active": "ACTIVE_DISEMBODY",
+  "alwaysHits": true,
+  "immunityToStatus": 1,
+  "drops": [
+   {
+    "item": "DivineZygote",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "The immortal God of the Sha'huri, writer of the original Prophecy, enemy of the Empire and eternal Prey of the Serpent. Not even It is immune from the effects of the corruption, therefore sealed itself in the inner chamber of the great pyramid."
+ },
+ {
+  "id": "ShahuriArcher",
+  "name": "Sha'huri Archer",
+  "nameKey": "enemy_shahuri_archer_name",
+  "descKey": "enemy_shahuri_archer_description",
+  "image": "unit_shahuri_archer",
+  "hp": 70,
+  "con": 8,
+  "int": 10,
+  "dex": 25,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 9,
+  "maxDamage": 13,
+  "magic": false,
+  "ranged": true,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_DESERT_ARCHER",
+  "active": "ACTIVE_NONE",
+  "onTargetHit": {
+   "type": "STUN",
+   "turns": 1,
+   "prob": 0.1
+  },
+  "drops": [
+   {
+    "item": "ScrapMetal",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "Pineapple",
+    "stack": 1,
+    "weight": 10
+   },
+   {
+    "item": "ShahuriBowFrame",
+    "stack": 1,
+    "weight": 30
+   }
+  ],
+  "desc": "Skilled archer of the Sha'huri tribe, he offers ranged support for ground troops. They wield special bows able to disrupt enemy actions."
+ },
+ {
+  "id": "ShahuriMage",
+  "name": "Sha'huri Mage",
+  "nameKey": "enemy_shahuri_mage_name",
+  "descKey": "enemy_shahuri_mage_description",
+  "image": "unit_shahuri_mage",
+  "hp": 65,
+  "con": 4,
+  "int": 15,
+  "dex": 5,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 8,
+  "maxDamage": 9,
+  "magic": true,
+  "ranged": true,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_QUICKSAND_GRASP",
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "ScrapMetal",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "Quartz",
+    "stack": 1,
+    "weight": 30
+   },
+   {
+    "item": "Pineapple",
+    "stack": 1,
+    "weight": 10
+   }
+  ],
+  "desc": "Gifted with a fragment of their god's magic, they can manipulate the desert sand to encapsulate and crush their enemies."
+ },
+ {
+  "id": "ShahuriWarrior",
+  "name": "Sha'huri Warrior",
+  "nameKey": "enemy_shahuri_warrior_name",
+  "descKey": "enemy_shahuri_warrior_description",
+  "image": "unit_shahuri_warrior",
+  "hp": 145,
+  "con": 12,
+  "int": 8,
+  "dex": 5,
+  "def": 20,
+  "mdef": 50,
+  "minDamage": 6,
+  "maxDamage": 8,
+  "magic": false,
+  "ranged": false,
+  "exp": 30,
+  "rarity": null,
+  "passive": "PASSIVE_THREATENING_I",
+  "active": "ACTIVE_NONE",
+  "threat": 2,
+  "drops": [
+   {
+    "item": "ScrapMetal",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "Pineapple",
+    "stack": 1,
+    "weight": 10
+   },
+   {
+    "item": "RecurveBlade",
+    "stack": 1,
+    "weight": 30
+   }
+  ],
+  "desc": "Fearsome warrior of the Sha'huri tribe, he executes the orders of the desert god."
+ },
+ {
+  "id": "Singularity",
+  "name": "Singularity",
+  "nameKey": "enemy_singularity_name",
+  "descKey": "enemy_singularity_description",
+  "image": "unit_singularity",
+  "hp": 22500,
+  "con": 100,
+  "int": 100,
+  "dex": 100,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 919,
+  "maxDamage": 956,
+  "magic": true,
+  "ranged": true,
+  "exp": 12000,
+  "rarity": 1,
+  "passive": "PASSIVE_INFINITY",
+  "active": "ACTIVE_GRAVITY_SHIFT",
+  "immunityToStatus": 0.8,
+  "drops": [
+   {
+    "item": "FlakeOfInfinity",
+    "stack": 1,
+    "weight": 960
+   },
+   {
+    "item": "InfinityHat",
+    "stack": 1,
+    "weight": 40
+   }
+  ],
+  "desc": "The first physical, seemingly living being to appear in this world. Countless souls fused together as one, radiating an immense amount of energy.",
+  "fullMana": true
+ },
+ {
+  "id": "Slime",
+  "name": "Slime",
+  "nameKey": "enemy_slime_name",
+  "descKey": "enemy_slime_description",
+  "image": "unit_slime",
+  "hp": 130,
+  "con": 40,
+  "int": 2,
+  "dex": 6,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 26,
+  "maxDamage": 35,
+  "magic": false,
+  "ranged": false,
+  "exp": 24,
+  "rarity": null,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 650
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 2,
+    "weight": 200
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 50
+   }
+  ],
+  "desc": "A green, semi-transparent creature rarely spotted in the depth of the forest. From the few witnesses lucky enough to witness a Slime, they used to display an elusive behaviour before the corruption."
+ },
+ {
+  "id": "SlimeKing",
+  "name": "Slime King",
+  "nameKey": "enemy_slime_king_name",
+  "descKey": "enemy_slime_king_description",
+  "image": "unit_slime_king",
+  "hp": 1000,
+  "con": 38,
+  "int": 5,
+  "dex": 8,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 40,
+  "maxDamage": 50,
+  "magic": false,
+  "ranged": false,
+  "exp": 240,
+  "rarity": null,
+  "passive": "PASSIVE_DISSOLVE_BY_DECREE",
+  "active": "ACTIVE_NONE",
+  "onTargetHitList": [
+   {
+    "type": "POISON",
+    "turns": 3,
+    "prob": 0.7
+   },
+   {
+    "type": "SILENCE",
+    "turns": 3,
+    "prob": 0.7
+   },
+   {
+    "type": "FROZEN",
+    "turns": 3,
+    "prob": 0.7
+   },
+   {
+    "type": "ABLAZE",
+    "turns": 3,
+    "prob": 0.7
+   },
+   {
+    "type": "STUN",
+    "turns": 3,
+    "prob": 0.7
+   }
+  ],
+  "alwaysHits": true,
+  "immunityToStatus": 0.5,
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 210
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 2,
+    "weight": 500
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 250
+   },
+   {
+    "item": "SlimeKingsCrown",
+    "stack": 1,
+    "weight": 30
+   },
+   {
+    "item": "SeekingGlass",
+    "stack": 1,
+    "weight": 10
+   }
+  ],
+  "desc": "Several times the size of a regular slime, their sovereign maintains the order in it's kingdom. It can wipe away an unruly underling with one gaze, and inflict a terrible fate on intruders."
+ },
+ {
+  "id": "SmolderingTitan",
+  "name": "Smoldering Titan",
+  "nameKey": "enemy_smoldering_titan_name",
+  "descKey": "enemy_smoldering_titan_description",
+  "image": "unit_smoldering_titan",
+  "hp": 6850,
+  "con": 340,
+  "int": 28,
+  "dex": 10,
+  "def": 35,
+  "mdef": 0,
+  "minDamage": 500,
+  "maxDamage": 550,
+  "magic": false,
+  "ranged": false,
+  "exp": 3750,
+  "rarity": 1,
+  "passive": "PASSIVE_FIRE_GIANT",
+  "active": "ACTIVE_NONE",
+  "statusImmunities": [
+   "ABLAZE"
+  ],
+  "onSelfHit": {
+   "type": "ABLAZE",
+   "turns": 1,
+   "prob": 1
+  },
+  "drops": [
+   {
+    "item": "Infernite",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "A colossal demigod as tall as a mountain, birthed from the fiery depths of an active volcano. It moves slowly, crushing and incinerating everything in its path."
+ },
+ {
+  "id": "SnowWyvern",
+  "name": "Snow Wyvern",
+  "nameKey": "enemy_snow_wyvern_name",
+  "descKey": "enemy_snow_wyvern_description",
+  "image": "unit_snow_wyvern",
+  "hp": 1250,
+  "con": 15,
+  "int": 30,
+  "dex": 40,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 65,
+  "maxDamage": 90,
+  "magic": true,
+  "ranged": false,
+  "exp": 520,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING",
+  "active": "ACTIVE_FROZEN_BREATH",
+  "flying": true,
+  "drops": [
+   {
+    "item": "FrostmetalOre",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "FrozenScale",
+    "stack": 1,
+    "weight": 50
+   },
+   {
+    "item": "FrozenEgg",
+    "stack": 1,
+    "weight": 5
+   },
+   {
+    "item": "WyvernChop",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "AvianEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A majestic flying creature rarely spotted around the frostbite peaks. Unlike other draconids, it spits an ice tempest capable of sweeping away an unprepared army."
+ },
+ {
+  "id": "StoneShaman",
+  "name": "Stone Shaman",
+  "nameKey": "enemy_stone_shaman_name",
+  "descKey": "enemy_stone_shaman_description",
+  "image": "unit_stone_shaman",
+  "hp": 1200,
+  "con": 40,
+  "int": 115,
+  "dex": 2,
+  "def": 0,
+  "mdef": 90,
+  "minDamage": 180,
+  "maxDamage": 350,
+  "magic": true,
+  "ranged": true,
+  "exp": 270,
+  "rarity": 1,
+  "passive": "PASSIVE_NATURAL_EMPATHY",
+  "active": "ACTIVE_FIRE_DANCE",
+  "healer": true,
+  "cleanser": true,
+  "drops": [
+   {
+    "item": "Kindlequartz",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "desc": "A mystic wielding a unique form of magic derived from stones unlike anything found on the surface. These stones allow them to command wild beasts with ease and grant them some healing powers."
+ },
+ {
+  "id": "TekeliLiFirstApostle",
+  "name": "Tekeli'li, First Apostle",
+  "nameKey": "enemy_tekeli_li_first_apostle_name",
+  "descKey": "enemy_tekeli_li_first_apostle_description",
+  "image": "unit_tekeli_li_first_apostle",
+  "hp": 18000,
+  "con": 165,
+  "int": 320,
+  "dex": 38,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 460,
+  "maxDamage": 515,
+  "magic": false,
+  "ranged": false,
+  "exp": 16000,
+  "rarity": 1,
+  "passive": "PASSIVE_PRIMORDIAL_HUNGER",
+  "active": "ACTIVE_NONE",
+  "baseLifesteal": 100,
+  "drops": [
+   {
+    "item": "AstralGoo",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "CosmicViolin",
+    "stack": 1,
+    "weight": 250
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "This vast, amorphous mass of organs and appendages dwells hundreds of meters beneath the Submerged Temple, orchestrating the Ritual. It is the most powerful of the Ancient's original, devoted apostles, it will stop at nothing to restore its master from its cosmic exile."
+ },
+ {
+  "id": "Terrorsaurus",
+  "name": "Terrorsaurus",
+  "nameKey": "enemy_terrorsaurus_name",
+  "descKey": "enemy_terrorsaurus_description",
+  "image": "unit_terrorsaurus",
+  "hp": 2600,
+  "con": 94,
+  "int": 1,
+  "dex": 12,
+  "def": 10,
+  "mdef": 0,
+  "minDamage": 400,
+  "maxDamage": 480,
+  "magic": false,
+  "ranged": false,
+  "exp": 194,
+  "rarity": 1,
+  "passive": "PASSIVE_PREHISTORIC_COLOSSUS",
+  "active": "ACTIVE_NONE",
+  "threat": 3,
+  "drops": [
+   {
+    "item": "AncientHide",
+    "stack": 1,
+    "weight": 390
+   },
+   {
+    "item": "TerrorsaurusFang",
+    "stack": 1,
+    "weight": 1
+   },
+   {
+    "item": "DinoRibs",
+    "stack": 1,
+    "weight": 67
+   },
+   {
+    "item": "ReptileEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "An immense, heavily armored dinosaur—slow-moving but with razor-sharp teeth. It can endure staggering amounts of damage before finally succumbing."
+ },
+ {
+  "id": "TheAncient",
+  "name": "The Ancient",
+  "nameKey": "enemy_the_ancient_name",
+  "descKey": "enemy_the_ancient_description",
+  "image": "unit_the_ancient",
+  "hp": 35000,
+  "con": 85,
+  "int": 925,
+  "dex": 45,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 3500,
+  "maxDamage": 4500,
+  "magic": true,
+  "ranged": true,
+  "exp": 17500,
+  "rarity": 1,
+  "passive": "PASSIVE_INSCRUTABLE",
+  "active": "ACTIVE_DEVOUR_SPIRIT",
+  "statusImmunities": [
+   "STUN",
+   "SILENCE",
+   "TAUNT",
+   "LESSER_CURSE",
+   "CURSE",
+   "GREATER_CURSE",
+   "OMINOUS_CURSE",
+   "ABHORRENT_CURSE"
+  ],
+  "initiative": true,
+  "currentMana": 100,
+  "drops": [
+   {
+    "item": "HeartOfDarkness",
+    "stack": 1,
+    "weight": 333
+   }
+  ],
+  "desc": "To meet it's gaze is to peer into the unfathomable void of cosmic indifference. One glimpse at its figure unravels reason like a fragile thread. The terrified adventurers, however, feel like they already met this nightmare."
+ },
+ {
+  "id": "TheExiled",
+  "name": "The Exiled",
+  "nameKey": "enemy_the_exiled_name",
+  "descKey": "enemy_the_exiled_description",
+  "image": "unit_the_exiled",
+  "hp": 30000,
+  "con": 215,
+  "int": 215,
+  "dex": 215,
+  "def": 25,
+  "mdef": 25,
+  "minDamage": 1075,
+  "maxDamage": 1425,
+  "magic": false,
+  "ranged": false,
+  "exp": 15000,
+  "rarity": 1,
+  "passive": "PASSIVE_BIOENHANCED_II",
+  "active": "ACTIVE_NONE",
+  "threat": 5,
+  "alwaysHits": true,
+  "baseLifesteal": 35,
+  "counterattack": 0.8,
+  "darknessDamageAmplification": 0.02,
+  "immunityToStatus": 0.9,
+  "regeneration": 500,
+  "flatDodgeChance": 0.3,
+  "criticalDamage": 2.5,
+  "initiative": true,
+  "drops": [
+   {
+    "item": "GiftOfLight",
+    "stack": 1,
+    "weight": 666
+   }
+  ],
+  "desc": "An extremely strong man slightly taller than average, who looks extremely calm. He looks out of place among the other prisoners. What secret is he hiding?",
+  "flatRed": 40
+ },
+ {
+  "id": "TheMachine",
+  "name": "The Machine",
+  "nameKey": "enemy_the_machine_name",
+  "descKey": "enemy_the_machine_description",
+  "image": "unit_the_machine",
+  "hp": 42500,
+  "con": 100,
+  "int": 100,
+  "dex": 100,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1,
+  "maxDamage": 9999,
+  "magic": true,
+  "ranged": true,
+  "exp": 20,
+  "rarity": 1,
+  "passive": "PASSIVE_BEND_REALITY",
+  "active": "ACTIVE_NONE",
+  "alwaysHits": true,
+  "drops": [
+   {
+    "item": "MysteriousCog",
+    "stack": 1,
+    "weight": 1000
+   }
+  ],
+  "desc": "An enormous mechanical construct, an ever-shifting maze of angles and cogs, defying geometry and logic with every change in its configuration."
+ },
+ {
+  "id": "Thorvus",
+  "name": "Thorvus",
+  "nameKey": "enemy_thorvus_name",
+  "descKey": "enemy_thorvus_description",
+  "image": "unit_thorvus",
+  "hp": 4450,
+  "con": 14,
+  "int": 68,
+  "dex": 20,
+  "def": 0,
+  "mdef": 50,
+  "minDamage": 168,
+  "maxDamage": 176,
+  "magic": true,
+  "ranged": true,
+  "exp": 500,
+  "rarity": 1,
+  "passive": "PASSIVE_ELEMENTAL_DUALITY",
+  "active": "ACTIVE_ARCANE_DIFFUSION",
+  "onTargetHitList": [
+   {
+    "type": "ABLAZE",
+    "turns": 2,
+    "prob": 1
+   },
+   {
+    "type": "FROZEN",
+    "turns": 2,
+    "prob": 1
+   }
+  ],
+  "drops": [
+   {
+    "item": "EternalHunger",
+    "stack": 1,
+    "weight": 100
+   },
+   {
+    "item": "ElixirOfLearning",
+    "stack": 1,
+    "weight": 20
+   },
+   {
+    "item": "PotionOfMagicDefense",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "One of the three cultist rebels. An extremely powerful mage, still couldn't manage to make the Primordial corruption-proof."
+ },
+ {
+  "id": "Treant",
+  "name": "Treant",
+  "nameKey": "enemy_treant_name",
+  "descKey": "enemy_treant_description",
+  "image": "unit_treant",
+  "hp": 100,
+  "con": 10,
+  "int": 5,
+  "dex": 6,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 6,
+  "maxDamage": 9,
+  "magic": false,
+  "ranged": false,
+  "exp": 24,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "Wood",
+    "stack": 1,
+    "weight": 599
+   },
+   {
+    "item": "PlantFiber",
+    "stack": 1,
+    "weight": 345
+   },
+   {
+    "item": "LivingSap",
+    "stack": 1,
+    "weight": 5
+   },
+   {
+    "item": "Tomato",
+    "stack": 1,
+    "weight": 12
+   },
+   {
+    "item": "WoodenEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "These living trees of medium dimensions used to be kind and caring towards wild creatures and travelers alike."
+ },
+ {
+  "id": "Troll",
+  "name": "Troll",
+  "nameKey": "enemy_troll_name",
+  "descKey": "enemy_troll_description",
+  "image": "unit_troll",
+  "hp": 600,
+  "con": 30,
+  "int": 2,
+  "dex": 8,
+  "def": 70,
+  "mdef": 0,
+  "minDamage": 48,
+  "maxDamage": 62,
+  "magic": false,
+  "ranged": false,
+  "exp": 68,
+  "rarity": 1,
+  "passive": "PASSIVE_REGENERATION_II",
+  "active": "ACTIVE_NONE",
+  "regeneration": 30,
+  "drops": [
+   {
+    "item": "TrollHide",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "Winterwood",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "IceFiber",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "Blueberry",
+    "stack": 1,
+    "weight": 25
+   }
+  ],
+  "desc": "The very existence of these creatures baffled lore experts from around the Realms for centuries. They live in small sized tribes and conduct a primitive lifestyle based mainly on hunting. Their natural strength is unparalleled, and killing even one of them is a difficult feat."
+ },
+ {
+  "id": "TrollShaman",
+  "name": "Troll Shaman",
+  "nameKey": "enemy_troll_shaman_name",
+  "descKey": "enemy_troll_shaman_description",
+  "image": "unit_troll_shaman",
+  "hp": 540,
+  "con": 10,
+  "int": 2,
+  "dex": 4,
+  "def": 40,
+  "mdef": 30,
+  "minDamage": 73,
+  "maxDamage": 77,
+  "magic": true,
+  "ranged": true,
+  "exp": 114,
+  "rarity": 1,
+  "passive": "PASSIVE_TROLL_MAGIC",
+  "active": "ACTIVE_NONE",
+  "healer": true,
+  "cleanser": true,
+  "regeneration": 20,
+  "drops": [
+   {
+    "item": "TrollHide",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "Winterwood",
+    "stack": 1,
+    "weight": 150
+   },
+   {
+    "item": "FrostmetalOre",
+    "stack": 1,
+    "weight": 150
+   },
+   {
+    "item": "IceFiber",
+    "stack": 1,
+    "weight": 150
+   },
+   {
+    "item": "Blueberry",
+    "stack": 1,
+    "weight": 40
+   },
+   {
+    "item": "PotionOfHealth",
+    "stack": 1,
+    "weight": 4
+   }
+  ],
+  "desc": "These trolls manifest some kind of healing power, different from the traditional white magic used by clerics but very effective in keeping their peers alive. Along with the troll's natural regenerative capabilities, killing a troll while they are alive is a difficult task."
+ },
+ {
+  "id": "TrollWarrior",
+  "name": "Troll Warrior",
+  "nameKey": "enemy_troll_warrior_name",
+  "descKey": "enemy_troll_warrior_description",
+  "image": "unit_troll_warrior",
+  "hp": 820,
+  "con": 30,
+  "int": 2,
+  "dex": 10,
+  "def": 70,
+  "mdef": 0,
+  "minDamage": 67,
+  "maxDamage": 78,
+  "magic": false,
+  "ranged": false,
+  "exp": 114,
+  "rarity": 1,
+  "passive": "PASSIVE_REGENERATION_II",
+  "active": "ACTIVE_NONE",
+  "regeneration": 30,
+  "drops": [
+   {
+    "item": "TrollHide",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "FrostmetalOre",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "Blueberry",
+    "stack": 1,
+    "weight": 30
+   }
+  ],
+  "desc": "In the hierarchy of trolls, these individuals are assigned to the protection of the troll's hunting grounds from external forces. They are usually the strongest trolls of the pack, wielding a huge hammer as a weapon and striking fear into the hearts of explorers unlucky enough to have a close encounter with them"
+ },
+ {
+  "id": "TrollWhelp",
+  "name": "Troll Whelp",
+  "nameKey": "enemy_troll_whelp_name",
+  "descKey": "enemy_troll_whelp_description",
+  "image": "unit_troll_whelp",
+  "hp": 470,
+  "con": 20,
+  "int": 2,
+  "dex": 6,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 42,
+  "maxDamage": 48,
+  "magic": false,
+  "ranged": false,
+  "exp": 60,
+  "rarity": 1,
+  "passive": "PASSIVE_REGENERATION_I",
+  "active": "ACTIVE_NONE",
+  "regeneration": 15,
+  "drops": [
+   {
+    "item": "TrollHide",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "Blueberry",
+    "stack": 1,
+    "weight": 15
+   }
+  ],
+  "desc": "A young troll, not as dangerous as it's older peers, but already presents the defining features of their species, such as enhanced regeneration and a very hard skin."
+ },
+ {
+  "id": "TutorialWolf",
+  "name": "Wolf",
+  "nameKey": "enemy_wolf_name",
+  "descKey": "enemy_wolf_description",
+  "image": "unit_wolf",
+  "hp": 45,
+  "con": 8,
+  "int": 2,
+  "dex": 5,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 2,
+  "maxDamage": 5,
+  "magic": false,
+  "ranged": false,
+  "exp": 12,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BeastPelt",
+    "stack": 2,
+    "weight": 1000
+   }
+  ],
+  "desc": "A wild wolf living in the forest. They can hunt alone or in packs."
+ },
+ {
+  "id": "Ultraslime",
+  "name": "Ultraslime",
+  "nameKey": "enemy_ultraslime_name",
+  "descKey": "enemy_ultraslime_description",
+  "image": "unit_ultraslime",
+  "hp": 99999,
+  "con": 1000,
+  "int": 100,
+  "dex": 125,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 920,
+  "maxDamage": 1860,
+  "magic": false,
+  "ranged": false,
+  "exp": 12500,
+  "rarity": 1,
+  "passive": "PASSIVE_PERFECT_IMMUNITY",
+  "active": "ACTIVE_BOUNCE",
+  "immunityToStatus": 1,
+  "drops": [
+   {
+    "item": "WhiteSlime",
+    "stack": 1,
+    "weight": 500
+   }
+  ],
+  "desc": "An endless figure that entirely occupies the immense chamber. Housing this monstrosity must alone be the reason of the sheer size of this tower."
+ },
+ {
+  "id": "Undead",
+  "name": "Undead",
+  "nameKey": "enemy_undead_name",
+  "descKey": "enemy_undead_description",
+  "image": "unit_undead",
+  "hp": 160,
+  "con": 16,
+  "int": 1,
+  "dex": 5,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 8,
+  "maxDamage": 11,
+  "magic": false,
+  "ranged": false,
+  "exp": 20,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BoneFragment",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "SharpRib",
+    "stack": 1,
+    "weight": 10
+   }
+  ],
+  "desc": "The corpse of a fallen infantry soldier, reanimated by the corruption. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "UndeadArcher",
+  "name": "Undead Archer",
+  "nameKey": "enemy_undead_archer_name",
+  "descKey": "enemy_undead_archer_description",
+  "image": "unit_undead_archer",
+  "hp": 120,
+  "con": 5,
+  "int": 1,
+  "dex": 8,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 11,
+  "maxDamage": 14,
+  "magic": false,
+  "ranged": true,
+  "exp": 20,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BoneFragment",
+    "stack": 1,
+    "weight": 500
+   },
+   {
+    "item": "SharpRib",
+    "stack": 1,
+    "weight": 10
+   }
+  ],
+  "desc": "The corpse of a fallen archer, reanimated by the corruption. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "UndeadGeneral",
+  "name": "Undead General",
+  "nameKey": "enemy_undead_general_name",
+  "descKey": "enemy_undead_general_description",
+  "image": "unit_undead_general",
+  "hp": 600,
+  "con": 35,
+  "int": 16,
+  "dex": 24,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 60,
+  "maxDamage": 90,
+  "magic": false,
+  "ranged": false,
+  "exp": 240,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BoneFragment",
+    "stack": 5,
+    "weight": 570
+   },
+   {
+    "item": "CursedSilver",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "PotionOfViciousness",
+    "stack": 1,
+    "weight": 100
+   }
+  ],
+  "desc": "A reanimated high-rank General of the Imperial Army. During their life they were an exceptionally gifted soldier, deciding the outcome of key battles and leading hundreds of soldiers. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "UndeadWarlord",
+  "name": "Undead Warlord",
+  "nameKey": "enemy_undead_warlord_name",
+  "descKey": "enemy_undead_warlord_description",
+  "image": "unit_undead_warlord",
+  "hp": 220,
+  "con": 24,
+  "int": 1,
+  "dex": 12,
+  "def": 50,
+  "mdef": 0,
+  "minDamage": 12,
+  "maxDamage": 16,
+  "magic": false,
+  "ranged": false,
+  "exp": 84,
+  "rarity": 1,
+  "passive": "PASSIVE_SPIKES",
+  "active": "ACTIVE_NONE",
+  "retaliationPhysicalDamage": 12,
+  "drops": [
+   {
+    "item": "WarlordSkull",
+    "stack": 2,
+    "weight": 10
+   },
+   {
+    "item": "BoneFragment",
+    "stack": 1,
+    "weight": 960
+   }
+  ],
+  "desc": "This undead was likely a skilled commander, visibly stronger than the normal undead and clad in a spiked armor that hurts attackers. It feels no pain, so physical damage is less effective."
+ },
+ {
+  "id": "VampireBat",
+  "name": "Vampire Bat",
+  "nameKey": "enemy_vampire_bat_name",
+  "descKey": "enemy_vampire_bat_description",
+  "image": "unit_vampire_bat",
+  "hp": 350,
+  "con": 2,
+  "int": 2,
+  "dex": 65,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 28,
+  "maxDamage": 52,
+  "magic": false,
+  "ranged": false,
+  "exp": 58,
+  "rarity": 1,
+  "passive": "PASSIVE_FLYING_LEECH",
+  "active": "ACTIVE_NONE",
+  "flying": true,
+  "baseLifesteal": 100,
+  "drops": [
+   {
+    "item": "BatWing",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "BatTooth",
+    "stack": 1,
+    "weight": 200
+   },
+   {
+    "item": "AvianEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "An extremely agile creature, it flies above its preys striking at the first opportunity, drawing their blood to restore its energy."
+ },
+ {
+  "id": "VoidSlime",
+  "name": "Void Slime",
+  "nameKey": "enemy_void_slime_name",
+  "descKey": "enemy_void_slime_description",
+  "image": "unit_void_slime",
+  "hp": 100,
+  "con": 40,
+  "int": 2,
+  "dex": 6,
+  "def": 40,
+  "mdef": 0,
+  "minDamage": 33,
+  "maxDamage": 33,
+  "magic": true,
+  "ranged": false,
+  "exp": 60,
+  "rarity": null,
+  "passive": "PASSIVE_VOID_PULL",
+  "active": "ACTIVE_NONE",
+  "retaliationMagicalDamage": 33,
+  "drops": [
+   {
+    "item": "GreenSlime",
+    "stack": 1,
+    "weight": 650
+   },
+   {
+    "item": "GreenSlime",
+    "stack": 3,
+    "weight": 100
+   },
+   {
+    "item": "VoidCore",
+    "stack": 1,
+    "weight": 160
+   }
+  ],
+  "desc": "A very unusual slime, with the texture of a starry night. It corrodes every surface in its trail, suggesting a conflict between its matter composition and the surrounding world's one."
+ },
+ {
+  "id": "WickedTribute",
+  "name": "Wicked Tribute",
+  "nameKey": "enemy_wicked_tribute_name",
+  "descKey": "enemy_wicked_tribute_description",
+  "image": "unit_wicked_tribute",
+  "hp": 100,
+  "con": 2,
+  "int": 400,
+  "dex": 32,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 1,
+  "maxDamage": 1,
+  "magic": true,
+  "ranged": true,
+  "exp": 850,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_THE_TEN_HELLS",
+  "alwaysHits": true,
+  "drops": [
+   {
+    "item": "HellishRations",
+    "stack": 1,
+    "weight": 107
+   },
+   {
+    "item": "WickedSeal",
+    "stack": 1,
+    "weight": 3
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A mysterious being from another world, brought into the fold as a result of Laroxians seeking unconventional alliances to bolster their ranks. The cost of its allegiance demands a sacrifice of untold proportions."
+ },
+ {
+  "id": "WillOWisp",
+  "name": "Will o' Wisp",
+  "nameKey": "enemy_will_o_wisp_name",
+  "descKey": "enemy_will_o_wisp_description",
+  "image": "unit_will_o_wisp",
+  "hp": 90,
+  "con": 8,
+  "int": 15,
+  "dex": 20,
+  "def": 100,
+  "mdef": 0,
+  "minDamage": 10,
+  "maxDamage": 13,
+  "magic": true,
+  "ranged": false,
+  "exp": 38,
+  "rarity": 1,
+  "passive": "PASSIVE_INCORPOREAL",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "SpiritTome",
+    "stack": 1,
+    "weight": 10
+   },
+   {
+    "item": "SpiritCandle",
+    "stack": 1,
+    "weight": 30
+   },
+   {
+    "item": "SpectralCloth",
+    "stack": 1,
+    "weight": 700
+   },
+   {
+    "item": "EsotericEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "This incorporeal spirit is rarely spotted in large battlefields or cemeteries. There were never reports of them being aggressive towards the living. Completely ignores physical damage."
+ },
+ {
+  "id": "WizardOfLarox",
+  "name": "Wizard of Larox",
+  "nameKey": "enemy_wizard_of_larox_name",
+  "descKey": "enemy_wizard_of_larox_description",
+  "image": "unit_wizard_of_larox",
+  "hp": 750,
+  "con": 8,
+  "int": 172,
+  "dex": 46,
+  "def": 0,
+  "mdef": 30,
+  "minDamage": 165,
+  "maxDamage": 180,
+  "magic": true,
+  "ranged": true,
+  "exp": 200,
+  "rarity": 1,
+  "passive": "PASSIVE_ELEMENTAL_CONTROL",
+  "active": "ACTIVE_RAYS_OF_DESTRUCTION",
+  "drops": [
+   {
+    "item": "LaroxianFabric",
+    "stack": 1,
+    "weight": 225
+   },
+   {
+    "item": "Pumpkin",
+    "stack": 1,
+    "weight": 35
+   },
+   {
+    "item": "SpellCompendium",
+    "stack": 1,
+    "weight": 2
+   }
+  ],
+  "desc": "A gifted mage, made even more powerful through the endless knowledge of the Laroxians.",
+  "randomOnHit": 2
+ },
+ {
+  "id": "Wolf",
+  "name": "Wolf",
+  "nameKey": "enemy_wolf_name",
+  "descKey": "enemy_wolf_description",
+  "image": "unit_wolf",
+  "hp": 60,
+  "con": 8,
+  "int": 2,
+  "dex": 7,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 2,
+  "maxDamage": 6,
+  "magic": false,
+  "ranged": false,
+  "exp": 12,
+  "rarity": 1,
+  "passive": "PASSIVE_NONE",
+  "active": "ACTIVE_NONE",
+  "drops": [
+   {
+    "item": "BeastPelt",
+    "stack": 1,
+    "weight": 700
+   },
+   {
+    "item": "AlphaWolfFang",
+    "stack": 1,
+    "weight": 80
+   },
+   {
+    "item": "WerewolfFang",
+    "stack": 1,
+    "weight": 2
+   },
+   {
+    "item": "WildEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "A wild wolf living in the forest. They can hunt alone or in packs."
+ },
+ {
+  "id": "Wurm",
+  "name": "Wurm",
+  "nameKey": "enemy_wurm_name",
+  "descKey": "enemy_wurm_description",
+  "image": "unit_wurm",
+  "hp": 160,
+  "con": 16,
+  "int": 2,
+  "dex": 6,
+  "def": 0,
+  "mdef": 0,
+  "minDamage": 8,
+  "maxDamage": 16,
+  "magic": false,
+  "ranged": false,
+  "exp": 14,
+  "rarity": null,
+  "passive": "PASSIVE_LEECH",
+  "active": "ACTIVE_NONE",
+  "baseLifesteal": 100,
+  "drops": [
+   {
+    "item": "WurmScale",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "WurmBlood",
+    "stack": 1,
+    "weight": 300
+   },
+   {
+    "item": "InsectEgg",
+    "stack": 1,
+    "weight": 1
+   }
+  ],
+  "desc": "Worm-like creatures with razor sharp teeth that dwell in the desert. They usually attack from below, and can draw energy from the flesh of their preys."
+ }
+]

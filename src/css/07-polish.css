@@ -1,0 +1,369 @@
+/* 07-polish-1.0.x.css: smooth timers, dungeon feedback, workshop list, status icons, achievements, bestiary, item window, 1.0.8-1.0.10 windows. Files load in the order of _order.txt; a later file wins over an earlier one. */
+/* ===== smooth timers, steady numbers, symmetric margins, one tile size ===== */
+.bar > i { transition: width 1s linear; }
+.bar > i.nt, .bar.act > i.nt { transition: none; }
+.dlg .bar.act > i { transition: width 1s linear; }
+.tm { display: inline-block; min-width: 4.6em; white-space: nowrap; }
+.nx > span:first-child { flex: none; white-space: nowrap; }
+.pane-b { scrollbar-width: none; scrollbar-gutter: auto; }
+.dlg-body::-webkit-scrollbar, .pane-b::-webkit-scrollbar { display: none; }
+html:has(body.desk) { overflow: hidden; scrollbar-gutter: auto; }
+.igrid { display: grid; justify-content: space-between; gap: 10px 8px; }
+.itiles .itile { width: 68px; height: 68px; aspect-ratio: auto; }
+.itiles.loot .itile { width: 68px; height: 68px; aspect-ratio: auto; }
+.itiles.slain .itile { width: 68px; height: 68px; aspect-ratio: auto; }
+.dbtns { display: flex; gap: 6px; flex: none; }
+/* recruit button: never wraps */
+.hrow.guest .rec {
+  align-self: stretch;
+  width: auto;
+  min-width: 96px;
+  padding: 0 12px;
+  white-space: nowrap;
+  font-size: var(--fs-md);
+  letter-spacing: .02em;
+}
+/* team composition rows: gold portrait frame (ascended), gear on the right and centred in the frame */
+.team .hrow.asc { background: #5a5a5a; border-color: #8d8d8d; grid-template-columns: 74px minmax(0, 1fr) auto; align-items: stretch; }
+.team .hrow { background: #5a5a5a; border-color: #8d8d8d; grid-template-columns: 74px minmax(0, 1fr) auto; }
+.team .hrow.asc .hpt { background: #3a3322; border-right-color: #e2c565; box-shadow: inset 0 0 0 2px #e2c565; }
+.team .hrow .hgear { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 0 10px; }
+.team .hrow .gb { width: 40px; height: 40px; }
+.petslot .slotadd.sq { margin: 0 auto; }
+/* empty shelter */
+.shl { min-height: 96px; align-items: center; justify-content: center; margin-top: 10px; }
+.shl-empty { color: #9aa0ad; text-align: center; }
+.shl .igrid { align-self: stretch; }
+/* ===== dungeon view feedback ===== */
+.bmp.full i { background: #fff; }
+.bu .spr.glow { animation: glow .7s ease-out; }
+.bu .spr canvas.pfx { position: absolute; max-width: none; image-rendering: pixelated; pointer-events: none; z-index: 4; }
+.bu.fall { position: absolute; margin: 0; z-index: 5; pointer-events: none; }
+.bu.fall > .bbars, .bu.fall > .sub { visibility: hidden; }
+.bu .spr .pillar { position: absolute; left: 12%; right: 12%; bottom: 0; height: 250%; z-index: 4; pointer-events: none; transform-origin: 50% 100%; background: linear-gradient(to right, transparent, rgba(190,170,255,.55) 25%, rgba(255,255,255,.9) 50%, rgba(190,170,255,.55) 75%, transparent); -webkit-mask-image: linear-gradient(to top, #000 35%, transparent); mask-image: linear-gradient(to top, #000 35%, transparent); animation: pillar .8s ease-out forwards; }
+@keyframes pillar { 0% { opacity: 0; transform: scale(.3, .2); } 30% { opacity: 1; transform: scale(1, 1); } 100% { opacity: 0; transform: scale(.25, 1.1); } }
+.dn2 { position: absolute; white-space: nowrap; left: 50%; top: 18%; z-index: 5; pointer-events: none; font-size: clamp(11px, 3.6cqw, 17px); font-weight: 800; line-height: 1; color: #fff; text-shadow: 0 0 2px #000, 0 1px 2px #000, 0 0 3px #000; transform: translate(-50%, 0); }
+.dn2.dodge { top: -4%; color: #ffdb7f; }
+.dn2.heal { color: #7fe08a; }
+.dn2.crit { color: #ffd24a; font-size: clamp(14px, 4.8cqw, 23px); }
+@keyframes glow { 0% { filter: brightness(1); } 25% { filter: brightness(2.4) drop-shadow(0 0 8px #fff); } 100% { filter: brightness(1); } }
+.ll .itm { color: #e07a12; font-weight: 700; }
+.dcard.haspet { min-height: 142px; }
+.dcard .petf {
+  position: absolute;
+  right: 10px;
+  bottom: 72px;
+  width: 62px;
+  height: 56px;
+  border-radius: 12px;
+  background: #0007;
+  border: 1px solid #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dcard .petf .sp-img { width: 40px; height: 40px; border: 0; background: none; }
+/* empty state inside tile grids: one centred line instead of a single narrow column */
+.itiles > p.emp { grid-column: 1 / -1; text-align: center; align-self: center; margin: 0; width: 100%; }
+.hlist > p.emp { grid-column: 1 / -1; text-align: center; align-self: center; margin: 0; width: 100%; padding: 18px 0; }
+.itiles:has(> p.emp) { display: flex; align-items: center; justify-content: center; min-height: 90px; }
+.lore p { margin: 0 0 14px; }
+.lore p:last-child { margin-bottom: 0; }
+.ll.ev-g { color: #3cc83c; font-weight: 700; }
+.ll.ev-r { color: #ff5a4f; font-weight: 700; }
+.ll.ev-y { color: #c8c800; font-weight: 700; }
+.dcard .bar.act > i { transition: none !important; }
+.bar.act > i { transition: none !important; }
+.dlg .bar.act > i { transition: none !important; }
+.ll.ev-o { color: #e07a12; font-weight: 700; }
+.hh { cursor: pointer; }
+.hh.sel, .slotb.sel { font-weight: 700; outline: 2px solid #fff; outline-offset: -2px; border-radius: 8px; }
+.hport.hh.sel { outline-offset: 0; }
+.desc { position: relative; padding: 6px 8px; }
+span.hh.sel { outline: none; text-decoration: underline; }
+.tut {
+  margin: 8px auto 0;
+  max-width: 640px;
+  padding: 8px 12px;
+  border: 2px solid var(--line, #8a6a3a);
+  border-radius: 6px;
+  background: rgba(255, 240, 200, .12);
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+}
+.tut p { margin: 4px 0 0; }
+.tut .tn { float: right; opacity: .8; }
+/* workshop recipe list + filter, like the original */
+.fgrid .rad i { flex: none; }
+.chk { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; font-weight: 600; }
+.chk input { display: none; }
+.chk i { flex: none; width: 36px; height: 36px; border-radius: 6px; border: 2px solid #999; position: relative; }
+.chk input:checked + i { background: #e8922c; border-color: #e8922c; }
+.chk input:checked + i::after {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 4px;
+  width: 9px;
+  height: 18px;
+  border: solid #222;
+  border-width: 0 4px 4px 0;
+  transform: rotate(40deg);
+}
+.rlist { margin-top: 14px; gap: 6px; padding: 10px 12px; }
+.rcp { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 6px 0 8px; color: inherit; font: inherit; }
+.rcp b { display: block; font-size: var(--fs-xl); margin-bottom: 6px; }
+.rcp-t { display: flex; align-items: center; gap: 8px; }
+.rcp-t .itile.sm, .qs .qrow .itile.sm { width: 56px; height: 56px; display: block; flex: none; }
+.rcp-t .ar { flex: none; width: 22px; height: 12px; background: #bbb; clip-path: polygon(0 40%, 62% 40%, 62% 0, 100% 50%, 62% 100%, 62% 60%, 0 60%); }
+.pl { font-size: 1.714rem; font-weight: 700; }
+.istat { font-size: var(--fs-sm); line-height: 1.45; align-self: flex-start; }
+.istat .ibase { color: #ece4d6; font-weight: 600; letter-spacing: .3px; }
+.istat .ibase span { white-space: nowrap; margin-right: 10px; }
+.istat .ieff { color: #d8b878; font-weight: 500; margin-top: 2px; }
+.hid { padding-left: 8px; font-size: var(--fs-lg); }
+/* status icons above units: bare icons, no frame */
+.bu .sub { position: absolute; left: 50%; top: -2px; display: flex; }
+.bu .sub:empty { display: none; }
+.bu .se { position: relative; width: clamp(14px, 4.2cqw, 22px); height: clamp(14px, 4.2cqw, 22px); display: inline-block; }
+.bu .se img { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+.bu .se i {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  font-style: normal;
+  font-weight: 800;
+  font-size: clamp(8px, 2.6cqw, 12px);
+  color: #fff;
+  text-shadow: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000;
+  line-height: 1;
+}
+.bu .se.more { width: auto; padding: 0 3px; font-size: 10px; color: #fff; text-shadow: 0 0 2px #000; }
+/* darker scene so units read against it */
+.bf::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.2), rgba(0,0,0,.42));
+  z-index: 0;
+  pointer-events: none;
+}
+/* achievements list and help page (web) */
+.achl { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.ach { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 8px 10px; border: 1px solid #3a3a3a; border-radius: 6px; opacity: .6; }
+.ach b { font-size: var(--fs-md); }
+.ach small { grid-column: 1; font-size: var(--fs-sm); color: #bbb; }
+.ach span { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-size: 12px; }
+.ach.done { opacity: 1; border-color: #8a6d2b; }
+.ach.done span { color: #e0b050; }
+.help h3 { font-size: var(--fs-md); margin: 14px 0 6px; }
+.help h3:first-child { margin-top: 0; }
+.help ul { margin: 0; padding-left: 18px; }
+.help li { font-size: var(--fs-sm); line-height: 1.45; margin-bottom: 4px; }
+/* raid try badge, bot badge, merchant tabs (web) */
+.rtry {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border-radius: 9px;
+  font-size: var(--fs-xs);
+  background: #3a3a3a;
+  color: #ccc;
+  vertical-align: middle;
+}
+.rtry.free { background: #2f4a2a; color: #b8e0a8; }
+/* shield segment on the battle HP bar (web) */
+.bhp { position: relative; }
+.bhp .bsh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: #f6c9d4;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform .25s;
+}
+/* bestiary (web): unknown tiles and the enemy sheet */
+.etile.unk, .lt.unk { display: flex; align-items: center; justify-content: center; font-size: 2.143rem; font-weight: 800; color: #ddd; }
+.edet { display: flex; gap: 14px; align-items: flex-start; }
+.edet .hport { flex: none; }
+.eloot b { display: block; margin-bottom: 6px; }
+.eloot > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.lt { width: 48px; height: 48px; border: 2px solid #8d8d8d; border-radius: 10px; background: #4a4a4a; padding: 3px; }
+.lt .sp-img { width: 100%; height: 100%; border: 0; background: transparent; }
+.etile.unk img, .lt.unk img { width: 70%; height: 70%; image-rendering: pixelated; }
+/* sell price: coins side by side; ingredient tiles are buttons (web) */
+.pbox .cns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.rrow .ing { background: none; border: 0; padding: 0; cursor: pointer; }
+/* tappable loot tiles and sheet entries (web) */
+.eloot .lt.hh { cursor: pointer; }
+.eloot .lt.sel { border-color: #e0b050; }
+.sgrid .hh { cursor: pointer; border-radius: 4px; }
+.sgrid .hh.sel { outline: 1px solid #e0b050; outline-offset: 2px; }
+/* minion sheet: portrait, summoner and gear share one header row; even gaps between the areas */
+.msum { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-height: 88px; }
+.msum .msl small { display: block; color: #bbb; font-size: var(--fs-sm); margin-bottom: 3px; }
+.msum .msl > b { display: block; font-size: var(--fs-xl); margin: 0; line-height: 1.15; }
+.msum .mgr { display: flex; flex-wrap: wrap; gap: 8px; }
+.edet + .row.skr, .edet + .mid + .row.skr { margin-top: 14px; }
+.edet .eloot { flex: 1; min-width: 0; }
+/* loot window: an empty haul is one centered line */
+.itiles.loot:has(> p.emp) { display: flex; align-items: center; justify-content: center; min-height: 64px; }
+.itiles.loot > p.emp { white-space: nowrap; }
+/* performance (web): the progress bar fill moves with a transform (no layout), units are laid out independently */
+.bar.act > i { width: 100%; }
+/* battle frame corners: darkness moon (top left) and the pet that goes with the team (top right) */
+.bmoon { position: absolute; top: 2.5cqw; width: 13cqw; height: 13cqw; z-index: 4; pointer-events: none; left: 2.5cqw; }
+.bmoon[data-act="moon"], .bpet[data-open] { pointer-events: auto; cursor: pointer; }
+.bpet { position: absolute; top: 2.5cqw; width: 13cqw; height: 13cqw; z-index: 4; pointer-events: none; right: 2.5cqw; }
+.bmoon img, .bpet img { width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+.bmoon:empty, .bpet:empty { display: none; }
+/* item window measured from the original (phone 411 dp wide): icon box 68 dp, stats 18 dp bold, type label 18 dp regular, description 18 dp italic, line pitch 1.2 */
+.idet-top { gap: .4rem .5rem; }
+.idet .hport { width: 4.4rem; height: 4.4rem; padding: .3rem; border-radius: .75rem; }
+.idet .hport .qty { right: .4rem; bottom: .1rem; font-size: 1.2rem; font-weight: 800; }
+.idet .istat { flex: 1 1 0; min-width: 0; font-size: 1.12rem; font-weight: 700; line-height: 1.2; color: #f0f0f0; letter-spacing: 0; }
+.idet .istat .ibase { display: flex; flex-wrap: wrap; gap: 0 .35rem; color: inherit; font-weight: inherit; letter-spacing: 0; }
+.idet .istat .ibase span { margin: 0; white-space: nowrap; }
+.idet .istat .ieff { color: inherit; font-weight: inherit; margin-top: 0; }
+.idet .itype {
+  flex: none;
+  margin-left: 0;
+  font-size: 1.05rem;
+  padding-top: .1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: #e4e4e4;
+  line-height: 1.2;
+}
+.idet .idesc { font-size: 1.2rem; line-height: 1.2; color: #ececec; margin: .9rem 0; }
+/* 1.0.8: item action row, pet card, potion page, storage chevron (measured from the original) */
+.pbar { align-items: stretch; justify-content: space-between; }
+.pbar .pbox:not(.hm) { flex: 0 0 42%; justify-content: center; }
+.pbar .pbox.hm { flex: 0 0 5.6rem; min-height: 4.6rem; padding: 4px; }
+.pbar .pbox.hm img { width: 3rem; height: 3rem; object-fit: contain; }
+.pbar .pbox.hm:first-of-type { margin-left: auto; }
+.pbar .pbox + .pbox.hm { margin-left: auto; }
+.pinfo { font-size: var(--fs-md); padding-top: 2px; display: flex; flex-direction: column; gap: .2rem; }
+.pthin { height: .45rem; background: #2b2b2b; border: 1px solid #777; border-radius: 3px; overflow: hidden; }
+.pthin i { display: block; height: 100%; background: var(--orange, #e8a050); }
+.abox > b { font-size: var(--fs-md); }
+.abox > div { font-size: var(--fs-sm); }
+.abox .lock { position: absolute; left: 50%; top: 50%; width: 2.2rem; height: 2.2rem; transform: translate(-50%, -50%); }
+.pgrid .pc { display: flex; align-items: center; gap: .4rem; font-size: var(--fs-sm); }
+.pgrid .pimg { width: 2.4rem; height: 2.4rem; object-fit: contain; image-rendering: pixelated; }
+.pnav button.tri { min-width: 0; width: 3.4rem; padding: 0; display: grid; place-items: center; }
+.pnav button.tri svg { width: 1.2rem; height: 1.2rem; }
+.fbar .chev { width: 1.6rem; height: 1.1rem; vertical-align: middle; }
+.fbar .chev.up { transform: rotate(180deg); }
+.rrow { font-size: var(--fs-lg); margin: 2px 0; line-height: 1.35; }
+.abox.locked { opacity: 1; min-height: 4.4rem; }
+.abox.locked > b { opacity: .8; }
+.abox.locked .ab-d { opacity: .25; }
+/* 1.0.9: party HP bars on the Dungeons and Raids cards (as in the original) */
+.party .php { display: block; height: 4px; margin-top: 2px; border-radius: 2px; background: #3a1a1a; overflow: hidden; }
+.party .php b { display: block; height: 100%; background: #d23b3b; transform-origin: left; transition: transform .25s linear; }
+/* 1.0.10: Intercession / potion / Evo windows, uniform bottom tabs, easier CLOSE taps */
+.drk-top .idesc { margin: 4px 0 0; text-align: center; }
+.grow { text-align: left; color: #fff; }
+.grow .gnm { align-items: flex-start; text-align: left; gap: 1px; min-width: 0; }
+.grow .gnm b { font-size: var(--fs-md); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.grow .gnm small { font-size: var(--fs-xs); color: #bbb; }
+.grow .gnm small.orange { color: var(--org); }
+.grow .gct { font-size: var(--fs-lg); gap: 2px; }
+.grow .gct small { font-size: var(--fs-xs); font-weight: 600; color: #bbb; }
+.grow.dis { opacity: .6; }
+.grow:active { background: #666; }
+.trow .gnm { padding: .8rem 1rem; }
+.trow .gnm small { font-size: var(--fs-sm); color: #ddd; line-height: 1.35; }
+.evo-hero { display: flex; align-items: center; gap: .9rem; margin-bottom: .6rem; }
+.evo-hero .hport {
+  position: relative;
+  width: 4.6rem;
+  height: 4.6rem;
+  border: 2px solid #8d8d8d;
+  border-radius: 10px;
+  background: #3b3b3b;
+  padding: 4px;
+  flex: none;
+}
+.evo-hero b { font-size: var(--fs-lg); }
+.evo-cur { margin-top: .3rem; font-size: var(--fs-sm); }
+.evo-h { margin: .4rem 0 .5rem; font-size: var(--fs-md); color: #ddd; }
+.tabs button span svg { filter: none; }
+.tabs button:not(.on) span svg, .tabs button:not(.on) span img { filter: brightness(0) invert(.55); opacity: 1; }
+.tabs button:not(.on) { color: #8c8c8c; }
+.tabs button.on span svg { filter: none; }
+.tabs button.on span img { filter: brightness(0) invert(62%) sepia(85%) saturate(1400%) hue-rotate(345deg) brightness(1.02); }
+[data-act], [data-open], [data-close] { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.grow { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.tx { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button:focus, button:focus-visible { outline: none; }
+.dlg-foot .tx { min-height: 2.9rem; min-width: 4.5rem; padding: .5rem 1rem; }
+.dlg-foot { padding-left: 14px; padding-right: 14px; }
+.rrow .ar { flex: none; width: 22px; height: 12px; background: #bbb; clip-path: polygon(0 40%, 62% 40%, 62% 0, 100% 50%, 62% 100%, 62% 60%, 0 60%); }
+.rrow .pl { font-size: 1.286rem; }
+/* Market / Workshop queue row: name, a full-width progress bar, then price (left) and timer (right) */
+.wqn { min-width: 0; }
+.wqbar.bar.act, .dlg .wqbar.bar.act { height: 8px; margin: 0; background: #3f3f3f; border: 1px solid #7a7a7a; border-radius: 5px; overflow: hidden; }
+.wqbar.bar.act > i { background: var(--orange); border-radius: 4px; }
+.wqfoot { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; font-size: .88em; }
+.wqfoot .tm { flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.wqp { display: inline-flex; flex-wrap: wrap; column-gap: 8px; min-width: 0; }
+.wqp .cn { white-space: nowrap; }
+/* market and workshop queues: every row the same height. Running rows: name / progress bar + time / price */
+.wq { height: 6.6rem; }
+.wqm { gap: 4px; }
+.wqm > b, .wqdone { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: none; max-width: 100%; }
+.wqp { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wqp .cn { margin-right: 8px; }
+.wqfoot:has(.wqdone) { flex-direction: column; align-items: stretch; gap: 4px; }
+.wqm:has(.wqbar) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; align-items: center; column-gap: 8px; }
+.wqm:has(.wqbar) > b { grid-column: 1 / -1; }
+.wqm:has(.wqbar) > .wqbar { grid-area: 2 / 1; }
+.wqm:has(.wqbar) > .wqfoot { display: contents; }
+.wqm:has(.wqbar) .tm { grid-area: 2 / 2; font-size: .88em; font-variant-numeric: tabular-nums; }
+.wqm:has(.wqbar) .wqp { grid-column: 1 / -1; font-size: .88em; }
+.wqm:has(.wqbar) .wqp:empty { display: none; }
+/* a narrower picture and button leave more room for the name and the price */
+.wq .qi { width: 60px; }
+.wqa { width: 50px; }
+.wqa svg { width: 30px; height: 30px; }
+.wqm { padding: 6px 8px; }
+.wqp .cn { margin-right: 5px; gap: 2px; }
+.wqm:has(.wqbar) { grid-template-columns: minmax(36px, 1fr) auto; column-gap: 6px; }
+.rcp b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Tavern lock (original lock button beside the visitor timer): frozen list and timer, red when locked */
+.tlock {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  padding: 7px;
+  border: 1px solid var(--dim, #8a8a8a);
+  border-radius: 6px;
+  background: transparent;
+  display: grid;
+  place-items: center;
+}
+.tlock svg { width: 100%; height: 100%; }
+.tlock.on { border-color: #e03a3a; }
+.sub.lockd { color: #e03a3a; }
+/* Skip row in the menu (x30 tools) */
+.dri.skp { display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+.dri.skp .lbl { flex: none; white-space: nowrap; }
+.dri.skp button { flex: none; white-space: nowrap; padding: 6px 10px; }
+.dri.skp input {
+  width: 5em;
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: 6px 8px;
+  font: inherit;
+  color: inherit;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 6px;
+}
+.dri.skp .u { opacity: .7; }
+

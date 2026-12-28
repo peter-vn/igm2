@@ -1,0 +1,562 @@
+[
+ {
+  "id": "ActiveDeterrent",
+  "key": "activeDeterrent",
+  "name": "Active Deterrent",
+  "desc": "Use True Agony on %d enemies",
+  "rarity": 3,
+  "minDiff": 10,
+  "target": "10",
+  "cannot": null
+ },
+ {
+  "id": "AndStayDead",
+  "key": "andStayDead",
+  "name": "And Stay Dead",
+  "desc": "Defeat Ka'Bar, the Rotten %d times",
+  "rarity": 2,
+  "minDiff": 5,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "Annihilator",
+  "key": "annihilator",
+  "name": "Annihilator",
+  "desc": "Deal over %d damage in a single hit",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "({\"2\": 80, \"3\": 150, \"4\": 250, \"5\": 400, \"6\": 700, \"7\": 1000, \"8\": 1500, \"9\": 2000, \"10\": 3000, \"11\": 5000})[i] ?? 30",
+  "cannot": null
+ },
+ {
+  "id": "BotchedRitual",
+  "key": "botchedRitual",
+  "name": "Botched Ritual",
+  "desc": "Defeat Claris and Thorvus %d times",
+  "rarity": 2,
+  "minDiff": 8,
+  "target": "5",
+  "cannot": "endlessAgony"
+ },
+ {
+  "id": "ClashOfTitans",
+  "key": "clashOfTitans",
+  "name": "Clash of Titans",
+  "desc": "Defeat %d Banshee",
+  "rarity": 2,
+  "minDiff": 9,
+  "target": "((i - 9) * 25) + 50",
+  "cannot": null
+ },
+ {
+  "id": "Conqueror",
+  "key": "conqueror",
+  "name": "Conqueror",
+  "desc": "Defeat %d Sha'huri",
+  "rarity": 1,
+  "minDiff": 2,
+  "target": "(i - 1) * 1500",
+  "cannot": null
+ },
+ {
+  "id": "CoupDEtat",
+  "key": "coupDEtat",
+  "name": "Coup d'Etat",
+  "desc": "Defeat %d Archmage of Larox",
+  "rarity": 1,
+  "minDiff": 10,
+  "target": "100",
+  "cannot": null
+ },
+ {
+  "id": "CriticalHit",
+  "key": "criticalHit",
+  "name": "Critical Hit!",
+  "desc": "Perform %d Critical Hits",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "({\"1\": 100, \"2\": 300, \"3\": 1000, \"4\": 3000, \"5\": 5000, \"6\": 7500, \"7\": 10000, \"8\": 13750, \"9\": 17500, \"10\": 21250})[i] ?? 25000",
+  "cannot": null
+ },
+ {
+  "id": "CrystalClear",
+  "key": "crystalClear",
+  "name": "Crystal Clear",
+  "desc": "Avoid a status effect through Status Immunity %d times",
+  "rarity": 3,
+  "minDiff": 5,
+  "target": "(i - 4) * 25",
+  "cannot": null
+ },
+ {
+  "id": "DarknessWithin",
+  "key": "darknessWithin",
+  "name": "Darkness Within",
+  "desc": "Defeat %d Pale Hermit",
+  "rarity": 4,
+  "minDiff": 8,
+  "target": "10",
+  "cannot": null
+ },
+ {
+  "id": "Delirious",
+  "key": "delirious",
+  "name": "Delirious",
+  "desc": "Defeat %d enemies affected by Delirium",
+  "rarity": 4,
+  "minDiff": 4,
+  "target": "(i) * 25",
+  "cannot": null
+ },
+ {
+  "id": "EldritchHorror",
+  "key": "eldritchHorror",
+  "name": "Eldritch Horror",
+  "desc": "Defeat %d Avatar of the Ancient",
+  "rarity": 2,
+  "minDiff": 9,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "EndlessAgony",
+  "key": "endlessAgony",
+  "name": "Endless Agony",
+  "desc": "Defeat %d Primordial Titans",
+  "rarity": 2,
+  "minDiff": 8,
+  "target": "5",
+  "cannot": "botchedRitual"
+ },
+ {
+  "id": "Exorcism",
+  "key": "exorcism",
+  "name": "Exorcism",
+  "desc": "Defeat %d Will o' Wisps",
+  "rarity": 4,
+  "minDiff": 3,
+  "target": "(i) * 20",
+  "cannot": null
+ },
+ {
+  "id": "ExpertDuelist",
+  "key": "expertDuelist",
+  "name": "Expert Duelist",
+  "desc": "Counterattack %d times",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "(i - 3) * 1500",
+  "cannot": null
+ },
+ {
+  "id": "FallingApart",
+  "key": "fallingApart",
+  "name": "Falling Apart",
+  "desc": "Take %d damage from decay",
+  "rarity": 1,
+  "minDiff": 6,
+  "target": "(i - 5) * 5000",
+  "cannot": null
+ },
+ {
+  "id": "FastLearner",
+  "key": "fastLearner",
+  "name": "Fast Learner",
+  "desc": "Gain experience %d times with a multiplier of at least 150%%",
+  "rarity": 3,
+  "minDiff": 4,
+  "target": "(i) * 100",
+  "cannot": null
+ },
+ {
+  "id": "FromHell",
+  "key": "fromHell",
+  "name": "From Hell",
+  "desc": "Defeat %d Wicked Tribute",
+  "rarity": 2,
+  "minDiff": 10,
+  "target": "((i - 10) * 5) + 15",
+  "cannot": null
+ },
+ {
+  "id": "GodFeared",
+  "key": "godFeared",
+  "name": "God Feared",
+  "desc": "Defeat %d enemies while the Sha'huri defense system mechanism is active",
+  "rarity": 4,
+  "minDiff": 2,
+  "target": "300",
+  "cannot": null
+ },
+ {
+  "id": "HeavyArmor",
+  "key": "heavyArmor",
+  "name": "Heavy Armor",
+  "desc": "Mitigate %d damage",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "(Math.pow(1.7, i - 1) * 500.0)",
+  "cannot": null
+ },
+ {
+  "id": "HitOrMiss",
+  "key": "hitOrMiss",
+  "name": "Hit or Miss",
+  "desc": "Dodge %d times",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "(Math.pow(1.5, i - 1) * 100.0)",
+  "cannot": null
+ },
+ {
+  "id": "IceBreaker",
+  "key": "iceBreaker",
+  "name": "Ice Breaker",
+  "desc": "Defeat %d Ice Elemental",
+  "rarity": 1,
+  "minDiff": 6,
+  "target": "(i - 5) * 5",
+  "cannot": null
+ },
+ {
+  "id": "Innocence",
+  "key": "innocence",
+  "name": "Innocence",
+  "desc": "Defeat %d Dryad",
+  "rarity": 1,
+  "minDiff": 8,
+  "target": "((i - 8) * 10) + 15",
+  "cannot": null
+ },
+ {
+  "id": "ItsATrap",
+  "key": "itsATrap",
+  "name": "It's a trap",
+  "desc": "Avoid a trap %d times",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "(i) * 20",
+  "cannot": null
+ },
+ {
+  "id": "LaroxianPower",
+  "key": "laroxianPower",
+  "name": "Laroxian Power",
+  "desc": "Cast %d skills with a magic amplification of at least 60%%",
+  "rarity": 4,
+  "minDiff": 10,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "LightBringer",
+  "key": "lightBringer",
+  "name": "Light Bringer",
+  "desc": "Have a team with a total Darkness Reduction of at least %d",
+  "rarity": 1,
+  "minDiff": 3,
+  "target": "((i) * 3) - 3",
+  "cannot": null
+ },
+ {
+  "id": "LongMarch",
+  "key": "longMarch",
+  "name": "Long March",
+  "desc": "Clear %d areas in any dungeon",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "i == 1 ? 500 : (i - 1) * 3000",
+  "cannot": null
+ },
+ {
+  "id": "LuckyRoll",
+  "key": "luckyRoll",
+  "name": "Lucky Roll",
+  "desc": "Roll the highest possible damage %d times",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "(i) * 50",
+  "cannot": null
+ },
+ {
+  "id": "Marathon",
+  "key": "marathon",
+  "name": "Marathon",
+  "desc": "Clear %d areas in the Southern Grove without getting caught by the Primeval Wurm",
+  "rarity": 4,
+  "minDiff": 9,
+  "target": "60",
+  "cannot": null
+ },
+ {
+  "id": "MasterCrafter",
+  "key": "masterCrafter",
+  "name": "Master Crafter",
+  "desc": "Craft an item worth %d silver or more",
+  "rarity": 1,
+  "minDiff": 2,
+  "target": "i - 1",
+  "cannot": null
+ },
+ {
+  "id": "Medic",
+  "key": "medic",
+  "name": "Medic",
+  "desc": "Heal a total of %d HP",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "((i - 1) * 15000) + 5000",
+  "cannot": null
+ },
+ {
+  "id": "Miracle",
+  "key": "miracle",
+  "name": "Miracle",
+  "desc": "Resurrect %d dead adventurers with a skill",
+  "rarity": 3,
+  "minDiff": 9,
+  "target": "i - 6",
+  "cannot": null
+ },
+ {
+  "id": "Myopia",
+  "key": "myopia",
+  "name": "Myopia",
+  "desc": "Defeat %d Beholder",
+  "rarity": 1,
+  "minDiff": 7,
+  "target": "((i - 7) * 50) + 300",
+  "cannot": null
+ },
+ {
+  "id": "NiceTry",
+  "key": "niceTry",
+  "name": "Nice Try!",
+  "desc": "Defeat %d Mimic",
+  "rarity": 1,
+  "minDiff": 5,
+  "target": "10",
+  "cannot": null
+ },
+ {
+  "id": "Paleontologist",
+  "key": "paleontologist",
+  "name": "Paleontologist",
+  "desc": "Crack open %d Geode",
+  "rarity": 1,
+  "minDiff": 3,
+  "target": "10",
+  "cannot": null
+ },
+ {
+  "id": "Protector",
+  "key": "protector",
+  "name": "Protector",
+  "desc": "Receive %d cumulative damage",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "((i - 1) * 60000) + 10000",
+  "cannot": null
+ },
+ {
+  "id": "Psychiatrist",
+  "key": "psychiatrist",
+  "name": "Psychiatrist",
+  "desc": "Defeat %d Insane Citizen",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "1000",
+  "cannot": null
+ },
+ {
+  "id": "Pulverization",
+  "key": "pulverization",
+  "name": "Pulverization",
+  "desc": "Perform %d critical hit with a modifier over 2.5×",
+  "rarity": 3,
+  "minDiff": 7,
+  "target": "1000",
+  "cannot": null
+ },
+ {
+  "id": "RagingVolcano",
+  "key": "ragingVolcano",
+  "name": "Raging Volcano",
+  "desc": "Defeat %d Smoldering Titan",
+  "rarity": 4,
+  "minDiff": 11,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "Regicide",
+  "key": "regicide",
+  "name": "Regicide",
+  "desc": "Defeat the Slime King %d times",
+  "rarity": 2,
+  "minDiff": 3,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "Shocking",
+  "key": "shocking",
+  "name": "Shocking!",
+  "desc": "STUN enemies %d times",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "(i - 3) * 50",
+  "cannot": null
+ },
+ {
+  "id": "SlowBurn",
+  "key": "slowBurn",
+  "name": "Slow Burn",
+  "desc": "Deal %d damage with status effects",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "(i - 3) * 2500",
+  "cannot": null
+ },
+ {
+  "id": "SmartFighter",
+  "key": "smartFighter",
+  "name": "Smart Fighter",
+  "desc": "Deal %d damage with Critical Hits",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "i == 1 ? 1000 : ((i - 1) * 10000) + 5000",
+  "cannot": null
+ },
+ {
+  "id": "SmokingHot",
+  "key": "smokingHot",
+  "name": "Smoking Hot",
+  "desc": "Set enemies ABLAZE %d times",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "(i - 3) * 100",
+  "cannot": null
+ },
+ {
+  "id": "SoftAndFluffy",
+  "key": "softAndFluffy",
+  "name": "Soft and Fluffy",
+  "desc": "Defeat %d Golden Rabbit",
+  "rarity": 2,
+  "minDiff": 3,
+  "target": "(i - 2) * 5",
+  "cannot": null
+ },
+ {
+  "id": "SoothingRemedy",
+  "key": "soothingRemedy",
+  "name": "Soothing Remedy",
+  "desc": "Heal %d HP through regeneration",
+  "rarity": 1,
+  "minDiff": 6,
+  "target": "(i - 5) * 2000",
+  "cannot": null
+ },
+ {
+  "id": "SpeedyHare",
+  "key": "speedyHare",
+  "name": "Speedy Hare",
+  "desc": "Defeat %d Giant Tortoise",
+  "rarity": 1,
+  "minDiff": 8,
+  "target": "((i - 8) * 20) + 50",
+  "cannot": null
+ },
+ {
+  "id": "Spiky",
+  "key": "spiky",
+  "name": "Spiky",
+  "desc": "Deal %d damage through Retaliation",
+  "rarity": 1,
+  "minDiff": 3,
+  "target": "(i) * 5000",
+  "cannot": null
+ },
+ {
+  "id": "Student",
+  "key": "student",
+  "name": "Student",
+  "desc": "Earn a total of %d experience",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "i == 1 ? 1000 : (Math.pow(1.5, i - 1) * 5000.0)",
+  "cannot": null
+ },
+ {
+  "id": "TabulaRasa",
+  "key": "tabulaRasa",
+  "name": "Tabula Rasa",
+  "desc": "Defeat 4 or more enemies in a single turn %d times",
+  "rarity": 3,
+  "minDiff": 3,
+  "target": "(i - 2) * 10",
+  "cannot": null
+ },
+ {
+  "id": "Thalassophobia",
+  "key": "thalassophobia",
+  "name": "Thalassophobia",
+  "desc": "Defeat the horror below Blackwater Port %d times",
+  "rarity": 4,
+  "minDiff": 6,
+  "target": "5",
+  "cannot": null
+ },
+ {
+  "id": "TheEnd",
+  "key": "theEnd",
+  "name": "The End",
+  "desc": "Faint %d times",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "(i) * 15",
+  "cannot": null
+ },
+ {
+  "id": "Tormentor",
+  "key": "tormentor",
+  "name": "Tormentor",
+  "desc": "Cast an offensive skill %d times",
+  "rarity": 3,
+  "minDiff": 1,
+  "target": "i == 1 ? 100 : (i) * 500",
+  "cannot": null
+ },
+ {
+  "id": "Unscathed",
+  "key": "unscathed",
+  "name": "Unscathed",
+  "desc": "Reduce to 1 the damage of %d attacks",
+  "rarity": 3,
+  "minDiff": 3,
+  "target": "((i - 3) * 25) + 50",
+  "cannot": null
+ },
+ {
+  "id": "VampiricThirst",
+  "key": "vampiricThirst",
+  "name": "Vampiric Thirst",
+  "desc": "Restore a total of %d HP through lifesteal",
+  "rarity": 1,
+  "minDiff": 4,
+  "target": "(Math.pow(1.7, i - 3) * 5000.0)",
+  "cannot": null
+ },
+ {
+  "id": "Warrior",
+  "key": "warrior",
+  "name": "Warrior",
+  "desc": "Hit enemies %d times",
+  "rarity": 1,
+  "minDiff": 1,
+  "target": "i == 1 ? 1000 : 5000 * (i)",
+  "cannot": null
+ }
+]

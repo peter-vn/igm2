@@ -1,0 +1,138 @@
+/* 05-type-scale-team-loot.css: unified type scale, team composition, loot / report / quick sell / redeem. Files load in the order of _order.txt; a later file wins over an earlier one. */
+/* ===== unified type scale: card title 20px, secondary line 16px, small badge 12px ===== */
+.bld b { font-size: var(--fs-title); font-weight: 700; line-height: 1.2; }
+.hmid b { font-size: var(--fs-title); font-weight: 700; line-height: 1.2; }
+.hmid .hn {
+  color: #d6d6d6;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.2;
+  font-size: var(--fs-sm);
+}
+.tries { font-size: var(--fs-sub); }
+.chest small { font-size: var(--fs-xs); }
+.hrow { grid-template-columns: 74px 1fr; }
+.hrow .hgear { padding-right: 8px; }
+.hrow:has(.hgear) { grid-template-columns: 66px 1fr auto; }
+.hpt .dbw {
+  position: absolute;
+  border: 2px solid #8d8d8d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  left: 2px;
+  bottom: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border-color: #c9a24a;
+  background: #3a3322;
+}
+.hpt .dbw img { width: 100%; height: 100%; image-rendering: pixelated; }
+/* team composition */
+.team { display: grid; gap: 8px; }
+.team .hrow { background: #5a5a5a; height: 76px; align-items: stretch; }
+.slotadd {
+  width: 100%;
+  height: 76px;
+  border: 2px solid #8d8d8d;
+  border-radius: 14px;
+  background: #5a5a5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: #bbb;
+}
+.slotadd .plus { position: relative; width: 36px; height: 36px; }
+.slotadd .plus::before { content: ""; position: absolute; background: #bbb; left: 0; right: 0; top: 16px; height: 4px; }
+.slotadd .plus::after { content: ""; position: absolute; background: #bbb; top: 0; bottom: 0; left: 16px; width: 4px; }
+.petslot { display: flex; justify-content: center; margin: 14px 0 12px; }
+.slotadd.sq { width: 76px; }
+.slotadd.sq .sp-img { width: 100%; height: 100%; border: 0; border-radius: 0; background: transparent; }
+.tbtn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.tbtn .wide {
+  height: 48px;
+  font-weight: 700;
+  font-size: var(--fs-lg);
+  background: #5a5a5a;
+  border: 2px solid #8d8d8d;
+  border-radius: 12px;
+  color: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0;
+}
+.dlg-foot .rgt { margin-left: auto; }
+.itiles {
+  flex-wrap: wrap;
+  border: 2px solid #8d8d8d;
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 90px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 68px);
+  justify-content: space-between;
+  gap: 10px 8px;
+}
+.itiles .itile { width: 76px; height: 76px; flex: none; }
+.team .hrow .hn, .team .hrow strong { display: none; }
+.team .hpt { min-height: 0; }
+.team .hrow:focus-visible { outline: none; }
+.team .hmid { justify-content: center; }
+.team .hmid b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.team .hmid em { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.hrow:focus, .slotadd:focus { outline: none; }
+.dri.spd { gap: 8px; flex-wrap: nowrap; }
+.dri.spd .lbl { flex: 1; white-space: nowrap; }
+.dri.spd button { color: #eee; }
+.dri.spd button.on { border-color: var(--org, #e8922c); color: #e8922c; }
+/* loot / report / quick sell / redeem */
+.itiles.loot { border: 0; gap: 10px; min-height: 0; justify-content: flex-start; padding: 0; }
+.itiles.slain { border: 0; gap: 10px; min-height: 0; justify-content: flex-start; padding: 0; }
+.itiles.loot .itile { width: calc(25% - 8px); height: auto; aspect-ratio: 1; }
+.itiles.slain .itile { width: calc(25% - 8px); height: auto; aspect-ratio: 1; }
+.rdesc { font-style: italic; margin: 4px 0 14px; color: #e8e8e8; font-size: var(--fs-lg); }
+.rrow b { font-weight: 600; }
+.qs { display: grid; gap: 14px; justify-items: center; padding: 4px 0 8px; }
+.qrow { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; }
+.qbox {
+  min-width: 56px;
+  min-height: 52px;
+  padding: 6px 18px;
+  border: 2px solid #8d8d8d;
+  border-radius: 12px;
+  background: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.714rem;
+  color: #e8e8e8;
+}
+.qtime, .qnum { font-size: var(--fs-xl); padding: 6px 14px; }
+.qrow .itile.sm { width: 76px; height: 76px; display: block; flex: none; }
+.qarrow { width: 22px; height: 12px; background: #bbb; clip-path: polygon(0 40%, 62% 40%, 62% 0, 100% 50%, 62% 100%, 62% 60%, 0 60%); flex: none; }
+.qb {
+  width: 64px;
+  height: 56px;
+  border: 2px solid #8d8d8d;
+  border-radius: 12px;
+  background: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.qb .plus { position: relative; width: 28px; height: 28px; }
+.qb .plus::before { content: ""; position: absolute; background: #e8922c; left: 0; right: 0; top: 12px; height: 4px; }
+.qb .plus::after { content: ""; position: absolute; background: #e8922c; top: 0; bottom: 0; left: 12px; width: 4px; }
+.qrange { width: 86%; accent-color: #e8922c; height: 36px; touch-action: pan-y; }
+.gift { width: 100%; font-size: var(--fs-xl); padding: 12px 14px; border-radius: 10px; border: 2px solid #8d8d8d; background: #3a3a3a; color: #eee; }
+.rnote { font-size: var(--fs-md); margin: 10px 2px 0; text-align: center; }
+

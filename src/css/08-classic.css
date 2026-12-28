@@ -1,0 +1,241 @@
+/* 08-classic-1.2.css: 1.2.x additions: header money row, promotion, merchant, quests, raids bar, hero slots, Adventurers dock, header icons. Files load in the order of _order.txt; a later file wins over an earlier one. */
+/* classic2.css (1.2.0): the windows taken from the original game (promotion, merge/feed pets, merchant, quests, gem confirm, buy, raids bar, header money)
+   drawn in the 1.0.10 look: same greys, 2px borders, 12px corners, orange accents, the --fs-* type scale. */
+/* header: the coins share the row with the gems */
+.top { padding-bottom: 8px; }
+.top .r1 { gap: 8px; }
+.top .r3 { align-items: center; margin-top: 8px; }
+.top .r3 .r2 {
+  margin: 0 0 0 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px 9px;
+  flex-wrap: nowrap;
+  font-size: var(--fs-md);
+  line-height: 1.2;
+  font-weight: 600;
+}
+.top .r3 .r2 .cn { display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
+.top .r3 .r2 .coin { width: 16px; height: 16px; }
+@media (max-width: 380px) {
+  .top .r3 .r2 { font-size: var(--fs-sm); gap: 4px 6px; }
+  .top .r3 .r2 .coin { width: 14px; height: 14px; }
+}
+.top .r1 .brand { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-md); }
+.top .r1 .burger { padding: 0 2px; }
+.top .r1 .gembox { padding: 4px 9px; font-size: var(--fs-md); flex: none; }
+.top .r1 .gembox img { width: 18px; height: 18px; }
+.vec { display: block; fill: currentColor; }
+.vec path[fill="currentColor"] { fill: currentColor; }
+/* shared */
+.o-box { background: #3f3f3f; border: 2px solid #8d8d8d; border-radius: 12px; }
+.o-box.o-brass { border-color: #c88a3a; }
+.o-box.o-asc { background: #5a4d30; border-color: #e6c35a; }
+.o-ascn { color: #ffdb7f; }
+.o-fail { color: #e5585b; }
+.o-empty { font-style: italic; font-weight: 700; margin: 14px 0 8px; }
+.o-lvl {
+  position: absolute;
+  right: 4px;
+  bottom: 3px;
+  line-height: 1;
+  font-style: normal;
+  font-weight: 800;
+  font-size: var(--fs-sm);
+  text-shadow: 0 0 3px #000;
+}
+.o-lvl.max { color: var(--org); }
+/* rows: promotion choices, pets to feed or merge into (one row: image + level, name, optional food bar, check button) */
+.o-plist { display: flex; flex-direction: column; gap: 8px; }
+.o-prow { display: flex; align-items: stretch; min-height: 4.6rem; overflow: hidden; }
+.o-prow .o-pimg {
+  position: relative;
+  width: 4.6rem;
+  flex: none;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  border-right: 2px solid #8d8d8d;
+  background: #585858;
+  line-height: 0;
+}
+.o-prow.o-asc .o-pimg { border-color: #e6c35a; background: #6b5a3a; }
+.o-prow .o-pimg img, .o-prow .o-pimg .sp-img { width: 100%; height: auto; max-height: 100%; object-fit: contain; image-rendering: pixelated; }
+.o-prow .o-amid { flex: 1; min-width: 0; padding: 8px 10px; display: flex; flex-direction: column; justify-content: center; gap: 2px; }
+.o-prow .o-amid b { font-size: var(--fs-md); color: #fff; }
+.o-prow .o-amid > span { color: var(--org); font-size: var(--fs-sm); }
+.o-prow .o-pchk {
+  width: 4.4rem;
+  flex: none;
+  border: 0;
+  border-left: 2px solid #8d8d8d;
+  border-radius: 0;
+  background: #4a4a4a;
+  color: var(--org);
+  padding: 4px;
+  display: grid;
+  place-items: center;
+}
+.o-prow.o-asc .o-pchk { background: #6b5a3a; border-color: #e6c35a; }
+.o-prow .o-pchk:active { background: #666; }
+.o-prow .o-pchk .vec { width: 2.4rem; height: 2.4rem; }
+.o-pfood { display: flex; align-items: center; gap: 8px; margin-top: 2px; color: #ccc !important; }
+.o-pfood .o-fbar { flex: 1; height: 5px; background: #2c2c2c; border-radius: 3px; overflow: hidden; display: block; }
+.o-pfood .o-fbar i { display: block; height: 100%; background: var(--org); }
+.o-pfood small { color: #ccc; font-size: var(--fs-sm); }
+.o-mrg { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.o-mrg .itile { position: relative; flex: none; width: 4.6rem; }
+.o-mrg p { margin: 0; }
+/* the orange arrow beside the hero portrait (opens Select promotion) */
+.o-lvlup {
+  width: 4.6rem;
+  height: 4.6rem;
+  padding: 4px;
+  line-height: 0;
+  flex: none;
+  margin-left: auto;
+  align-self: center;
+  animation: lvblink 2s ease-in-out infinite;
+}
+.o-lvlup img { width: 100%; height: 100%; image-rendering: pixelated; }
+/* merchant and quests: header bars with a countdown */
+.o-mhead {
+  display: flex;
+  justify-content: space-between;
+  background: #3b3b3b;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 12px 0 6px;
+  font-size: var(--fs-md);
+}
+.o-mhead.o-mspec { background: #6b5a3a; margin-top: 12px; }
+.o-mhelp { margin: 0 0 4px; }
+.o-mgrid { margin: 4px 0 0; }
+.o-mempty { text-align: center; }
+/* quests */
+.o-qgrp { margin-top: 12px; }
+.o-qhead { margin: 0 0 6px; }
+.o-qhead b { font-size: var(--fs-xl); color: #fff; }
+.o-qhero { display: flex; justify-content: space-between; align-items: baseline; margin: 8px 0 0; }
+.o-qhn { font-size: var(--fs-md); font-weight: 700; color: #fff; }
+.o-qhn small { font-weight: 400; color: #ccc; font-size: var(--fs-sm); }
+.o-qlp { font-size: var(--fs-md); }
+.o-qprog { color: #ccc; margin-bottom: 6px; }
+.o-qprog.o-ascn { color: #ffdb7f; }
+.o-quest {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  background: #4f4f4f;
+  border: 2px solid #8d8d8d;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+.o-qmain { flex: 1; min-width: 0; }
+.o-qtop { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.o-qtop b { font-size: var(--fs-md); color: #fff; }
+.o-qrew { color: var(--org); font-weight: 700; display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
+.o-qrew img { width: 1.1rem; height: 1.1rem; image-rendering: pixelated; }
+.o-qbar { height: 6px; background: #222; border-radius: 3px; overflow: hidden; margin: 6px 0; }
+.o-qbar i { display: block; height: 100%; background: var(--org); }
+.o-qdesc { color: #ddd; font-size: var(--fs-sm); }
+.o-qclaim {
+  flex: none;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  color: var(--org);
+  font-weight: 700;
+  font-size: var(--fs-md);
+}
+.o-qclaim img { width: 1.6rem; height: 1.6rem; image-rendering: pixelated; }
+/* buy window and gem confirm */
+.o-buy { display: flex; justify-content: center; margin: 10px 0; }
+.o-buymoney { padding: 6px 14px; min-width: 4.6rem; display: flex; justify-content: center; font-size: var(--fs-md); font-weight: 700; }
+.o-buymoney .cn { display: inline-flex; align-items: center; gap: 3px; margin: 3px 6px; }
+.o-gemconf { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; color: var(--org); font-size: var(--fs-lg); font-weight: 700; }
+.o-gemconf img { width: 1.8rem; height: 1.8rem; image-rendering: pixelated; }
+.o-gemask .o-gemconf { margin: 10px 0 6px; }
+.o-gemask p { white-space: pre-line; }
+/* raids: NEW TRIES IN bar (stays above the bottom tabs) */
+.o-raidpad { height: 3.4rem; }
+.o-raidbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: var(--tabh, calc(62px + env(safe-area-inset-bottom)));
+  z-index: 5;
+  padding: 8px 14px;
+  background: #2b2b2b;
+}
+.o-raidbar > div { display: flex; justify-content: space-between; background: #3b3b3b; border-radius: 8px; padding: 6px 12px; font-weight: 700; }
+@media (min-width: 640px) {
+  .o-raidbar { left: 50%; right: auto; width: min(640px, 100vw); transform: translateX(-50%); }
+}
+/* 1.2.2: hero window equipment slots (the icon sits inside the frame, 0.2857rem padding like the original), blinking promotion arrow */
+.slotb {
+  width: 3.4rem;
+  height: 3.4rem;
+  padding: 4px;
+  border: 2px solid #8d8d8d;
+  border-radius: 10px;
+  background: #4d4d4d;
+  box-sizing: border-box;
+  overflow: hidden;
+  line-height: 0;
+}
+.slotb .sp-img { width: 100%; height: 100%; border: 0; border-radius: 6px; background: transparent; }
+.slotb .sp-img img { object-fit: contain; }
+@keyframes lvblink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+/* in the hero window the arrow covers the whole portrait (as in the original) */
+.hp { position: relative; }
+.hp > .o-lvlup {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6.286rem;
+  height: 6.286rem;
+  margin: 0;
+  padding: 4px;
+  background: rgba(0,0,0,.25);
+  border: 2px solid #c88a3a;
+  border-radius: 14px;
+  box-sizing: border-box;
+  z-index: 2;
+}
+@keyframes lvblink { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+/* Adventurers: the Order / Dismiss bar is docked on the bottom navigation, closed until the arrow is pressed */
+body:not(.desk) .hbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: var(--tabh, calc(64px + env(safe-area-inset-bottom)));
+  max-width: 640px;
+  margin: 0 auto;
+  z-index: 6;
+  background: #2b2b2b;
+  border-radius: 12px 12px 0 0;
+  padding: 0 12px 0;
+}
+body:not(.desk) .hmenu { border-radius: 12px 12px 0 0; }
+.hcmd { padding: 10px 0 12px; }
+body:not(.desk) main:has(.hbar) { padding-bottom: calc(var(--tabh, 64px) + 44px); }
+body:not(.desk) main:has(.hcmd) { padding-bottom: calc(var(--tabh, 64px) + 116px); }
+.pbox.hm img { filter: invert(1) brightness(1.1); }
+.hcmd .wide { flex: 0 1 11rem; width: auto; text-align: center; justify-content: center; }
+/* 1.2.6: header icon buttons: the image sits exactly in the middle of the square (the inline span left a text line gap above it) */
+.top .sq { display: grid; place-items: center; padding: 0; line-height: 0; }
+.top .sq > span { display: grid; place-items: center; width: 100%; height: 100%; line-height: 0; font-size: 0; }
+.top .sq img { width: 70%; height: 70%; max-width: 100%; margin: 0; display: block; object-fit: contain; }
+.top .gembox { display: inline-flex; align-items: center; justify-content: center; gap: 6px; line-height: 1; }
+.top .gembox > span { display: inline-flex; align-items: center; line-height: 0; }
+.top .gembox img { margin: 0; vertical-align: baseline; }
+.top .gembox b { line-height: 1; }
+.hrow.guest[data-open] { cursor: pointer; }
+
+body{padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px))}

@@ -1,0 +1,5949 @@
+[
+ {
+  "key": "ACTIVE_NONE",
+  "ordinal": 0,
+  "nameKey": "active_none_name",
+  "descKey": "active_none_description",
+  "name": "—",
+  "kind": "active",
+  "desc": "No active ability"
+ },
+ {
+  "key": "ACTIVE_MIGHTY_STRIKE",
+  "ordinal": 1,
+  "nameKey": "active_mighty_strike_name",
+  "descKey": "active_mighty_strike_description",
+  "name": "Mighty Strike",
+  "kind": "active",
+  "switchCase": 2,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy for 200% damage"
+ },
+ {
+  "key": "ACTIVE_CRUSHING_STRIKE",
+  "ordinal": 2,
+  "nameKey": "active_crushing_strike_name",
+  "descKey": "active_crushing_strike_description",
+  "name": "Crushing Strike",
+  "kind": "active",
+  "switchCase": 3,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy for 250% damage"
+ },
+ {
+  "key": "ACTIVE_TAUNT_I",
+  "ordinal": 3,
+  "nameKey": "active_taunt_i_name",
+  "descKey": "active_taunt_i_description",
+  "name": "Taunt",
+  "kind": "active",
+  "switchCase": 4,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS an enemy for 2 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_TAUNT_II",
+  "ordinal": 4,
+  "nameKey": "active_taunt_ii_name",
+  "descKey": "active_taunt_ii_description",
+  "name": "Taunt II",
+  "kind": "active",
+  "switchCase": 5,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 4,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS an enemy for 4 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_TAUNT_III",
+  "ordinal": 5,
+  "nameKey": "active_taunt_iii_name",
+  "descKey": "active_taunt_iii_description",
+  "name": "Taunt III",
+  "kind": "active",
+  "switchCase": 6,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 8,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS an enemy for 8 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_TAUNT_IV",
+  "ordinal": 6,
+  "nameKey": "active_taunt_iv_name",
+  "descKey": "active_taunt_iv_description",
+  "name": "Taunt IV",
+  "kind": "active",
+  "switchCase": 7,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 6,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 8,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS an enemy for 8 turns, then strikes it for 600% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_EN_GARDE",
+  "ordinal": 7,
+  "nameKey": "active_en_garde_name",
+  "descKey": "active_en_garde_description",
+  "name": "En Garde",
+  "kind": "active",
+  "switchCase": 8,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "pre": [
+   {
+    "op": "apply_status_self",
+    "type": "DEFENSIVE_STANCE",
+    "turns": 999,
+    "prob": 1
+   }
+  ],
+  "desc": "Gains DEFENSIVE STANCE, then strikes an enemy for 200% damage.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed"
+ },
+ {
+  "key": "ACTIVE_OVERWHELM",
+  "ordinal": 8,
+  "nameKey": "active_overwhelm_name",
+  "descKey": "active_overwhelm_description",
+  "name": "Overwhelm",
+  "kind": "active",
+  "switchCase": 9,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.7
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy for 300% damage. Then, it has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_DECIMATE_I",
+  "ordinal": 9,
+  "nameKey": "active_decimate_i_name",
+  "descKey": "active_decimate_i_description",
+  "name": "Decimate",
+  "kind": "active",
+  "switchCase": 10,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.7
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all enemies for 300% damage. Then, each has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_DECIMATE_II",
+  "ordinal": 10,
+  "nameKey": "active_decimate_ii_name",
+  "descKey": "active_decimate_ii_description",
+  "name": "Decimate II",
+  "kind": "active",
+  "switchCase": 11,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all enemies for 300% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_DECIMATE_III",
+  "ordinal": 11,
+  "nameKey": "active_decimate_iii_name",
+  "descKey": "active_decimate_iii_description",
+  "name": "Decimate III",
+  "kind": "active",
+  "switchCase": 12,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 4,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all enemies for 400% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_CONDEMN",
+  "ordinal": 12,
+  "nameKey": "active_condemn_name",
+  "descKey": "active_condemn_description",
+  "name": "Condemn",
+  "kind": "active",
+  "switchCase": 13,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "SILENCE an enemy for 1 turn, then strikes it for 250% damage.\n\nSILENCE: the unit can't gain any mana"
+ },
+ {
+  "key": "ACTIVE_CONDEMN_ALL_I",
+  "ordinal": 13,
+  "nameKey": "active_condemn_all_i_name",
+  "descKey": "active_condemn_all_i_description",
+  "name": "Condemn All",
+  "kind": "active",
+  "switchCase": 14,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "SILENCE all enemies for 1 turn, then strikes them for 250% damage.\n\nSILENCE: the unit can't gain any mana"
+ },
+ {
+  "key": "ACTIVE_CONDEMN_ALL_II",
+  "ordinal": 14,
+  "nameKey": "active_condemn_all_ii_name",
+  "descKey": "active_condemn_all_ii_description",
+  "name": "Condemn All II",
+  "kind": "active",
+  "switchCase": 15,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "SILENCE all enemies for 2 turn, then strikes them for 250% damage.\n\nSILENCE: the unit can't gain any mana"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_I",
+  "ordinal": 15,
+  "nameKey": "active_barrage_i_name",
+  "descKey": "active_barrage_i_description",
+  "name": "Barrage",
+  "kind": "active",
+  "switchCase": 16,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 2
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 2 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_II",
+  "ordinal": 16,
+  "nameKey": "active_barrage_ii_name",
+  "descKey": "active_barrage_ii_description",
+  "name": "Barrage II",
+  "kind": "active",
+  "switchCase": 17,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 3
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "damage_amp_if": {
+   "class": "EldritchAlchemist",
+   "has_status": "FEEBLE_TETHER",
+   "then": 3,
+   "else": 1
+  },
+  "desc": "Fires an arrow at 3 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_III",
+  "ordinal": 17,
+  "nameKey": "active_barrage_iii_name",
+  "descKey": "active_barrage_iii_description",
+  "name": "Barrage III",
+  "kind": "active",
+  "switchCase": 18,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 4
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 4 random enemies"
+ },
+ {
+  "key": "ACTIVE_FOCUSED_BARRAGE",
+  "ordinal": 18,
+  "nameKey": "active_focused_barrage_name",
+  "descKey": "active_focused_barrage_description",
+  "name": "Focused Barrage",
+  "kind": "active",
+  "switchCase": 24,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires two arrows at each enemy, with 50% reduced damage."
+ },
+ {
+  "key": "ACTIVE_BARRAGE_IV",
+  "ordinal": 19,
+  "nameKey": "active_barrage_iv_name",
+  "descKey": "active_barrage_iv_description",
+  "name": "Barrage IV",
+  "kind": "active",
+  "switchCase": 19,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 5
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 5 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_V",
+  "ordinal": 20,
+  "nameKey": "active_barrage_v_name",
+  "descKey": "active_barrage_v_description",
+  "name": "Barrage V",
+  "kind": "active",
+  "switchCase": 20,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 6
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 6 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_VI",
+  "ordinal": 21,
+  "nameKey": "active_barrage_vi_name",
+  "descKey": "active_barrage_vi_description",
+  "name": "Barrage VI",
+  "kind": "active",
+  "switchCase": 21,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 7
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 7 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_VII",
+  "ordinal": 22,
+  "nameKey": "active_barrage_vii_name",
+  "descKey": "active_barrage_vii_description",
+  "name": "Barrage VII",
+  "kind": "active",
+  "switchCase": 22,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 9
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 9 random enemies"
+ },
+ {
+  "key": "ACTIVE_BARRAGE_VIII",
+  "ordinal": 23,
+  "nameKey": "active_barrage_viii_name",
+  "descKey": "active_barrage_viii_description",
+  "name": "Barrage VIII",
+  "kind": "active",
+  "switchCase": 23,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 11
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 11 random enemies"
+ },
+ {
+  "key": "ACTIVE_INCINERATE",
+  "ordinal": 24,
+  "nameKey": "active_incinerate_name",
+  "descKey": "active_incinerate_description",
+  "name": "Incinerate",
+  "kind": "active",
+  "switchCase": 25,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Sets all enemies ABLAZE for 1 turn and deals 200% damage to them.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_INCINERATE_II",
+  "ordinal": 25,
+  "nameKey": "active_incinerate_ii_name",
+  "descKey": "active_incinerate_ii_description",
+  "name": "Incinerate II",
+  "kind": "active",
+  "switchCase": 26,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Sets all enemies ABLAZE for 1 turn and deals 300% damage to them.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_SUBLIMATE",
+  "ordinal": 26,
+  "nameKey": "active_sublimate_name",
+  "descKey": "active_sublimate_description",
+  "name": "Sublimate",
+  "kind": "active",
+  "switchCase": 27,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": "all_enemies",
+    "damageAmp": 1.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "FROZEN",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Sets all enemies ABLAZE for 1 turn and deals 170% damage to them. Then, FREEZE all enemies for 2 turns and deals 170% damage to them.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_BACKSTAB_I",
+  "ordinal": 27,
+  "nameKey": "active_backstab_i_name",
+  "descKey": "active_backstab_i_description",
+  "name": "Backstab",
+  "kind": "active",
+  "switchCase": 28,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 1.5,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy.\nCritical hit bonus damage × 1.5"
+ },
+ {
+  "key": "ACTIVE_BACKSTAB_II",
+  "ordinal": 28,
+  "nameKey": "active_backstab_ii_name",
+  "descKey": "active_backstab_ii_description",
+  "name": "Backstab II",
+  "kind": "active",
+  "switchCase": 29,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 2,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy.\nCritical hit bonus damage × 2"
+ },
+ {
+  "key": "ACTIVE_BACKSTAB_III",
+  "ordinal": 29,
+  "nameKey": "active_backstab_iii_name",
+  "descKey": "active_backstab_iii_description",
+  "name": "Backstab III",
+  "kind": "active",
+  "switchCase": 30,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy.\nCritical hit bonus damage × 3"
+ },
+ {
+  "key": "ACTIVE_UMBRAL_STRIKE_I",
+  "ordinal": 30,
+  "nameKey": "active_umbral_strike_i_name",
+  "descKey": "active_umbral_strike_i_description",
+  "name": "Umbral Strike",
+  "kind": "active",
+  "switchCase": 31,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": {
+     "dark_mult": 2
+    },
+    "critAmp": 1.5,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy for [200% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
+ },
+ {
+  "key": "ACTIVE_UMBRAL_STRIKE_II",
+  "ordinal": 31,
+  "nameKey": "active_umbral_strike_ii_name",
+  "descKey": "active_umbral_strike_ii_description",
+  "name": "Umbral Strike II",
+  "kind": "active",
+  "switchCase": 32,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": {
+     "dark_mult": 5
+    },
+    "critAmp": 1.5,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy for [500% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
+ },
+ {
+  "key": "ACTIVE_UMBRAL_STRIKE_III",
+  "ordinal": 32,
+  "nameKey": "active_umbral_strike_iii_name",
+  "descKey": "active_umbral_strike_iii_description",
+  "name": "Umbral Strike III",
+  "kind": "active",
+  "switchCase": 33,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": {
+     "dark_mult": 6
+    },
+    "critAmp": 2,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy for [600% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 2"
+ },
+ {
+  "key": "ACTIVE_ECLIPSE_I",
+  "ordinal": 33,
+  "nameKey": "active_eclipse_i_name",
+  "descKey": "active_eclipse_i_description",
+  "name": "Eclipse",
+  "kind": "active",
+  "switchCase": 34,
+  "steps": [
+   {
+    "target": "lowest_absolute_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": true,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs the lowest health enemy. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+ },
+ {
+  "key": "ACTIVE_ECLIPSE_II",
+  "ordinal": 34,
+  "nameKey": "active_eclipse_ii_name",
+  "descKey": "active_eclipse_ii_description",
+  "name": "Eclipse II",
+  "kind": "active",
+  "switchCase": 35,
+  "steps": [
+   {
+    "target": "lowest_relative_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0.1,
+    "recastOnKill": true,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 10% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+ },
+ {
+  "key": "ACTIVE_ECLIPSE_III",
+  "ordinal": 35,
+  "nameKey": "active_eclipse_iii_name",
+  "descKey": "active_eclipse_iii_description",
+  "name": "Eclipse III",
+  "kind": "active",
+  "switchCase": 36,
+  "steps": [
+   {
+    "target": "lowest_relative_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0.2,
+    "recastOnKill": true,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 20% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+ },
+ {
+  "key": "ACTIVE_ECLIPSE_IV",
+  "ordinal": 36,
+  "nameKey": "active_eclipse_iv_name",
+  "descKey": "active_eclipse_iv_description",
+  "name": "Eclipse IV",
+  "kind": "active",
+  "switchCase": 37,
+  "steps": [
+   {
+    "target": "lowest_relative_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0.25,
+    "recastOnKill": true,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 25% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+ },
+ {
+  "key": "ACTIVE_FEINT",
+  "ordinal": 37,
+  "nameKey": "active_feint_name",
+  "descKey": "active_feint_description",
+  "name": "Feint",
+  "kind": "active",
+  "switchCase": 38,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 1.5,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Feigns a movement and strikes unexpectedly, dealing 100% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_PETRIFYING_MELODY",
+  "ordinal": 38,
+  "nameKey": "active_petrifying_melody_name",
+  "descKey": "active_petrifying_melody_description",
+  "name": "Petrifying Melody",
+  "kind": "active",
+  "switchCase": 39,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 1.5,
+    "healing": false,
+    "status": {
+     "type": "PETRIFY",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Plays a string of notes with his lute, dealing 100% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn."
+ },
+ {
+  "key": "ACTIVE_THOUSAND_CUTS",
+  "ordinal": 39,
+  "nameKey": "active_thousand_cuts_name",
+  "descKey": "active_thousand_cuts_description",
+  "name": "Thousand Cuts",
+  "kind": "active",
+  "switchCase": 40,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": {
+     "type": "BLEED",
+     "turns": 0,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy and applies a charges of BLEED for every 3 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "bleedPer": 3
+ },
+ {
+  "key": "ACTIVE_THOUSAND_CUTS_II",
+  "ordinal": 40,
+  "nameKey": "active_thousand_cuts_ii_name",
+  "descKey": "active_thousand_cuts_ii_description",
+  "name": "Thousand Cuts III",
+  "kind": "active",
+  "switchCase": 41,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": {
+     "type": "BLEED",
+     "turns": 0,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stabs an enemy and applies a charges of BLEED for every 2 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "bleedPer": 2
+ },
+ {
+  "key": "ACTIVE_ENERGY_BURST_I",
+  "ordinal": 41,
+  "nameKey": "active_energy_burst_i_name",
+  "descKey": "active_energy_burst_i_description",
+  "name": "Energy Burst",
+  "kind": "active",
+  "switchCase": 42,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 150% damage"
+ },
+ {
+  "key": "ACTIVE_ENERGY_BURST_II",
+  "ordinal": 42,
+  "nameKey": "active_energy_burst_ii_name",
+  "descKey": "active_energy_burst_ii_description",
+  "name": "Energy Burst II",
+  "kind": "active",
+  "switchCase": 43,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 200% damage"
+ },
+ {
+  "key": "ACTIVE_FIRE_BURST",
+  "ordinal": 43,
+  "nameKey": "active_fire_burst_name",
+  "descKey": "active_fire_burst_description",
+  "name": "Fire Burst",
+  "kind": "active",
+  "switchCase": 44,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 200% damage and sets it ABLAZE for one turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_FIREBALL",
+  "ordinal": 44,
+  "nameKey": "active_fireball_name",
+  "descKey": "active_fireball_description",
+  "name": "Fireball",
+  "kind": "active",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 200% damage to all enemies and sets them ABLAZE for one turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_METEOR_I",
+  "ordinal": 45,
+  "nameKey": "active_meteor_i_name",
+  "descKey": "active_meteor_i_description",
+  "name": "Meteor",
+  "kind": "active",
+  "switchCase": 46,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 230% damage to all enemies and sets them ABLAZE for one turn. ABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_METEOR_II",
+  "ordinal": 46,
+  "nameKey": "active_meteor_ii_name",
+  "descKey": "active_meteor_ii_description",
+  "name": "Meteor II",
+  "kind": "active",
+  "switchCase": 47,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 230% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_HEAL",
+  "ordinal": 47,
+  "nameKey": "active_heal_name",
+  "descKey": "active_heal_description",
+  "name": "Heal",
+  "kind": "active",
+  "switchCase": 48,
+  "steps": [
+   {
+    "target": "lowest_relative_ally",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Heals the ally with the lowest health for 100% damage"
+ },
+ {
+  "key": "ACTIVE_MASS_HEAL_I",
+  "ordinal": 48,
+  "nameKey": "active_mass_heal_i_name",
+  "descKey": "active_mass_heal_i_description",
+  "name": "Mass Heal",
+  "kind": "active",
+  "switchCase": 49,
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Heals every ally for 100% damage"
+ },
+ {
+  "key": "ACTIVE_MASS_HEAL_II",
+  "ordinal": 49,
+  "nameKey": "active_mass_heal_ii_name",
+  "descKey": "active_mass_heal_ii_description",
+  "name": "Mass Heal II",
+  "kind": "active",
+  "switchCase": 50,
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "REGENERATION",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Heals every ally for 100% damage, then grants them REGENERATION for 2 turns\n\nREGENERATION: when its turn starts, the unit heals for 6% of its max HP"
+ },
+ {
+  "key": "ACTIVE_MASS_HEAL_III",
+  "ordinal": 50,
+  "nameKey": "active_mass_heal_iii_name",
+  "descKey": "active_mass_heal_iii_description",
+  "name": "Mass Heal III",
+  "kind": "active",
+  "switchCase": 51,
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "REGENERATION",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Heals every ally for 115% damage, then grants them REGENERATION for 3 turns\n\nREGENERATION: when its turn starts, the unit heals for 6% of its max HP"
+ },
+ {
+  "key": "ACTIVE_RESTORATION_I",
+  "ordinal": 51,
+  "nameKey": "active_restoration_i_name",
+  "descKey": "active_restoration_i_description",
+  "name": "Restoration",
+  "kind": "active",
+  "switchCase": 52,
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "REGENERATION",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0.04
+   }
+  ],
+  "desc": "Heals every ally for 115% damage with a 4% chance to resurrect them, then grants them REGENERATION for 3 turns\n\nREGENERATION: when its turn starts, the unit heals for 6% of its max HP"
+ },
+ {
+  "key": "ACTIVE_RESTORATION_II",
+  "ordinal": 52,
+  "nameKey": "active_restoration_ii_name",
+  "descKey": "active_restoration_ii_description",
+  "name": "Restoration II",
+  "kind": "active",
+  "switchCase": 53,
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 2.6,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "REGENERATION",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0.06
+   }
+  ],
+  "desc": "Heals every ally for 130% damage with a 6% chance to resurrect them, then grants them REGENERATION for 3 turns\n\nREGENERATION: when its turn starts, the unit heals for 6% of its max HP"
+ },
+ {
+  "key": "ACTIVE_CURSE_I",
+  "ordinal": 53,
+  "nameKey": "active_curse_i_name",
+  "descKey": "active_curse_i_description",
+  "name": "Curse",
+  "kind": "active",
+  "switchCase": 54,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "LESSER_CURSE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 300% damage and inflicts LESSER CURSE on them. LESSER CURSE: When the unit dies, a Zombie spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+ },
+ {
+  "key": "ACTIVE_CURSE_II",
+  "ordinal": 54,
+  "nameKey": "active_curse_ii_name",
+  "descKey": "active_curse_ii_description",
+  "name": "Curse II",
+  "kind": "active",
+  "switchCase": 55,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3.25,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "CURSE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 325% damage and inflicts CURSE on them.\n\nCURSE: When the unit dies, a Skeleton spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn and is twice as likely to be chosen as target. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+ },
+ {
+  "key": "ACTIVE_CURSE_III",
+  "ordinal": 55,
+  "nameKey": "active_curse_iii_name",
+  "descKey": "active_curse_iii_description",
+  "name": "Curse III",
+  "kind": "active",
+  "switchCase": 56,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "GREATER_CURSE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 350% damage and inflicts GREATER CURSE on them.\n\nGREATER CURSE: When the unit dies, a Bone Horror spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn and is three times as likely to be chosen as target. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+ },
+ {
+  "key": "ACTIVE_CURSE_IV",
+  "ordinal": 56,
+  "nameKey": "active_curse_iv_name",
+  "descKey": "active_curse_iv_description",
+  "name": "Curse IV",
+  "kind": "active",
+  "switchCase": 57,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3.75,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "OMINOUS_CURSE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts an enemy for 375% damage and inflicts OMINOUS CURSE on them.\n\nOMINOUS CURSE: When the unit dies, a Bone Nightmare spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target and has a 35% counterattack chance. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+ },
+ {
+  "key": "ACTIVE_CURSE_V",
+  "ordinal": 57,
+  "nameKey": "active_curse_v_name",
+  "descKey": "active_curse_v_description",
+  "name": "Curse V",
+  "kind": "active",
+  "switchCase": 58,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 2
+    },
+    "damageAmp": 4,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABHORRENT_CURSE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bursts 2 enemies for 400% damage and inflicts ABHORRENT CURSE on them.\n\nABHORRENT CURSE: When the unit dies, a Bone Hydra spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target, has a 35% counterattack chance and deals 50 physical retaliation damages to melee attackers. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+ },
+ {
+  "key": "ACTIVE_FLAY",
+  "ordinal": 58,
+  "nameKey": "active_flay_name",
+  "descKey": "active_flay_description",
+  "name": "Flay",
+  "kind": "active",
+  "switchCase": 59,
+  "steps": [
+   {
+    "target": "random_except_self",
+    "damageAmp": 10,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": false,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes a unit for 1000% damage. Range is always melee."
+ },
+ {
+  "key": "ACTIVE_ANNIHILATE",
+  "ordinal": 59,
+  "nameKey": "active_annihilate_name",
+  "descKey": "active_annihilate_description",
+  "name": "Annihilate",
+  "kind": "active",
+  "switchCase": 60,
+  "steps": [
+   {
+    "target": "all_except_self",
+    "damageAmp": 10,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": false,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all units for 1000% damage. Range is always melee."
+ },
+ {
+  "key": "ACTIVE_OBLITERATE",
+  "ordinal": 60,
+  "nameKey": "active_obliterate_name",
+  "descKey": "active_obliterate_description",
+  "name": "Obliterate",
+  "kind": "active",
+  "switchCase": 61,
+  "steps": [
+   {
+    "target": "all_except_self",
+    "damageAmp": 20,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": false,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all units for 2000% damage. Range is always melee."
+ },
+ {
+  "key": "ACTIVE_EXTIRPATE",
+  "ordinal": 61,
+  "nameKey": "active_extirpate_name",
+  "descKey": "active_extirpate_description",
+  "name": "Extirpate",
+  "kind": "active",
+  "switchCase": 62,
+  "steps": [
+   {
+    "target": "all_except_self",
+    "damageAmp": 30,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": false,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all units for 3000% damage. Range is always melee."
+ },
+ {
+  "key": "ACTIVE_WHIP_AND_TEAR",
+  "ordinal": 62,
+  "nameKey": "active_whip_and_tear_name",
+  "descKey": "active_whip_and_tear_description",
+  "name": "Whip and Tear",
+  "kind": "active",
+  "switchCase": 63,
+  "steps": [
+   {
+    "target": "all_except_self",
+    "damageAmp": 30,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": false,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": "random_except_self",
+    "damageAmp": 30,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes all units for 3000% damage. Range is always melee. Then, whips a surviving enemy for 3000% damage."
+ },
+ {
+  "key": "ACTIVE_STOMP",
+  "ordinal": 63,
+  "nameKey": "active_stomp_name",
+  "descKey": "active_stomp_description",
+  "name": "Stomp",
+  "kind": "active",
+  "switchCase": 64,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Stomps the ground, dealing damage to all enemies and stunning them for 1 turn\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_ESCAPE",
+  "ordinal": 64,
+  "nameKey": "active_escape_name",
+  "descKey": "active_escape_description",
+  "name": "Escape",
+  "kind": "active",
+  "switchCase": 65,
+  "steps": [],
+  "pre": [
+   {
+    "op": "remove_self_from_fight"
+   }
+  ],
+  "desc": "Escapes from the fight"
+ },
+ {
+  "key": "ACTIVE_SOOTHING_WINDS",
+  "ordinal": 65,
+  "nameKey": "active_soothing_winds_name",
+  "descKey": "active_soothing_winds_description",
+  "name": "Soothing Winds",
+  "kind": "active",
+  "switchCase": 66,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 3,
+     "prob": 0.6
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Enemies have a 60% probability of being stunned for 3 turns. Then, they are dealt 100% damage\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_QUICKSAND_GRASP",
+  "ordinal": 66,
+  "nameKey": "active_quicksand_grasp_name",
+  "descKey": "active_quicksand_grasp_description",
+  "name": "Quicksand Grasp",
+  "kind": "active",
+  "switchCase": 67,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 4,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deal double damage. The target is then silenced for 4 turns\n\nSILENCE: the unit can't gain any mana."
+ },
+ {
+  "key": "ACTIVE_SANDSTORM",
+  "ordinal": 67,
+  "nameKey": "active_sandstorm_name",
+  "descKey": "active_sandstorm_description",
+  "name": "Sandstorm",
+  "kind": "active",
+  "switchCase": 68,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 5,
+     "prob": 0.8
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Enemies have 80% chance of being SILENCED for 5 turns. Then, they are dealt 50% damage\n\nSILENCE: the unit can't gain any mana"
+ },
+ {
+  "key": "ACTIVE_RESTORE_ORDER",
+  "ordinal": 68,
+  "nameKey": "active_restore_order_name",
+  "descKey": "active_restore_order_description",
+  "name": "Restore Order",
+  "kind": "active",
+  "switchCase": 69,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.9,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 90% damage to all enemies"
+ },
+ {
+  "key": "ACTIVE_PROTECT_THE_WEAK",
+  "ordinal": 69,
+  "nameKey": "active_protect_the_weak_name",
+  "descKey": "active_protect_the_weak_description",
+  "name": "Protect the Weak",
+  "kind": "active",
+  "switchCase": 70,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS all enemies for 2 turns. Then, they are dealt 10% damage\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_STATIC_SURGE",
+  "ordinal": 70,
+  "nameKey": "active_static_surge_name",
+  "descKey": "active_static_surge_description",
+  "name": "Static Surge",
+  "kind": "active",
+  "switchCase": 71,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.5
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 250% damage to all enemies. Then, they have 50% chance of being stunned for one turn\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_ARCANE_STRIKE",
+  "ordinal": 71,
+  "nameKey": "active_arcane_strike_name",
+  "descKey": "active_arcane_strike_description",
+  "name": "Arcane Strike",
+  "kind": "active",
+  "switchCase": 72,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 4,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 400% damage to a random enemy."
+ },
+ {
+  "key": "ACTIVE_FLINTLOCK_SHOT",
+  "ordinal": 72,
+  "nameKey": "active_flintlock_shot_name",
+  "descKey": "active_flintlock_shot_description",
+  "name": "Flintlock Shot",
+  "kind": "active",
+  "switchCase": 73,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 200% damage to a random enemy and set them ABLAZE.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_ICE_TOMB",
+  "ordinal": 73,
+  "nameKey": "active_ice_tomb_name",
+  "descKey": "active_ice_tomb_description",
+  "name": "Ice Tomb",
+  "kind": "active",
+  "switchCase": 74,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 10,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "FROZEN",
+     "turns": 20,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 1000% damage to a random enemy. Then, FREEZES it for 10 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_FROZEN_BREATH",
+  "ordinal": 74,
+  "nameKey": "active_frozen_breath_name",
+  "descKey": "active_frozen_breath_description",
+  "name": "Frozen Breath",
+  "kind": "active",
+  "switchCase": 75,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "FROZEN",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 100% damage to all enemies. Then, FREEZES them for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_ARCANE_BARRAGE",
+  "ordinal": 75,
+  "nameKey": "active_arcane_barrage_name",
+  "descKey": "active_arcane_barrage_description",
+  "name": "Arcane Barrage",
+  "kind": "active",
+  "switchCase": 76,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 12
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Shoots 12 magic missiles at random enemies, each dealing 100% damage"
+ },
+ {
+  "key": "ACTIVE_DESERT_JUDGEMENT",
+  "ordinal": 76,
+  "nameKey": "active_desert_judgement_name",
+  "descKey": "active_desert_judgement_description",
+  "name": "Desert Judgement",
+  "kind": "active",
+  "switchCase": 77,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 4
+    },
+    "damageAmp": 1.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Attacks 4 random enemies, with each attack doing 150% damage"
+ },
+ {
+  "key": "ACTIVE_DISEMBODY",
+  "ordinal": 77,
+  "nameKey": "active_disembody_name",
+  "descKey": "active_disembody_description",
+  "name": "Disembody",
+  "kind": "active",
+  "switchCase": 78,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1111,
+    "critAmp": 0.66,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 7777 magic damage to all enemies. Cannot be dodged."
+ },
+ {
+  "key": "ACTIVE_PANDEMONIUM",
+  "ordinal": 78,
+  "nameKey": "active_pandemonium_name",
+  "descKey": "active_pandemonium_description",
+  "name": "Pandemonium",
+  "kind": "active",
+  "switchCase": 79,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.75,
+    "critAmp": 0.66,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 75% physical damage to all enemies."
+ },
+ {
+  "key": "ACTIVE_ARCANE_DIFFUSION",
+  "ordinal": 79,
+  "nameKey": "active_arcane_diffusion_name",
+  "descKey": "active_arcane_diffusion_description",
+  "name": "Arcane Diffusion",
+  "kind": "active",
+  "switchCase": 81,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.4,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 40% magic damage to all enemies. Applies on hit status effects."
+ },
+ {
+  "key": "ACTIVE_FRAGMENTATION",
+  "ordinal": 80,
+  "nameKey": "active_fragmentation_name",
+  "descKey": "active_fragmentation_description",
+  "name": "Fragmentation",
+  "kind": "active",
+  "switchCase": 80,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 5
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "pre": [
+   {
+    "op": "damage_self",
+    "amount": 5000,
+    "min_hp": 1
+   },
+   {
+    "op": "log_bad",
+    "key": "log_the_cultist_rebels_fragmentation"
+   },
+   {
+    "op": "lifesteal_override",
+    "amount": 1000,
+    "note": "dealDamage đặt hút máu = 1000 cho kỹ năng này"
+   }
+  ],
+  "desc": "Loses 5000 HP. Then, shoots 5 marble splinters at random enemies, each dealing 100% damage. Heal for 1000 HP for every fragment that hits the target. Caster's HP can't be reduced below 1 with this ability."
+ },
+ {
+  "key": "ACTIVE_SACRIFICE",
+  "ordinal": 81,
+  "nameKey": "active_sacrifice_name",
+  "descKey": "active_sacrifice_description",
+  "name": "Sacrifice",
+  "kind": "active",
+  "switchCase": 82,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 100,
+    "critAmp": 0.66,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Makes an offering to the Great Serpent."
+ },
+ {
+  "key": "ACTIVE_BOTCHED_SACRIFICE",
+  "ordinal": 82,
+  "nameKey": "active_sacrifice_name",
+  "descKey": "active_sacrifice_description",
+  "name": "Sacrifice",
+  "kind": "active",
+  "switchCase": 92,
+  "steps": [],
+  "pre": [
+   {
+    "op": "log_botched"
+   }
+  ],
+  "desc": "Makes an offering to the Great Serpent."
+ },
+ {
+  "key": "ACTIVE_CHOKING_POWDER",
+  "ordinal": 83,
+  "nameKey": "active_choking_powder_name",
+  "descKey": "active_choking_powder_description",
+  "name": "Choking Powder",
+  "kind": "active",
+  "switchCase": 83,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.4,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "SILENCES every enemy for 3 turns, then deal 40% damage.\nSILENCE: the unit can't gain any mana"
+ },
+ {
+  "key": "ACTIVE_DAZE",
+  "ordinal": 84,
+  "nameKey": "active_daze_name",
+  "descKey": "active_daze_description",
+  "name": "Daze",
+  "kind": "active",
+  "switchCase": 84,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 10% magic damage to all enemies and STUNS them for 2 turns.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_FLEECE",
+  "ordinal": 85,
+  "nameKey": "active_fleece_name",
+  "descKey": "active_fleece_description",
+  "name": "Fleece",
+  "kind": "active",
+  "switchCase": 85,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.35,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "BLEED",
+     "turns": 40,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 35% physical damage to all enemies. Applies BLEED 40 on hit.\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "ACTIVE_DISASSEMBLE",
+  "ordinal": 86,
+  "nameKey": "active_disassemble_name",
+  "descKey": "active_disassemble_description",
+  "name": "Disassemble",
+  "kind": "active",
+  "switchCase": 86,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TAUNT",
+     "turns": 5,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "TAUNTS all enemies for 5 turns. Then, they are dealt 10% damage\n\nTAUNT: the taunting unit is always chosen as target"
+ },
+ {
+  "key": "ACTIVE_OVERDRIVE",
+  "ordinal": 87,
+  "nameKey": "active_overdrive_name",
+  "descKey": "active_overdrive_description",
+  "name": "Overdrive",
+  "kind": "active",
+  "switchCase": 87,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "pre": [
+   {
+    "op": "need_enemy",
+    "class": "MagicArmor",
+    "note": "không có MagicArmor thì mất lượt"
+   },
+   {
+    "op": "damage_enemy_class",
+    "class": "MagicArmor",
+    "amount": 300,
+    "min_hp": 1
+   },
+   {
+    "op": "log_bad",
+    "key": "log_hidden_city_of_larox_overdrive"
+   }
+  ],
+  "desc": "If a Magic Armor is present, deals 300 damage to it and launches its components towards the enemies, stunning them for 1 turn and dealing 70% magic damage. The Magic Armor HP cannot be reduced below 1.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_RAYS_OF_DESTRUCTION",
+  "ordinal": 88,
+  "nameKey": "active_rays_of_destruction_name",
+  "descKey": "active_rays_of_destruction_description",
+  "name": "Rays of Destruction",
+  "kind": "active",
+  "switchCase": 88,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 8
+    },
+    "damageAmp": 0.4,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Blasts 8 enemies for 40% damage."
+ },
+ {
+  "key": "ACTIVE_THE_TEN_HELLS",
+  "ordinal": 89,
+  "nameKey": "active_the_ten_hells_name",
+  "descKey": "active_the_ten_hells_description",
+  "name": "The Ten Hells",
+  "kind": "active",
+  "switchCase": 89,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 100000,
+    "critAmp": 0.66,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Casts all enemies into a forgotten realm, killing them instantly."
+ },
+ {
+  "key": "ACTIVE_INSTILL_TERROR",
+  "ordinal": 90,
+  "nameKey": "active_instill_terror_name",
+  "descKey": "active_instill_terror_description",
+  "name": "Instill Terror",
+  "kind": "active",
+  "switchCase": 90,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.15,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": {
+      "dark_prob": 0.01
+     }
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bends the minds of all enemies, having a chance to STUN them equal to the amount of darkness. Then, deals 15% magic damage to them.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_FIRE_DANCE",
+  "ordinal": 91,
+  "nameKey": "active_fire_dance_name",
+  "descKey": "active_fire_dance_description",
+  "name": "Fire Dance",
+  "kind": "active",
+  "switchCase": 91,
+  "steps": [],
+  "pre": [
+   {
+    "op": "ritual_summon_smoldering_titan",
+    "note": "event.progress = min(100, progress + 1 + int(random()*5)); tự gắn ABLAZE 3 lượt"
+   }
+  ],
+  "desc": "Sets himself ABLAZE for 3 turns. Advances the Fire Ritual progress by 1.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
+ },
+ {
+  "key": "ACTIVE_DREAM_FORGE",
+  "ordinal": 92,
+  "nameKey": "active_dream_forge_name",
+  "descKey": "active_dream_forge_description",
+  "name": "Dream Forge",
+  "kind": "active",
+  "switchCase": 93,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 10
+    },
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "pre": [
+   {
+    "op": "heal_self",
+    "amount": 10000,
+    "log": true
+   }
+  ],
+  "desc": "Heals itself for 10000 HP. Then, forges 10 cosmic blades that descend on random enemies, dealing 200% damage."
+ },
+ {
+  "key": "ACTIVE_GRAVITY_SHIFT",
+  "ordinal": 93,
+  "nameKey": "active_gravity_shift_name",
+  "descKey": "active_gravity_shift_description",
+  "name": "Gravity Shift",
+  "kind": "active",
+  "switchCase": 94,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Quickly changes its mass distribution to generate a wave that deals 50% damage to all enemies."
+ },
+ {
+  "key": "ACTIVE_SMASH",
+  "ordinal": 94,
+  "nameKey": "active_smash_name",
+  "descKey": "active_smash_description",
+  "name": "Smash",
+  "kind": "active",
+  "switchCase": 95,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Smashes the ground, dealing 50% damage to all enemies."
+ },
+ {
+  "key": "ACTIVE_LIGHTS_OUT",
+  "ordinal": 95,
+  "nameKey": "active_lights_out_name",
+  "descKey": "active_lights_out_description",
+  "name": "Lights Out",
+  "kind": "active",
+  "switchCase": 96,
+  "steps": [
+   {
+    "target": "lowest_relative_enemy",
+    "damageAmp": 10,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 10x damage to the lowest health enemy."
+ },
+ {
+  "key": "ACTIVE_LIVE_TEST",
+  "ordinal": 96,
+  "nameKey": "active_live_test_name",
+  "descKey": "active_live_test_description",
+  "name": "Live Test",
+  "kind": "active",
+  "switchCase": 97,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.05,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": true,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "POISONS every enemy for 3 turns, then deals 5% damage to them.\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "ACTIVE_AT_THE_STAKE",
+  "ordinal": 97,
+  "nameKey": "active_at_the_stake_name",
+  "descKey": "active_at_the_stake_description",
+  "name": "At the Stake",
+  "kind": "active",
+  "switchCase": 98,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 4,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 20% damage to all enemies and sets them ABLAZE for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_TABULA_RASA",
+  "ordinal": 98,
+  "nameKey": "active_tabula_rasa_name",
+  "descKey": "active_tabula_rasa_description",
+  "name": "Tabula Rasa",
+  "kind": "active",
+  "switchCase": 99,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 50% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "ACTIVE_BOUNCE",
+  "ordinal": 99,
+  "nameKey": "active_bounce_name",
+  "descKey": "active_bounce_description",
+  "name": "Bounce",
+  "kind": "active",
+  "switchCase": 100,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 10
+    },
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 4,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Bounces 10 times, dealing 50% damage to a random enemy each time and STUNNING them for 4 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "ACTIVE_DEVOUR_SPIRIT",
+  "ordinal": 100,
+  "nameKey": "active_devour_spirit_name",
+  "descKey": "active_devour_spirit_description",
+  "name": "Devour Spirit",
+  "kind": "active",
+  "switchCase": 101,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "TERRIFY",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Deals 20% damage to all enemies, then TERRIFIES them for 1 turn.\n\nTERRIFY: The unit skips its turn and takes 20% max hp as magic damage."
+ },
+ {
+  "key": "PASSIVE_NONE",
+  "ordinal": 101,
+  "nameKey": "passive_none_name",
+  "descKey": "passive_none_description",
+  "name": "—",
+  "kind": "passive",
+  "desc": "No passive ability"
+ },
+ {
+  "key": "PASSIVE_THREATENING_I",
+  "ordinal": 102,
+  "nameKey": "passive_threatening_i_name",
+  "descKey": "passive_threatening_i_description",
+  "name": "Threatening",
+  "kind": "passive",
+  "desc": "This unit has a 2× chance of being targeted by enemies"
+ },
+ {
+  "key": "PASSIVE_THREATENING_III",
+  "ordinal": 104,
+  "nameKey": "passive_threatening_iii_name",
+  "descKey": "passive_threatening_iii_description",
+  "name": "Threatening III",
+  "kind": "passive",
+  "desc": "This unit has a 4× chance of being targeted by enemies"
+ },
+ {
+  "key": "PASSIVE_THREATENING_IV",
+  "ordinal": 105,
+  "nameKey": "passive_threatening_iv_name",
+  "descKey": "passive_threatening_iv_description",
+  "name": "Threatening IV",
+  "kind": "passive",
+  "desc": "This unit has a 5× chance of being targeted by enemies"
+ },
+ {
+  "key": "PASSIVE_SWORD_MASTERY_I",
+  "ordinal": 108,
+  "nameKey": "passive_sword_mastery_i_name",
+  "descKey": "passive_sword_mastery_i_description",
+  "name": "Sword Mastery",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack"
+ },
+ {
+  "key": "PASSIVE_SWORD_MASTERY_II",
+  "ordinal": 109,
+  "nameKey": "passive_sword_mastery_ii_name",
+  "descKey": "passive_sword_mastery_ii_description",
+  "name": "Sword Mastery II",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 45% chance of striking back with a basic attack"
+ },
+ {
+  "key": "PASSIVE_RIDER_III",
+  "ordinal": 121,
+  "nameKey": "passive_rider_iii_name",
+  "descKey": "passive_rider_iii_description",
+  "name": "Rider III",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the worg mauls an enemy for 55 physical damage"
+ },
+ {
+  "key": "PASSIVE_RIDER_IV",
+  "ordinal": 122,
+  "nameKey": "passive_rider_iv_name",
+  "descKey": "passive_rider_iv_description",
+  "name": "Rider IV",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the mount spits from a distance for 55 physical damage"
+ },
+ {
+  "key": "PASSIVE_RIDER_V",
+  "ordinal": 123,
+  "nameKey": "passive_rider_v_name",
+  "descKey": "passive_rider_v_description",
+  "name": "Rider V",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the mount performs a ranged attack for 70 physical damage"
+ },
+ {
+  "key": "PASSIVE_RIDER_VII",
+  "ordinal": 125,
+  "nameKey": "passive_rider_vii_name",
+  "descKey": "passive_rider_vii_description",
+  "name": "Rider VII",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the mount performs a ranged attack for 100 physical damage"
+ },
+ {
+  "key": "PASSIVE_KEEN_VISION",
+  "ordinal": 126,
+  "nameKey": "passive_keen_vision_name",
+  "descKey": "passive_keen_vision_description",
+  "name": "Keen Vision",
+  "kind": "passive",
+  "desc": "Attacks always hit the target"
+ },
+ {
+  "key": "PASSIVE_POISONOUS_ARROWS_II",
+  "ordinal": 128,
+  "nameKey": "passive_poisonous_arrows_ii_name",
+  "descKey": "passive_poisonous_arrows_ii_description",
+  "name": "Poisonous Arrows II",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn.\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_POISONOUS_ARROWS_III",
+  "ordinal": 129,
+  "nameKey": "passive_poisonous_arrows_iii_name",
+  "descKey": "passive_poisonous_arrows_iii_description",
+  "name": "Poisonous Arrows III",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_THAUMATURGY_I",
+  "ordinal": 130,
+  "nameKey": "passive_thaumaturgy_i_name",
+  "descKey": "passive_thaumaturgy_i_description",
+  "name": "Thaumaturgy I",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_THAUMATURGY_II",
+  "ordinal": 131,
+  "nameKey": "passive_thaumaturgy_ii_name",
+  "descKey": "passive_thaumaturgy_ii_description",
+  "name": "Thaumaturgy II",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_THAUMATURGY_III",
+  "ordinal": 132,
+  "nameKey": "passive_thaumaturgy_iii_name",
+  "descKey": "passive_thaumaturgy_iii_description",
+  "name": "Thaumaturgy III",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
+ },
+ {
+  "key": "PASSIVE_THAUMATURGY_IV",
+  "ordinal": 133,
+  "nameKey": "passive_thaumaturgy_iv_name",
+  "descKey": "passive_thaumaturgy_iv_description",
+  "name": "Thaumaturgy IV",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns. Then, she is allowed by an ancient power to cast her ability one last time for 3× damage.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
+ },
+ {
+  "key": "PASSIVE_POISONOUS_BLOOD",
+  "ordinal": 134,
+  "nameKey": "passive_poisonous_blood_name",
+  "descKey": "passive_poisonous_blood_description",
+  "name": "Poisonous Blood",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\nImmunity to POISON.\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_CORROSIVE_BLOOD",
+  "ordinal": 135,
+  "nameKey": "passive_corrosive_blood_name",
+  "descKey": "passive_corrosive_blood_description",
+  "name": "Corrosive Blood",
+  "kind": "passive",
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\nImmunity to POISON.\nPOISON damage reduction +5% (additive).\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_SABOTEUR",
+  "ordinal": 136,
+  "nameKey": "passive_saboteur_name",
+  "descKey": "passive_saboteur_description",
+  "name": "Saboteur",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed."
+ },
+ {
+  "key": "PASSIVE_INFILTRATOR",
+  "ordinal": 137,
+  "nameKey": "passive_infiltrator_name",
+  "descKey": "passive_infiltrator_description",
+  "name": "Infiltrator",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDodge chance increased by 10% (additive)"
+ },
+ {
+  "key": "PASSIVE_DESPISE_WEAKNESS",
+  "ordinal": 138,
+  "nameKey": "passive_despise_weakness_name",
+  "descKey": "passive_despise_weakness_description",
+  "name": "Despise Weakness",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDodge chance increased by 10% (additive)\nAttacks target the lowest health enemy."
+ },
+ {
+  "key": "PASSIVE_NIGHT_VISION_I",
+  "ordinal": 139,
+  "nameKey": "passive_night_vision_i_name",
+  "descKey": "passive_night_vision_i_description",
+  "name": "Night Vision",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them."
+ },
+ {
+  "key": "PASSIVE_NIGHT_VISION_II",
+  "ordinal": 140,
+  "nameKey": "passive_night_vision_ii_name",
+  "descKey": "passive_night_vision_ii_description",
+  "name": "Night Vision II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%"
+ },
+ {
+  "key": "PASSIVE_NIGHT_VISION_III",
+  "ordinal": 141,
+  "nameKey": "passive_night_vision_iii_name",
+  "descKey": "passive_night_vision_iii_description",
+  "name": "Night Vision III",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%"
+ },
+ {
+  "key": "PASSIVE_NIGHT_VISION_IV",
+  "ordinal": 142,
+  "nameKey": "passive_night_vision_iv_name",
+  "descKey": "passive_night_vision_iv_description",
+  "name": "Night Vision IV",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%"
+ },
+ {
+  "key": "PASSIVE_DEADLY_FINESSE_I",
+  "ordinal": 143,
+  "nameKey": "passive_deadly_finesse_i_name",
+  "descKey": "passive_deadly_finesse_i_description",
+  "name": "Deadly Finesse",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 15 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "PASSIVE_DEADLY_FINESSE_II",
+  "ordinal": 144,
+  "nameKey": "passive_deadly_finesse_ii_name",
+  "descKey": "passive_deadly_finesse_ii_description",
+  "name": "Deadly Finesse II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 30 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "PASSIVE_DEADLY_FINESSE_III",
+  "ordinal": 145,
+  "nameKey": "passive_deadly_finesse_iii_name",
+  "descKey": "passive_deadly_finesse_iii_description",
+  "name": "Deadly Finesse III",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 60 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "PASSIVE_INSPIRING_I",
+  "ordinal": 146,
+  "nameKey": "passive_inspiring_i_name",
+  "descKey": "passive_inspiring_i_description",
+  "name": "Inspiring",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_INSPIRING_II",
+  "ordinal": 147,
+  "nameKey": "passive_inspiring_ii_name",
+  "descKey": "passive_inspiring_ii_description",
+  "name": "Inspiring II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_INSPIRING_III",
+  "ordinal": 148,
+  "nameKey": "passive_inspiring_iii_name",
+  "descKey": "passive_inspiring_iii_description",
+  "name": "Inspiring III",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 75 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_EXALTING_I",
+  "ordinal": 149,
+  "nameKey": "passive_exalting_i_name",
+  "descKey": "passive_exalting_i_description",
+  "name": "Exalting",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
+ },
+ {
+  "key": "PASSIVE_EXALTING_II",
+  "ordinal": 150,
+  "nameKey": "passive_exalting_ii_name",
+  "descKey": "passive_exalting_ii_description",
+  "name": "Exalting II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
+ },
+ {
+  "key": "PASSIVE_HEALER_I",
+  "ordinal": 151,
+  "nameKey": "passive_healer_i_name",
+  "descKey": "passive_healer_i_description",
+  "name": "Healer",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. When no ally needs healing, attacks a foe instead.\nCan be used while exploring"
+ },
+ {
+  "key": "PASSIVE_HEALER_II",
+  "ordinal": 152,
+  "nameKey": "passive_healer_ii_name",
+  "descKey": "passive_healer_ii_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. When no ally needs healing, attacks a foe instead. Healing an ally also removes a negative condition. Can be used while exploring"
+ },
+ {
+  "key": "PASSIVE_FIRE_MAGIC_I",
+  "ordinal": 153,
+  "nameKey": "passive_fire_magic_i_name",
+  "descKey": "passive_fire_magic_i_description",
+  "name": "Fire Magic",
+  "kind": "passive",
+  "desc": "Attacks have 50% chance to set ABLAZE for 1 turn\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_FIRE_MAGIC_II",
+  "ordinal": 154,
+  "nameKey": "passive_fire_magic_ii_name",
+  "descKey": "passive_fire_magic_ii_description",
+  "name": "Fire Magic II",
+  "kind": "passive",
+  "desc": "Attacks set ABLAZE for 1 turn\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_PYROMANCY_I",
+  "ordinal": 155,
+  "nameKey": "passive_pyromancy_i_name",
+  "descKey": "passive_pyromancy_i_description",
+  "name": "Pyromancy",
+  "kind": "passive",
+  "desc": "Attacks set ABLAZE for 1 turn. Pokes a random enemy for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_PYROMANCY_II",
+  "ordinal": 156,
+  "nameKey": "passive_pyromancy_ii_name",
+  "descKey": "passive_pyromancy_ii_description",
+  "name": "Pyromancy II",
+  "kind": "passive",
+  "desc": "Attacks set ABLAZE for 1 turn. Pokes 2 random enemies for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_WITHERING_TOUCH",
+  "ordinal": 157,
+  "nameKey": "passive_withering_touch_name",
+  "descKey": "passive_withering_touch_description",
+  "name": "Withering Touch",
+  "kind": "passive",
+  "desc": "Dealing damage heals the unit for half the amount"
+ },
+ {
+  "key": "PASSIVE_CHAOTIC",
+  "ordinal": 159,
+  "nameKey": "passive_chaotic_name",
+  "descKey": "passive_chaotic_description",
+  "name": "Chaotic",
+  "kind": "passive",
+  "desc": "Attacks allies and enemies alike"
+ },
+ {
+  "key": "PASSIVE_LEECH",
+  "ordinal": 160,
+  "nameKey": "passive_leech_name",
+  "descKey": "passive_leech_description",
+  "name": "Leech",
+  "kind": "passive",
+  "desc": "Heals for the damage dealt"
+ },
+ {
+  "key": "PASSIVE_FLYING_LEECH",
+  "ordinal": 161,
+  "nameKey": "passive_flying_leech_name",
+  "descKey": "passive_flying_leech_description",
+  "name": "Flying Leech",
+  "kind": "passive",
+  "desc": "Can't be hit by melee attacks or abilities. Heals for the damage dealt"
+ },
+ {
+  "key": "PASSIVE_RED_HOT",
+  "ordinal": 162,
+  "nameKey": "passive_red_hot_name",
+  "descKey": "passive_red_hot_description",
+  "name": "Red Hot",
+  "kind": "passive",
+  "desc": "Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_POSITIVE_CHARGE",
+  "ordinal": 163,
+  "nameKey": "passive_positive_charge_name",
+  "descKey": "passive_positive_charge_description",
+  "name": "Positive Charge",
+  "kind": "passive",
+  "desc": "Melee attacks to and from this target STUN for 2 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_SUB_ZERO",
+  "ordinal": 164,
+  "nameKey": "passive_sub_zero_name",
+  "descKey": "passive_sub_zero_description",
+  "name": "Sub Zero",
+  "kind": "passive",
+  "desc": "Melee attacks to and from this target FREEZE the attacker for 4 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_VOID_PULL",
+  "ordinal": 165,
+  "nameKey": "passive_void_pull_name",
+  "descKey": "passive_void_pull_description",
+  "name": "Void Pull",
+  "kind": "passive",
+  "desc": "Melee attacks deal 33 magic damage to the attacker."
+ },
+ {
+  "key": "PASSIVE_DISSOLVE_BY_DECREE",
+  "ordinal": 166,
+  "nameKey": "passive_dissolve_by_decree_name",
+  "descKey": "passive_dissolve_by_decree_description",
+  "name": "Dissolve by decree",
+  "kind": "passive",
+  "desc": "50% immunity to status effects.\nAttacks from this unit can't be dodged, and have 70% chance of inflicting each of the following statuses for 3 turns: POISON, SILENCE, FREEZE, ABLAZE, STUN.\n\nPOISON: damage reduced by 20%\nSILENCE: the unit can't gain any mana\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_IMMUNITY",
+  "ordinal": 167,
+  "nameKey": "passive_immunity_name",
+  "descKey": "passive_immunity_description",
+  "name": "Immunity",
+  "kind": "passive",
+  "desc": "50% immunity to status effects."
+ },
+ {
+  "key": "PASSIVE_ENHANCED_IMMUNITY",
+  "ordinal": 168,
+  "nameKey": "passive_enhanced_immunity_name",
+  "descKey": "passive_enhanced_immunity_description",
+  "name": "Enhanced Immunity",
+  "kind": "passive",
+  "desc": "75% immunity to status effects."
+ },
+ {
+  "key": "PASSIVE_PERFECT_IMMUNITY",
+  "ordinal": 169,
+  "nameKey": "passive_perfect_immunity_name",
+  "descKey": "passive_perfect_immunity_description",
+  "name": "Perfect Immunity",
+  "kind": "passive",
+  "desc": "100% immunity to status effects."
+ },
+ {
+  "key": "PASSIVE_FLYING",
+  "ordinal": 170,
+  "nameKey": "passive_flying_name",
+  "descKey": "passive_flying_description",
+  "name": "Flying",
+  "kind": "passive",
+  "desc": "Can't be hit by melee attacks or abilities."
+ },
+ {
+  "key": "PASSIVE_SPIKES",
+  "ordinal": 171,
+  "nameKey": "passive_spikes_name",
+  "descKey": "passive_spikes_description",
+  "name": "Spikes",
+  "kind": "passive",
+  "desc": "Deals 12 damage to any melee attacker."
+ },
+ {
+  "key": "PASSIVE_SHARP_SPIKES",
+  "ordinal": 172,
+  "nameKey": "passive_sharp_spikes_name",
+  "descKey": "passive_sharp_spikes_description",
+  "name": "Sharp Spikes",
+  "kind": "passive",
+  "desc": "Inflicts BLEED 25 to melee attackers. BLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "PASSIVE_DESERT_ARCHER",
+  "ordinal": 173,
+  "nameKey": "passive_desert_archer_name",
+  "descKey": "passive_desert_archer_description",
+  "name": "Desert Archer",
+  "kind": "passive",
+  "desc": "10% STUN on hit.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_INCORPOREAL",
+  "ordinal": 174,
+  "nameKey": "passive_incorporeal_name",
+  "descKey": "passive_incorporeal_description",
+  "name": "Incorporeal",
+  "kind": "passive",
+  "desc": "Every physical damage is reduced to 1."
+ },
+ {
+  "key": "PASSIVE_DEFLECT_MAGIC",
+  "ordinal": 175,
+  "nameKey": "passive_deflect_magic_name",
+  "descKey": "passive_deflect_magic_description",
+  "name": "Deflect Magic",
+  "kind": "passive",
+  "desc": "Every magical damage is reduced to 1."
+ },
+ {
+  "key": "PASSIVE_MASSIVE",
+  "ordinal": 176,
+  "nameKey": "passive_massive_name",
+  "descKey": "passive_massive_description",
+  "name": "Massive",
+  "kind": "passive",
+  "desc": "Stuns for 2 turns with every basic attack."
+ },
+ {
+  "key": "PASSIVE_RETALIATE",
+  "ordinal": 177,
+  "nameKey": "passive_retaliate_name",
+  "descKey": "passive_retaliate_description",
+  "name": "Retaliate",
+  "kind": "passive",
+  "desc": "Every time this unit is hit by a melee attack, it has a 50% chance of striking back with a basic attack"
+ },
+ {
+  "key": "PASSIVE_RETALIATE_II",
+  "ordinal": 178,
+  "nameKey": "passive_retaliate_ii_name",
+  "descKey": "passive_retaliate_ii_description",
+  "name": "Retaliate II",
+  "kind": "passive",
+  "desc": "Every time this unit is hit by a melee attack, it strikes back with a basic attack"
+ },
+ {
+  "key": "PASSIVE_REGENERATION_I",
+  "ordinal": 179,
+  "nameKey": "passive_regeneration_i_name",
+  "descKey": "passive_regeneration_i_description",
+  "name": "Regeneration I",
+  "kind": "passive",
+  "desc": "Regenerates 15 HP per turn"
+ },
+ {
+  "key": "PASSIVE_REGENERATION_II",
+  "ordinal": 180,
+  "nameKey": "passive_regeneration_ii_name",
+  "descKey": "passive_regeneration_ii_description",
+  "name": "Regeneration II",
+  "kind": "passive",
+  "desc": "Regenerates 30 HP per turn"
+ },
+ {
+  "key": "PASSIVE_REGENERATION_III",
+  "ordinal": 181,
+  "nameKey": "passive_regeneration_iii_name",
+  "descKey": "passive_regeneration_iii_description",
+  "name": "Regeneration III",
+  "kind": "passive",
+  "desc": "Regenerates 50 HP per turn"
+ },
+ {
+  "key": "PASSIVE_TROLL_MAGIC",
+  "ordinal": 182,
+  "nameKey": "passive_troll_magic_name",
+  "descKey": "passive_troll_magic_description",
+  "name": "Troll Magic",
+  "kind": "passive",
+  "desc": "Regenerates 20 HP per turn. Attacks remove a negative status and heal an ally, prioritizing those affected by a negative status."
+ },
+ {
+  "key": "PASSIVE_VENOMOUS_BITE",
+  "ordinal": 183,
+  "nameKey": "passive_venomous_bite_name",
+  "descKey": "passive_venomous_bite_description",
+  "name": "Venomous Bite",
+  "kind": "passive",
+  "desc": "Attacks from this unit inflict POISON for 10 turns.\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_NIGHT_HUNTER",
+  "ordinal": 184,
+  "nameKey": "passive_night_hunter_name",
+  "descKey": "passive_night_hunter_description",
+  "name": "Night Hunter",
+  "kind": "passive",
+  "desc": "This unit starts the fight first. Damage increased by [Darkness]%."
+ },
+ {
+  "key": "PASSIVE_ELEMENTAL_DUALITY",
+  "ordinal": 185,
+  "nameKey": "passive_elemental_duality_name",
+  "descKey": "passive_elemental_duality_description",
+  "name": "Elemental Duality",
+  "kind": "passive",
+  "desc": "Attacks from this enemy FREEZE and set ABLAZE for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
+ },
+ {
+  "key": "PASSIVE_STATIC_AFFINITY",
+  "ordinal": 186,
+  "nameKey": "passive_static_affinity_name",
+  "descKey": "passive_static_affinity_description",
+  "name": "Static Affinity",
+  "kind": "passive",
+  "desc": "Attacks from this enemy STUN for 3 turns.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_CLAIRVOYANCE",
+  "ordinal": 187,
+  "nameKey": "passive_clairvoyance_name",
+  "descKey": "passive_clairvoyance_description",
+  "name": "Clairvoyance",
+  "kind": "passive",
+  "desc": "Peers into the future. Extremely hard to hit. Attacks from this unit can't miss. 50% status immunity."
+ },
+ {
+  "key": "PASSIVE_LICH_CURSE",
+  "ordinal": 188,
+  "nameKey": "passive_lich_curse_name",
+  "descKey": "passive_lich_curse_description",
+  "name": "Lich Curse",
+  "kind": "passive",
+  "desc": "25% lifesteal"
+ },
+ {
+  "key": "PASSIVE_LESSER_PSYONIC",
+  "ordinal": 189,
+  "nameKey": "passive_lesser_psyonic_name",
+  "descKey": "passive_lesser_psyonic_description",
+  "name": "Lesser Psyonic",
+  "kind": "passive",
+  "desc": "Melee attacks deal 20 magic damage to the attacker."
+ },
+ {
+  "key": "PASSIVE_PURIFIER",
+  "ordinal": 190,
+  "nameKey": "passive_purifier_name",
+  "descKey": "passive_purifier_description",
+  "name": "Purifier",
+  "kind": "passive",
+  "desc": "Attacks twice. Attacks set ABLAZE for 3 turns.\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_INORGANIC",
+  "ordinal": 191,
+  "nameKey": "passive_inorganic_name",
+  "descKey": "passive_inorganic_description",
+  "name": "Inorganic",
+  "kind": "passive",
+  "desc": "Immune to BLEED, POISON and ABLAZE."
+ },
+ {
+  "key": "PASSIVE_FLYING_FORTRESS",
+  "ordinal": 192,
+  "nameKey": "passive_flying_fortress_name",
+  "descKey": "passive_flying_fortress_description",
+  "name": "Flying Fortress",
+  "kind": "passive",
+  "desc": "Can't be hit by melee attacks or abilities. After its basic attack, it fires a barrage of 5 cannonballs at random enemies, each dealing 90 physical damage."
+ },
+ {
+  "key": "PASSIVE_TERRITORIAL",
+  "ordinal": 193,
+  "nameKey": "passive_territorial_name",
+  "descKey": "passive_territorial_description",
+  "name": "Territorial",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies. To them, every unit of a different type is considered an enemy."
+ },
+ {
+  "key": "PASSIVE_BEHEMOTH",
+  "ordinal": 194,
+  "nameKey": "passive_behemoth_name",
+  "descKey": "passive_behemoth_description",
+  "name": "Behemoth",
+  "kind": "passive",
+  "desc": "Immunity to STUN and PETRIFY. When it spawns the ground above collapses, swallowing anyone that doesn't get out of the way enough quickly."
+ },
+ {
+  "key": "PASSIVE_FLYING_DISEASE",
+  "ordinal": 195,
+  "nameKey": "passive_flying_disease_name",
+  "descKey": "passive_flying_disease_description",
+  "name": "Flying Disease",
+  "kind": "passive",
+  "desc": "Can't be hit by melee attacks or abilities. Attacks inflict POISON and BLEED for 12 turns on the target.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_ANIMATED_GUARDIAN",
+  "ordinal": 196,
+  "nameKey": "passive_animated_guardian_name",
+  "descKey": "passive_animated_guardian_description",
+  "name": "Iron Guardian",
+  "kind": "passive",
+  "desc": "This unit has a 2× chance of being targeted by enemies. Deals 105 magic damage to any melee attacker."
+ },
+ {
+  "key": "PASSIVE_REVERSE_ENTROPY",
+  "ordinal": 197,
+  "nameKey": "passive_reverse_entropy_name",
+  "descKey": "passive_reverse_entropy_description",
+  "name": "Reverse Entropy",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Heals two times as much if the target is a Magic Armor."
+ },
+ {
+  "key": "PASSIVE_ELEMENTAL_CONTROL",
+  "ordinal": 198,
+  "nameKey": "passive_elemental_control_name",
+  "descKey": "passive_elemental_control_description",
+  "name": "Elemental Control",
+  "kind": "passive",
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_ELEMENTAL_MASTERY",
+  "ordinal": 199,
+  "nameKey": "passive_elemental_mastery_name",
+  "descKey": "passive_elemental_mastery_description",
+  "name": "Elemental Mastery",
+  "kind": "passive",
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_WICKED_APPETITE",
+  "ordinal": 200,
+  "nameKey": "passive_wicked_appetite_name",
+  "descKey": "passive_wicked_appetite_description",
+  "name": "Wicked Appetite",
+  "kind": "passive",
+  "desc": "Damage increased by [Darkness]%. Attacks target the lowest health enemy."
+ },
+ {
+  "key": "PASSIVE_TERATOGEN",
+  "ordinal": 201,
+  "nameKey": "passive_teratogen_name",
+  "descKey": "passive_teratogen_description",
+  "name": "Teratogen",
+  "kind": "passive",
+  "desc": "Attacks heal the lowest health ally, and grants ANOINTED for 5 turns.\nANOINTED: This unit deals 25% increased damage."
+ },
+ {
+  "key": "PASSIVE_COSMIC_PROJECTION",
+  "ordinal": 202,
+  "nameKey": "passive_cosmic_projection_name",
+  "descKey": "passive_cosmic_projection_description",
+  "name": "Cosmic Projection",
+  "kind": "passive",
+  "desc": "60% bonus dodge chance. Immunity to every status effect."
+ },
+ {
+  "key": "PASSIVE_PRIMORDIAL_HUNGER",
+  "ordinal": 203,
+  "nameKey": "passive_primordial_hunger_name",
+  "descKey": "passive_primordial_hunger_description",
+  "name": "Primordial Hunger",
+  "kind": "passive",
+  "desc": "Attacks allies and enemies alike. 100% lifesteal."
+ },
+ {
+  "key": "PASSIVE_NEUROTOXICITY",
+  "ordinal": 204,
+  "nameKey": "passive_neurotoxicity_name",
+  "descKey": "passive_neurotoxicity_description",
+  "name": "Neurotoxicity",
+  "kind": "passive",
+  "desc": "Melee attacks to and from this target STUN for 1 turn and POISON for 3 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_BERSERKER_RAGE",
+  "ordinal": 205,
+  "nameKey": "passive_berserker_rage_name",
+  "descKey": "passive_berserker_rage_description",
+  "name": "Berserker Rage",
+  "kind": "passive",
+  "desc": "Attacks twice per turn when its health is below 50%."
+ },
+ {
+  "key": "PASSIVE_PREHISTORIC_AVIAN",
+  "ordinal": 206,
+  "nameKey": "passive_prehistoric_avian_name",
+  "descKey": "passive_prehistoric_avian_description",
+  "name": "Prehistoric Avian",
+  "kind": "passive",
+  "desc": "Can't be hit by melee attacks. Attacks allies and enemies alike"
+ },
+ {
+  "key": "PASSIVE_PREHISTORIC_COLOSSUS",
+  "ordinal": 207,
+  "nameKey": "passive_prehistoric_colossus_name",
+  "descKey": "passive_prehistoric_colossus_description",
+  "name": "Prehistoric Colossus",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies. Attacks allies and enemies alike"
+ },
+ {
+  "key": "PASSIVE_NATURAL_EMPATHY",
+  "ordinal": 208,
+  "nameKey": "passive_natural_empathy_name",
+  "descKey": "passive_natural_empathy_description",
+  "name": "Natural Empathy",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage, and remove a negative condition. Prehistoric units will never attack this unit's allies."
+ },
+ {
+  "key": "PASSIVE_FIRE_GIANT",
+  "ordinal": 209,
+  "nameKey": "passive_fire_giant_name",
+  "descKey": "passive_fire_giant_description",
+  "name": "Fire Giant",
+  "kind": "passive",
+  "desc": "Immune to ABLAZE. Melee attacks directed at this target set ABLAZE for 1 turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
+ },
+ {
+  "key": "PASSIVE_BIOENHANCED",
+  "ordinal": 210,
+  "nameKey": "passive_bioenhanced_name",
+  "descKey": "passive_bioenhanced_description",
+  "name": "Bioenhanced",
+  "kind": "passive",
+  "desc": "Displays a stronger version of every trait."
+ },
+ {
+  "key": "PASSIVE_SWARM",
+  "ordinal": 211,
+  "nameKey": "passive_swarm_name",
+  "descKey": "passive_swarm_description",
+  "name": "Swarm",
+  "kind": "passive",
+  "desc": "Immune to BLEED, STUN, PETRIFY. Reduces all damage to 1. Attacks once per HP point."
+ },
+ {
+  "key": "PASSIVE_INFINITY",
+  "ordinal": 212,
+  "nameKey": "passive_infinity_name",
+  "descKey": "passive_infinity_description",
+  "name": "Infinity",
+  "kind": "passive",
+  "desc": "80% immunity to status effects. Does not consume mana."
+ },
+ {
+  "key": "PASSIVE_SHARP_BLADES",
+  "ordinal": 213,
+  "nameKey": "passive_sharp_blades_name",
+  "descKey": "passive_sharp_blades_description",
+  "name": "Sharp Blades",
+  "kind": "passive",
+  "desc": "BLEED 40 on hit\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+ },
+ {
+  "key": "PASSIVE_ELUSIVE",
+  "ordinal": 214,
+  "nameKey": "passive_elusive_name",
+  "descKey": "passive_elusive_description",
+  "name": "Elusive",
+  "kind": "passive",
+  "desc": "50% bonus dodge chance."
+ },
+ {
+  "key": "PASSIVE_MIND_FLAY",
+  "ordinal": 215,
+  "nameKey": "passive_mind_flay_name",
+  "descKey": "passive_mind_flay_description",
+  "name": "Mind Flay",
+  "kind": "passive",
+  "desc": "Attacks twice. PETRIFY 2 turns on hit.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn."
+ },
+ {
+  "key": "PASSIVE_UNETHICAL_CONDUCT",
+  "ordinal": 216,
+  "nameKey": "passive_unethical_conduct_name",
+  "descKey": "passive_unethical_conduct_description",
+  "name": "Unethical Conduct",
+  "kind": "passive",
+  "desc": "80% immunity to status effects.\nPOISON damage reduction +30% (additive).\nAttacks heal the ally with the lowest health for 50% damage, and cleanse every negative status effect."
+ },
+ {
+  "key": "PASSIVE_GARGANTUAN",
+  "ordinal": 217,
+  "nameKey": "passive_gargantuan_name",
+  "descKey": "passive_gargantuan_description",
+  "name": "Gargantuan",
+  "kind": "passive",
+  "desc": "STUNS 4 turns on hit.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+ },
+ {
+  "key": "PASSIVE_ABLAZE",
+  "ordinal": 218,
+  "nameKey": "passive_ablaze_name",
+  "descKey": "passive_ablaze_description",
+  "name": "Ablaze",
+  "kind": "passive",
+  "desc": "Can't be set ABLAZE. Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+ },
+ {
+  "key": "PASSIVE_TRUE_LIFESTEAL",
+  "ordinal": 219,
+  "nameKey": "passive_true_lifesteal_name",
+  "descKey": "passive_true_lifesteal_description",
+  "name": "True Lifesteal",
+  "kind": "passive",
+  "desc": "Heals himself for 200% of damage dealt"
+ },
+ {
+  "key": "PASSIVE_ABSURD_GENEALOGY",
+  "ordinal": 220,
+  "nameKey": "passive_absurd_genealogy_name",
+  "descKey": "passive_absurd_genealogy_description",
+  "name": "Absurd Genealogy",
+  "kind": "passive",
+  "desc": "Cannot be hit by melee attacks. On death, 65% chance of coming back to life with full HP and mana, indefinitely."
+ },
+ {
+  "key": "PASSIVE_BLIND_RAGE",
+  "ordinal": 221,
+  "nameKey": "passive_blind_rage_name",
+  "descKey": "passive_blind_rage_description",
+  "name": "Blind Rage",
+  "kind": "passive",
+  "desc": "100% Critical Chance. Attacks three times per turn. Immunity to STUN, PETRIFY."
+ },
+ {
+  "key": "PASSIVE_BIOENHANCED_II",
+  "ordinal": 222,
+  "nameKey": "passive_bioenhanced_ii_name",
+  "descKey": "passive_bioenhanced_ii_description",
+  "name": "Bioenhanced II",
+  "kind": "passive",
+  "desc": "Displays a much stronger version of every trait."
+ },
+ {
+  "key": "PASSIVE_INSCRUTABLE",
+  "ordinal": 223,
+  "nameKey": "passive_inscrutable_name",
+  "descKey": "passive_inscrutable_description",
+  "name": "Inscrutable",
+  "kind": "passive",
+  "desc": "Immune to TAUNT, SILENCE, STUN, CURSE.\nStarts the fight first."
+ },
+ {
+  "key": "PASSIVE_BEND_REALITY",
+  "ordinal": 224,
+  "nameKey": "passive_bend_reality_name",
+  "descKey": "passive_bend_reality_description",
+  "name": "Bend Reality",
+  "kind": "passive",
+  "desc": "Attacks always hit. Every status effect inflicted upon this unit is instead inflicted on the attacker."
+ },
+ {
+  "key": "PASSIVE_INITIATIVE",
+  "ordinal": 225,
+  "nameKey": "passive_initiative_i_name",
+  "descKey": "passive_initiative_i_description",
+  "name": "Initiative",
+  "kind": "passive",
+  "desc": "This unit starts the fight first"
+ },
+ {
+  "key": "PASSIVE_INITIATIVE_II",
+  "ordinal": 226,
+  "nameKey": "passive_initiative_ii_name",
+  "descKey": "passive_initiative_ii_description",
+  "name": "Initiative II",
+  "kind": "passive",
+  "desc": "This unit starts the fight first, and with a full mana bar"
+ },
+ {
+  "key": "ACTIVE_METEOR_III",
+  "ordinal": 1110,
+  "nameKey": "active_meteor_iii_name",
+  "descKey": "active_meteor_iii_description",
+  "name": "Meteor III",
+  "kind": "active",
+  "desc": "Deals 260% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 47,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_METEOR_IV",
+  "ordinal": 1111,
+  "nameKey": "active_meteor_iv_name",
+  "descKey": "active_meteor_iv_description",
+  "name": "Meteor IV",
+  "kind": "active",
+  "desc": "Deals 300% damage to all enemies and sets them ABLAZE for 3 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 47,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_FEINT_II",
+  "ordinal": 1112,
+  "nameKey": "active_feint_ii_name",
+  "descKey": "active_feint_ii_description",
+  "name": "Feint II",
+  "kind": "active",
+  "desc": "Feigns a movement and strikes unexpectedly, dealing 125% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "switchCase": 38,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.25,
+    "critAmp": 1.5,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_PETRIFYING_MELODY_II",
+  "ordinal": 1113,
+  "nameKey": "active_petrifying_melody_ii_name",
+  "descKey": "active_petrifying_melody_ii_description",
+  "name": "Petrifying Melody II",
+  "kind": "active",
+  "desc": "Plays a string of notes with his lute, dealing 130% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
+  "switchCase": 39,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.3,
+    "critAmp": 1.5,
+    "healing": false,
+    "status": {
+     "type": "PETRIFY",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_THOUSAND_CUTS_MID",
+  "ordinal": 1114,
+  "nameKey": "active_thousand_cuts_mid_name",
+  "descKey": "active_thousand_cuts_mid_description",
+  "name": "Thousand Cuts II",
+  "kind": "active",
+  "desc": "Stabs an enemy and applies a charges of BLEED for every 2.5 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "bleedPer": 2.5,
+  "switchCase": 41,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1,
+    "critAmp": 3,
+    "healing": false,
+    "status": {
+     "type": "BLEED",
+     "turns": 0,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_ELEMENTAL_BOLT_I",
+  "ordinal": 1115,
+  "nameKey": "active_elemental_bolt_i_name",
+  "descKey": "active_elemental_bolt_i_description",
+  "name": "Elemental Bolt",
+  "kind": "active",
+  "desc": "Hurls a bolt of raw elements at an enemy for 200% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 44,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "RANDOM_ELEMENT",
+     "turns": 1,
+     "prob": 0.2
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_ELEMENTAL_BOLT_II",
+  "ordinal": 1116,
+  "nameKey": "active_elemental_bolt_ii_name",
+  "descKey": "active_elemental_bolt_ii_description",
+  "name": "Elemental Bolt II",
+  "kind": "active",
+  "desc": "Hurls a bolt of raw elements at an enemy for 230% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 44,
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "RANDOM_ELEMENT",
+     "turns": 1,
+     "prob": 0.2
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_FROST_NOVA",
+  "ordinal": 1117,
+  "nameKey": "active_frost_nova_name",
+  "descKey": "active_frost_nova_description",
+  "name": "Frost Nova",
+  "kind": "active",
+  "desc": "Deals 210% damage to all enemies and FREEZES them for 2 turns.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "FROZEN",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_BLIZZARD",
+  "ordinal": 1118,
+  "nameKey": "active_blizzard_name",
+  "descKey": "active_blizzard_description",
+  "name": "Blizzard",
+  "kind": "active",
+  "desc": "Deals 260% damage to all enemies and FREEZES them for 3 turns.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "FROZEN",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_CHAIN_LIGHTNING_I",
+  "ordinal": 1119,
+  "nameKey": "active_chain_lightning_i_name",
+  "descKey": "active_chain_lightning_i_description",
+  "name": "Chain Lightning",
+  "kind": "active",
+  "desc": "Strikes 3 different enemies for 240% damage, with 20% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 3
+    },
+    "damageAmp": 2.4,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.2
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_CHAIN_LIGHTNING_II",
+  "ordinal": 1120,
+  "nameKey": "active_chain_lightning_ii_name",
+  "descKey": "active_chain_lightning_ii_description",
+  "name": "Chain Lightning II",
+  "kind": "active",
+  "desc": "Strikes 4 different enemies for 300% damage, with 25% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 4
+    },
+    "damageAmp": 3,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.25
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_TREMOR",
+  "ordinal": 1121,
+  "nameKey": "active_tremor_name",
+  "descKey": "active_tremor_description",
+  "name": "Tremor",
+  "kind": "active",
+  "desc": "Deals 195% damage to all enemies, with 35% chance to PETRIFY each for 1 turn.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1.95,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "PETRIFY",
+     "turns": 1,
+     "prob": 0.35
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_EARTHQUAKE",
+  "ordinal": 1122,
+  "nameKey": "active_earthquake_name",
+  "descKey": "active_earthquake_description",
+  "name": "Earthquake",
+  "kind": "active",
+  "desc": "Deals 235% damage to all enemies, with 50% chance to PETRIFY each for 1 turn.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
+  "switchCase": 45,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 2.35,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "PETRIFY",
+     "turns": 1,
+     "prob": 0.5
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "PASSIVE_SHATTER_I",
+  "ordinal": 1123,
+  "nameKey": "passive_shatter_i_name",
+  "descKey": "passive_shatter_i_description",
+  "name": "Shatter",
+  "kind": "passive",
+  "desc": "Enemies FROZEN by this unit take 20% more damage from every source."
+ },
+ {
+  "key": "PASSIVE_SHATTER_II",
+  "ordinal": 1124,
+  "nameKey": "passive_shatter_ii_name",
+  "descKey": "passive_shatter_ii_description",
+  "name": "Shatter II",
+  "kind": "passive",
+  "desc": "Enemies FROZEN by this unit take 35% more damage from every source."
+ },
+ {
+  "key": "PASSIVE_STATIC_I",
+  "ordinal": 1125,
+  "nameKey": "passive_static_i_name",
+  "descKey": "passive_static_i_description",
+  "name": "Static",
+  "kind": "passive",
+  "desc": "Basic attacks jump to a second random enemy for 35% damage."
+ },
+ {
+  "key": "PASSIVE_STATIC_II",
+  "ordinal": 1126,
+  "nameKey": "passive_static_ii_name",
+  "descKey": "passive_static_ii_description",
+  "name": "Static II",
+  "kind": "passive",
+  "desc": "Basic attacks jump to a second random enemy for 50% damage."
+ },
+ {
+  "key": "PASSIVE_STONESKIN_I",
+  "ordinal": 1127,
+  "nameKey": "passive_stoneskin_i_name",
+  "descKey": "passive_stoneskin_i_description",
+  "name": "Stoneskin",
+  "kind": "passive",
+  "desc": "At the end of its turn, shields itself and the ally with the lowest shield for 4% of its max HP.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP."
+ },
+ {
+  "key": "PASSIVE_STONESKIN_II",
+  "ordinal": 1128,
+  "nameKey": "passive_stoneskin_ii_name",
+  "descKey": "passive_stoneskin_ii_description",
+  "name": "Stoneskin II",
+  "kind": "passive",
+  "desc": "At the end of its turn, shields itself and the 2 allies with the lowest shield for 5% of its max HP.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP."
+ },
+ {
+  "key": "ACTIVE_ELEMENTAL_BLAST_I",
+  "nameKey": "active_elemental_blast_i_name",
+  "descKey": "active_elemental_blast_i_description",
+  "name": "Elemental Blast",
+  "kind": "active",
+  "desc": "Unleashes raw elements on all enemies for 170% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 44,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "RANDOM_ELEMENT",
+     "turns": 1,
+     "prob": 0.2
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_ELEMENTAL_BLAST_II",
+  "nameKey": "active_elemental_blast_ii_name",
+  "descKey": "active_elemental_blast_ii_description",
+  "name": "Elemental Blast II",
+  "kind": "active",
+  "desc": "Unleashes raw elements on all enemies for 195% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "switchCase": 44,
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 1.95,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "RANDOM_ELEMENT",
+     "turns": 1,
+     "prob": 0.2
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ]
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_I",
+  "nameKey": "active_cleave_wave_i_name",
+  "descKey": "active_cleave_wave_i_description",
+  "name": "Cleave Wave",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.4,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.2
+   }
+  ],
+  "desc": "Strikes an enemy for 140% damage and 2 other enemies for 20% damage"
+ },
+ {
+  "key": "PASSIVE_CLEAVER",
+  "nameKey": "passive_cleaver_name",
+  "descKey": "passive_cleaver_description",
+  "name": "Cleave",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 30% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_II",
+  "nameKey": "active_cleave_wave_ii_name",
+  "descKey": "active_cleave_wave_ii_description",
+  "name": "Cleave Wave II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.25
+   }
+  ],
+  "desc": "Strikes an enemy for 150% damage and 2 other enemies for 25% damage"
+ },
+ {
+  "key": "PASSIVE_REAVER",
+  "nameKey": "passive_reaver_name",
+  "descKey": "passive_reaver_description",
+  "name": "Cleave II",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 35% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_III",
+  "nameKey": "active_cleave_wave_iii_name",
+  "descKey": "active_cleave_wave_iii_description",
+  "name": "Cleave Wave III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.3
+   }
+  ],
+  "desc": "Strikes an enemy for 160% damage and 2 other enemies for 30% damage"
+ },
+ {
+  "key": "PASSIVE_RAVAGER",
+  "nameKey": "passive_ravager_name",
+  "descKey": "passive_ravager_description",
+  "name": "Cleave III",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 40% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_IV",
+  "nameKey": "active_cleave_wave_iv_name",
+  "descKey": "active_cleave_wave_iv_description",
+  "name": "Cleave Wave IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.35
+   }
+  ],
+  "desc": "Strikes an enemy for 170% damage and 2 other enemies for 35% damage"
+ },
+ {
+  "key": "PASSIVE_WARBRINGER",
+  "nameKey": "passive_warbringer_name",
+  "descKey": "passive_warbringer_description",
+  "name": "Cleave IV",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 45% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_V",
+  "nameKey": "active_cleave_wave_v_name",
+  "descKey": "active_cleave_wave_v_description",
+  "name": "Cleave Wave V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.8,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.4
+   }
+  ],
+  "desc": "Strikes an enemy for 180% damage and 2 other enemies for 40% damage"
+ },
+ {
+  "key": "PASSIVE_WARLORD",
+  "nameKey": "passive_warlord_name",
+  "descKey": "passive_warlord_description",
+  "name": "Cleave V",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 50% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_VI",
+  "nameKey": "active_cleave_wave_vi_name",
+  "descKey": "active_cleave_wave_vi_description",
+  "name": "Cleave Wave VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.9,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.45
+   }
+  ],
+  "desc": "Strikes an enemy for 190% damage and 2 other enemies for 45% damage"
+ },
+ {
+  "key": "PASSIVE_DREADBREAKER",
+  "nameKey": "passive_dreadbreaker_name",
+  "descKey": "passive_dreadbreaker_description",
+  "name": "Cleave VI",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 55% damage"
+ },
+ {
+  "key": "ACTIVE_CLEAVE_WAVE_VII",
+  "nameKey": "active_cleave_wave_vii_name",
+  "descKey": "active_cleave_wave_vii_description",
+  "name": "Cleave Wave VII",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 2,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.5
+   }
+  ],
+  "desc": "Strikes an enemy for 200% damage and 2 other enemies for 50% damage"
+ },
+ {
+  "key": "PASSIVE_WORLDSPLITTER",
+  "nameKey": "passive_worldsplitter_name",
+  "descKey": "passive_worldsplitter_description",
+  "name": "Cleave VII",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 60% damage"
+ },
+ {
+  "key": "ACTIVE_PRAYER_I",
+  "nameKey": "active_prayer_i_name",
+  "descKey": "active_prayer_i_description",
+  "name": "Prayer",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "lowest_relative_ally",
+    "damageAmp": 0.667,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "random_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals the ally with the lowest health for 33% damage and INSPIRES a random ally for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_VOTARY",
+  "nameKey": "passive_votary_name",
+  "descKey": "passive_votary_description",
+  "name": "Healer",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage.\nCan be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_II",
+  "nameKey": "active_prayer_ii_name",
+  "descKey": "active_prayer_ii_description",
+  "name": "Prayer II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.667,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "random_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 33% damage and INSPIRES a random ally for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_CHANTER",
+  "nameKey": "passive_chanter_name",
+  "descKey": "passive_chanter_description",
+  "name": "Healer",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage.\nCan be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_III",
+  "nameKey": "active_prayer_iii_name",
+  "descKey": "active_prayer_iii_description",
+  "name": "Prayer III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.667,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "random_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 33% damage and INSPIRES a random ally for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_ORACLE",
+  "nameKey": "passive_oracle_name",
+  "descKey": "passive_oracle_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_IV",
+  "nameKey": "active_prayer_iv_name",
+  "descKey": "active_prayer_iv_description",
+  "name": "Prayer IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.667,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "random_allies": 2
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 33% damage and INSPIRES 2 random allies for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_HIEROPHANT",
+  "nameKey": "passive_hierophant_name",
+  "descKey": "passive_hierophant_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_V",
+  "nameKey": "active_prayer_v_name",
+  "descKey": "active_prayer_v_description",
+  "name": "Prayer V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.767,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "random_allies": 2
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 38% damage and INSPIRES 2 random allies for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_EXARCH",
+  "nameKey": "passive_exarch_name",
+  "descKey": "passive_exarch_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_VI",
+  "nameKey": "active_prayer_vi_name",
+  "descKey": "active_prayer_vi_description",
+  "name": "Prayer VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.767,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": "all_allies",
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 38% damage and INSPIRES every ally for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_SAINT",
+  "nameKey": "passive_saint_name",
+  "descKey": "passive_saint_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_PRAYER_VII",
+  "nameKey": "active_prayer_vii_name",
+  "descKey": "active_prayer_vii_description",
+  "name": "Prayer VII",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_allies",
+    "damageAmp": 0.867,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": "all_allies",
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 1,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Heals every ally for 43% damage and INSPIRES every ally for 1 turn\n\nINSPIRED: this unit deals 25% more damage."
+ },
+ {
+  "key": "PASSIVE_LIGHTBRINGER",
+  "nameKey": "passive_lightbringer_name",
+  "descKey": "passive_lightbringer_description",
+  "name": "Healer II",
+  "kind": "passive",
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_I",
+  "nameKey": "active_hunters_call_i_name",
+  "descKey": "active_hunters_call_i_description",
+  "name": "Hunter's Call",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 2
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 2 random enemies"
+ },
+ {
+  "key": "PASSIVE_TAMER",
+  "nameKey": "passive_tamer_name",
+  "descKey": "passive_tamer_description",
+  "name": "Companion",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the hound bites an enemy for 25 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_II",
+  "nameKey": "active_hunters_call_ii_name",
+  "descKey": "active_hunters_call_ii_description",
+  "name": "Hunter's Call II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 3
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 3 random enemies"
+ },
+ {
+  "key": "PASSIVE_FALCONER",
+  "nameKey": "passive_falconer_name",
+  "descKey": "passive_falconer_description",
+  "name": "Companion II",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the hound bites an enemy for 40 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_III",
+  "nameKey": "active_hunters_call_iii_name",
+  "descKey": "active_hunters_call_iii_description",
+  "name": "Hunter's Call III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 4
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 4 random enemies"
+ },
+ {
+  "key": "PASSIVE_BEASTMASTER",
+  "nameKey": "passive_beastmaster_name",
+  "descKey": "passive_beastmaster_description",
+  "name": "Companion III",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the lynx bites an enemy for 55 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_IV",
+  "nameKey": "active_hunters_call_iv_name",
+  "descKey": "active_hunters_call_iv_description",
+  "name": "Hunter's Call IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 5
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 5 random enemies"
+ },
+ {
+  "key": "PASSIVE_BEASTLORD",
+  "nameKey": "passive_beastlord_name",
+  "descKey": "passive_beastlord_description",
+  "name": "Companion IV",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the lynx performs a ranged attack for 55 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_V",
+  "nameKey": "active_hunters_call_v_name",
+  "descKey": "active_hunters_call_v_description",
+  "name": "Hunter's Call V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 6
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 6 random enemies"
+ },
+ {
+  "key": "PASSIVE_WARDEN",
+  "nameKey": "passive_warden_name",
+  "descKey": "passive_warden_description",
+  "name": "Companion V",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the bear performs a ranged attack for 70 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_VI",
+  "nameKey": "active_hunters_call_vi_name",
+  "descKey": "active_hunters_call_vi_description",
+  "name": "Hunter's Call VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 7
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 7 random enemies"
+ },
+ {
+  "key": "PASSIVE_PRIMALWARDEN",
+  "nameKey": "passive_primalwarden_name",
+  "descKey": "passive_primalwarden_description",
+  "name": "Companion VI",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the bear performs a ranged attack for 85 physical damage"
+ },
+ {
+  "key": "ACTIVE_HUNTERS_CALL_VII",
+  "nameKey": "active_hunters_call_vii_name",
+  "descKey": "active_hunters_call_vii_description",
+  "name": "Hunter's Call VII",
+  "kind": "active",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 9
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Fires an arrow at 9 random enemies"
+ },
+ {
+  "key": "PASSIVE_WILDHEART",
+  "nameKey": "passive_wildheart_name",
+  "descKey": "passive_wildheart_description",
+  "name": "Companion VII",
+  "kind": "passive",
+  "desc": "Every time this unit acts, the bear performs a ranged attack for 100 physical damage"
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_I",
+  "nameKey": "active_guardian_banner_i_name",
+  "descKey": "active_guardian_banner_i_description",
+  "name": "Guardian Banner",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.65,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_BANNERET",
+  "nameKey": "passive_banneret_name",
+  "descKey": "passive_banneret_description",
+  "name": "Sword Mastery",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_II",
+  "nameKey": "active_guardian_banner_ii_name",
+  "descKey": "active_guardian_banner_ii_description",
+  "name": "Guardian Banner II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.65,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_STANDARDBEARER",
+  "nameKey": "passive_standardbearer_name",
+  "descKey": "passive_standardbearer_description",
+  "name": "Sword Mastery",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_III",
+  "nameKey": "active_guardian_banner_iii_name",
+  "descKey": "active_guardian_banner_iii_description",
+  "name": "Guardian Banner III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.75,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 1
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 175% damage and protects the most wounded ally: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_VANGUARD",
+  "nameKey": "passive_vanguard_name",
+  "descKey": "passive_vanguard_description",
+  "name": "Sword Mastery II",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 45% chance of striking back with a basic attack\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_IV",
+  "nameKey": "active_guardian_banner_iv_name",
+  "descKey": "active_guardian_banner_iv_description",
+  "name": "Guardian Banner IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.75,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 2
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 175% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_WARMARSHAL",
+  "nameKey": "passive_warmarshal_name",
+  "descKey": "passive_warmarshal_description",
+  "name": "Sword Mastery III",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 60% chance of striking back with a basic attack\nEvery attack by this unit has a 20% chance to TAUNT the target for 1 turn.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_V",
+  "nameKey": "active_guardian_banner_v_name",
+  "descKey": "active_guardian_banner_v_description",
+  "name": "Guardian Banner V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.95,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 2
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_HIGHMARSHAL",
+  "nameKey": "passive_highmarshal_name",
+  "descKey": "passive_highmarshal_description",
+  "name": "Sword Expertise",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 15% chance of gaining Defensive Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 25% chance to TAUNT the target for 1 turn.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_GUARDIAN_BANNER_VI",
+  "nameKey": "active_guardian_banner_vi_name",
+  "descKey": "active_guardian_banner_vi_description",
+  "name": "Guardian Banner VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.95,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   },
+   {
+    "target": {
+     "weakest_allies": 2
+    },
+    "damageAmp": 0,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "FALSE_LIFE",
+     "turns": 999,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "desc": "Strikes an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+ },
+ {
+  "key": "PASSIVE_WARCROWN",
+  "nameKey": "passive_warcrown_name",
+  "descKey": "passive_warcrown_description",
+  "name": "Sword Expertise II",
+  "kind": "passive",
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 30% chance of gaining Defensive Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 30% chance to TAUNT the target for 1 turn.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_I",
+  "nameKey": "active_heartseeker_i_name",
+  "descKey": "active_heartseeker_i_description",
+  "name": "Heartseeker",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 4.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 450% damage"
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_II",
+  "nameKey": "active_heartseeker_ii_name",
+  "descKey": "active_heartseeker_ii_description",
+  "name": "Heartseeker II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 5.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 550% damage"
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_III",
+  "nameKey": "active_heartseeker_iii_name",
+  "descKey": "active_heartseeker_iii_description",
+  "name": "Heartseeker III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 6.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 650% damage"
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_IV",
+  "nameKey": "active_heartseeker_iv_name",
+  "descKey": "active_heartseeker_iv_description",
+  "name": "Heartseeker IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 8,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 800% damage"
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_V",
+  "nameKey": "active_heartseeker_v_name",
+  "descKey": "active_heartseeker_v_description",
+  "name": "Heartseeker V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 10,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 1000% damage"
+ },
+ {
+  "key": "ACTIVE_HEARTSEEKER_VI",
+  "nameKey": "active_heartseeker_vi_name",
+  "descKey": "active_heartseeker_vi_description",
+  "name": "Heartseeker VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 12.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "One carefully aimed shot at an enemy for 1250% damage"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_I",
+  "nameKey": "active_mirror_strike_i_name",
+  "descKey": "active_mirror_strike_i_description",
+  "name": "Mirror Strike",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.1,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 110% damage"
+ },
+ {
+  "key": "PASSIVE_MIRAGEBLADE",
+  "nameKey": "passive_mirageblade_name",
+  "descKey": "passive_mirageblade_description",
+  "name": "Mirage",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirage for 5% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_II",
+  "nameKey": "active_mirror_strike_ii_name",
+  "descKey": "active_mirror_strike_ii_description",
+  "name": "Mirror Strike II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.3,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 130% damage"
+ },
+ {
+  "key": "PASSIVE_PHANTOM",
+  "nameKey": "passive_phantom_name",
+  "descKey": "passive_phantom_description",
+  "name": "Mirage II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirage for 8% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_III",
+  "nameKey": "active_mirror_strike_iii_name",
+  "descKey": "active_mirror_strike_iii_description",
+  "name": "Mirror Strike III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 160% damage"
+ },
+ {
+  "key": "PASSIVE_TWINSHADE",
+  "nameKey": "passive_twinshade_name",
+  "descKey": "passive_twinshade_description",
+  "name": "Mirage III",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirage for 10% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_IV",
+  "nameKey": "active_mirror_strike_iv_name",
+  "descKey": "active_mirror_strike_iv_description",
+  "name": "Mirror Strike IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 3.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 350% damage"
+ },
+ {
+  "key": "PASSIVE_THOUSANDFOLD",
+  "nameKey": "passive_thousandfold_name",
+  "descKey": "passive_thousandfold_description",
+  "name": "Mirage IV",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirage for 15% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_V",
+  "nameKey": "active_mirror_strike_v_name",
+  "descKey": "active_mirror_strike_v_description",
+  "name": "Mirror Strike V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 4,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 400% damage"
+ },
+ {
+  "key": "PASSIVE_VEILWALKER",
+  "nameKey": "passive_veilwalker_name",
+  "descKey": "passive_veilwalker_description",
+  "name": "Mirage V",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirage for 18% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_MIRROR_STRIKE_VI",
+  "nameKey": "active_mirror_strike_vi_name",
+  "descKey": "active_mirror_strike_vi_description",
+  "name": "Mirror Strike VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Strikes an enemy together with every reflection for 500% damage"
+ },
+ {
+  "key": "PASSIVE_ETERNALECHO",
+  "nameKey": "passive_eternalecho_name",
+  "descKey": "passive_eternalecho_description",
+  "name": "Mirage VI",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirage for 20% of the damage dealt"
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_I",
+  "nameKey": "active_powder_bomb_i_name",
+  "descKey": "active_powder_bomb_i_description",
+  "name": "Powder Bomb",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 50% damage"
+ },
+ {
+  "key": "PASSIVE_BOMBER",
+  "nameKey": "passive_bomber_name",
+  "descKey": "passive_bomber_description",
+  "name": "Inspiring",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_II",
+  "nameKey": "active_powder_bomb_ii_name",
+  "descKey": "active_powder_bomb_ii_description",
+  "name": "Powder Bomb II",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 60% damage"
+ },
+ {
+  "key": "PASSIVE_POWDERWRIGHT",
+  "nameKey": "passive_powderwright_name",
+  "descKey": "passive_powderwright_description",
+  "name": "Inspiring II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_III",
+  "nameKey": "active_powder_bomb_iii_name",
+  "descKey": "active_powder_bomb_iii_description",
+  "name": "Powder Bomb III",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.65,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 65% damage"
+ },
+ {
+  "key": "PASSIVE_SMOKECALLER",
+  "nameKey": "passive_smokecaller_name",
+  "descKey": "passive_smokecaller_description",
+  "name": "Inspiring II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_IV",
+  "nameKey": "active_powder_bomb_iv_name",
+  "descKey": "active_powder_bomb_iv_description",
+  "name": "Powder Bomb IV",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.7,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 70% damage and POISONS them for 2 turns\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_DEMOLISHER",
+  "nameKey": "passive_demolisher_name",
+  "descKey": "passive_demolisher_description",
+  "name": "Exalting",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_V",
+  "nameKey": "active_powder_bomb_v_name",
+  "descKey": "active_powder_bomb_v_description",
+  "name": "Powder Bomb V",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.75,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 75% damage and POISONS them for 2 turns\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_BLASTMASTER",
+  "nameKey": "passive_blastmaster_name",
+  "descKey": "passive_blastmaster_description",
+  "name": "Exalting",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+ },
+ {
+  "key": "ACTIVE_POWDER_BOMB_VI",
+  "nameKey": "active_powder_bomb_vi_name",
+  "descKey": "active_powder_bomb_vi_description",
+  "name": "Powder Bomb VI",
+  "kind": "active",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.85,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": true,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "desc": "Throws a bomb that hits all enemies for 85% damage and POISONS them for 2 turns\n\nPOISON: damage reduced by 20%"
+ },
+ {
+  "key": "PASSIVE_HAVOCMAKER",
+  "nameKey": "passive_havocmaker_name",
+  "descKey": "passive_havocmaker_description",
+  "name": "Exalting II",
+  "kind": "passive",
+  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+ }
+]

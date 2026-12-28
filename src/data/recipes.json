@@ -1,0 +1,4167 @@
+[
+ {
+  "result": "Cloth",
+  "ingredients": [
+   {
+    "item": "PlantFiber",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "Leather",
+  "ingredients": [
+   {
+    "item": "BeastPelt",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "CopperIngot",
+  "ingredients": [
+   {
+    "item": "CopperOre",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "TuskNecklace",
+  "ingredients": [
+   {
+    "item": "BoarTusk",
+    "n": 4
+   },
+   {
+    "item": "PlantFiber",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "LeatherJacket",
+  "ingredients": [
+   {
+    "item": "Leather",
+    "n": 2
+   },
+   {
+    "item": "Cloth",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "FangDagger",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 6
+   },
+   {
+    "item": "AlphaWolfFang",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "FullmoonDagger",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 6
+   },
+   {
+    "item": "WerewolfFang",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ClothRobe",
+  "ingredients": [
+   {
+    "item": "Cloth",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "EnchantedStaff",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 10
+   },
+   {
+    "item": "AncientSeed",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "CopperSword",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 3
+   },
+   {
+    "item": "CopperIngot",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "CopperArmor",
+  "ingredients": [
+   {
+    "item": "Leather",
+    "n": 1
+   },
+   {
+    "item": "CopperIngot",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "InfusedNecklace",
+  "ingredients": [
+   {
+    "item": "TuskNecklace",
+    "n": 1
+   },
+   {
+    "item": "LivingSap",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WoodenBow",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 5
+   },
+   {
+    "item": "PlantFiber",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "LeatherBoots",
+  "ingredients": [
+   {
+    "item": "Leather",
+    "n": 2
+   },
+   {
+    "item": "Cloth",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "LeatherGloves",
+  "ingredients": [
+   {
+    "item": "Leather",
+    "n": 1
+   },
+   {
+    "item": "Cloth",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "CopperHelmet",
+  "ingredients": [
+   {
+    "item": "CopperIngot",
+    "n": 2
+   },
+   {
+    "item": "Leather",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "WoodenBuckler",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "GhostRabbitCloak",
+  "ingredients": [
+   {
+    "item": "CottontailFur",
+    "n": 4
+   },
+   {
+    "item": "SpectralCloth",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "CottontailJacket",
+  "ingredients": [
+   {
+    "item": "CottontailFur",
+    "n": 4
+   },
+   {
+    "item": "Leather",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "PatricianArmor",
+  "ingredients": [
+   {
+    "item": "CottontailFur",
+    "n": 4
+   },
+   {
+    "item": "GoldIngot",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "SageCloak",
+  "ingredients": [
+   {
+    "item": "GhostRabbitCloak",
+    "n": 1
+   },
+   {
+    "item": "InfusionOfWisdom",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SageJacket",
+  "ingredients": [
+   {
+    "item": "CottontailJacket",
+    "n": 1
+   },
+   {
+    "item": "InfusionOfWisdom",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SageArmor",
+  "ingredients": [
+   {
+    "item": "PatricianArmor",
+    "n": 1
+   },
+   {
+    "item": "InfusionOfWisdom",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "IronIngot",
+  "ingredients": [
+   {
+    "item": "ScrapMetal",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "Glass",
+  "ingredients": [
+   {
+    "item": "Sandstone",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "GlassKnife",
+  "ingredients": [
+   {
+    "item": "Glass",
+    "n": 4
+   },
+   {
+    "item": "Quartz",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WurmscalesShield",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 8
+   },
+   {
+    "item": "IronIngot",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "MetamorphicShield",
+  "ingredients": [
+   {
+    "item": "WurmscalesShield",
+    "n": 1
+   },
+   {
+    "item": "MetamorphicSand",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "FeatherRobe",
+  "ingredients": [
+   {
+    "item": "Feather",
+    "n": 24
+   }
+  ]
+ },
+ {
+  "result": "WurmscalesGloves",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 8
+   },
+   {
+    "item": "Feather",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "Scimitar",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 12
+   },
+   {
+    "item": "IronIngot",
+    "n": 2
+   },
+   {
+    "item": "RecurveBlade",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "LivingScimitar",
+  "ingredients": [
+   {
+    "item": "Scimitar",
+    "n": 1
+   },
+   {
+    "item": "BottledSandSpirit",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DjinnTonic",
+  "ingredients": [
+   {
+    "item": "Glass",
+    "n": 5
+   },
+   {
+    "item": "IronIngot",
+    "n": 1
+   },
+   {
+    "item": "BottledSandSpirit",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShahuriBow",
+  "ingredients": [
+   {
+    "item": "ShahuriBowFrame",
+    "n": 1
+   },
+   {
+    "item": "PlantFiber",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "IronChainmail",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 9
+   },
+   {
+    "item": "IronIngot",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "WurmscalesJacket",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 18
+   },
+   {
+    "item": "Feather",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "WurmscalesBoots",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 12
+   },
+   {
+    "item": "Feather",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "IronHelm",
+  "ingredients": [
+   {
+    "item": "IronIngot",
+    "n": 4
+   },
+   {
+    "item": "Leather",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "MoltenStaff",
+  "ingredients": [
+   {
+    "item": "Glass",
+    "n": 5
+   },
+   {
+    "item": "IronIngot",
+    "n": 10
+   },
+   {
+    "item": "SunfireCore",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ContainmentOrb",
+  "ingredients": [
+   {
+    "item": "Glass",
+    "n": 5
+   },
+   {
+    "item": "SoulShard",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UndeadGreaves",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 20
+   },
+   {
+    "item": "SpectralCloth",
+    "n": 3
+   },
+   {
+    "item": "ElongatedBone",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "UndeadHelm",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 20
+   },
+   {
+    "item": "TatteredHide",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "UndeadGloves",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 14
+   },
+   {
+    "item": "SpectralCloth",
+    "n": 4
+   },
+   {
+    "item": "SharpRib",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "UndeadStaff",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 30
+   },
+   {
+    "item": "ElongatedBone",
+    "n": 1
+   },
+   {
+    "item": "WarlordSkull",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UndeadShield",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 10
+   },
+   {
+    "item": "IronIngot",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "UndeadSword",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 30
+   },
+   {
+    "item": "ElongatedBone",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UndeadJacket",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 24
+   },
+   {
+    "item": "TatteredHide",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "UndeadCuirass",
+  "ingredients": [
+   {
+    "item": "TatteredHide",
+    "n": 12
+   },
+   {
+    "item": "BoneFragment",
+    "n": 24
+   }
+  ]
+ },
+ {
+  "result": "GhastlyCuirass",
+  "ingredients": [
+   {
+    "item": "TatteredHide",
+    "n": 12
+   },
+   {
+    "item": "BoneFragment",
+    "n": 1000
+   },
+   {
+    "item": "OrbOfEctoplasm",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "GhastlyScimitar",
+  "ingredients": [
+   {
+    "item": "LivingScimitar",
+    "n": 1
+   },
+   {
+    "item": "OrbOfEctoplasm",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "GhastlyShield",
+  "ingredients": [
+   {
+    "item": "UndeadShield",
+    "n": 1
+   },
+   {
+    "item": "OrbOfEctoplasm",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UndeadKnife",
+  "ingredients": [
+   {
+    "item": "BoneFragment",
+    "n": 30
+   },
+   {
+    "item": "SharpRib",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SkullCandle",
+  "ingredients": [
+   {
+    "item": "WarlordSkull",
+    "n": 1
+   },
+   {
+    "item": "SpiritCandle",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ThaumaturgicBlood",
+  "ingredients": [
+   {
+    "item": "InfectedBlood",
+    "n": 3
+   },
+   {
+    "item": "AncientSeed",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "BurningCenser",
+  "ingredients": [
+   {
+    "item": "IronIngot",
+    "n": 8
+   },
+   {
+    "item": "SkullCandle",
+    "n": 1
+   },
+   {
+    "item": "ThaumaturgicBlood",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "SpectralRobe",
+  "ingredients": [
+   {
+    "item": "SpectralCloth",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "AscendedBow",
+  "ingredients": [
+   {
+    "item": "ShahuriBow",
+    "n": 1
+   },
+   {
+    "item": "StaticCore",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "SinisterStabilizer",
+  "ingredients": [
+   {
+    "item": "HolyWater",
+    "n": 5
+   },
+   {
+    "item": "OrbOfEctoplasm",
+    "n": 3
+   },
+   {
+    "item": "PrimordialEssence",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "RedwoodBow",
+  "ingredients": [
+   {
+    "item": "Redwood",
+    "n": 40
+   },
+   {
+    "item": "SilkThread",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "CrimsonLeech",
+  "ingredients": [
+   {
+    "item": "Redwood",
+    "n": 48
+   },
+   {
+    "item": "Ruby",
+    "n": 4
+   },
+   {
+    "item": "EssenceOfCorruption",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SilkFabric",
+  "ingredients": [
+   {
+    "item": "SilkThread",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "SilkRobe",
+  "ingredients": [
+   {
+    "item": "SilkFabric",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "RubyRing",
+  "ingredients": [
+   {
+    "item": "SilverRing",
+    "n": 1
+   },
+   {
+    "item": "Ruby",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "EmeraldRing",
+  "ingredients": [
+   {
+    "item": "SilverRing",
+    "n": 1
+   },
+   {
+    "item": "Emerald",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "BeltJacket",
+  "ingredients": [
+   {
+    "item": "WardenBelt",
+    "n": 16
+   },
+   {
+    "item": "SilkFabric",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "IvoryJacket",
+  "ingredients": [
+   {
+    "item": "BeltJacket",
+    "n": 1
+   },
+   {
+    "item": "Ivory",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "GoldIngot",
+  "ingredients": [
+   {
+    "item": "GoldScraps",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "EssenceOfCorruption",
+  "ingredients": [
+   {
+    "item": "BlackOoze",
+    "n": 30
+   },
+   {
+    "item": "PrimordialEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "CleansingPotion",
+  "ingredients": [
+   {
+    "item": "EssenceOfCorruption",
+    "n": 1
+   },
+   {
+    "item": "HolyWater",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ImperialShield",
+  "ingredients": [
+   {
+    "item": "CorruptedShield",
+    "n": 1
+   },
+   {
+    "item": "CleansingPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ImperialStaff",
+  "ingredients": [
+   {
+    "item": "CorruptedStaff",
+    "n": 1
+   },
+   {
+    "item": "CleansingPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ArcaneDagger",
+  "ingredients": [
+   {
+    "item": "CorruptedDagger",
+    "n": 1
+   },
+   {
+    "item": "CleansingPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "GoldenArmor",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "MetamorphicArmor",
+  "ingredients": [
+   {
+    "item": "GoldenArmor",
+    "n": 1
+   },
+   {
+    "item": "MetamorphicSand",
+    "n": 120
+   }
+  ]
+ },
+ {
+  "result": "GoldenSword",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "GoldenBoots",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 8
+   },
+   {
+    "item": "SilkFabric",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "GoldenGauntlets",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 4
+   },
+   {
+    "item": "SilkFabric",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "GoldenHelm",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 10
+   },
+   {
+    "item": "SilkFabric",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "GoldenShield",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "JeweledCrown",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 20
+   },
+   {
+    "item": "Ruby",
+    "n": 10
+   },
+   {
+    "item": "Emerald",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "GhostwoodBoard",
+  "ingredients": [
+   {
+    "item": "GhostwoodStump",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "BlackIronIngot",
+  "ingredients": [
+   {
+    "item": "BlackIronScraps",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "CorsairLeather",
+  "ingredients": [
+   {
+    "item": "MonkeyHide",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "BlackIronArmor",
+  "ingredients": [
+   {
+    "item": "BlackIronIngot",
+    "n": 18
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "ExoticRobe",
+  "ingredients": [
+   {
+    "item": "ExoticVelvet",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "BlackIronHelm",
+  "ingredients": [
+   {
+    "item": "BlackIronIngot",
+    "n": 12
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ExoticBoots",
+  "ingredients": [
+   {
+    "item": "ExoticVelvet",
+    "n": 4
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "BlackIronGauntlets",
+  "ingredients": [
+   {
+    "item": "BlackIronIngot",
+    "n": 10
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "GhostwoodShield",
+  "ingredients": [
+   {
+    "item": "GhostwoodBoard",
+    "n": 10
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "BlackIronCutlass",
+  "ingredients": [
+   {
+    "item": "GhostwoodBoard",
+    "n": 5
+   },
+   {
+    "item": "BlackIronIngot",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "BlackIronScepter",
+  "ingredients": [
+   {
+    "item": "BlackIronIngot",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "BlackIronDagger",
+  "ingredients": [
+   {
+    "item": "GhostwoodBoard",
+    "n": 2
+   },
+   {
+    "item": "BlackIronIngot",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "GhostwoodBow",
+  "ingredients": [
+   {
+    "item": "ExoticVelvet",
+    "n": 1
+   },
+   {
+    "item": "GhostwoodBoard",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "AbyssalGoo",
+  "ingredients": [
+   {
+    "item": "AbyssalSeashell",
+    "n": 30
+   },
+   {
+    "item": "MysteriousAppendage",
+    "n": 24
+   },
+   {
+    "item": "EyeOfTheAbyss",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "AbyssalIngot",
+  "ingredients": [
+   {
+    "item": "AbyssalGoo",
+    "n": 1
+   },
+   {
+    "item": "BlackIronIngot",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DeepSeaVelvet",
+  "ingredients": [
+   {
+    "item": "AbyssalGoo",
+    "n": 1
+   },
+   {
+    "item": "ExoticVelvet",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DeepSeaRobe",
+  "ingredients": [
+   {
+    "item": "DeepSeaVelvet",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "DeepSeaJacket",
+  "ingredients": [
+   {
+    "item": "DeepSeaVelvet",
+    "n": 2
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 8
+   },
+   {
+    "item": "AbyssalSeashell",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "MonkeyHideJacket",
+  "ingredients": [
+   {
+    "item": "ExoticVelvet",
+    "n": 10
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 8
+   },
+   {
+    "item": "AbyssalSeashell",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "AbyssalCutlass",
+  "ingredients": [
+   {
+    "item": "GhostwoodBoard",
+    "n": 5
+   },
+   {
+    "item": "AbyssalIngot",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "CrushingDepth",
+  "ingredients": [
+   {
+    "item": "AscendedBow",
+    "n": 1
+   },
+   {
+    "item": "StaticEssence",
+    "n": 1
+   },
+   {
+    "item": "DeepSeaVelvet",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "AbyssalCompendium",
+  "ingredients": [
+   {
+    "item": "MissingPage",
+    "n": 50
+   }
+  ]
+ },
+ {
+  "result": "PirateKingTricorn",
+  "ingredients": [
+   {
+    "item": "ExoticVelvet",
+    "n": 20
+   },
+   {
+    "item": "DeepSeaVelvet",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "Wintercloth",
+  "ingredients": [
+   {
+    "item": "IceFiber",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "FrostmetalIngot",
+  "ingredients": [
+   {
+    "item": "FrostmetalOre",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "FrostmetalSword",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 6
+   },
+   {
+    "item": "FrostmetalIngot",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "WinterwoodBow",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 60
+   },
+   {
+    "item": "IceFiber",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WinterwoodStaff",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 50
+   },
+   {
+    "item": "FrostCrystal",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "FrostmetalDagger",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 4
+   },
+   {
+    "item": "FrostmetalIngot",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "WinterCape",
+  "ingredients": [
+   {
+    "item": "Wintercloth",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "TrollskinJacket",
+  "ingredients": [
+   {
+    "item": "TrollHide",
+    "n": 48
+   },
+   {
+    "item": "Wintercloth",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "FrostmetalArmor",
+  "ingredients": [
+   {
+    "item": "TrollHide",
+    "n": 24
+   },
+   {
+    "item": "FrostmetalIngot",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "WinterBoots",
+  "ingredients": [
+   {
+    "item": "TrollHide",
+    "n": 32
+   },
+   {
+    "item": "Wintercloth",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "WinterGloves",
+  "ingredients": [
+   {
+    "item": "TrollHide",
+    "n": 16
+   },
+   {
+    "item": "Wintercloth",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "WinterHelm",
+  "ingredients": [
+   {
+    "item": "FrostmetalIngot",
+    "n": 10
+   },
+   {
+    "item": "Wintercloth",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "WinterShield",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 40
+   },
+   {
+    "item": "FrostmetalIngot",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "CrystalStaff",
+  "ingredients": [
+   {
+    "item": "FrostCrystal",
+    "n": 10
+   },
+   {
+    "item": "FrostNucleus",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "CrystalDagger",
+  "ingredients": [
+   {
+    "item": "Winterwood",
+    "n": 4
+   },
+   {
+    "item": "FrostCrystal",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "CeremonialDagger",
+  "ingredients": [
+   {
+    "item": "FrostmetalIngot",
+    "n": 16
+   },
+   {
+    "item": "FrozenScale",
+    "n": 8
+   },
+   {
+    "item": "FrostNucleus",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "FrozenEggPendant",
+  "ingredients": [
+   {
+    "item": "IceFiber",
+    "n": 1
+   },
+   {
+    "item": "FrozenScale",
+    "n": 4
+   },
+   {
+    "item": "FrozenEgg",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "IceCage",
+  "ingredients": [
+   {
+    "item": "FrozenEmbrace",
+    "n": 1
+   },
+   {
+    "item": "FrozenEgg",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WyvernCape",
+  "ingredients": [
+   {
+    "item": "FrozenScale",
+    "n": 6
+   },
+   {
+    "item": "Wintercloth",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "NightwingLeather",
+  "ingredients": [
+   {
+    "item": "BatWing",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "SpiderSilk",
+  "ingredients": [
+   {
+    "item": "CobwebBundle",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "CrimsonBrew",
+  "ingredients": [
+   {
+    "item": "BatTooth",
+    "n": 28
+   },
+   {
+    "item": "SpiderLeg",
+    "n": 28
+   },
+   {
+    "item": "EldritchTendril",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "ShadowPotion",
+  "ingredients": [
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   },
+   {
+    "item": "ShadowGem",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UnholyPotion",
+  "ingredients": [
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   },
+   {
+    "item": "VoodooDoll",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "InfusionOfWisdom",
+  "ingredients": [
+   {
+    "item": "ElixirOfLearning",
+    "n": 1
+   },
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   },
+   {
+    "item": "SinisterStabilizer",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SpiderGloves",
+  "ingredients": [
+   {
+    "item": "SpiderSilk",
+    "n": 10
+   },
+   {
+    "item": "NightwingLeather",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "SpiderBoots",
+  "ingredients": [
+   {
+    "item": "SpiderSilk",
+    "n": 6
+   },
+   {
+    "item": "NightwingLeather",
+    "n": 16
+   }
+  ]
+ },
+ {
+  "result": "ObsidianHelm",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 48
+   },
+   {
+    "item": "SpiderSilk",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ObsidianShield",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 56
+   }
+  ]
+ },
+ {
+  "result": "SpiderRobe",
+  "ingredients": [
+   {
+    "item": "SpiderSilk",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "NightwingJacket",
+  "ingredients": [
+   {
+    "item": "SpiderSilk",
+    "n": 6
+   },
+   {
+    "item": "NightwingLeather",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "ObsidianCuirass",
+  "ingredients": [
+   {
+    "item": "NightwingLeather",
+    "n": 5
+   },
+   {
+    "item": "ObsidianChunk",
+    "n": 75
+   }
+  ]
+ },
+ {
+  "result": "ObsidianSword",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 72
+   }
+  ]
+ },
+ {
+  "result": "ObsidianDagger",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 68
+   }
+  ]
+ },
+ {
+  "result": "ObsidianBow",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 62
+   },
+   {
+    "item": "SpiderSilk",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ObsidianScepter",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 72
+   }
+  ]
+ },
+ {
+  "result": "VampireSword",
+  "ingredients": [
+   {
+    "item": "ObsidianSword",
+    "n": 1
+   },
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VampireDagger",
+  "ingredients": [
+   {
+    "item": "ObsidianDagger",
+    "n": 1
+   },
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VampireBow",
+  "ingredients": [
+   {
+    "item": "ObsidianBow",
+    "n": 1
+   },
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VampireScepter",
+  "ingredients": [
+   {
+    "item": "ObsidianScepter",
+    "n": 1
+   },
+   {
+    "item": "CrimsonBrew",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PanopticonStaff",
+  "ingredients": [
+   {
+    "item": "ObsidianChunk",
+    "n": 120
+   },
+   {
+    "item": "LargeIris",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "ShadowBow",
+  "ingredients": [
+   {
+    "item": "ObsidianBow",
+    "n": 1
+   },
+   {
+    "item": "ShadowPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShadowDagger",
+  "ingredients": [
+   {
+    "item": "ObsidianDagger",
+    "n": 1
+   },
+   {
+    "item": "ShadowPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UnholyCuirass",
+  "ingredients": [
+   {
+    "item": "ObsidianCuirass",
+    "n": 1
+   },
+   {
+    "item": "UnholyPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UnholySword",
+  "ingredients": [
+   {
+    "item": "ObsidianSword",
+    "n": 1
+   },
+   {
+    "item": "UnholyPotion",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShadowRing",
+  "ingredients": [
+   {
+    "item": "SilverRing",
+    "n": 1
+   },
+   {
+    "item": "ShadowGem",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WingFabric",
+  "ingredients": [
+   {
+    "item": "GiantMothWing",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "TortoiseArmor",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 8
+   },
+   {
+    "item": "GiantShellFragment",
+    "n": 92
+   }
+  ]
+ },
+ {
+  "result": "SpitfangJacket",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 5
+   },
+   {
+    "item": "SpitfangScale",
+    "n": 102
+   }
+  ]
+ },
+ {
+  "result": "MothRobe",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 29
+   }
+  ]
+ },
+ {
+  "result": "VerdantHelm",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 84
+   },
+   {
+    "item": "GiantShellFragment",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "result": "TortoiseShield",
+  "ingredients": [
+   {
+    "item": "GiantShellFragment",
+    "n": 80
+   }
+  ]
+ },
+ {
+  "result": "VerdantBoots",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 5
+   },
+   {
+    "item": "ElysianWood",
+    "n": 114
+   }
+  ]
+ },
+ {
+  "result": "VerdantGloves",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 8
+   },
+   {
+    "item": "ElysianWood",
+    "n": 94
+   }
+  ]
+ },
+ {
+  "result": "FleetfootArmor",
+  "ingredients": [
+   {
+    "item": "TortoiseArmor",
+    "n": 1
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 38
+   }
+  ]
+ },
+ {
+  "result": "FleetfootJacket",
+  "ingredients": [
+   {
+    "item": "SpitfangJacket",
+    "n": 1
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 38
+   }
+  ]
+ },
+ {
+  "result": "FleetfootRobe",
+  "ingredients": [
+   {
+    "item": "MothRobe",
+    "n": 1
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 38
+   }
+  ]
+ },
+ {
+  "result": "FleetfootBoots",
+  "ingredients": [
+   {
+    "item": "VerdantBoots",
+    "n": 1
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 21
+   }
+  ]
+ },
+ {
+  "result": "FleetfootGloves",
+  "ingredients": [
+   {
+    "item": "VerdantGloves",
+    "n": 1
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 21
+   }
+  ]
+ },
+ {
+  "result": "PrimevalArmor",
+  "ingredients": [
+   {
+    "item": "PrimevalScale",
+    "n": 8
+   },
+   {
+    "item": "WingFabric",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "BreathtakingRobe",
+  "ingredients": [
+   {
+    "item": "MothRobe",
+    "n": 1
+   },
+   {
+    "item": "BagOfChokingPowder",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "PrimevalShield",
+  "ingredients": [
+   {
+    "item": "PrimevalScale",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "PrimevalHelm",
+  "ingredients": [
+   {
+    "item": "PrimevalScale",
+    "n": 4
+   },
+   {
+    "item": "ElysianWood",
+    "n": 160
+   }
+  ]
+ },
+ {
+  "result": "SpikedTortoiseShield",
+  "ingredients": [
+   {
+    "item": "TortoiseShield",
+    "n": 1
+   },
+   {
+    "item": "TortoiseThorn",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "SpikedPrimevalShield",
+  "ingredients": [
+   {
+    "item": "PrimevalShield",
+    "n": 1
+   },
+   {
+    "item": "TortoiseThorn",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "LivingWhip",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 36
+   },
+   {
+    "item": "LivingVine",
+    "n": 12
+   },
+   {
+    "item": "WhiteHair",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DryadsBlessing",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 200
+   },
+   {
+    "item": "WhiteHair",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VerdantBlade",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 64
+   },
+   {
+    "item": "LongSerpentFang",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DryadsCurse",
+  "ingredients": [
+   {
+    "item": "VerdantBlade",
+    "n": 1
+   },
+   {
+    "item": "WhiteHair",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VerdantBow",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 200
+   }
+  ]
+ },
+ {
+  "result": "ArmorOfTheDryad",
+  "ingredients": [
+   {
+    "item": "TortoiseArmor",
+    "n": 1
+   },
+   {
+    "item": "WhiteHair",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ElixirOfAffinity",
+  "ingredients": [
+   {
+    "item": "VoodooDoll",
+    "n": 3
+   },
+   {
+    "item": "BansheeHorn",
+    "n": 3
+   },
+   {
+    "item": "CharredHeart",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "ChainOfRedemption",
+  "ingredients": [
+   {
+    "item": "ChainLink",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "CelestialMetal",
+  "ingredients": [
+   {
+    "item": "CelestialScraps",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "CelestialArmor",
+  "ingredients": [
+   {
+    "item": "CelestialMetal",
+    "n": 45
+   },
+   {
+    "item": "ElasticMembrane",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "BansheeJacket",
+  "ingredients": [
+   {
+    "item": "BansheeScale",
+    "n": 148
+   }
+  ]
+ },
+ {
+  "result": "ElasticRobe",
+  "ingredients": [
+   {
+    "item": "ElasticMembrane",
+    "n": 148
+   }
+  ]
+ },
+ {
+  "result": "CelestialHelmet",
+  "ingredients": [
+   {
+    "item": "CelestialMetal",
+    "n": 28
+   },
+   {
+    "item": "ElasticMembrane",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "CelestialShield",
+  "ingredients": [
+   {
+    "item": "CelestialMetal",
+    "n": 35
+   }
+  ]
+ },
+ {
+  "result": "BansheeGloves",
+  "ingredients": [
+   {
+    "item": "BansheeScale",
+    "n": 104
+   }
+  ]
+ },
+ {
+  "result": "ElasticBoots",
+  "ingredients": [
+   {
+    "item": "ElasticMembrane",
+    "n": 104
+   }
+  ]
+ },
+ {
+  "result": "CloakOfRedemption",
+  "ingredients": [
+   {
+    "item": "TunicaIgnis",
+    "n": 1
+   },
+   {
+    "item": "ChainOfRedemption",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "TacticalHelmet",
+  "ingredients": [
+   {
+    "item": "CelestialHelmet",
+    "n": 1
+   },
+   {
+    "item": "Scanner",
+    "n": 1
+   },
+   {
+    "item": "Synapse",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "IgnitionOrb",
+  "ingredients": [
+   {
+    "item": "ContainmentOrb",
+    "n": 1
+   },
+   {
+    "item": "AetherIgnis",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "FocusedScepter",
+  "ingredients": [
+   {
+    "item": "CelestialMetal",
+    "n": 43
+   },
+   {
+    "item": "FluxLimiter",
+    "n": 1
+   },
+   {
+    "item": "Synapse",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "BansheeBow",
+  "ingredients": [
+   {
+    "item": "BansheeClaw",
+    "n": 2
+   },
+   {
+    "item": "ElixirOfAffinity",
+    "n": 1
+   },
+   {
+    "item": "ElasticMembrane",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "BansheeScream",
+  "ingredients": [
+   {
+    "item": "BansheeBow",
+    "n": 1
+   },
+   {
+    "item": "FluxLimiter",
+    "n": 1
+   },
+   {
+    "item": "Synapse",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "CelestialSword",
+  "ingredients": [
+   {
+    "item": "CelestialMetal",
+    "n": 43
+   }
+  ]
+ },
+ {
+  "result": "CelestialMercy",
+  "ingredients": [
+   {
+    "item": "CelestialSword",
+    "n": 1
+   },
+   {
+    "item": "AetherIgnis",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "BansheeDagger",
+  "ingredients": [
+   {
+    "item": "BansheeScale",
+    "n": 110
+   },
+   {
+    "item": "BansheeClaw",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SkinBlender",
+  "ingredients": [
+   {
+    "item": "BansheeGloves",
+    "n": 1
+   },
+   {
+    "item": "BansheeClaw",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "ShortCircuit",
+  "ingredients": [
+   {
+    "item": "ElasticMembrane",
+    "n": 1
+   },
+   {
+    "item": "Synapse",
+    "n": 6
+   },
+   {
+    "item": "Scanner",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "SpellwovenLeather",
+  "ingredients": [
+   {
+    "item": "SpellwovenHide",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "AnimatedIngot",
+  "ingredients": [
+   {
+    "item": "AnimatedScraps",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "GemOfProtection",
+  "ingredients": [
+   {
+    "item": "UnstableGem",
+    "n": 1
+   },
+   {
+    "item": "VeilBreaker",
+    "n": 1
+   },
+   {
+    "item": "RadiatingNucleus",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VeilShatterer",
+  "ingredients": [
+   {
+    "item": "VeilBreaker",
+    "n": 1
+   },
+   {
+    "item": "SpellCompendium",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SpellwovenJacket",
+  "ingredients": [
+   {
+    "item": "SpellwovenLeather",
+    "n": 79
+   },
+   {
+    "item": "LaroxianFabric",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "AnimatedCuirass",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 56
+   }
+  ]
+ },
+ {
+  "result": "LaroxianRobe",
+  "ingredients": [
+   {
+    "item": "LaroxianFabric",
+    "n": 168
+   }
+  ]
+ },
+ {
+  "result": "AnimatedSword",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 47
+   }
+  ]
+ },
+ {
+  "result": "AnimatedStaff",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 47
+   }
+  ]
+ },
+ {
+  "result": "AnimatedDagger",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 45
+   }
+  ]
+ },
+ {
+  "result": "AnimatedBow",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 47
+   },
+   {
+    "item": "LaroxianFabric",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "AnimatedHelm",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 30
+   },
+   {
+    "item": "LaroxianFabric",
+    "n": 22
+   }
+  ]
+ },
+ {
+  "result": "AnimatedBuckler",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 37
+   }
+  ]
+ },
+ {
+  "result": "LaroxianGloves",
+  "ingredients": [
+   {
+    "item": "LaroxianFabric",
+    "n": 74
+   },
+   {
+    "item": "SpellwovenLeather",
+    "n": 19
+   }
+  ]
+ },
+ {
+  "result": "LaroxianBoots",
+  "ingredients": [
+   {
+    "item": "LaroxianFabric",
+    "n": 38
+   },
+   {
+    "item": "SpellwovenLeather",
+    "n": 37
+   }
+  ]
+ },
+ {
+  "result": "UnstableStaff",
+  "ingredients": [
+   {
+    "item": "AnimatedStaff",
+    "n": 1
+   },
+   {
+    "item": "VeilBreaker",
+    "n": 1
+   },
+   {
+    "item": "UnstableGem",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "WickedScepter",
+  "ingredients": [
+   {
+    "item": "AnimatedIngot",
+    "n": 47
+   },
+   {
+    "item": "VeilShatterer",
+    "n": 1
+   },
+   {
+    "item": "WickedSeal",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShieldingCuirass",
+  "ingredients": [
+   {
+    "item": "AnimatedCuirass",
+    "n": 1
+   },
+   {
+    "item": "GemOfProtection",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShieldingJacket",
+  "ingredients": [
+   {
+    "item": "SpellwovenJacket",
+    "n": 1
+   },
+   {
+    "item": "GemOfProtection",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ShieldingHelm",
+  "ingredients": [
+   {
+    "item": "AnimatedHelm",
+    "n": 1
+   },
+   {
+    "item": "GemOfProtection",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ReassemblingJacket",
+  "ingredients": [
+   {
+    "item": "ShieldingJacket",
+    "n": 1
+   },
+   {
+    "item": "VeilShatterer",
+    "n": 1
+   },
+   {
+    "item": "RuneOfPower",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "RobeOfTheArchmage",
+  "ingredients": [
+   {
+    "item": "LaroxianRobe",
+    "n": 1
+   },
+   {
+    "item": "SpellCompendium",
+    "n": 1
+   },
+   {
+    "item": "RuneOfPower",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "StaffOfTheArchmage",
+  "ingredients": [
+   {
+    "item": "UnstableStaff",
+    "n": 1
+   },
+   {
+    "item": "SpellCompendium",
+    "n": 1
+   },
+   {
+    "item": "RuneOfPower",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "UnholySpellcage",
+  "ingredients": [
+   {
+    "item": "UnholyCuirass",
+    "n": 1
+   },
+   {
+    "item": "RuneOfPower",
+    "n": 2
+   },
+   {
+    "item": "WickedSeal",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PrehistoricMixture",
+  "ingredients": [
+   {
+    "item": "PoisonousFlesh",
+    "n": 3
+   },
+   {
+    "item": "PterodactylClaw",
+    "n": 1
+   },
+   {
+    "item": "TerrorsaurusFang",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "AncientBoots",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 110
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 45
+   }
+  ]
+ },
+ {
+  "result": "AncientGloves",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 78
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 78
+   }
+  ]
+ },
+ {
+  "result": "MithrilHelm",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 110
+   },
+   {
+    "item": "AncientHide",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "MithrilShield",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 135
+   }
+  ]
+ },
+ {
+  "result": "ToxinPouch",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 8
+   },
+   {
+    "item": "PoisonousFlesh",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "ArchaicAmulet",
+  "ingredients": [
+   {
+    "item": "Kindlequartz",
+    "n": 1
+   },
+   {
+    "item": "PrehistoricMixture",
+    "n": 1
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "DiamondAmulet",
+  "ingredients": [
+   {
+    "item": "Diamond",
+    "n": 1
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "BurningEffigy",
+  "ingredients": [
+   {
+    "item": "ShieldOfTheMartyr",
+    "n": 1
+   },
+   {
+    "item": "PrehistoricMixture",
+    "n": 1
+   },
+   {
+    "item": "Infernite",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "AncientArmor",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 164
+   },
+   {
+    "item": "AncientHide",
+    "n": 36
+   }
+  ]
+ },
+ {
+  "result": "AncientJacket",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 186
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "BeastmasterJacket",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 186
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 14
+   },
+   {
+    "item": "Kindlequartz",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "AncientRobe",
+  "ingredients": [
+   {
+    "item": "AncientMembrane",
+    "n": 200
+   }
+  ]
+ },
+ {
+  "result": "MithrilSword",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 170
+   }
+  ]
+ },
+ {
+  "result": "MithrilBow",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 170
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "InfernalBow",
+  "ingredients": [
+   {
+    "item": "CursedBow",
+    "n": 1
+   },
+   {
+    "item": "Infernite",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "MithrilDagger",
+  "ingredients": [
+   {
+    "item": "Mithril",
+    "n": 166
+   }
+  ]
+ },
+ {
+  "result": "RitualBlade",
+  "ingredients": [
+   {
+    "item": "PterodactylClaw",
+    "n": 1
+   },
+   {
+    "item": "Diamond",
+    "n": 2
+   },
+   {
+    "item": "Kindlequartz",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "InfernalChakram",
+  "ingredients": [
+   {
+    "item": "Infernite",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "FireCatalyst",
+  "ingredients": [
+   {
+    "item": "Quartz",
+    "n": 5
+   },
+   {
+    "item": "WurmBlood",
+    "n": 30
+   },
+   {
+    "item": "ElongatedBone",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "SunfireEssence",
+  "ingredients": [
+   {
+    "item": "SunfireCore",
+    "n": 5
+   },
+   {
+    "item": "FireCatalyst",
+    "n": 1
+   },
+   {
+    "item": "ContainmentOrb",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "IceCatalyst",
+  "ingredients": [
+   {
+    "item": "Quartz",
+    "n": 5
+   },
+   {
+    "item": "Ivory",
+    "n": 2
+   },
+   {
+    "item": "BoarTusk",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "PermafrostEssence",
+  "ingredients": [
+   {
+    "item": "PermafrostCore",
+    "n": 5
+   },
+   {
+    "item": "IceCatalyst",
+    "n": 1
+   },
+   {
+    "item": "ContainmentOrb",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ElectricCatalyst",
+  "ingredients": [
+   {
+    "item": "Quartz",
+    "n": 5
+   },
+   {
+    "item": "Feather",
+    "n": 30
+   },
+   {
+    "item": "SharpRib",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "StaticEssence",
+  "ingredients": [
+   {
+    "item": "StaticCore",
+    "n": 5
+   },
+   {
+    "item": "ElectricCatalyst",
+    "n": 1
+   },
+   {
+    "item": "ContainmentOrb",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PrismaticEssence",
+  "ingredients": [
+   {
+    "item": "SunfireEssence",
+    "n": 3
+   },
+   {
+    "item": "PermafrostEssence",
+    "n": 3
+   },
+   {
+    "item": "StaticEssence",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "SlimeArmor",
+  "ingredients": [
+   {
+    "item": "GreenSlime",
+    "n": 140
+   }
+  ]
+ },
+ {
+  "result": "SlimeJacket",
+  "ingredients": [
+   {
+    "item": "GreenSlime",
+    "n": 140
+   }
+  ]
+ },
+ {
+  "result": "SlimeRobe",
+  "ingredients": [
+   {
+    "item": "GreenSlime",
+    "n": 140
+   }
+  ]
+ },
+ {
+  "result": "FrozenEmbrace",
+  "ingredients": [
+   {
+    "item": "SlimeArmor",
+    "n": 1
+   },
+   {
+    "item": "PermafrostEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "TunicaIgnis",
+  "ingredients": [
+   {
+    "item": "SlimeRobe",
+    "n": 1
+   },
+   {
+    "item": "SunfireEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SunStaff",
+  "ingredients": [
+   {
+    "item": "Glass",
+    "n": 5
+   },
+   {
+    "item": "IronIngot",
+    "n": 10
+   },
+   {
+    "item": "SunfireEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "Icicle",
+  "ingredients": [
+   {
+    "item": "ImperialStaff",
+    "n": 1
+   },
+   {
+    "item": "PermafrostEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PrismaticPendant",
+  "ingredients": [
+   {
+    "item": "PrismaticEssence",
+    "n": 1
+   },
+   {
+    "item": "PlantFiber",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VoidPendant",
+  "ingredients": [
+   {
+    "item": "PrismaticPendant",
+    "n": 1
+   },
+   {
+    "item": "VoidCore",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PrismaticArmor",
+  "ingredients": [
+   {
+    "item": "SlimeArmor",
+    "n": 1
+   },
+   {
+    "item": "PrismaticEssence",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "VoidArmor",
+  "ingredients": [
+   {
+    "item": "PrismaticArmor",
+    "n": 1
+   },
+   {
+    "item": "VoidCore",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "PotionOfRejuvenation",
+  "ingredients": [
+   {
+    "item": "GreenSlime",
+    "n": 5
+   },
+   {
+    "item": "MetamorphicSand",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "AmuletOfTheSwordsman",
+  "ingredients": [
+   {
+    "item": "EyesOfTheSwordsman",
+    "n": 1
+   },
+   {
+    "item": "Cloth",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "DivineEmbryo",
+  "ingredients": [
+   {
+    "item": "DivineZygote",
+    "n": 1
+   },
+   {
+    "item": "BottledSandSpirit",
+    "n": 15
+   }
+  ]
+ },
+ {
+  "result": "CursedJacket",
+  "ingredients": [
+   {
+    "item": "CursedSilver",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "CursedClaws",
+  "ingredients": [
+   {
+    "item": "CursedSilver",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "CursedHelm",
+  "ingredients": [
+   {
+    "item": "CursedSilver",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "CursedBow",
+  "ingredients": [
+   {
+    "item": "CursedSilver",
+    "n": 32
+   },
+   {
+    "item": "SilkThread",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "Phylactery",
+  "ingredients": [
+   {
+    "item": "PhylacteryFragment",
+    "n": 13
+   },
+   {
+    "item": "SinisterStabilizer",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ArmorOfTheUndying",
+  "ingredients": [
+   {
+    "item": "CursedSilver",
+    "n": 16
+   },
+   {
+    "item": "Phylactery",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "FlyingReaper",
+  "ingredients": [
+   {
+    "item": "KabelianMetal",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "KabelianArmor",
+  "ingredients": [
+   {
+    "item": "KabelianMetal",
+    "n": 26
+   },
+   {
+    "item": "CrusaderInsigna",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "DuelistArmor",
+  "ingredients": [
+   {
+    "item": "SentientSlab",
+    "n": 5
+   },
+   {
+    "item": "AlchemicPowder",
+    "n": 12
+   },
+   {
+    "item": "KabelianMetal",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "ChampionArmor",
+  "ingredients": [
+   {
+    "item": "DuelistArmor",
+    "n": 1
+   },
+   {
+    "item": "ExaltedPowder",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "MutualDespair",
+  "ingredients": [
+   {
+    "item": "KabelianMetal",
+    "n": 50
+   },
+   {
+    "item": "AlchemicPowder",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "result": "KabelianClaws",
+  "ingredients": [
+   {
+    "item": "CursedClaws",
+    "n": 1
+   },
+   {
+    "item": "KabelianMetal",
+    "n": 32
+   }
+  ]
+ },
+ {
+  "result": "CunningDownfall",
+  "ingredients": [
+   {
+    "item": "KabelianMetal",
+    "n": 36
+   }
+  ]
+ },
+ {
+  "result": "CunningDemise",
+  "ingredients": [
+   {
+    "item": "CunningDownfall",
+    "n": 1
+   },
+   {
+    "item": "SealOfClaris",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "TitanicMight",
+  "ingredients": [
+   {
+    "item": "CrushingDepth",
+    "n": 1
+   },
+   {
+    "item": "ExaltedPowder",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ShieldOfTheTitan",
+  "ingredients": [
+   {
+    "item": "SentientSlab",
+    "n": 12
+   }
+  ]
+ },
+ {
+  "result": "ShieldOfTheMartyr",
+  "ingredients": [
+   {
+    "item": "ShieldOfTheTitan",
+    "n": 1
+   },
+   {
+    "item": "ExaltedPowder",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "BleakBoots",
+  "ingredients": [
+   {
+    "item": "AbherrantFabric",
+    "n": 48
+   },
+   {
+    "item": "BlackHide",
+    "n": 24
+   }
+  ]
+ },
+ {
+  "result": "BleakGloves",
+  "ingredients": [
+   {
+    "item": "AbherrantFabric",
+    "n": 24
+   },
+   {
+    "item": "BlackHide",
+    "n": 36
+   }
+  ]
+ },
+ {
+  "result": "EldritchSeal",
+  "ingredients": [
+   {
+    "item": "EldritchShred",
+    "n": 7
+   }
+  ]
+ },
+ {
+  "result": "EldritchMitre",
+  "ingredients": [
+   {
+    "item": "MitreHat",
+    "n": 1
+   },
+   {
+    "item": "EldritchSeal",
+    "n": 1
+   },
+   {
+    "item": "AbherrantFabric",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "StellarFlare",
+  "ingredients": [
+   {
+    "item": "TitanicMight",
+    "n": 1
+   },
+   {
+    "item": "StarFragment",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "StellarStaff",
+  "ingredients": [
+   {
+    "item": "SunStaff",
+    "n": 1
+   },
+   {
+    "item": "StarFragment",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "InvisibleServant",
+  "ingredients": [
+   {
+    "item": "ShadowGem",
+    "n": 200
+   },
+   {
+    "item": "StarFragment",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "DivineLarvae",
+  "ingredients": [
+   {
+    "item": "DivineEmbryo",
+    "n": 1
+   },
+   {
+    "item": "AstralGoo",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtSilk",
+  "ingredients": [
+   {
+    "item": "DreamwroughtMane",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumIngot",
+  "ingredients": [
+   {
+    "item": "OrichalcumScraps",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumSword",
+  "ingredients": [
+   {
+    "item": "OrichalcumIngot",
+    "n": 32
+   }
+  ]
+ },
+ {
+  "result": "VoidCrusher",
+  "ingredients": [
+   {
+    "item": "ColossalSword",
+    "n": 1
+   },
+   {
+    "item": "HeartOfDarkness",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "AegisMechanica",
+  "ingredients": [
+   {
+    "item": "Aegis",
+    "n": 1
+   },
+   {
+    "item": "MysteriousCog",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtBow",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSteel",
+    "n": 8
+   },
+   {
+    "item": "DreamwroughtSilk",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "Oblivion",
+  "ingredients": [
+   {
+    "item": "StellarFlare",
+    "n": 1
+   },
+   {
+    "item": "HeartOfDarkness",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "Mottiphobia",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSteel",
+    "n": 3
+   },
+   {
+    "item": "DreamwroughtLarva",
+    "n": 45
+   }
+  ]
+ },
+ {
+  "result": "InfiniteDespair",
+  "ingredients": [
+   {
+    "item": "MutualDespair",
+    "n": 1
+   },
+   {
+    "item": "FlakeOfInfinity",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumDagger",
+  "ingredients": [
+   {
+    "item": "OrichalcumIngot",
+    "n": 28
+   }
+  ]
+ },
+ {
+  "result": "SylvanMandate",
+  "ingredients": [
+   {
+    "item": "DryadsCurse",
+    "n": 1
+   },
+   {
+    "item": "GiftOfLight",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtStaff",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSteel",
+    "n": 7
+   }
+  ]
+ },
+ {
+  "result": "DeathRayScepter",
+  "ingredients": [
+   {
+    "item": "FocusedScepter",
+    "n": 1
+   },
+   {
+    "item": "AbioticCore",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SylvanBlessing",
+  "ingredients": [
+   {
+    "item": "DryadsBlessing",
+    "n": 1
+   },
+   {
+    "item": "GiftOfLight",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "CursedScepter",
+  "ingredients": [
+   {
+    "item": "WickedScepter",
+    "n": 1
+   },
+   {
+    "item": "HeartOfDarkness",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtArmor",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSteel",
+    "n": 8
+   },
+   {
+    "item": "DreamwroughtHide",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumArmor",
+  "ingredients": [
+   {
+    "item": "OrichalcumIngot",
+    "n": 35
+   },
+   {
+    "item": "MutantHide",
+    "n": 14
+   }
+  ]
+ },
+ {
+  "result": "SwarmkeeperArmor",
+  "ingredients": [
+   {
+    "item": "DreamwroughtArmor",
+    "n": 1
+   },
+   {
+    "item": "DreamwroughtLarva",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "AbsoluteZero",
+  "ingredients": [
+   {
+    "item": "IceCage",
+    "n": 1
+   },
+   {
+    "item": "FlakeOfInfinity",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "NilArmor",
+  "ingredients": [
+   {
+    "item": "VoidArmor",
+    "n": 1
+   },
+   {
+    "item": "WhiteSlime",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtJacket",
+  "ingredients": [
+   {
+    "item": "DreamwroughtHide",
+    "n": 7
+   },
+   {
+    "item": "DreamwroughtSilk",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "MutantJacket",
+  "ingredients": [
+   {
+    "item": "MutantHide",
+    "n": 24
+   },
+   {
+    "item": "KaunianFabric",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "ScarletShroud",
+  "ingredients": [
+   {
+    "item": "ScarletVeil",
+    "n": 1
+   },
+   {
+    "item": "MysteriousCog",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtRobe",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "KaunianRobe",
+  "ingredients": [
+   {
+    "item": "KaunianFabric",
+    "n": 24
+   }
+  ]
+ },
+ {
+  "result": "TunicaInfernalis",
+  "ingredients": [
+   {
+    "item": "CloakOfRedemption",
+    "n": 1
+   },
+   {
+    "item": "FireproofOil",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtGloves",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 18
+   },
+   {
+    "item": "DreamwroughtHide",
+    "n": 7
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtBoots",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 12
+   },
+   {
+    "item": "DreamwroughtHide",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumHelm",
+  "ingredients": [
+   {
+    "item": "OrichalcumIngot",
+    "n": 28
+   },
+   {
+    "item": "MutantHide",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "OrichalcumShield",
+  "ingredients": [
+   {
+    "item": "OrichalcumIngot",
+    "n": 32
+   }
+  ]
+ },
+ {
+  "result": "Starvation",
+  "ingredients": [
+   {
+    "item": "EternalHunger",
+    "n": 1
+   },
+   {
+    "item": "AncestralBlood",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "AmuletOfResurrection",
+  "ingredients": [
+   {
+    "item": "PhoenixFeather",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "NilPendant",
+  "ingredients": [
+   {
+    "item": "VoidPendant",
+    "n": 1
+   },
+   {
+    "item": "WhiteSlime",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "EnlightedServant",
+  "ingredients": [
+   {
+    "item": "InvisibleServant",
+    "n": 1
+   },
+   {
+    "item": "GiftOfLight",
+    "n": 1
+   },
+   {
+    "item": "HeartOfDarkness",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "Sha",
+  "ingredients": [
+   {
+    "item": "DivineLarvae",
+    "n": 1
+   },
+   {
+    "item": "MysteriousCog",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "result": "VoltaicShock",
+  "ingredients": [
+   {
+    "item": "ShortCircuit",
+    "n": 1
+   },
+   {
+    "item": "AbioticCore",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "ScarletVeil",
+  "ingredients": [
+   {
+    "item": "ScarletStrand",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "ScarletBulwark",
+  "ingredients": [
+   {
+    "item": "CrimsonStrand",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "ScarletVestment",
+  "ingredients": [
+   {
+    "item": "EmberStrand",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "ThrowingAxe",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 10
+   },
+   {
+    "item": "IronIngot",
+    "n": 2
+   },
+   {
+    "item": "Feather",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "ThrowingKnives",
+  "ingredients": [
+   {
+    "item": "Wood",
+    "n": 8
+   },
+   {
+    "item": "Quartz",
+    "n": 1
+   },
+   {
+    "item": "Feather",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "WarJavelin",
+  "ingredients": [
+   {
+    "item": "ElysianWood",
+    "n": 30
+   },
+   {
+    "item": "LongSerpentFang",
+    "n": 4
+   },
+   {
+    "item": "Feather",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "InfernalGlaive",
+  "ingredients": [
+   {
+    "item": "Infernite",
+    "n": 16
+   },
+   {
+    "item": "PterodactylClaw",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "ScarletCitadel",
+  "ingredients": [
+   {
+    "item": "ScarletBulwark",
+    "n": 1
+   },
+   {
+    "item": "MysteriousCog",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "result": "ScarletRegalia",
+  "ingredients": [
+   {
+    "item": "ScarletVestment",
+    "n": 1
+   },
+   {
+    "item": "MysteriousCog",
+    "n": 5
+   }
+  ]
+ }
+]

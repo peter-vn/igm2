@@ -1,0 +1,4031 @@
+[
+ {
+  "id": "BarrenWastelands",
+  "name": "Barren Wastelands",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_barren_wastelands",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 495,
+    "var": "r0"
+   },
+   {
+    "var": "r0",
+    "context": [
+     "if (r0 < 495.0d) goto L7;"
+    ],
+    "rows": [
+     {
+      "upTo": 100,
+      "enemies": [
+       "Banshee"
+      ]
+     },
+     {
+      "upTo": 130,
+      "enemies": [
+       "CelestialLancer",
+       "Banshee"
+      ]
+     },
+     {
+      "upTo": 160,
+      "enemies": [
+       "CelestialLancer",
+       "Iconoclast",
+       "Oculus",
+       "Banshee"
+      ]
+     },
+     {
+      "upTo": 190,
+      "enemies": [
+       "Iconoclast",
+       "Oculus",
+       "Iconoclast",
+       "Banshee"
+      ]
+     },
+     {
+      "upTo": 220,
+      "enemies": [
+       "CelestialLancer",
+       "Banshee",
+       "CelestialLancer",
+       "Oculus",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 250,
+      "enemies": [
+       "Oculus",
+       "Oculus",
+       "Banshee",
+       "Iconoclast",
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 267,
+      "enemies": [
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 284,
+      "enemies": [
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 301,
+      "enemies": [
+       "CelestialDestroyer"
+      ]
+     },
+     {
+      "upTo": 318,
+      "enemies": [
+       "CelestialLancer",
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 335,
+      "enemies": [
+       "Iconoclast",
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 352,
+      "enemies": [
+       "Iconoclast",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 369,
+      "enemies": [
+       "Oculus",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 386,
+      "enemies": [
+       "Iconoclast",
+       "Oculus",
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 403,
+      "enemies": [
+       "Oculus",
+       "CelestialLancer",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "Iconoclast",
+       "CelestialLancer",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 437,
+      "enemies": [
+       "CelestialLancer",
+       "Iconoclast",
+       "CelestialLancer"
+      ]
+     },
+     {
+      "upTo": 454,
+      "enemies": [
+       "Oculus",
+       "Iconoclast",
+       "Iconoclast",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 471,
+      "enemies": [
+       "Oculus",
+       "Iconoclast",
+       "CelestialLancer",
+       "Oculus"
+      ]
+     },
+     {
+      "upTo": 488,
+      "enemies": [
+       "Iconoclast",
+       "CelestialLancer",
+       "Oculus",
+       "Iconoclast"
+      ]
+     },
+     {
+      "upTo": 495,
+      "enemies": [
+       "Iconoclast",
+       "CelestialDestroyer",
+       "Oculus"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 495,
+  "searchTable": [
+   {
+    "upTo": 1000,
+    "chance": 1,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "HiddenCityOfLarox",
+    "progress": 100
+   },
+   {
+    "area": "CelestialMothership",
+    "progress": 180
+   },
+   {
+    "area": "SleepingPlanet",
+    "progress": 220
+   }
+  ],
+  "enemyPool": [
+   "Iconoclast",
+   "Oculus",
+   "CelestialLancer",
+   "CelestialDestroyer",
+   "Banshee"
+  ],
+  "merchantRegular": [
+   {
+    "item": "ElasticMembrane",
+    "n": 12,
+    "weight": 260
+   },
+   {
+    "item": "CelestialScraps",
+    "n": 5,
+    "weight": 260
+   },
+   {
+    "item": "BansheeScale",
+    "n": 6,
+    "weight": 260
+   },
+   {
+    "item": "AetherIgnis",
+    "n": 1,
+    "weight": 110
+   },
+   {
+    "item": "ChainLink",
+    "n": 1,
+    "weight": 110
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "CelestialArmor",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "BansheeJacket",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "ElasticRobe",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "CelestialHelmet",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "CelestialShield",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "BansheeGloves",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "ElasticBoots",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "CelestialSword",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "BansheeDagger",
+    "n": 1,
+    "weight": 112
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "BlackwaterPort",
+  "name": "Blackwater Port",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_blackwater_port",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "var": "r1",
+    "context": [
+     "if (this.event != null) goto L7;",
+     "if (r2 != 10) goto L11;",
+     "if (this.event != null) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 1,
+      "enemies": [
+       "Mimic"
+      ]
+     },
+     {
+      "upTo": 11,
+      "enemies": [
+       "MysteriousTentacle"
+      ]
+     },
+     {
+      "upTo": 50,
+      "enemies": [
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 90,
+      "enemies": [
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 110,
+      "enemies": [
+       "Deckhand",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 130,
+      "enemies": [
+       "Deckhand",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "Pirate",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 170,
+      "enemies": [
+       "Deckhand",
+       "PirateLieutenant"
+      ]
+     },
+     {
+      "upTo": 190,
+      "enemies": [
+       "Pirate",
+       "PirateLieutenant"
+      ]
+     },
+     {
+      "upTo": 205,
+      "enemies": [
+       "Deckhand",
+       "Pirate",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 220,
+      "enemies": [
+       "Pirate",
+       "Deckhand",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 235,
+      "enemies": [
+       "Pirate",
+       "Pirate",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 250,
+      "enemies": [
+       "Pirate",
+       "PirateLieutenant",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 265,
+      "enemies": [
+       "Pirate",
+       "PirateLieutenant",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 280,
+      "enemies": [
+       "Pirate",
+       "PirateCaptain",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 295,
+      "enemies": [
+       "Pirate",
+       "PirateCaptain",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 310,
+      "enemies": [
+       "Pirate",
+       "Pirate",
+       "Pirate",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 325,
+      "enemies": [
+       "Deckhand",
+       "Pirate",
+       "Pirate",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 340,
+      "enemies": [
+       "Pirate",
+       "PirateLieutenant",
+       "Deckhand",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 355,
+      "enemies": [
+       "Pirate",
+       "Pirate",
+       "Pirate",
+       "Pirate",
+       "Pirate"
+      ]
+     },
+     {
+      "upTo": 370,
+      "enemies": [
+       "Deckhand",
+       "Pirate",
+       "Pirate",
+       "Deckhand",
+       "Deckhand"
+      ]
+     },
+     {
+      "upTo": 385,
+      "enemies": [
+       "Deckhand",
+       "Pirate",
+       "PirateLieutenant",
+       "Deckhand",
+       "Deckhand"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 385,
+  "searchTable": [
+   {
+    "upTo": 30,
+    "chance": 0.03,
+    "action": {
+     "op": "special",
+     "raw": [
+      "Item r0 = Item.getInstance(\"Pearl\", 1);",
+      "Logger.log(this, 102, new Object[]{Integer.valueOf(R.string.log_blackwater_port_finding_1)});",
+      "collectItemFromGround(r0);"
+     ]
+    }
+   },
+   {
+    "upTo": 60,
+    "chance": 0.03,
+    "action": {
+     "op": "ground_item",
+     "item": "GhostwoodStump",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 110,
+    "chance": 0.05,
+    "action": {
+     "op": "ground_item",
+     "item": "MissingPage",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 160,
+    "chance": 0.05,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 40,
+     "damage": 40,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 210,
+    "chance": 0.05,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 10,
+     "damage": 150,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 260,
+    "chance": 0.05,
+    "action": {
+     "op": "trap",
+     "stat": "constitution",
+     "difficulty": 20,
+     "damage": 60,
+     "magic": true
+    }
+   },
+   {
+    "upTo": 310,
+    "chance": 0.05,
+    "action": {
+     "op": "trap",
+     "stat": "intelligence",
+     "difficulty": 20,
+     "damage": 60,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.69,
+    "action": {
+     "op": "special",
+     "raw": [
+      "if (this.event.getKey() != 2) goto L8;",
+      "QuestsManager.increment(QuestsManager.thalassophobia, 1);",
+      "Item r1 = Item.getInstance(\"EyeOfTheAbyss\", 1);",
+      "Logger.log(this, Logger.EVENT_SIGNIFICANT, new Object[]{Integer.valueOf(R.string.log_blackwater_port_event_1d)});",
+      "collectItemFromGround(r1);",
+      "this.event = null;",
+      ""
+     ]
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "FrostbitePeaks",
+    "progress": 100
+   }
+  ],
+  "enemyPool": [
+   "Deckhand",
+   "Pirate",
+   "PirateLieutenant",
+   "PirateCaptain",
+   "MysteriousTentacle",
+   "Mimic"
+  ],
+  "merchantRegular": [
+   {
+    "item": "GhostwoodBoard",
+    "n": 2,
+    "weight": 170
+   },
+   {
+    "item": "BlackIronScraps",
+    "n": 8,
+    "weight": 166
+   },
+   {
+    "item": "ExoticVelvet",
+    "n": 2,
+    "weight": 166
+   },
+   {
+    "item": "MysteriousAppendage",
+    "n": 4,
+    "weight": 166
+   },
+   {
+    "item": "AbyssalSeashell",
+    "n": 8,
+    "weight": 166
+   },
+   {
+    "item": "MonkeyHide",
+    "n": 5,
+    "weight": 166
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "BlackIronArmor",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ExoticRobe",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "BlackIronHelm",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ExoticBoots",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "BlackIronGauntlets",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "GhostwoodShield",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "BlackIronCutlass",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "BlackIronScepter",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "BlackIronDagger",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "GhostwoodBow",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "MonkeyHideJacket",
+    "n": 1,
+    "weight": 90
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "EnchantedForest",
+  "name": "Enchanted Forest",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_enchanted_forest",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 500,
+    "var": "r1"
+   },
+   {
+    "var": "r1",
+    "context": [
+     "if (r3 != 2) goto L114;",
+     "if (r1 < 500.0d) goto L20;",
+     "if (Formulas.getQuartersCapacity() > 2) goto L42;"
+    ],
+    "rows": [
+     {
+      "upTo": 100,
+      "enemies": [
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 200,
+      "enemies": [
+       "Boar"
+      ]
+     },
+     {
+      "upTo": 300,
+      "enemies": [
+       "Treant"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "Centaur"
+      ]
+     },
+     {
+      "upTo": 500,
+      "enemies": [
+       "Wolf",
+       "Wolf"
+      ]
+     }
+    ]
+   },
+   {
+    "var": "r1",
+    "context": [
+     "if (r3 != 2) goto L114;",
+     "if (r1 < 500.0d) goto L20;",
+     "if (Formulas.getQuartersCapacity() > 2) goto L42;"
+    ],
+    "rows": [
+     {
+      "upTo": 10,
+      "enemies": [
+       "GoldenRabbit"
+      ]
+     },
+     {
+      "upTo": 30,
+      "enemies": [
+       "Ent"
+      ]
+     },
+     {
+      "upTo": 80,
+      "enemies": [
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 130,
+      "enemies": [
+       "Boar"
+      ]
+     },
+     {
+      "upTo": 180,
+      "enemies": [
+       "Treant"
+      ]
+     },
+     {
+      "upTo": 210,
+      "enemies": [
+       "Centaur"
+      ]
+     },
+     {
+      "upTo": 240,
+      "enemies": [
+       "Wolf",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 270,
+      "enemies": [
+       "Boar",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 300,
+      "enemies": [
+       "Boar",
+       "Boar"
+      ]
+     },
+     {
+      "upTo": 330,
+      "enemies": [
+       "Wolf",
+       "Treant"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "Boar",
+       "Treant"
+      ]
+     },
+     {
+      "upTo": 380,
+      "enemies": [
+       "Treant",
+       "Treant"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "Centaur",
+       "Centaur"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "Wolf",
+       "Wolf",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 440,
+      "enemies": [
+       "Wolf",
+       "Boar",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 460,
+      "enemies": [
+       "Treant",
+       "Boar",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 480,
+      "enemies": [
+       "Wolf",
+       "Centaur",
+       "Wolf"
+      ]
+     },
+     {
+      "upTo": 500,
+      "enemies": [
+       "Treant",
+       "Centaur",
+       "Boar"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 500,
+  "searchTable": [
+   {
+    "upTo": 50,
+    "chance": 0.05,
+    "action": {
+     "op": "ground_item",
+     "item": "CopperOre",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 150,
+    "chance": 0.1,
+    "action": {
+     "op": "ground_item",
+     "item": "Wood",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 170,
+    "chance": 0.02,
+    "action": {
+     "op": "heal_full_party"
+    }
+   },
+   {
+    "upTo": 190,
+    "chance": 0.02,
+    "action": {
+     "op": "mana_full_party"
+    }
+   },
+   {
+    "upTo": 230,
+    "chance": 0.04,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 10,
+     "damage": 10,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.77,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "TheDesert",
+    "progress": 80
+   },
+   {
+    "area": "TheSlimePond",
+    "progress": 150
+   }
+  ],
+  "enemyPool": [
+   "Wolf",
+   "Boar",
+   "Treant",
+   "Centaur",
+   "Ent",
+   "GoldenRabbit",
+   "ForestSpirit"
+  ],
+  "merchantRegular": [
+   {
+    "item": "BeastPelt",
+    "n": 3,
+    "weight": 240
+   },
+   {
+    "item": "PlantFiber",
+    "n": 6,
+    "weight": 240
+   },
+   {
+    "item": "CopperOre",
+    "n": 5,
+    "weight": 240
+   },
+   {
+    "item": "Wood",
+    "n": 8,
+    "weight": 240
+   },
+   {
+    "item": "CottontailFur",
+    "n": 1,
+    "weight": 40
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "LeatherJacket",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "FangDagger",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ClothRobe",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "EnchantedStaff",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "CopperSword",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "CopperArmor",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WoodenBow",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "LeatherBoots",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "LeatherGloves",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "CopperHelmet",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WoodenBuckler",
+    "n": 1,
+    "weight": 90
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "EternalBattlefield",
+  "name": "Eternal Battlefield",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 20,
+  "nameKey": "dungeon_name_eternal_battlefield",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 580,
+    "var": "r1"
+   },
+   {
+    "var": "r1",
+    "context": [
+     "if (r3 == 0) goto L11;",
+     "if (r3 == 1) goto L11;",
+     "if (r1 < 580.0d) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 20,
+      "enemies": [
+       "DeathHound"
+      ]
+     },
+     {
+      "upTo": 40,
+      "enemies": [
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 60,
+      "enemies": [
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 90,
+      "enemies": [
+       "Undead",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 120,
+      "enemies": [
+       "Undead",
+       "DeathHound"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "Undead",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 180,
+      "enemies": [
+       "UndeadArcher",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 210,
+      "enemies": [
+       "Abomination",
+       "UndeadWarlord"
+      ]
+     },
+     {
+      "upTo": 240,
+      "enemies": [
+       "Ghoul",
+       "WillOWisp"
+      ]
+     },
+     {
+      "upTo": 260,
+      "enemies": [
+       "Undead",
+       "Undead",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 280,
+      "enemies": [
+       "Undead",
+       "UndeadArcher",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 300,
+      "enemies": [
+       "UndeadArcher",
+       "UndeadWarlord",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 320,
+      "enemies": [
+       "Undead",
+       "UndeadWarlord",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 340,
+      "enemies": [
+       "UndeadArcher",
+       "Abomination",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "DeathHound",
+       "UndeadWarlord",
+       "DeathHound"
+      ]
+     },
+     {
+      "upTo": 380,
+      "enemies": [
+       "Undead",
+       "WillOWisp",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "Undead",
+       "Ghoul",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "DeathHound",
+       "Ghoul",
+       "DeathHound"
+      ]
+     },
+     {
+      "upTo": 440,
+      "enemies": [
+       "Undead",
+       "Undead",
+       "Undead",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 460,
+      "enemies": [
+       "Undead",
+       "UndeadArcher",
+       "UndeadArcher",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 480,
+      "enemies": [
+       "Undead",
+       "UndeadArcher",
+       "Ghoul",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 500,
+      "enemies": [
+       "Undead",
+       "UndeadArcher",
+       "DeathHound",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 520,
+      "enemies": [
+       "Undead",
+       "UndeadWarlord",
+       "UndeadArcher",
+       "UndeadArcher"
+      ]
+     },
+     {
+      "upTo": 540,
+      "enemies": [
+       "Undead",
+       "UndeadArcher",
+       "DeathHound",
+       "UndeadArcher",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 560,
+      "enemies": [
+       "Undead",
+       "Undead",
+       "UndeadWarlord",
+       "Undead",
+       "Undead"
+      ]
+     },
+     {
+      "upTo": 580,
+      "enemies": [
+       "Undead",
+       "WillOWisp",
+       "UndeadArcher",
+       "DeathHound",
+       "Undead"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 580,
+  "searchTable": [
+   {
+    "upTo": 40,
+    "chance": 0.04,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 7,
+     "damage": 80,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 80,
+    "chance": 0.04,
+    "action": {
+     "op": "trap",
+     "stat": "intelligence",
+     "difficulty": 21,
+     "damage": 30,
+     "magic": true
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.92,
+    "action": {
+     "op": "special",
+     "raw": [
+      "r0 = this.event.getKey();",
+      "goto L7",
+      ""
+     ]
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "TheGoldenCity",
+    "progress": 100
+   },
+   {
+    "area": "AncientGraveDigging",
+    "progress": 150
+   }
+  ],
+  "enemyPool": [
+   "Undead",
+   "UndeadArcher",
+   "DeathHound",
+   "UndeadWarlord",
+   "WillOWisp",
+   "Ghoul",
+   "Abomination"
+  ],
+  "merchantRegular": [
+   {
+    "item": "BoneFragment",
+    "n": 8,
+    "weight": 200
+   },
+   {
+    "item": "TatteredHide",
+    "n": 5,
+    "weight": 160
+   },
+   {
+    "item": "ElongatedBone",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "SharpRib",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "SpectralCloth",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "InfectedBlood",
+    "n": 1,
+    "weight": 160
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "UndeadGreaves",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadHelm",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadGloves",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadStaff",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadShield",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadSword",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadJacket",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadCuirass",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "UndeadKnife",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "SpectralRobe",
+    "n": 1,
+    "weight": 100
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "FrostbitePeaks",
+  "name": "Frostbite Peaks",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_frostbite_peaks",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 290,
+    "var": "r0"
+   },
+   {
+    "var": "r0",
+    "context": [
+     "if (r0 < 290.0d) goto L7;"
+    ],
+    "rows": [
+     {
+      "upTo": 20,
+      "enemies": [
+       "TrollWhelp",
+       "TrollWhelp"
+      ]
+     },
+     {
+      "upTo": 40,
+      "enemies": [
+       "TrollWhelp",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 60,
+      "enemies": [
+       "Troll",
+       "TrollWarrior"
+      ]
+     },
+     {
+      "upTo": 65,
+      "enemies": [
+       "IceElemental",
+       "IceElemental"
+      ]
+     },
+     {
+      "upTo": 85,
+      "enemies": [
+       "TrollWhelp",
+       "Troll",
+       "TrollWhelp"
+      ]
+     },
+     {
+      "upTo": 105,
+      "enemies": [
+       "Troll",
+       "TrollWhelp",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 125,
+      "enemies": [
+       "Troll",
+       "Troll",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 145,
+      "enemies": [
+       "Troll",
+       "TrollWarrior",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 165,
+      "enemies": [
+       "Troll",
+       "TrollShaman",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 185,
+      "enemies": [
+       "TrollWarrior",
+       "Troll",
+       "TrollWarrior"
+      ]
+     },
+     {
+      "upTo": 205,
+      "enemies": [
+       "Troll",
+       "TrollShaman",
+       "TrollWarrior"
+      ]
+     },
+     {
+      "upTo": 210,
+      "enemies": [
+       "IceElemental",
+       "SnowWyvern",
+       "IceElemental"
+      ]
+     },
+     {
+      "upTo": 230,
+      "enemies": [
+       "TrollWhelp",
+       "Troll",
+       "Troll",
+       "TrollWhelp"
+      ]
+     },
+     {
+      "upTo": 250,
+      "enemies": [
+       "TrollWhelp",
+       "Troll",
+       "TrollWarrior",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 270,
+      "enemies": [
+       "Troll",
+       "TrollWarrior",
+       "TrollShaman",
+       "Troll"
+      ]
+     },
+     {
+      "upTo": 290,
+      "enemies": [
+       "TrollWarrior",
+       "Troll",
+       "TrollShaman",
+       "TrollWarrior"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 290,
+  "searchTable": [
+   {
+    "upTo": 10,
+    "chance": 0.01,
+    "action": {
+     "op": "ground_item",
+     "item": "Winterwood",
+     "n": 3
+    }
+   },
+   {
+    "upTo": 30,
+    "chance": 0.02,
+    "action": {
+     "op": "ground_item",
+     "item": "Winterwood",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 50,
+    "chance": 0.02,
+    "action": {
+     "op": "ground_item",
+     "item": "IceFiber",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 60,
+    "chance": 0.01,
+    "action": {
+     "op": "ground_item",
+     "item": "FrostmetalOre",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 100,
+    "chance": 0.04,
+    "action": {
+     "op": "trap",
+     "stat": "constitution",
+     "difficulty": 35,
+     "damage": 70,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.9,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "ObsidianMines",
+    "progress": 100
+   },
+   {
+    "area": "TheCultistRebels",
+    "progress": 150
+   }
+  ],
+  "enemyPool": [
+   "TrollWhelp",
+   "Troll",
+   "TrollWarrior",
+   "TrollShaman",
+   "IceElemental",
+   "SnowWyvern"
+  ],
+  "merchantRegular": [
+   {
+    "item": "IceFiber",
+    "n": 6,
+    "weight": 200
+   },
+   {
+    "item": "FrostmetalOre",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "TrollHide",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "Winterwood",
+    "n": 6,
+    "weight": 200
+   },
+   {
+    "item": "FrostCrystal",
+    "n": 1,
+    "weight": 200
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "FrostmetalSword",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterwoodBow",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterwoodStaff",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "FrostmetalDagger",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterCape",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "TrollskinJacket",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "FrostmetalArmor",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterBoots",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterGloves",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterHelm",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "WinterShield",
+    "n": 1,
+    "weight": 90
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "HiddenCityOfLarox",
+  "name": "Hidden City of Larox",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 8,
+  "nameKey": "dungeon_name_hidden_city_of_larox",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 464,
+    "var": "r0"
+   },
+   {
+    "var": "r0",
+    "context": [
+     "if (r0 < 464.0d) goto L7;"
+    ],
+    "rows": [
+     {
+      "upTo": 25,
+      "enemies": [
+       "Imp"
+      ]
+     },
+     {
+      "upTo": 50,
+      "enemies": [
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 75,
+      "enemies": [
+       "Imp",
+       "Imp"
+      ]
+     },
+     {
+      "upTo": 100,
+      "enemies": [
+       "MagicArmor",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 125,
+      "enemies": [
+       "Imp",
+       "NexusResearcher"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "Imp",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 175,
+      "enemies": [
+       "NexusResearcher",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 200,
+      "enemies": [
+       "MagicArmor",
+       "WizardOfLarox"
+      ]
+     },
+     {
+      "upTo": 222,
+      "enemies": [
+       "Imp",
+       "Imp",
+       "Imp"
+      ]
+     },
+     {
+      "upTo": 244,
+      "enemies": [
+       "MagicArmor",
+       "NexusResearcher",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 266,
+      "enemies": [
+       "Imp",
+       "NexusResearcher",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 288,
+      "enemies": [
+       "MagicArmor",
+       "NexusResearcher",
+       "WizardOfLarox"
+      ]
+     },
+     {
+      "upTo": 310,
+      "enemies": [
+       "WizardOfLarox",
+       "MagicArmor",
+       "WizardOfLarox"
+      ]
+     },
+     {
+      "upTo": 332,
+      "enemies": [
+       "Imp",
+       "MagicArmor",
+       "WizardOfLarox"
+      ]
+     },
+     {
+      "upTo": 354,
+      "enemies": [
+       "MagicArmor",
+       "WizardOfLarox",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 376,
+      "enemies": [
+       "MagicArmor",
+       "WizardOfLarox",
+       "NexusResearcher",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 398,
+      "enemies": [
+       "MagicArmor",
+       "WizardOfLarox",
+       "ArchmageOfLarox",
+       "MagicArmor"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "MagicArmor",
+       "WizardOfLarox",
+       "NexusResearcher",
+       "Imp"
+      ]
+     },
+     {
+      "upTo": 442,
+      "enemies": [
+       "Imp",
+       "NexusResearcher",
+       "WizardOfLarox",
+       "Imp"
+      ]
+     },
+     {
+      "upTo": 464,
+      "enemies": [
+       "MagicArmor",
+       "WickedTribute",
+       "NexusResearcher",
+       "MagicArmor"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 464,
+  "searchTable": [
+   {
+    "upTo": 230,
+    "chance": 0.23,
+    "action": {
+     "op": "trap",
+     "stat": "intelligence",
+     "difficulty": 50,
+     "damage": 100,
+     "magic": true
+    }
+   },
+   {
+    "upTo": 260,
+    "chance": 0.03,
+    "action": {
+     "op": "status_party",
+     "type": "ABLAZE",
+     "turns": 5,
+     "prob": 0.85
+    }
+   },
+   {
+    "upTo": 280,
+    "chance": 0.02,
+    "action": {
+     "op": "heal_full_party"
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.72,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "LostLands",
+    "progress": 100
+   },
+   {
+    "area": "Kaunis",
+    "progress": 180
+   }
+  ],
+  "enemyPool": [
+   "Imp",
+   "MagicArmor",
+   "NexusResearcher",
+   "WizardOfLarox",
+   "ArchmageOfLarox",
+   "WickedTribute"
+  ],
+  "merchantRegular": [
+   {
+    "item": "SpellwovenHide",
+    "n": 6,
+    "weight": 326
+   },
+   {
+    "item": "AnimatedScraps",
+    "n": 9,
+    "weight": 326
+   },
+   {
+    "item": "LaroxianFabric",
+    "n": 3,
+    "weight": 326
+   },
+   {
+    "item": "VeilBreaker",
+    "n": 1,
+    "weight": 11
+   },
+   {
+    "item": "UnstableGem",
+    "n": 1,
+    "weight": 11
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "SpellwovenJacket",
+    "n": 1,
+    "weight": 90
+   },
+   {
+    "item": "AnimatedCuirass",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "LaroxianRobe",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedSword",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedStaff",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedDagger",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedBow",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedHelm",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "AnimatedBuckler",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "LaroxianGloves",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "LaroxianBoots",
+    "n": 1,
+    "weight": 91
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  },
+  "magicAmp": null
+ },
+ {
+  "id": "LostLands",
+  "name": "Lost Lands",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 12,
+  "nameKey": "dungeon_name_lost_lands",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 312,
+    "var": "r4"
+   },
+   {
+    "var": "r4",
+    "context": [
+     "if (this.event != null) goto L5;",
+     "if (r4 < 312.0d) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 26,
+      "enemies": [
+       "Berserker"
+      ]
+     },
+     {
+      "upTo": 52,
+      "enemies": [
+       "Pterodactyl"
+      ]
+     },
+     {
+      "upTo": 78,
+      "enemies": [
+       "Terrorsaurus"
+      ]
+     },
+     {
+      "upTo": 104,
+      "enemies": [
+       "AmanitaObscura",
+       "Berserker"
+      ]
+     },
+     {
+      "upTo": 130,
+      "enemies": [
+       "Berserker",
+       "Berserker"
+      ]
+     },
+     {
+      "upTo": 156,
+      "enemies": [
+       "StoneShaman",
+       "Pterodactyl"
+      ]
+     },
+     {
+      "upTo": 182,
+      "enemies": [
+       "Berserker",
+       "AmanitaObscura",
+       "Berserker"
+      ]
+     },
+     {
+      "upTo": 208,
+      "enemies": [
+       "Terrorsaurus",
+       "StoneShaman",
+       "Pterodactyl"
+      ]
+     },
+     {
+      "upTo": 234,
+      "enemies": [
+       "Terrorsaurus",
+       "StoneShaman",
+       "Terrorsaurus"
+      ]
+     },
+     {
+      "upTo": 260,
+      "enemies": [
+       "Pterodactyl",
+       "StoneShaman",
+       "Pterodactyl"
+      ]
+     },
+     {
+      "upTo": 286,
+      "enemies": [
+       "Berserker",
+       "StoneShaman",
+       "Terrorsaurus"
+      ]
+     },
+     {
+      "upTo": 312,
+      "enemies": [
+       "AmanitaObscura",
+       "StoneShaman",
+       "Pterodactyl"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 312,
+  "searchTable": [
+   {
+    "upTo": 1000,
+    "chance": 1,
+    "action": {
+     "op": "special",
+     "raw": [
+      "if (Utils.random() >= 0.1d) goto L7;",
+      "Item r0 = Item.getInstance(\"Diamond\", 1);",
+      "Logger.log(this, 102, new Object[]{Integer.valueOf(R.string.log_lost_lands_finding_1)});",
+      "collectItemFromGround(r0);",
+      ""
+     ]
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "TheDireDescent",
+    "progress": 100
+   }
+  ],
+  "enemyPool": [
+   "AmanitaObscura",
+   "Berserker",
+   "Terrorsaurus",
+   "Pterodactyl",
+   "StoneShaman",
+   "SmolderingTitan"
+  ],
+  "merchantRegular": [
+   {
+    "item": "Mithril",
+    "n": 9,
+    "weight": 279
+   },
+   {
+    "item": "AncientHide",
+    "n": 9,
+    "weight": 279
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 9,
+    "weight": 279
+   },
+   {
+    "item": "PoisonousFlesh",
+    "n": 1,
+    "weight": 151
+   },
+   {
+    "item": "Kindlequartz",
+    "n": 1,
+    "weight": 11
+   },
+   {
+    "item": "Diamond",
+    "n": 1,
+    "weight": 1
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "AncientBoots",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "AncientGloves",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "MithrilHelm",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "MithrilShield",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "AncientArmor",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "AncientJacket",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "AncientRobe",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "MithrilSword",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "MithrilBow",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "MithrilDagger",
+    "n": 1,
+    "weight": 100
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "ObsidianMines",
+  "name": "Obsidian Mines",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 10,
+  "nameKey": "dungeon_name_obsidian_mines",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 600,
+    "var": "r4"
+   },
+   {
+    "var": "r4",
+    "context": [
+     "if (this.event != null) goto L5;",
+     "if (r4 < 600.0d) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 15,
+      "enemies": [
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 30,
+      "enemies": [
+       "VampireBat"
+      ]
+     },
+     {
+      "upTo": 45,
+      "enemies": [
+       "ObsidianGolem"
+      ]
+     },
+     {
+      "upTo": 60,
+      "enemies": [
+       "LostMiner"
+      ]
+     },
+     {
+      "upTo": 85,
+      "enemies": [
+       "GiantSpider",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 110,
+      "enemies": [
+       "VampireBat",
+       "VampireBat"
+      ]
+     },
+     {
+      "upTo": 135,
+      "enemies": [
+       "GiantSpider",
+       "VampireBat"
+      ]
+     },
+     {
+      "upTo": 160,
+      "enemies": [
+       "LostMiner",
+       "ObsidianGolem"
+      ]
+     },
+     {
+      "upTo": 200,
+      "enemies": [
+       "GiantSpider",
+       "VampireBat",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 240,
+      "enemies": [
+       "GiantSpider",
+       "ObsidianGolem",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 280,
+      "enemies": [
+       "GiantSpider",
+       "ObsidianGolem",
+       "VampireBat"
+      ]
+     },
+     {
+      "upTo": 320,
+      "enemies": [
+       "GiantSpider",
+       "Beholder",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "GiantSpider",
+       "Beholder",
+       "VampireBat"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "GiantSpider",
+       "Beholder",
+       "ObsidianGolem"
+      ]
+     },
+     {
+      "upTo": 440,
+      "enemies": [
+       "VampireBat",
+       "Beholder",
+       "ObsidianGolem"
+      ]
+     },
+     {
+      "upTo": 480,
+      "enemies": [
+       "GiantSpider",
+       "VampireBat",
+       "VampireBat",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 520,
+      "enemies": [
+       "GiantSpider",
+       "GiantSpider",
+       "VampireBat",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 560,
+      "enemies": [
+       "GiantSpider",
+       "VampireBat",
+       "ObsidianGolem",
+       "GiantSpider"
+      ]
+     },
+     {
+      "upTo": 600,
+      "enemies": [
+       "ObsidianGolem",
+       "VampireBat",
+       "Beholder",
+       "GiantSpider"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 600,
+  "searchTable": [
+   {
+    "upTo": 1000,
+    "chance": 1,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "TheDreadfulAscent",
+    "progress": 100
+   },
+   {
+    "area": "TheLostExpedition",
+    "progress": 220
+   }
+  ],
+  "enemyPool": [
+   "VampireBat",
+   "GiantSpider",
+   "ObsidianGolem",
+   "Beholder",
+   "LostMiner",
+   "PaleHermit"
+  ],
+  "merchantRegular": [
+   {
+    "item": "BatWing",
+    "n": 6,
+    "weight": 230
+   },
+   {
+    "item": "CobwebBundle",
+    "n": 5,
+    "weight": 230
+   },
+   {
+    "item": "ObsidianChunk",
+    "n": 6,
+    "weight": 230
+   },
+   {
+    "item": "BatTooth",
+    "n": 4,
+    "weight": 105
+   },
+   {
+    "item": "SpiderLeg",
+    "n": 4,
+    "weight": 105
+   },
+   {
+    "item": "EldritchTendril",
+    "n": 2,
+    "weight": 100
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "SpiderGloves",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "SpiderBoots",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianHelm",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianShield",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "SpiderRobe",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "NightwingJacket",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianCuirass",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianSword",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianDagger",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianBow",
+    "n": 1,
+    "weight": 91
+   },
+   {
+    "item": "ObsidianScepter",
+    "n": 1,
+    "weight": 90
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheDesert",
+  "name": "The Desert",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_the_desert",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 450,
+    "var": "r1"
+   },
+   {
+    "var": "r1",
+    "context": [
+     "if (r3 == 1) goto L14;",
+     "if (r3 != 2) goto L106;",
+     "if (r1 < 450.0d) goto L18;"
+    ],
+    "rows": [
+     {
+      "upTo": 25,
+      "enemies": [
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 50,
+      "enemies": [
+       "ShahuriArcher"
+      ]
+     },
+     {
+      "upTo": 75,
+      "enemies": [
+       "Wurm"
+      ]
+     },
+     {
+      "upTo": 100,
+      "enemies": [
+       "SandVulture"
+      ]
+     },
+     {
+      "upTo": 125,
+      "enemies": [
+       "Wurm",
+       "SandVulture"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "Wurm",
+       "Wurm"
+      ]
+     },
+     {
+      "upTo": 175,
+      "enemies": [
+       "SandVulture",
+       "SandVulture"
+      ]
+     },
+     {
+      "upTo": 200,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 225,
+      "enemies": [
+       "ShahuriArcher",
+       "ShahuriArcher"
+      ]
+     },
+     {
+      "upTo": 245,
+      "enemies": [
+       "Wurm",
+       "SandVulture",
+       "Wurm"
+      ]
+     },
+     {
+      "upTo": 265,
+      "enemies": [
+       "ShahuriArcher",
+       "ShahuriWarrior",
+       "ShahuriArcher"
+      ]
+     },
+     {
+      "upTo": 285,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriArcher",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 305,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriArcher",
+       "ShahuriMage"
+      ]
+     },
+     {
+      "upTo": 325,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriMage",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 345,
+      "enemies": [
+       "ShahuriMage",
+       "ShahuriArcher",
+       "ShahuriMage"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "ShahuriMage",
+       "ShahuriWarrior",
+       "ShahuriMage"
+      ]
+     },
+     {
+      "upTo": 375,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriArcher",
+       "ShahuriMage",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 390,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriArcher",
+       "ShahuriMage",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 405,
+      "enemies": [
+       "ShahuriArcher",
+       "ShahuriWarrior",
+       "ShahuriMage",
+       "ShahuriArcher"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "ShahuriMage",
+       "ShahuriArcher",
+       "ShahuriWarrior",
+       "ShahuriMage"
+      ]
+     },
+     {
+      "upTo": 435,
+      "enemies": [
+       "ShahuriWarrior",
+       "ShahuriArcher",
+       "ShahuriArcher",
+       "ShahuriWarrior"
+      ]
+     },
+     {
+      "upTo": 450,
+      "enemies": [
+       "Djinn"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 450,
+  "searchTable": [
+   {
+    "upTo": 10,
+    "chance": 0.01,
+    "action": {
+     "op": "ground_item",
+     "item": "Quartz",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 35,
+    "chance": 0.025,
+    "action": {
+     "op": "ground_item",
+     "item": "Sandstone",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 85,
+    "chance": 0.05,
+    "action": {
+     "op": "status_party",
+     "type": "SILENCE",
+     "turns": 5,
+     "prob": 100
+    }
+   },
+   {
+    "upTo": 100,
+    "chance": 0.015,
+    "action": {
+     "op": "heal_full_party"
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.9,
+    "action": {
+     "op": "special",
+     "raw": [
+      "r2 = this.event.getKey();",
+      "goto L7",
+      ""
+     ]
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "EternalBattlefield",
+    "progress": 100
+   },
+   {
+    "area": "DivineArcheology",
+    "progress": 150
+   }
+  ],
+  "enemyPool": [
+   "Wurm",
+   "SandVulture",
+   "ShahuriWarrior",
+   "ShahuriArcher",
+   "ShahuriMage",
+   "Djinn",
+   "SandStatue"
+  ],
+  "merchantRegular": [
+   {
+    "item": "ScrapMetal",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "Sandstone",
+    "n": 6,
+    "weight": 200
+   },
+   {
+    "item": "WurmScale",
+    "n": 8,
+    "weight": 200
+   },
+   {
+    "item": "Feather",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "MetamorphicSand",
+    "n": 10,
+    "weight": 200
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "GlassKnife",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "WurmscalesShield",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "FeatherRobe",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "WurmscalesGloves",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "Scimitar",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "ShahuriBow",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "IronChainmail",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "WurmscalesJacket",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "WurmscalesBoots",
+    "n": 1,
+    "weight": 100
+   },
+   {
+    "item": "IronHelm",
+    "n": 1,
+    "weight": 100
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheGoldenCity",
+  "name": "The Golden City",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 0,
+  "nameKey": "dungeon_name_the_golden_city",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 470,
+    "var": "r1"
+   },
+   {
+    "var": "r1",
+    "context": [
+     "if (r3 == 0) goto L11;",
+     "if (r3 == 1) goto L11;",
+     "if (r1 < 470.0d) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 30,
+      "enemies": [
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 60,
+      "enemies": [
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 80,
+      "enemies": [
+       "InsaneCitizen",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 100,
+      "enemies": [
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 120,
+      "enemies": [
+       "CityWarden",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 130,
+      "enemies": [
+       "CityWarden",
+       "ImperialGuard"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "CityWarden",
+       "InsanePriest"
+      ]
+     },
+     {
+      "upTo": 170,
+      "enemies": [
+       "InsaneCitizen",
+       "InsaneCitizen",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 190,
+      "enemies": [
+       "InsaneCitizen",
+       "CityWarden",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 210,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 230,
+      "enemies": [
+       "CityWarden",
+       "InsaneMerchant",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 240,
+      "enemies": [
+       "CityWarden",
+       "ImperialGuard",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 250,
+      "enemies": [
+       "InsaneCitizen",
+       "ArcaneAssassin",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 260,
+      "enemies": [
+       "InsaneCitizen",
+       "ArcaneAssassin",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 270,
+      "enemies": [
+       "CityWarden",
+       "ImperialMage",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 280,
+      "enemies": [
+       "CityWarden",
+       "ImperialMage",
+       "ImperialGuard"
+      ]
+     },
+     {
+      "upTo": 300,
+      "enemies": [
+       "CityWarden",
+       "InsanePriest",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 320,
+      "enemies": [
+       "InsaneCitizen",
+       "InsanePriest",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 340,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "InsaneCitizen",
+       "InsaneCitizen",
+       "InsaneCitizen",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 370,
+      "enemies": [
+       "CityWarden",
+       "ImperialGuard",
+       "ArcaneAssassin",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 380,
+      "enemies": [
+       "InsaneCitizen",
+       "InsaneCitizen",
+       "ImperialMage",
+       "InsaneCitizen"
+      ]
+     },
+     {
+      "upTo": 390,
+      "enemies": [
+       "CityWarden",
+       "ImperialMage",
+       "ArcaneAssassin",
+       "InsanePriest"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "CityWarden",
+       "InsanePriest",
+       "InsanePriest",
+       "ImperialGuard"
+      ]
+     },
+     {
+      "upTo": 410,
+      "enemies": [
+       "CityWarden",
+       "ImperialGuard",
+       "ImperialMage",
+       "ArcaneAssassin",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 420,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "ImperialMage",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 430,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "ImperialGuard",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 440,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "ArcaneAssassin",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 460,
+      "enemies": [
+       "CityWarden",
+       "InsaneCitizen",
+       "InsanePriest",
+       "InsaneCitizen",
+       "CityWarden"
+      ]
+     },
+     {
+      "upTo": 470,
+      "enemies": [
+       "CityWarden",
+       "ImperialMage",
+       "InsanePriest",
+       "ArcaneAssassin",
+       "CityWarden"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 470,
+  "searchTable": [
+   {
+    "upTo": 40,
+    "chance": 0.04,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 20,
+     "damage": 50,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 60,
+    "chance": 0.02,
+    "action": {
+     "op": "special",
+     "raw": [
+      "Logger.log(this, 101, new Object[]{Integer.valueOf(R.string.log_the_golden_city_finding_2)});",
+      "Iterator<Adventurer> r1 = this.adventurersExploring.iterator();",
+      "L9:",
+      "if (r1.hasNext() == false) goto L51;",
+      "Adventurer r2 = r1.next();",
+      "if (r2.getCurrentHp() <= 0) goto L9;",
+      "int r3 = Math.max(1, 40 - r2.calculateTotalConstitution());",
+      "if (this.petExploring == null) goto L16;",
+      "int r9 = this.petExploring.getBarrier();",
+      "L17:",
+      "r2.applyDamage(r3, true, r9, 0.0d);",
+      "refreshDialog();",
+      "Logger.log(this, 48, new Object[]{Integer.valueOf(r3), Integer.valueOf(r2.getIdName())});",
+      "goto L9",
+      "L16:",
+      "r9 = 0;",
+      "goto L17",
+      "L51:"
+     ]
+    }
+   },
+   {
+    "upTo": 90,
+    "chance": 0.03,
+    "action": {
+     "op": "heal_full_party"
+    }
+   },
+   {
+    "upTo": 100,
+    "chance": 0.01,
+    "action": {
+     "op": "ground_item",
+     "item": "SilkThread",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 110,
+    "chance": 0.01,
+    "action": {
+     "op": "ground_item",
+     "item": "Redwood",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 115,
+    "chance": 0.005,
+    "action": {
+     "op": "ground_item",
+     "item": "Ivory",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 117,
+    "chance": 0.002,
+    "action": {
+     "op": "ground_item",
+     "item": "GoldScraps",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.883,
+    "action": {
+     "op": "nothing"
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "BlackwaterPort",
+    "progress": 100
+   },
+   {
+    "area": "ImperialRescue",
+    "progress": 150
+   }
+  ],
+  "enemyPool": [
+   "InsaneCitizen",
+   "InsaneMerchant",
+   "InsanePriest",
+   "CityWarden",
+   "ImperialGuard",
+   "ImperialMage",
+   "ArcaneAssassin"
+  ],
+  "merchantRegular": [
+   {
+    "item": "SilkThread",
+    "n": 8,
+    "weight": 200
+   },
+   {
+    "item": "GoldScraps",
+    "n": 6,
+    "weight": 160
+   },
+   {
+    "item": "Emerald",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "Ruby",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "Ivory",
+    "n": 1,
+    "weight": 160
+   },
+   {
+    "item": "BlackOoze",
+    "n": 10,
+    "weight": 160
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "SilkRobe",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "BeltJacket",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenArmor",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenSword",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenBoots",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenGauntlets",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenHelm",
+    "n": 1,
+    "weight": 125
+   },
+   {
+    "item": "GoldenShield",
+    "n": 1,
+    "weight": 125
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheSouthernGrove",
+  "name": "The Southern Grove",
+  "kind": "dungeon",
+  "areaType": 0,
+  "darkness": 15,
+  "nameKey": "dungeon_name_the_southern_grove",
+  "adventurersNumber": null,
+  "enemyTables": [
+   {
+    "emptyAbove": 600,
+    "var": "r3"
+   },
+   {
+    "var": "r3",
+    "context": [
+     "if (this.event != null) goto L5;",
+     "if (r3 < 600.0d) goto L15;"
+    ],
+    "rows": [
+     {
+      "upTo": 20,
+      "enemies": [
+       "GiantTortoise"
+      ]
+     },
+     {
+      "upTo": 40,
+      "enemies": [
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 60,
+      "enemies": [
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 90,
+      "enemies": [
+       "GiantTortoise",
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 120,
+      "enemies": [
+       "GiantTortoise",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 150,
+      "enemies": [
+       "GiantMoth",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 180,
+      "enemies": [
+       "Dryad",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 210,
+      "enemies": [
+       "AncientEnt",
+       "Dryad"
+      ]
+     },
+     {
+      "upTo": 240,
+      "enemies": [
+       "GiantMoth",
+       "AncientEnt",
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 260,
+      "enemies": [
+       "GiantTortoise",
+       "GreenSpitfang",
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 280,
+      "enemies": [
+       "GreenSpitfang",
+       "GiantTortoise",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 300,
+      "enemies": [
+       "GiantMoth",
+       "GreenSpitfang",
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 320,
+      "enemies": [
+       "GreenSpitfang",
+       "GiantTortoise",
+       "Dryad"
+      ]
+     },
+     {
+      "upTo": 340,
+      "enemies": [
+       "GreenSpitfang",
+       "Dryad",
+       "GiantTortoise",
+       "GiantMoth"
+      ]
+     },
+     {
+      "upTo": 360,
+      "enemies": [
+       "GreenSpitfang",
+       "AncientEnt",
+       "Dryad",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 380,
+      "enemies": [
+       "GiantMoth",
+       "GiantTortoise",
+       "Dryad",
+       "GreenSpitfang"
+      ]
+     },
+     {
+      "upTo": 400,
+      "enemies": [
+       "GiantTortoise",
+       "GiantMoth",
+       "GreenSpitfang",
+       "GiantTortoise"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": 600,
+  "searchTable": [
+   {
+    "upTo": 60,
+    "chance": 0.06,
+    "action": {
+     "op": "ground_item",
+     "item": "ElysianWood",
+     "n": 1
+    }
+   },
+   {
+    "upTo": 110,
+    "chance": 0.05,
+    "action": {
+     "op": "trap",
+     "stat": "dexterity",
+     "difficulty": 50,
+     "damage": 75,
+     "magic": false
+    }
+   },
+   {
+    "upTo": 135,
+    "chance": 0.025,
+    "action": {
+     "op": "trap",
+     "stat": "intelligence",
+     "difficulty": 40,
+     "damage": 90,
+     "magic": true
+    }
+   },
+   {
+    "upTo": 1000,
+    "chance": 0.865,
+    "action": {
+     "op": "special",
+     "raw": [
+      "if (this.event.getKey() != 2) goto L26;",
+      "this.event.setProgress(this.event.getProgress() + 1);",
+      "if (this.event.getProgress() <= 40) goto L26;",
+      "this.event = new Event(Event.PRIMEVAL_WURM_PROGRESS);",
+      "goto L26",
+      ""
+     ]
+    }
+   }
+  ],
+  "unlocks": [
+   {
+    "area": "BarrenWastelands",
+    "progress": 60
+   }
+  ],
+  "enemyPool": [
+   "GiantTortoise",
+   "GiantMoth",
+   "GreenSpitfang",
+   "Dryad",
+   "AncientEnt",
+   "PrimevalWurm"
+  ],
+  "merchantRegular": [
+   {
+    "item": "ElysianWood",
+    "n": 12,
+    "weight": 200
+   },
+   {
+    "item": "SpitfangScale",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "GiantShellFragment",
+    "n": 6,
+    "weight": 200
+   },
+   {
+    "item": "GiantMothWing",
+    "n": 5,
+    "weight": 200
+   },
+   {
+    "item": "FleetfootFabric",
+    "n": 2,
+    "weight": 100
+   },
+   {
+    "item": "TortoiseThorn",
+    "n": 2,
+    "weight": 100
+   }
+  ],
+  "merchantSpecial": [
+   {
+    "item": "TortoiseArmor",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "SpitfangJacket",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "MothRobe",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "VerdantHelm",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "TortoiseShield",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "VerdantBoots",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "VerdantGloves",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "VerdantBow",
+    "n": 1,
+    "weight": 111
+   },
+   {
+    "item": "VerdantBlade",
+    "n": 1,
+    "weight": 112
+   }
+  ],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "AncientGraveDigging",
+  "name": "Ancient Grave Digging",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": null,
+  "nameKey": "raid_name_ancient_grave_digging",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Undead",
+   "UndeadArcher",
+   "DeathHound",
+   "UndeadWarlord",
+   "Abomination",
+   "UndeadGeneral",
+   "KabarTheRotten",
+   "Necrolith"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        int r0 = this.progress;\n        if (r0 == 3) goto L26;\n        if (r0 == 4) goto L24;\n        if (r0 == 6) goto L22;\n        if (r0 == 11) goto L20;\n        if (r0 == 8) goto L18;\n        if (r0 == 9) goto L16;\n        return new CopyOnWriteArrayList();\n    L16:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadGeneral\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadWarlord\")}));\n    L18:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"DeathHound\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"DeathHound\")}));\n    L20:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrolith\"), Enemy.getInstance(\"KabarTheRotten\"), Enemy.getInstance(\"Necrolith\")}));\n    L22:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"UndeadArcher\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadGeneral\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"UndeadArcher\")}));\n    L24:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Undead\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"Abomination\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"Undead\")}));\n    L26:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Undead\"), Enemy.getInstance(\"Undead\"), Enemy.getInstance(\"UndeadWarlord\"), Enemy.getInstance(\"Undead\"), Enemy.getInstance(\"Undead\")}));\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "CelestialMothership",
+  "name": "Celestial Mothership",
+  "kind": "raid",
+  "areaType": 2,
+  "darkness": 0,
+  "nameKey": "raid_name_celestial_mothership",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Oculus",
+   "CelestialLancer",
+   "CelestialDestroyer",
+   "Gcss",
+   "ReinforcedDoor",
+   "LegateHadrian"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.progress < this.maxProgress) goto L5;\n        int r0 = this.progress;\n        if (r0 == 2) goto L43;\n        if (r0 == 3) goto L41;\n        if (r0 == 4) goto L39;\n        if (r0 == 5) goto L39;\n        if (r0 == 6) goto L39;\n        if (r0 == 8) goto L37;\n        if (r0 == 9) goto L35;\n        if (r0 == 12) goto L33;\n        if (r0 == 15) goto L33;\n        if (r0 == 17) goto L27;\n        return new CopyOnWriteArrayList();\n    L27:\n        if (Utils.gotUniqueDrop(\"Evo23Vial\", this) == false) goto L31;\n        return new CopyOnWriteArrayList();\n    L31:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"LegateHadrian\")}));\n    L33:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Gcss\"), Enemy.getInstance(\"ReinforcedDoor\"), Enemy.getInstance(\"Gcss\")}));\n    L35:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"CelestialDestroyer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialDestroyer\")}));\n    L37:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialDestroyer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\")}));\n    L39:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\")}));\n    L41:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Oculus\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"CelestialLancer\"), Enemy.getInstance(\"Oculus\")}));\n    L43:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Oculus\")}));\n    L5:\n        return new CopyOnWriteArrayList();\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "DivineArcheology",
+  "name": "Divine Archeology",
+  "kind": "raid",
+  "areaType": 2,
+  "darkness": 0,
+  "nameKey": "raid_name_divine_archeology",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "ShahuriWarrior",
+   "ShahuriArcher",
+   "ShahuriMage",
+   "SandDemon",
+   "ShaKireFirstSwordsman",
+   "ShaTheHiddenGod"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.progress < this.maxProgress) goto L5;\n        int r0 = this.progress;\n        if (r0 == 2) goto L39;\n        if (r0 == 9) goto L33;\n        if (r0 == 12) goto L21;\n        if (r0 == 4) goto L19;\n        if (r0 == 5) goto L19;\n        if (r0 == 6) goto L19;\n        return new CopyOnWriteArrayList();\n    L19:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"SandDemon\"), Enemy.getInstance(\"SandDemon\"), Enemy.getInstance(\"SandDemon\"), Enemy.getInstance(\"SandDemon\"), Enemy.getInstance(\"SandDemon\")}));\n    L21:\n        if (this.event == null) goto L31;\n        if (this.event.getKey() != 1) goto L31;\n        if (Utils.gotUniqueDrop(\"DivineZygote\", this) == false) goto L29;\n        return new CopyOnWriteArrayList();\n    L29:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ShaTheHiddenGod\")}));\n    L31:\n        return new CopyOnWriteArrayList();\n    L33:\n        if (Utils.gotUniqueDrop(\"EyesOfTheSwordsman\", this) == false) goto L37;\n        return new CopyOnWriteArrayList();\n    L37:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ShaKireFirstSwordsman\")}));\n    L39:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ShahuriWarrior\"), Enemy.getInstance(\"ShahuriArcher\"), Enemy.getInstance(\"ShahuriMage\"), Enemy.getInstance(\"ShahuriArcher\"), Enemy.getInstance(\"ShahuriWarrior\")}));\n    L5:\n        return new CopyOnWriteArrayList();\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "ImperialRescue",
+  "name": "Imperial Rescue",
+  "kind": "raid",
+  "areaType": 2,
+  "darkness": 0,
+  "nameKey": "raid_name_imperial_rescue",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "InsaneCitizen",
+   "InsaneMerchant",
+   "CityWarden",
+   "ImperialGuard",
+   "ImperialMage",
+   "EmperorClovisXXVIII"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.progress < this.maxProgress) goto L5;\n        int r0 = this.progress;\n        if (r0 == 1) goto L43;\n        if (r0 == 2) goto L41;\n        if (r0 == 3) goto L39;\n        if (r0 == 6) goto L37;\n        if (r0 == 7) goto L35;\n        if (r0 == 9) goto L33;\n        if (r0 == 11) goto L31;\n        if (r0 == 14) goto L25;\n        return new CopyOnWriteArrayList();\n    L25:\n        if (Utils.gotUniqueDrop(\"SkeletonKey\", this) == false) goto L29;\n        return new CopyOnWriteArrayList();\n    L29:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EmperorClovisXXVIII\")}));\n    L31:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialMage\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialMage\"), Enemy.getInstance(\"ImperialGuard\")}));\n    L33:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"InsaneMerchant\"), Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"InsaneMerchant\"), Enemy.getInstance(\"InsaneCitizen\")}));\n    L35:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialMage\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\")}));\n    L37:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"ImperialGuard\")}));\n    L39:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"CityWarden\"), Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"ImperialGuard\"), Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"CityWarden\")}));\n    L41:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"CityWarden\"), Enemy.getInstance(\"InsaneMerchant\"), Enemy.getInstance(\"CityWarden\"), Enemy.getInstance(\"InsaneCitizen\")}));\n    L43:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"CityWarden\"), Enemy.getInstance(\"InsaneCitizen\"), Enemy.getInstance(\"InsaneCitizen\")}));\n    L5:\n        return new CopyOnWriteArrayList();\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "Kaunis",
+  "name": "Kaunis",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 18,
+  "nameKey": "raid_name_kaunis",
+  "adventurersNumber": 14,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Necrobot",
+   "Enforcer",
+   "Phantasm",
+   "Cerebrum",
+   "ChiefScientistAva",
+   "KingAino",
+   "FirstMinisterAtos"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        int r0 = this.progress;\n        if (r0 == 1) goto L25;\n        if (r0 == 6) goto L23;\n        if (r0 == 16) goto L21;\n        switch(r0) {\n            case 9: goto L19;\n            case 10: goto L17;\n            case 11: goto L15;\n            case 12: goto L13;\n            default: goto L11;\n        };\n    L11:\n        return new CopyOnWriteArrayList();\n    L13:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Phantasm\"), Enemy.getInstance(\"Necrobot\")}));\n    L15:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Cerebrum\"), Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\")}));\n    L17:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Enforcer\"), Enemy.getInstance(\"Enforcer\"), Enemy.getInstance(\"Necrobot\")}));\n    L19:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Phantasm\")}));\n    L21:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"ChiefScientistAva\"), Enemy.getInstance(\"KingAino\"), Enemy.getInstance(\"FirstMinisterAtos\")}));\n    L23:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Enforcer\"), Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\")}));\n    L25:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\"), Enemy.getInstance(\"Necrobot\")}));\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "SleepingPlanet",
+  "name": "Sleeping Planet",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 0,
+  "nameKey": "raid_name_sleeping_planet",
+  "adventurersNumber": 14,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "DreamwroughtBeast",
+   "DreamwroughtDragon",
+   "DreamwroughtSwarm",
+   "DreamwroughtForge",
+   "Singularity"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        int r0 = this.progress;\n        if (r0 == 5) goto L23;\n        if (r0 == 8) goto L21;\n        if (r0 == 10) goto L19;\n        if (r0 == 12) goto L17;\n        if (r0 == 14) goto L15;\n        return new CopyOnWriteArrayList();\n    L15:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Singularity\")}));\n    L17:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"DreamwroughtBeast\"), Enemy.getInstance(\"DreamwroughtForge\"), Enemy.getInstance(\"DreamwroughtBeast\")}));\n    L19:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"DreamwroughtBeast\"), Enemy.getInstance(\"DreamwroughtSwarm\"), Enemy.getInstance(\"DreamwroughtBeast\")}));\n    L21:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"DreamwroughtBeast\"), Enemy.getInstance(\"DreamwroughtDragon\"), Enemy.getInstance(\"DreamwroughtBeast\")}));\n    L23:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"DreamwroughtBeast\"), Enemy.getInstance(\"DreamwroughtBeast\"), Enemy.getInstance(\"DreamwroughtBeast\")}));\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheCultistRebels",
+  "name": "The Cultist Rebels",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 0,
+  "nameKey": "raid_name_the_cultist_rebels",
+  "adventurersNumber": 8,
+  "enemyTables": [
+   {
+    "var": "r5",
+    "context": [
+     "if (this.event != null) goto L7;",
+     "if (this.event.getKey() != 1) goto L37;",
+     "if (this.event.getProgress() != 1) goto L11;"
+    ],
+    "rows": [
+     {
+      "upTo": 0.4,
+      "enemies": []
+     },
+     {
+      "upTo": 0.75,
+      "enemies": [
+       "LesserTitan"
+      ]
+     }
+    ]
+   }
+  ],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Crusader",
+   "LesserTitan",
+   "Claris",
+   "Thorvus",
+   "PrimordialTitan"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheDireDescent",
+  "name": "The Dire Descent",
+  "kind": "raid",
+  "areaType": 2,
+  "darkness": 0,
+  "nameKey": "raid_name_the_dire_descent",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [
+   {
+    "area": "TheTower",
+    "progress": 7
+   }
+  ],
+  "enemyPool": [
+   "HeraldXavi",
+   "HeraldMaya",
+   "HeraldShoran"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.progress >= this.maxProgress) goto L7;\n        return new CopyOnWriteArrayList();\n    L7:\n        if (this.progress == 5) goto L11;\n        return new CopyOnWriteArrayList();\n    L11:\n        if (Utils.gotUniqueDrop(\"SerpentLunge\", this) == false) goto L15;\n        return new CopyOnWriteArrayList();\n    L15:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"HeraldXavi\"), Enemy.getInstance(\"HeraldMaya\"), Enemy.getInstance(\"HeraldShoran\")}));\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheDreadfulAscent",
+  "name": "The Dreadful Ascent",
+  "kind": "raid",
+  "areaType": 2,
+  "darkness": 0,
+  "nameKey": "raid_name_the_dreadful_ascent",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [
+   {
+    "area": "TheSouthernGrove",
+    "progress": 13
+   }
+  ],
+  "enemyPool": [
+   "EtherealSoul",
+   "KasimirTheSeer",
+   "HeraldKali"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.progress < this.maxProgress) goto L5;\n        int r0 = this.progress;\n        if (r0 == 2) goto L34;\n        if (r0 == 3) goto L32;\n        if (r0 == 4) goto L30;\n        if (r0 == 5) goto L30;\n        if (r0 == 8) goto L30;\n        if (r0 == 10) goto L28;\n        if (r0 == 11) goto L22;\n        return new CopyOnWriteArrayList();\n    L22:\n        if (Utils.gotUniqueDrop(\"SerpentStaff\", this) == false) goto L26;\n        return new CopyOnWriteArrayList();\n    L26:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"HeraldKali\")}));\n    L28:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"KasimirTheSeer\")}));\n    L30:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\")}));\n    L32:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\")}));\n    L34:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\"), Enemy.getInstance(\"EtherealSoul\")}));\n    L5:\n        return new CopyOnWriteArrayList();\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheLostExpedition",
+  "name": "The Lost Expedition",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 100,
+  "nameKey": "raid_name_the_lost_expedition",
+  "adventurersNumber": 8,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "LostMiner",
+   "BleakDisciple",
+   "EldritchHound",
+   "BleakDeacon",
+   "TekeliLiFirstApostle",
+   "AvatarOfTheAncient"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        if (this.event != null) goto L24;\n        int r0 = this.progress;\n        if (r0 == 2) goto L23;\n        if (r0 == 4) goto L21;\n        if (r0 == 14) goto L19;\n        switch(r0) {\n            case 8: goto L17;\n            case 9: goto L15;\n            case 10: goto L13;\n            default: goto L29;\n        };\n    L13:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EldritchHound\"), Enemy.getInstance(\"BleakDisciple\"), Enemy.getInstance(\"BleakDeacon\"), Enemy.getInstance(\"BleakDisciple\"), Enemy.getInstance(\"EldritchHound\")}));\n    L15:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"EldritchHound\"), Enemy.getInstance(\"EldritchHound\"), Enemy.getInstance(\"BleakDisciple\"), Enemy.getInstance(\"EldritchHound\"), Enemy.getInstance(\"EldritchHound\")}));\n    L17:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"BleakDisciple\"), Enemy.getInstance(\"EldritchHound\"), Enemy.getInstance(\"BleakDisciple\")}));\n    L29:\n        return new CopyOnWriteArrayList();\n    L19:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"BleakDisciple\"), Enemy.getInstance(\"AvatarOfTheAncient\"), Enemy.getInstance(\"BleakDisciple\")}));\n    L21:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\")}));\n    L23:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"LostMiner\")}));\n    L24:\n        int r1 = this.event.getProgress();\n        if (r1 == 5) goto L33;\n        if (r1 != 7) goto L29;\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"TekeliLiFirstApostle\"), Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\")}));\n    L33:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"LostMiner\"), Enemy.getInstance(\"LostMiner\")}));\n    ",
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheSlimePond",
+  "name": "The Slime Pond",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 0,
+  "nameKey": "raid_name_the_slime_pond",
+  "adventurersNumber": 5,
+  "enemyTables": [
+   {
+    "var": "r4",
+    "context": [
+     "if (r0 == 3) goto L14;",
+     "if (r0 == 4) goto L14;",
+     "if (r0 == 6) goto L13;"
+    ],
+    "rows": [
+     {
+      "upTo": 0.995,
+      "enemies": []
+     }
+    ]
+   }
+  ],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Slime",
+   "FireSlime",
+   "ElectricSlime",
+   "FrozenSlime",
+   "VoidSlime",
+   "SlimeKing"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "triggerEvent": true
+  }
+ },
+ {
+  "id": "TheTower",
+  "name": "The Tower",
+  "kind": "raid",
+  "areaType": 1,
+  "darkness": 50,
+  "nameKey": "raid_name_the_tower",
+  "adventurersNumber": 14,
+  "enemyTables": [],
+  "encounterGate": null,
+  "searchTable": [],
+  "unlocks": [],
+  "enemyPool": [
+   "Lazarus",
+   "Phoenix",
+   "HeadlessKnight",
+   "Ultraslime",
+   "TheExiled",
+   "TheAncient",
+   "TheMachine"
+  ],
+  "merchantRegular": [],
+  "merchantSpecial": [],
+  "hasScripts": {
+   "rollEnemiesRaw": "\n        int r0 = this.progress;\n        if (r0 == 8) goto L31;\n        if (r0 == 12) goto L29;\n        if (r0 == 16) goto L27;\n        if (r0 == 22) goto L25;\n        if (r0 == 26) goto L23;\n        if (r0 == 31) goto L21;\n        if (r0 == 35) goto L19;\n        return new CopyOnWriteArrayList();\n    L19:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"TheMachine\")}));\n    L21:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"TheAncient\")}));\n    L23:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"TheExiled\")}));\n    L25:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Ultraslime\")}));\n    L27:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"HeadlessKnight\")}));\n    L29:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Phoenix\")}));\n    L31:\n        return new CopyOnWriteArrayList(Arrays.asList(new Enemy[]{Enemy.getInstance(\"Lazarus\")}));\n    ",
+   "triggerEvent": true
+  }
+ }
+]
