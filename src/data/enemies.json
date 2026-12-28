@@ -1,7 +1,7 @@
 [
  {
   "id": "Abomination",
-  "name": "Abomination",
+  "name": "Glued Giant",
   "nameKey": "enemy_abomination_name",
   "descKey": "enemy_abomination_description",
   "image": "unit_abomination",
@@ -41,11 +41,11 @@
     "weight": 4
    }
   ],
-  "desc": "Defying all the laws of basic biology, this monstrosity of connected tissues and nervous dead ends displays the strength of the many body it is made of. It feels no pain, so physical damage is less effective."
+  "desc": "Many torn drawings, glued together by someone in a hurry."
  },
  {
   "id": "AmanitaObscura",
-  "name": "Amanita Obscura",
+  "name": "Purple Mushroom",
   "nameKey": "enemy_amanita_obscura_name",
   "descKey": "enemy_amanita_obscura_description",
   "image": "unit_amanita_obscura",
@@ -82,11 +82,11 @@
     "weight": 10
    }
   ],
-  "desc": "Purple fungus with white grains. Its flesh contains a paralyzing agent capable of halting respiratory functions in nearly every living creature. It moves slowly but with a rhythmic pattern, hinting at a form of sentience."
+  "desc": "A child drew it. It is purple, so it is dangerous."
  },
  {
   "id": "AncientEnt",
-  "name": "Ancient Ent",
+  "name": "Thorn Oak",
   "nameKey": "enemy_ancient_ent_name",
   "descKey": "enemy_ancient_ent_description",
   "image": "unit_ancient_ent",
@@ -126,11 +126,11 @@
     "weight": 1
    }
   ],
-  "desc": "Left undisturbed for millennia, this living tree grew to a massive size. Its body is covered in spikes, a mighty weapon along with its size to keep the forest safe against harmful intruders."
+  "desc": "An old tree in a very bad mood."
  },
  {
   "id": "ArcaneAssassin",
-  "name": "Arcane Assassin",
+  "name": "Eraser Agent",
   "nameKey": "enemy_arcane_assassin_name",
   "descKey": "enemy_arcane_assassin_description",
   "image": "unit_arcane_assassin",
@@ -162,7 +162,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedDagger\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "The Arcane Assassins were a special operation group under direct command of the Seer, Kasimir, employed across the realms to take out targets that aimed to deteriorate the fragile peace among the various factions. They wield magical daggers gifted by the Seer, whose origin is a mystery.",
+  "desc": "Works for the person who rubs things out. Very fast, very clean.",
   "eventDrops": {
    "1": [
     {
@@ -175,7 +175,7 @@
  },
  {
   "id": "ArchmageOfLarox",
-  "name": "Archmage of Larox",
+  "name": "Compass Master",
   "nameKey": "enemy_archmage_of_larox_name",
   "descKey": "enemy_archmage_of_larox_description",
   "image": "unit_archmage_of_larox",
@@ -220,12 +220,12 @@
     "weight": 1
    }
   ],
-  "desc": "Extremely powerful and dangerous, Archmage is the title conferred upon the brightest mages in the city. They participate in the city's Higher Council, overseeing every major development.",
+  "desc": "Knows every road on the island, and closes them one by one.",
   "randomOnHit": 4
  },
  {
   "id": "AvatarOfTheAncient",
-  "name": "Avatar of the Ancient",
+  "name": "Shadow of the Deep",
   "nameKey": "enemy_avatar_of_the_ancient_name",
   "descKey": "enemy_avatar_of_the_ancient_description",
   "image": "unit_avatar_of_the_ancient",
@@ -257,11 +257,11 @@
     "weight": 1
    }
   ],
-  "desc": "A frail and feeble manifestation of an aspect of the Outer God. If the rituals were to be completed, it would bring dramatic and irreversible changes to life across the realms."
+  "desc": "Only the shadow. Be glad."
  },
  {
   "id": "Banshee",
-  "name": "Banshee",
+  "name": "Cinderback",
   "nameKey": "enemy_banshee_name",
   "descKey": "enemy_banshee_description",
   "image": "unit_banshee",
@@ -303,11 +303,11 @@
     "weight": 1
    }
   ],
-  "desc": "A terrifying breed of armored beasts that roam the Barren Wastelands. Due to their presence, this area was uninhabited since the beginning of recorder history, but fortunately they keep to their hunting grounds."
+  "desc": "A beast in burned armor. It hates everyone the same."
  },
  {
   "id": "Beholder",
-  "name": "Beholder",
+  "name": "Many-Eye",
   "nameKey": "enemy_beholder_name",
   "descKey": "enemy_beholder_description",
   "image": "unit_beholder",
@@ -342,11 +342,11 @@
     "weight": 1
    }
   ],
-  "desc": "Extremely smart but evil creatures only found in the depth of the earth, beholder will smite their opponents with their eldritch powers."
+  "desc": "Every eye was drawn by a different hand."
  },
  {
   "id": "Berserker",
-  "name": "Berserker",
+  "name": "Cave Fighter",
   "nameKey": "enemy_berserker_name",
   "descKey": "enemy_berserker_description",
   "image": "unit_berserker",
@@ -371,12 +371,12 @@
     "weight": 350
    }
   ],
-  "desc": "An ancient warrior armed with twin mithril axes, his fury intensifies with every blow he endures, turning him into an unstoppable force as the battle rages on.",
+  "desc": "The more it hurts, the harder he swings.",
   "eotDyn": "berserker"
  },
  {
   "id": "BleakDeacon",
-  "name": "Bleak Deacon",
+  "name": "Drowned Priest",
   "nameKey": "enemy_bleak_deacon_name",
   "descKey": "enemy_bleak_deacon_description",
   "image": "unit_bleak_deacon",
@@ -413,11 +413,11 @@
     "weight": 1
    }
   ],
-  "desc": "A corrupted bishop of an eldritch deity, wielding a grotesque form of magic gifted by their malevolent god. This power can heal extraordinary wounds but exacts a terrible price."
+  "desc": "Blesses the others in a language made of bubbles."
  },
  {
   "id": "BleakDisciple",
-  "name": "Bleak Disciple",
+  "name": "Drowned Reader",
   "nameKey": "enemy_bleak_disciple_name",
   "descKey": "enemy_bleak_disciple_description",
   "image": "unit_bleak_disciple",
@@ -450,11 +450,11 @@
     "weight": 1
    }
   ],
-  "desc": "This humanoid of unknown origin, warped beyond recognition, has dwelled beneath these caverns for millennia. It toils ceaselessly to bring its long-forgotten god back into existence."
+  "desc": "It read a page that should have stayed closed."
  },
  {
   "id": "Boar",
-  "name": "Boar",
+  "name": "Bristle Boar",
   "nameKey": "enemy_boar_name",
   "descKey": "enemy_boar_description",
   "image": "unit_boar",
@@ -494,11 +494,11 @@
     "weight": 1
    }
   ],
-  "desc": "Wild boars are omnivorous animals commonly found in the forest. They can be hard to kill due to their thick skin."
+  "desc": "Its hair is drawn with a very angry brush."
  },
  {
   "id": "CelestialDestroyer",
-  "name": "Celestial Destroyer",
+  "name": "Brass Airship",
   "nameKey": "enemy_celestial_destroyer_name",
   "descKey": "enemy_celestial_destroyer_description",
   "image": "unit_celestial_destroyer",
@@ -537,11 +537,11 @@
     "weight": 400
    }
   ],
-  "desc": "Only a handful of these flying fortresses are sent with the first wave to limit the risks associated with their loss, but as the campaign advances they slowly cover the target world's surface to assist the ground troops in the eradication of any form of life present."
+  "desc": "Slow, loud and full of cannons."
  },
  {
   "id": "CelestialLancer",
-  "name": "Celestial Lancer",
+  "name": "Brass Lancer",
   "nameKey": "enemy_celestial_lancer_name",
   "descKey": "enemy_celestial_lancer_description",
   "image": "unit_celestial_lancer",
@@ -573,11 +573,11 @@
     "weight": 15
    }
   ],
-  "desc": "The backbone of the Celestial Army. These fearless soldiers push through foreign worlds animated by unwavering loyalty, counting on a supernatural agility despite their large size."
+  "desc": "Made to hold one end of a measuring tape. Also a lance."
  },
  {
   "id": "Centaur",
-  "name": "Centaur",
+  "name": "Horse Archer",
   "nameKey": "enemy_centaur_name",
   "descKey": "enemy_centaur_description",
   "image": "unit_centaur",
@@ -613,11 +613,11 @@
     "weight": 25
    }
   ],
-  "desc": "Half men and half horses, these magical creatures are skilled hunters that used to live in harmony within the forest."
+  "desc": "Half horse, half hunter. The artist could not choose."
  },
  {
   "id": "Cerebrum",
-  "name": "Cerebrum",
+  "name": "Mind in Glass",
   "nameKey": "enemy_cerebrum_name",
   "descKey": "enemy_cerebrum_description",
   "image": "unit_cerebrum",
@@ -648,11 +648,11 @@
     "weight": 100
    }
   ],
-  "desc": "A sentient brain encased in nearly indestructible glass. It cannot move, but can manipulate the surrounding world in other ways."
+  "desc": "It remembers the whole kingdom, and it will not stop talking."
  },
  {
   "id": "ChiefScientistAva",
-  "name": "Chief Scientist Ava",
+  "name": "Iva, the Mender",
   "nameKey": "enemy_chief_scientist_ava_name",
   "descKey": "enemy_chief_scientist_ava_description",
   "image": "unit_chief_scientist_ava",
@@ -691,11 +691,11 @@
     "weight": 50
    }
   ],
-  "desc": "A pale girl draped in a grimy white coat. Her modest appearance betrays the enormous knowledge she possesses."
+  "desc": "She stitched the kingdom back together. No one had asked her to."
  },
  {
   "id": "CityWarden",
-  "name": "City Warden",
+  "name": "Town Watch",
   "nameKey": "enemy_city_warden_name",
   "descKey": "enemy_city_warden_description",
   "image": "unit_city_warden",
@@ -728,7 +728,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"WardenBelt\", 1), 50);\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 200);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "A law enforcement unit operating in the Capital. They are not part of the Imperial Army, and their responsibility is to maintain order and catch criminals.",
+  "desc": "Keeps order in streets where nobody lives.",
   "eventDrops": {
    "1": [
     {
@@ -741,7 +741,7 @@
  },
  {
   "id": "Claris",
-  "name": "Claris",
+  "name": "Clara, the Impatient",
   "nameKey": "enemy_claris_name",
   "descKey": "enemy_claris_description",
   "image": "unit_claris",
@@ -781,11 +781,11 @@
     "weight": 100
    }
   ],
-  "desc": "One of the three cultist rebels. An extremely powerful mage, still couldn't manage to make the Primordial corruption-proof."
+  "desc": "A mapmaker who could not wait. She cuts people out of one page and pastes them into another."
  },
  {
   "id": "Crusader",
-  "name": "Crusader",
+  "name": "Lost Crusader",
   "nameKey": "enemy_crusader_name",
   "descKey": "enemy_crusader_description",
   "image": "unit_crusader",
@@ -816,11 +816,11 @@
     "weight": 20
    }
   ],
-  "desc": "A member of one of the many crusades from the eastern cities to eradicate the evil that has been abducting their citizen. They wander the halls aimlessly, having lost their ego over time to the magical influences.\nPeople from these lands seem to naturally display psyonic capabilities, and could present a formidable menace in large numbers."
+  "desc": "Came to save the island. Forgot from what."
  },
  {
   "id": "DeathHound",
-  "name": "Death Hound",
+  "name": "Bone Hound",
   "nameKey": "enemy_death_hound_name",
   "descKey": "enemy_death_hound_description",
   "image": "unit_death_hound",
@@ -851,11 +851,11 @@
     "weight": 40
    }
   ],
-  "desc": "A war hound employed by the Imperial Army, reanimated by the corruption after falling in battle. It feels no pain, so physical damage is less effective."
+  "desc": "A good dog, drawn down to the bones."
  },
  {
   "id": "Deckhand",
-  "name": "Deckhand",
+  "name": "Ship Monkey",
   "nameKey": "enemy_deckhand_name",
   "descKey": "enemy_deckhand_description",
   "image": "unit_deckhand",
@@ -895,11 +895,11 @@
     "weight": 1
    }
   ],
-  "desc": "A capuchin colored monkey commonly found in the exotic Skull Island, home of the pirates. It has been trained to perform the lowliest duties of a pirate crew, like cleaning the decks and bringing the rum. It has also been trained in using the knife, and is a surprisingly strong adversary."
+  "desc": "It learned to sail, to steal and to salute, in that order."
  },
  {
   "id": "Djinn",
-  "name": "Djinn",
+  "name": "Dust Djinn",
   "nameKey": "enemy_djinn_name",
   "descKey": "enemy_djinn_description",
   "image": "unit_djinn",
@@ -935,11 +935,11 @@
     "weight": 1
    }
   ],
-  "desc": "Powerful, benevolent desert spirit said to grand a wish to lucky travelers. After he became corrupt, he unleashes his wrath on every poor soul he crosses."
+  "desc": "It used to give wishes. Now it only gives wind."
  },
  {
   "id": "DreamwroughtBeast",
-  "name": "Dreamwrought Beast",
+  "name": "Dream Horse",
   "nameKey": "enemy_dreamwrought_beast_name",
   "descKey": "enemy_dreamwrought_beast_description",
   "image": "unit_dreamwrought_beast",
@@ -964,11 +964,11 @@
     "weight": 700
    }
   ],
-  "desc": "An incorporeal creature resembling a horse, with a single horn on its forehead."
+  "desc": "You had this toy once."
  },
  {
   "id": "DreamwroughtDragon",
-  "name": "Dreamwrought Dragon",
+  "name": "Dream Dragon",
   "nameKey": "enemy_dreamwrought_dragon_name",
   "descKey": "enemy_dreamwrought_dragon_description",
   "image": "unit_dreamwrought_dragon",
@@ -994,11 +994,11 @@
     "weight": 900
    }
   ],
-  "desc": "This majestic, incorporeal dragon flies in hypnotic, looping patterns before striking with fierce power."
+  "desc": "It flies the way you fly in dreams, without trying."
  },
  {
   "id": "DreamwroughtForge",
-  "name": "Dreamwrought Forge",
+  "name": "Dream Smith",
   "nameKey": "enemy_dreamwrought_forge_name",
   "descKey": "enemy_dreamwrought_forge_description",
   "image": "unit_dreamwrought_forge",
@@ -1023,11 +1023,11 @@
     "weight": 1000
    }
   ],
-  "desc": "A mysterious, incorporeal figure seated behind an arcane instrument. Unfazed by the surrounding chaos, it is fully focused on its task."
+  "desc": "He makes the things people dream about, and mends them before morning."
  },
  {
   "id": "DreamwroughtSwarm",
-  "name": "Dreamwrought Swarm",
+  "name": "Dream Moths",
   "nameKey": "enemy_dreamwrought_swarm_name",
   "descKey": "enemy_dreamwrought_swarm_description",
   "image": "unit_dreamwrought_swarm",
@@ -1067,13 +1067,13 @@
     "weight": 333
    }
   ],
-  "desc": "An endless multitude of spectral, ravenous insects that tear their prey apart in seconds.",
+  "desc": "Hundreds of small worries, all awake.",
   "oneDamage": true,
   "eotDyn": "swarm"
  },
  {
   "id": "Dryad",
-  "name": "Dryad",
+  "name": "Bramble Maid",
   "nameKey": "enemy_dryad_name",
   "descKey": "enemy_dryad_description",
   "image": "unit_dryad",
@@ -1124,11 +1124,11 @@
     "weight": 2
    }
   ],
-  "desc": "Elusive magical creature found in the southern woods. Its origin is unknown, but the travelers that spotted it before the corruption struck reported a timid but kind temperament."
+  "desc": "She sits in the thorns and hums until you fall asleep."
  },
  {
   "id": "EldritchHound",
-  "name": "Eldritch Hound",
+  "name": "Deep Hound",
   "nameKey": "enemy_eldritch_hound_name",
   "descKey": "enemy_eldritch_hound_description",
   "image": "unit_eldritch_hound",
@@ -1159,11 +1159,11 @@
     "weight": 1
    }
   ],
-  "desc": "These twisted, wolf-like creatures relentlessly hunt any creature that dares to approach the underground temple."
+  "desc": "It follows your smell through black water."
  },
  {
   "id": "ElectricSlime",
-  "name": "Electric Slime",
+  "name": "Yellow Blot",
   "nameKey": "enemy_electric_slime_name",
   "descKey": "enemy_electric_slime_description",
   "image": "unit_electric_slime",
@@ -1218,11 +1218,11 @@
     "weight": 100
    }
   ],
-  "desc": "Electric charge flows through this slime body, threatening to shock anyone getting close enough."
+  "desc": "Yellow paint that bites your fingers when you touch it."
  },
  {
   "id": "EmperorClovisXXVIII",
-  "name": "Emperor Clovis XXVIII",
+  "name": "Aurel, Keeper of Gold",
   "nameKey": "enemy_emperor_clovis_xxviii_name",
   "descKey": "enemy_emperor_clovis_xxviii_description",
   "image": "unit_emperor_clovis_xxviii",
@@ -1250,11 +1250,11 @@
     "weight": 1000
    }
   ],
-  "desc": "Once the most powerful man of the entire world, now twisted by corrupted rituals into a hideous mockery of his former self. He display the strength of a thousand men, and his expression, oddly enough, doesn't convey hate but only fear and confusion."
+  "desc": "He covered his whole city in gold leaf so that it could not be erased. Only he was left inside."
  },
  {
   "id": "Enforcer",
-  "name": "Enforcer",
+  "name": "Torn Brute",
   "nameKey": "enemy_enforcer_name",
   "descKey": "enemy_enforcer_description",
   "image": "unit_enforcer",
@@ -1280,11 +1280,11 @@
     "weight": 800
    }
   ],
-  "desc": "A warrior grotesquely altered through agonizing experiments, gifted with immense strength and a towering size."
+  "desc": "Two halves of two people. Both are angry."
  },
  {
   "id": "Ent",
-  "name": "Ent",
+  "name": "Old Oak",
   "nameKey": "enemy_ent_name",
   "descKey": "enemy_ent_description",
   "image": "unit_ent",
@@ -1324,11 +1324,11 @@
     "weight": 1
    }
   ],
-  "desc": "Ancient guardians of the forest, these massive trees possess enormous strength."
+  "desc": "It has guarded Millbrook Woods since before there was a map."
  },
  {
   "id": "EtherealSoul",
-  "name": "Ethereal Soul",
+  "name": "Paper Ghost",
   "nameKey": "enemy_ethereal_soul_name",
   "descKey": "enemy_ethereal_soul_description",
   "image": "unit_ethereal_soul",
@@ -1347,11 +1347,11 @@
   "passive": "PASSIVE_NONE",
   "active": "ACTIVE_NONE",
   "drops": [],
-  "desc": "A fallen soldier of the Imperial Army, died during the last ditch effort of the Empire to stop the treacherous Seer.\n\nIt feels no pain, so physical damage is less effective."
+  "desc": "Wren tried to draw a friend from memory. This one was not right, so Wren tried again. And again."
  },
  {
   "id": "FireSlime",
-  "name": "Fire Slime",
+  "name": "Red Blot",
   "nameKey": "enemy_fire_slime_name",
   "descKey": "enemy_fire_slime_description",
   "image": "unit_fire_slime",
@@ -1406,11 +1406,11 @@
     "weight": 100
    }
   ],
-  "desc": "This slime is engulfed by flames, but it seems okay with this condition."
+  "desc": "Red paint, still hot from the brush."
  },
  {
   "id": "FirstMinisterAtos",
-  "name": "First Minister Atos",
+  "name": "The Burning Minister",
   "nameKey": "enemy_first_minister_atos_name",
   "descKey": "enemy_first_minister_atos_description",
   "image": "unit_first_minister_atos",
@@ -1454,11 +1454,11 @@
     "weight": 350
    }
   ],
-  "desc": "A powerful figure in the Kaunian hierarchy, who gained terrible powers through the manipulation of its own body."
+  "desc": "He set fire to the bad news. Then to himself."
  },
  {
   "id": "ForestSpirit",
-  "name": "Forest Spirit",
+  "name": "Wood Spirit",
   "nameKey": "enemy_forest_spirit_name",
   "descKey": "enemy_forest_spirit_description",
   "image": "unit_forest_spirit",
@@ -1483,11 +1483,11 @@
     "weight": 250
    }
   ],
-  "desc": "A sacred protector of the forest, who guarded it against external forces for millennia."
+  "desc": "The woods asked it to keep people out. It is very good at its work."
  },
  {
   "id": "FrozenSlime",
-  "name": "Frozen Slime",
+  "name": "Blue Blot",
   "nameKey": "enemy_frozen_slime_name",
   "descKey": "enemy_frozen_slime_description",
   "image": "unit_frozen_slime",
@@ -1542,11 +1542,11 @@
     "weight": 100
    }
   ],
-  "desc": "An extremely cold slime. Maintained the jelly-like texture despite the frozen coating, somehow."
+  "desc": "Blue paint that froze and kept moving anyway."
  },
  {
   "id": "Gcss",
-  "name": "G.C.S.S.",
+  "name": "Star Cannon",
   "nameKey": "enemy_gcss_name",
   "descKey": "enemy_gcss_description",
   "image": "unit_gcss",
@@ -1576,11 +1576,11 @@
     "weight": 1000
    }
   ],
-  "desc": "Gaussian Coil Security Station. Accelerates a giant metal projectile through a mysterious field, reaching incredible speeds and causing devastating damage upon impact. It's heavily armored, to sustain a prolonged assault."
+  "desc": "It was built to shoot ropes at stars. It hits smaller things too."
  },
  {
   "id": "Ghoul",
-  "name": "Ghoul",
+  "name": "Paper Eater",
   "nameKey": "enemy_ghoul_name",
   "descKey": "enemy_ghoul_description",
   "image": "unit_ghoul",
@@ -1605,11 +1605,11 @@
     "weight": 50
    }
   ],
-  "desc": "For unknown reasons, sometimes undead are animated by a strong urge to feed on other dead bodies. These creatures often develop a more feral appearance, with longer teeth and sharper nails, and after some time they lose all of their similarity with human beings. It feels no pain, so physical damage is less effective."
+  "desc": "It eats old pages, and people who carry them."
  },
  {
   "id": "GiantMoth",
-  "name": "Giant Moth",
+  "name": "Dust Moth",
   "nameKey": "enemy_giant_moth_name",
   "descKey": "enemy_giant_moth_description",
   "image": "unit_giant_moth",
@@ -1641,11 +1641,11 @@
     "weight": 1
    }
   ],
-  "desc": "Flies thanks to a magic powder that covers its wings. This powder is known to irritate the airways of many other creatures, including humans."
+  "desc": "The dust on its wings makes you forget how to cast."
  },
  {
   "id": "GiantSpider",
-  "name": "Giant Spider",
+  "name": "Cable Spider",
   "nameKey": "enemy_giant_spider_name",
   "descKey": "enemy_giant_spider_description",
   "image": "unit_giant_spider",
@@ -1685,11 +1685,11 @@
     "weight": 1
    }
   ],
-  "desc": "This kind of spider is usually found in much smaller sizes around the northern kingdoms. Left undisturbed for decades in the darkness of the Obsidian Mines, it reached the size of a grown man."
+  "desc": "Its web holds up half of the old mine."
  },
  {
   "id": "GiantTortoise",
-  "name": "Giant Tortoise",
+  "name": "Thorn Tortoise",
   "nameKey": "enemy_giant_tortoise_name",
   "descKey": "enemy_giant_tortoise_description",
   "image": "unit_giant_tortoise",
@@ -1734,11 +1734,11 @@
     "weight": 1
    }
   ],
-  "desc": "A huge tortoise weighting several tons, with a very hard shell covered in sharp spikes."
+  "desc": "It carries a whole garden, and all of the garden is sharp."
  },
  {
   "id": "GoldenRabbit",
-  "name": "Golden Rabbit",
+  "name": "Gold Rabbit",
   "nameKey": "enemy_golden_rabbit_name",
   "descKey": "enemy_golden_rabbit_description",
   "image": "unit_golden_rabbit",
@@ -1774,11 +1774,11 @@
     "weight": 1
    }
   ],
-  "desc": "Old legends speak of the pet of a forest spirit in the form of a golden rabbit, but despite a few sighting its presence was never confirmed."
+  "desc": "Colored with the last gold pencil. It runs away because it is worth a lot."
  },
  {
   "id": "GreenSpitfang",
-  "name": "Green Spitfang",
+  "name": "Green Viper",
   "nameKey": "enemy_green_spitfang_name",
   "descKey": "enemy_green_spitfang_description",
   "image": "unit_green_spitfang",
@@ -1814,11 +1814,11 @@
     "weight": 1
    }
   ],
-  "desc": "Large snake found in the southern regions that hunts by hurling saliva at its enemies at tremendous speed."
+  "desc": "It can spit further than you can run."
  },
  {
   "id": "HeadlessKnight",
-  "name": "Headless Knight",
+  "name": "The Headless Rider",
   "nameKey": "enemy_healdess_knight_name",
   "descKey": "enemy_healdess_knight_description",
   "image": "unit_headless_knight",
@@ -1851,12 +1851,12 @@
     "weight": 75
    }
   ],
-  "desc": "This nightmarish knight radiates an evil that defies imagination. Its own burning head, brandished as a morning star, grins malevolently as it is hurled at its foes.",
+  "desc": "The head was cut off to fit the frame. He would like it back.",
   "fixedCrit": 1
  },
  {
   "id": "HeraldKali",
-  "name": "Herald Kali",
+  "name": "Wren in White Ink",
   "nameKey": "enemy_herald_kali_name",
   "descKey": "enemy_herald_kali_description",
   "image": "unit_herald_kali",
@@ -1884,12 +1884,12 @@
     "weight": 1000
    }
   ],
-  "desc": "The true form of the being once known as the Seer Kasimir. An eldritch being from another dimension, impervious to any form of mercy and loyal only to its God.",
+  "desc": "White ink runs through Wren's hands, face and voice. Little of the mapmaker is left.",
   "manaRegen": 10
  },
  {
   "id": "HeraldMaya",
-  "name": "Herald Maya",
+  "name": "First Drawing: Shade",
   "nameKey": "enemy_herald_maya_name",
   "descKey": "enemy_herald_maya_description",
   "image": "unit_herald_maya",
@@ -1917,12 +1917,12 @@
     "weight": 1000
    }
   ],
-  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "desc": "The dark parts. Wren pressed the pencil very hard here.",
   "manaRegen": 0
  },
  {
   "id": "HeraldShoran",
-  "name": "Herald Shoran",
+  "name": "First Drawing: Color",
   "nameKey": "enemy_herald_shoran_name",
   "descKey": "enemy_herald_shoran_description",
   "image": "unit_herald_shoran",
@@ -1950,12 +1950,12 @@
     "weight": 1000
    }
   ],
-  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "desc": "The colors go over the lines. They always did.",
   "manaRegen": 0
  },
  {
   "id": "HeraldXavi",
-  "name": "Herald Xavi",
+  "name": "First Drawing: Line",
   "nameKey": "enemy_herald_xavi_name",
   "descKey": "enemy_herald_xavi_description",
   "image": "unit_herald_xavi",
@@ -1983,12 +1983,12 @@
     "weight": 1000
    }
   ],
-  "desc": "A powerful servant of the Black Serpent. Maintains the link through the Core, and will replace the Seer if its mission fail.",
+  "desc": "The outline. Wobbly, huge and very happy to see you.",
   "manaRegen": 0
  },
  {
   "id": "IceElemental",
-  "name": "Ice Elemental",
+  "name": "Living Ice",
   "nameKey": "enemy_ice_elemental_name",
   "descKey": "enemy_ice_elemental_description",
   "image": "unit_ice_elemental",
@@ -2038,11 +2038,11 @@
     "weight": 1
    }
   ],
-  "desc": "A mysterious creature that takes the form of extremely cold, inanimate rocks arranged in strange patterns. It appears to have complete mastery over the ice around, manipulating it offensively to dissuade attackers."
+  "desc": "Cold stones that move as if someone were thinking them."
  },
  {
   "id": "Iconoclast",
-  "name": "Iconoclast",
+  "name": "Page Burner",
   "nameKey": "enemy_iconoclast_name",
   "descKey": "enemy_iconoclast_description",
   "image": "unit_iconoclast",
@@ -2079,11 +2079,11 @@
     "weight": 1
    }
   ],
-  "desc": "Slaves to the Celestial Goddess, abducted from the worlds she destroyed. Their bodies are modified to allow them to live through raging flames, and their mission is to cleanse the lands designated for the Cleansing."
+  "desc": "Burns every page it cannot measure."
  },
  {
   "id": "Imp",
-  "name": "Imp",
+  "name": "Paper Imp",
   "nameKey": "enemy_imp_name",
   "descKey": "enemy_imp_description",
   "image": "unit_imp",
@@ -2121,11 +2121,11 @@
     "weight": 400
    }
   ],
-  "desc": "A small, winged servant of the Wizards of Larox, summoned through magic and lacking any will of its own. It is typically used for simple tasks but can also assist in defending the city when needed."
+  "desc": "A folded paper thing with wings. It scratches."
  },
  {
   "id": "ImperialGuard",
-  "name": "Imperial Guard",
+  "name": "Gilded Guard",
   "nameKey": "enemy_imperial_guard_name",
   "descKey": "enemy_imperial_guard_description",
   "image": "unit_imperial_guard",
@@ -2158,7 +2158,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedShield\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "A member of a special division of the Imperial Army appointed to the defense of the Imperial Palace and the many decentralized Imperial institutions. They are experts at protecting vulnerable targets, and can be formidable opponents even in their unhinged state.",
+  "desc": "The gold on the armor is thin. The arm inside is not.",
   "eventDrops": {
    "1": [
     {
@@ -2171,7 +2171,7 @@
  },
  {
   "id": "ImperialMage",
-  "name": "Imperial Mage",
+  "name": "Gilded Mage",
   "nameKey": "enemy_imperial_mage_name",
   "descKey": "enemy_imperial_mage_description",
   "image": "unit_imperial_mage",
@@ -2208,7 +2208,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 400);\n        r0.put(ItemWrapper.getInstance(\"CorruptedStaff\", 1), 1);\n        r0.put(ItemWrapper.getInstance(\"PotionOfIntelligence\", 1), 4);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "Strategically crucial in every Imperial Army division, these highly trained mages conjure thunders above the enemy ranks, dealing substantial damage and disrupting their strategy.",
+  "desc": "Throws lightning at anyone who touches the statues.",
   "eventDrops": {
    "1": [
     {
@@ -2221,7 +2221,7 @@
  },
  {
   "id": "InsaneCitizen",
-  "name": "Insane Citizen",
+  "name": "Lost Townsman",
   "nameKey": "enemy_insane_citizen_name",
   "descKey": "enemy_insane_citizen_description",
   "image": "unit_insane_citizen",
@@ -2258,7 +2258,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"SilverRing\", 1), 5);\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 100);\n        r0.put(ItemWrapper.getInstance(\"Potato\", 1), 25);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "A citizen of the Empire Capital, who lived among luxury and wealth, never knowing any real hardship. The eye's appearance stole their sanity, and now they wander the streets in a feral state.",
+  "desc": "He knows he had a name. He thinks you took it.",
   "eventDrops": {
    "1": [
     {
@@ -2271,7 +2271,7 @@
  },
  {
   "id": "InsaneMerchant",
-  "name": "Insane Merchant",
+  "name": "Lost Merchant",
   "nameKey": "enemy_insane_merchant_name",
   "descKey": "enemy_insane_merchant_description",
   "image": "unit_insane_merchant",
@@ -2318,7 +2318,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"Emerald\", 1), 40);\n        r0.put(ItemWrapper.getInstance(\"Ruby\", 1), 40);\n        ItemWrapper r1 = ItemWrapper.getInstance(\"Ivory\", 1);\n        Integer r3 = Integer.valueOf(Logger.BARD_SHIELD);\n        r0.put(r1, r3);\n        r0.put(ItemWrapper.getInstance(\"Redwood\", 10), 180);\n        r0.put(ItemWrapper.getInstance(\"Flute\", 1), 8);\n        r0.put(ItemWrapper.getInstance(\"Chocolate\", 1), r3);\n        if (r6 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "Merchants from distant lands often stopped by in the Golden City to sell exotic goods. They pose no greater danger than a normal citizen, but may carry more valuable resources.",
+  "desc": "Sells you things that are no longer there.",
   "eventDrops": {
    "1": [
     {
@@ -2331,7 +2331,7 @@
  },
  {
   "id": "InsanePriest",
-  "name": "Insane Priest",
+  "name": "Lost Priest",
   "nameKey": "enemy_insane_priest_name",
   "descKey": "enemy_insane_priest_description",
   "image": "unit_insane_priest",
@@ -2374,7 +2374,7 @@
   ],
   "dropsConditional": true,
   "dropsRaw": "LinkedHashMap<ItemWrapper, Integer> r0 = new LinkedHashMap();\n        r0.put(ItemWrapper.getInstance(\"SilkThread\", 1), 300);\n        r0.put(ItemWrapper.getInstance(\"GoldScraps\", 1), 100);\n        r0.put(ItemWrapper.getInstance(\"HolyWater\", 1), 2);\n        r0.put(ItemWrapper.getInstance(\"MitreHat\", 1), 1);\n        if (r5 != 1) goto L5;\n        r0.put(ItemWrapper.getInstance(\"BlackOoze\", 1), 200);\n    L5:\n        return r0;",
-  "desc": "A priest of one of the many places of worship in the city, used to offer guidance to the poor and the miserables. His strong faith granted him healing powers, that remained even after the loss of his sanity.",
+  "desc": "Still heals people. Sadly, not your people.",
   "eventDrops": {
    "1": [
     {
@@ -2387,7 +2387,7 @@
  },
  {
   "id": "KabarTheRotten",
-  "name": "Ka'Bar, the Rotten",
+  "name": "Oskar, the Bone Keeper",
   "nameKey": "enemy_kabar_the_rotten_name",
   "descKey": "enemy_kabar_the_rotten_description",
   "image": "unit_kabar_the_rotten",
@@ -2423,11 +2423,11 @@
     "weight": 25
    }
   ],
-  "desc": "A powerful mage devoted to the forbidden arts who successfully completed the transformation into a lich. It remained well hidden into the catacombs for centuries, taking advantages of the large number of fallen soldiers to build a huge army. It feels no pain, so physical damage is less effective."
+  "desc": "Wren asked him to guard the crypt for a night. That was a hundred years ago."
  },
  {
   "id": "KasimirTheSeer",
-  "name": "Kasimir, the Seer",
+  "name": "Wren, the Mapmaker",
   "nameKey": "enemy_kasimir_the_seer_name",
   "descKey": "enemy_kasimir_the_seer_description",
   "image": "unit_kasimir_the_seer",
@@ -2448,11 +2448,11 @@
   "alwaysHits": true,
   "immunityToStatus": 0.5,
   "drops": [],
-  "desc": "The eternal Seer who served the Emperor family for generations. Was considered an skilled advisor able to bring an age of peace and prosperity upon the Realms, he revealed his true intentions when he manifested the Great Serpent above the world."
+  "desc": "The person who erased the island. Older than you think, and very tired. \"Please. Go home.\""
  },
  {
   "id": "KingAino",
-  "name": "King Aino",
+  "name": "The Torn King",
   "nameKey": "enemy_king_aino_name",
   "descKey": "enemy_king_aino_description",
   "image": "unit_king_aino",
@@ -2487,11 +2487,11 @@
     "weight": 50
    }
   ],
-  "desc": "The enormous shell of what was once a man. Wheter its current state is the result of external deception or its own hubris remains unknown."
+  "desc": "He was cut out of every picture, and pasted himself back in."
  },
  {
   "id": "Lazarus",
-  "name": "Lazarus",
+  "name": "The Red Gentleman",
   "nameKey": "enemy_lazarus_name",
   "descKey": "enemy_lazarus_description",
   "image": "unit_lazarus",
@@ -2517,11 +2517,11 @@
     "weight": 400
    }
   ],
-  "desc": "This elegant, charismatic man conceals a dreadful curse behind his blood red eyes."
+  "desc": "A portrait of a polite man. The paint around his mouth is still wet."
  },
  {
   "id": "LegateHadrian",
-  "name": "Legate Hadrian",
+  "name": "Hadley, Keeper of Stars",
   "nameKey": "enemy_legate_hadrian_name",
   "descKey": "enemy_legate_hadrian_description",
   "image": "unit_legate_hadrian",
@@ -2556,12 +2556,12 @@
     "weight": 1000
    }
   ],
-  "desc": "One of the Celestial Army's high generals, sworn directly to the Celestial Goddess. His body has undergone extensive modifications to create the perfect warrior, and surviving this process is an exceptional achievement on its own. He is tasked with the purification of our world, and will stop at nothing to complete it.",
+  "desc": "He promised Wren to watch the sky, so that no one would find the island from above.",
   "flatRed": 15
  },
  {
   "id": "LesserTitan",
-  "name": "Lesser Titan",
+  "name": "Failed Statue",
   "nameKey": "enemy_lesser_titan_name",
   "descKey": "enemy_lesser_titan_description",
   "image": "unit_lesser_titan",
@@ -2601,11 +2601,11 @@
     "weight": 1
    }
   ],
-  "desc": "The result of a botched conjuring ritual. It possesses great strength, but it's existence is suffering."
+  "desc": "The workshop tried to finish it by force. It did not like that."
  },
  {
   "id": "LostMiner",
-  "name": "Lost Miner",
+  "name": "Lost Surveyor",
   "nameKey": "enemy_lost_miner_name",
   "descKey": "enemy_lost_miner_description",
   "image": "unit_lost_miner",
@@ -2642,11 +2642,11 @@
     "weight": 4
    }
   ],
-  "desc": "Clad in a broken brass diving gear, barely producing any noise despite their limping gait, they can be rarely spotted in the obsidian mines. Their origins and purpose are unknown, but they appear to come from the lowest levels of the mine."
+  "desc": "Went down to measure the mine. The mine measured back."
  },
  {
   "id": "MagicArmor",
-  "name": "Magic Armor",
+  "name": "Clockwork Armor",
   "nameKey": "enemy_magic_armor_name",
   "descKey": "enemy_magic_armor_description",
   "image": "unit_magic_armor",
@@ -2683,11 +2683,11 @@
     "weight": 1
    }
   ],
-  "desc": "Armor crafted from a unique metal and brought to life through a blend of technology and magic. The city is teeming with these constructs, ever vigilant and prepared to fend off any potential invasion."
+  "desc": "No one inside. It checks every hour."
  },
  {
   "id": "Mimic",
-  "name": "Mimic",
+  "name": "Hungry Chest",
   "nameKey": "enemy_mimic_name",
   "descKey": "enemy_mimic_description",
   "image": "unit_mimic",
@@ -2723,11 +2723,11 @@
     "weight": 1
    }
   ],
-  "desc": "Not unlike a usual old, worn out chest filled with treasures (or spiderwebs), the Mimic true nature emerges when a poor soul tries to reach for its contents, often leaving more than they can retrieve. They are rarely found in the places under the control of the Skull Island pirates, and no one knows exactly what animates them."
+  "desc": "It is not a chest. It has never been a chest."
  },
  {
   "id": "MysteriousTentacle",
-  "name": "Mysterious Tentacle",
+  "name": "Something Below",
   "nameKey": "enemy_mysterious_tentacle_name",
   "descKey": "enemy_mysterious_tentacle_description",
   "image": "unit_mysterious_tentacle",
@@ -2758,11 +2758,11 @@
     "weight": 1
    }
   ],
-  "desc": "Viscid, lined with suction cups, and with a tendency to sink random ships passing by. The only scarier thing than this tentacle is the creature it is attached to."
+  "desc": "You can only see one arm. That is already too much."
  },
  {
   "id": "Necrobot",
-  "name": "Necrobot",
+  "name": "Mended Soldier",
   "nameKey": "enemy_necrobot_name",
   "descKey": "enemy_necrobot_description",
   "image": "unit_necrobot",
@@ -2792,11 +2792,11 @@
     "weight": 750
    }
   ],
-  "desc": "A soldier resurrected not by magic but through unknown technology, bound to carry out the commands of its masters."
+  "desc": "Broken many times and repaired once too often."
  },
  {
   "id": "Necrolith",
-  "name": "Necrolith",
+  "name": "Tower of Bones",
   "nameKey": "enemy_necrolith_name",
   "descKey": "enemy_necrolith_description",
   "image": "unit_necrolith",
@@ -2816,11 +2816,11 @@
   "active": "ACTIVE_NONE",
   "threat": 2,
   "drops": [],
-  "desc": "A colossal bone construct animated by forbidden magic. Bones are calcified together, therefore it can't move, but it's surface is harder than the hardest stone."
+  "desc": "It cannot walk. It does not need to."
  },
  {
   "id": "NexusResearcher",
-  "name": "Nexus Researcher",
+  "name": "Compass Student",
   "nameKey": "enemy_nexus_researcher_name",
   "descKey": "enemy_nexus_researcher_description",
   "image": "unit_nexus_researcher",
@@ -2860,11 +2860,11 @@
     "weight": 3
    }
   ],
-  "desc": "Lacking any magical power themselves, they work together to complete the Nexus of Larox and to discover new types of spells."
+  "desc": "Has studied the Great Compass for so long that he always points north."
  },
  {
   "id": "ObsidianGolem",
-  "name": "Obsidian Golem",
+  "name": "Black Glass Golem",
   "nameKey": "enemy_obsidian_golem_name",
   "descKey": "enemy_obsidian_golem_description",
   "image": "unit_obsidian_golem",
@@ -2894,11 +2894,11 @@
     "weight": 1
    }
   ],
-  "desc": "Animated by unknown forces, this massive obsidian creature is impervious to any magic damage thanks to this element's properties. While hard to take down without a strategy, the massive size hinders it's offensive capabilities."
+  "desc": "Spells slide off it like rain off a window."
  },
  {
   "id": "Oculus",
-  "name": "Oculus",
+  "name": "Flying Lens",
   "nameKey": "enemy_oculus_name",
   "descKey": "enemy_oculus_description",
   "image": "unit_oculus",
@@ -2935,11 +2935,11 @@
     "weight": 4
    }
   ],
-  "desc": "Flying organic-machine hybrid used to map terrain, find enemy locations and generally gathering information on the battlefield. Equipped with a small but powerful magic cannon that allows, through unknown technology, to replicate a destructive spell usually casted by mages through their rituals."
+  "desc": "It draws you, writes down your height, and flies away to tell someone."
  },
  {
   "id": "PaleHermit",
-  "name": "Pale Hermit",
+  "name": "The Pale One",
   "nameKey": "enemy_pale_hermit_name",
   "descKey": "enemy_pale_hermit_description",
   "image": "unit_pale_hermit",
@@ -2966,11 +2966,11 @@
     "weight": 1000
    }
   ],
-  "desc": "Lurking in the depths of the Obsidian Mines, this ancient horror made the original miners flee for their lives when it was mistakenly awaken. It strikes from the dark, leaving no chance to the unaware explorer."
+  "desc": "When the last lamp goes out, it is already standing next to you."
  },
  {
   "id": "Phantasm",
-  "name": "Phantasm",
+  "name": "Knife Shadow",
   "nameKey": "enemy_phantasm_name",
   "descKey": "enemy_phantasm_description",
   "image": "unit_phantasm",
@@ -2997,11 +2997,11 @@
     "weight": 500
    }
   ],
-  "desc": "Almost imperceptible to the naked eye, this extremely fast assassin will meet unprepared victims with a tremendous fate."
+  "desc": "You see the shadow first. You do not see it second."
  },
  {
   "id": "Phoenix",
-  "name": "Phoenix",
+  "name": "The Gold Bird",
   "nameKey": "enemy_phoenix_name",
   "descKey": "enemy_phoenix_description",
   "image": "unit_phoenix",
@@ -3027,11 +3027,11 @@
     "weight": 260
    }
   ],
-  "desc": "A massive bird resembling an eagle, with shimmering golden feathers and a gaze that burns like fire."
+  "desc": "Every painter has tried to finish it. It burns the canvas each time and starts again."
  },
  {
   "id": "Pirate",
-  "name": "Pirate",
+  "name": "Inkwater Pirate",
   "nameKey": "enemy_pirate_name",
   "descKey": "enemy_pirate_description",
   "image": "unit_pirate",
@@ -3067,7 +3067,7 @@
     "weight": 12
    }
   ],
-  "desc": "The most common member of a pirate ship crew, Skull Island pirates are feared all over the realms. Trained in the use of the Cutlass, a traditional piratesque sword, they also have access to an exclusive technology capable of shooting iron projectiles with incredible force."
+  "desc": "Steals maps, burns them, and sells you the ash."
  },
  {
   "id": "PirateCaptain",
@@ -3118,11 +3118,11 @@
     "weight": 2
    }
   ],
-  "desc": "Only the most fearsome and ruthless pirates are given the command of a galleon. The pirate captains are formidable warriors, well versed in the art of diplomacy and rum drinking. They are in charge of some of the most difficult missions around the Realms."
+  "desc": "Has a ship, a hat and a very long list of enemies."
  },
  {
   "id": "PirateLieutenant",
-  "name": "Pirate Lieutenant",
+  "name": "Pirate Mate",
   "nameKey": "enemy_pirate_lieutenant_name",
   "descKey": "enemy_pirate_lieutenant_description",
   "image": "unit_pirate_lieutenant",
@@ -3168,11 +3168,11 @@
     "weight": 1
    }
   ],
-  "desc": "Higher in the Skull Island pirate's hierarchy than the regular pirate, this seasoned lieutenant commands small crews in their plunders."
+  "desc": "Counts the crew every night. The number is never the same."
  },
  {
   "id": "PrimevalWurm",
-  "name": "Primeval Wurm",
+  "name": "The Old Worm",
   "nameKey": "enemy_primeval_wurm_name",
   "descKey": "enemy_primeval_wurm_description",
   "image": "unit_primeval_wurm",
@@ -3206,11 +3206,11 @@
     "weight": 1
    }
   ],
-  "desc": "An ancient being of terrifying size, capable of devouring entire villages in a single bite. One of them is said to roam the ground below the Southern Grove, roaming in circle and unable to leave due to the rocky terrain surrounding the area."
+  "desc": "The hills here were never hills."
  },
  {
   "id": "PrimordialTitan",
-  "name": "Primordial Titan",
+  "name": "The Unfinished Giant",
   "nameKey": "enemy_primordial_titan_name",
   "descKey": "enemy_primordial_titan_description",
   "image": "unit_primordial_titan",
@@ -3255,11 +3255,11 @@
     "weight": 1
    }
   ],
-  "desc": "An ancient construct locked in the extensive halls below the Frostbite Peaks. Possesses a strength similar to that of a god, but since the ritual for it's creation involves mortal souls he is not impervious to the effects of the corruption."
+  "desc": "Wren began it and stopped, for a reason. Clara and Torben did not ask the reason."
  },
  {
   "id": "Pterodactyl",
-  "name": "Pterodactyl",
+  "name": "Sky Tooth",
   "nameKey": "enemy_pterodactyl_name",
   "descKey": "enemy_pterodactyl_description",
   "image": "unit_pterodactyl",
@@ -3300,11 +3300,11 @@
     "weight": 1
    }
   ],
-  "desc": "A massive, flying living fossil from the dawn of this world. Remarkably strong, yet astonishingly agile in the air."
+  "desc": "A dinosaur with wings, because dinosaurs with wings are better."
  },
  {
   "id": "ReinforcedDoor",
-  "name": "Reinforced Door",
+  "name": "Observatory Door",
   "nameKey": "enemy_reinforced_door_name",
   "descKey": "enemy_reinforced_door_description",
   "image": "unit_reinforced_door",
@@ -3334,11 +3334,11 @@
     "weight": 1000
    }
   ],
-  "desc": "A large, imposing door. Attacks through a smaller Gaussian Coil fixed above, and the system that powers the room is reliant on its integrity."
+  "desc": "The door has a cannon. Someone did not want visitors."
  },
  {
   "id": "SandDemon",
-  "name": "Sand Demon",
+  "name": "Sand Giant",
   "nameKey": "enemy_sand_demon_name",
   "descKey": "enemy_sand_demon_description",
   "image": "unit_sand_demon",
@@ -3368,11 +3368,11 @@
     "weight": 1000
    }
   ],
-  "desc": "The last resort of the Sha'huri defense system. When invaders threaten the safety of their God, the defense system draws upon all its energy to conjure these fearsome warriors, capable of defeating large armies by themselves. Due to the immense energy cost these assaults should be short timed, albeit overwhelming."
+  "desc": "The desert's last answer to people who do not turn back."
  },
  {
   "id": "SandStatue",
-  "name": "Sand Statue",
+  "name": "Sand Soldier",
   "nameKey": "enemy_sand_statue_name",
   "descKey": "enemy_sand_statue_description",
   "image": "unit_sand_statue",
@@ -3402,11 +3402,11 @@
     "weight": 300
    }
   ],
-  "desc": "A sand warrior summoned by the legendary Sha'huri defense system, the last resort against external invaders to protect the core of their empire and their god. While not particularly strong by itself, they present a mortal threat by swarming the invaders in large numbers."
+  "desc": "Built by the desert when too many strangers come."
  },
  {
   "id": "SandVulture",
-  "name": "Sand Vulture",
+  "name": "Dust Vulture",
   "nameKey": "enemy_sand_vulture_name",
   "descKey": "enemy_sand_vulture_description",
   "image": "unit_sand_vulture",
@@ -3442,11 +3442,11 @@
     "weight": 1
    }
   ],
-  "desc": "Birds of prey that scavenge on carrion. Not very dangerous alone, but ranged units are required to take them down."
+  "desc": "It circles slowly. It has seen many teams walk this way."
  },
  {
   "id": "ShaKireFirstSwordsman",
-  "name": "Sha'kire, First Swordsman",
+  "name": "Akir, Four-Arm Guard",
   "nameKey": "enemy_sha_kire_first_swordsman_name",
   "descKey": "enemy_sha_kire_first_swordsman_description",
   "image": "unit_sha_kire_first_swordsman",
@@ -3472,11 +3472,11 @@
     "weight": 1000
    }
   ],
-  "desc": "The legendary Guardian of the Sha'huri God, last line of defense between the invaders and the secret of the pyramid. His strength is legendary, and is the reason why the Sha'huri God remained unseen by anyone from outside the desert for thousands of years."
+  "desc": "Four arms, four swords, one job: no one passes. He has never asked why."
  },
  {
   "id": "ShaTheHiddenGod",
-  "name": "Sha, the Hidden God",
+  "name": "Sahla, Keeper of Sand",
   "nameKey": "enemy_sha_the_hidden_god_name",
   "descKey": "enemy_sha_the_hidden_god_description",
   "image": "unit_sha_the_hidden_god",
@@ -3503,11 +3503,11 @@
     "weight": 1000
    }
   ],
-  "desc": "The immortal God of the Sha'huri, writer of the original Prophecy, enemy of the Empire and eternal Prey of the Serpent. Not even It is immune from the effects of the corruption, therefore sealed itself in the inner chamber of the great pyramid."
+  "desc": "A great eye that watches the hours. Sahla was Wren's friend, and begged to be hidden."
  },
  {
   "id": "ShahuriArcher",
-  "name": "Sha'huri Archer",
+  "name": "Dune Archer",
   "nameKey": "enemy_shahuri_archer_name",
   "descKey": "enemy_shahuri_archer_description",
   "image": "unit_shahuri_archer",
@@ -3547,11 +3547,11 @@
     "weight": 30
    }
   ],
-  "desc": "Skilled archer of the Sha'huri tribe, he offers ranged support for ground troops. They wield special bows able to disrupt enemy actions."
+  "desc": "Shoots from the top of a dune that was not there yesterday."
  },
  {
   "id": "ShahuriMage",
-  "name": "Sha'huri Mage",
+  "name": "Sand Caller",
   "nameKey": "enemy_shahuri_mage_name",
   "descKey": "enemy_shahuri_mage_description",
   "image": "unit_shahuri_mage",
@@ -3587,11 +3587,11 @@
     "weight": 10
    }
   ],
-  "desc": "Gifted with a fragment of their god's magic, they can manipulate the desert sand to encapsulate and crush their enemies."
+  "desc": "Asks the desert to hold your feet, and it does."
  },
  {
   "id": "ShahuriWarrior",
-  "name": "Sha'huri Warrior",
+  "name": "Dune Guard",
   "nameKey": "enemy_shahuri_warrior_name",
   "descKey": "enemy_shahuri_warrior_description",
   "image": "unit_shahuri_warrior",
@@ -3627,11 +3627,11 @@
     "weight": 30
    }
   ],
-  "desc": "Fearsome warrior of the Sha'huri tribe, he executes the orders of the desert god."
+  "desc": "A guard from the sand city. The city is gone, but no one told the guard."
  },
  {
   "id": "Singularity",
-  "name": "Singularity",
+  "name": "The Dreamer",
   "nameKey": "enemy_singularity_name",
   "descKey": "enemy_singularity_description",
   "image": "unit_singularity",
@@ -3662,12 +3662,12 @@
     "weight": 40
    }
   ],
-  "desc": "The first physical, seemingly living being to appear in this world. Countless souls fused together as one, radiating an immense amount of energy.",
+  "desc": "If it wakes up, the page ends.",
   "fullMana": true
  },
  {
   "id": "Slime",
-  "name": "Slime",
+  "name": "Green Blot",
   "nameKey": "enemy_slime_name",
   "descKey": "enemy_slime_description",
   "image": "unit_slime",
@@ -3702,11 +3702,11 @@
     "weight": 50
    }
   ],
-  "desc": "A green, semi-transparent creature rarely spotted in the depth of the forest. From the few witnesses lucky enough to witness a Slime, they used to display an elusive behaviour before the corruption."
+  "desc": "A drop of green paint that never dried."
  },
  {
   "id": "SlimeKing",
-  "name": "Slime King",
+  "name": "The Blot King",
   "nameKey": "enemy_slime_king_name",
   "descKey": "enemy_slime_king_description",
   "image": "unit_slime_king",
@@ -3780,11 +3780,11 @@
     "weight": 10
    }
   ],
-  "desc": "Several times the size of a regular slime, their sovereign maintains the order in it's kingdom. It can wipe away an unruly underling with one gaze, and inflict a terrible fate on intruders."
+  "desc": "All the colors at once, wearing a paper crown. Everyone mixed him, no one cleaned up."
  },
  {
   "id": "SmolderingTitan",
-  "name": "Smoldering Titan",
+  "name": "Volcano Man",
   "nameKey": "enemy_smoldering_titan_name",
   "descKey": "enemy_smoldering_titan_description",
   "image": "unit_smoldering_titan",
@@ -3817,11 +3817,11 @@
     "weight": 1000
    }
   ],
-  "desc": "A colossal demigod as tall as a mountain, birthed from the fiery depths of an active volcano. It moves slowly, crushing and incinerating everything in its path."
+  "desc": "A child was asked to draw a volcano, and gave it a face."
  },
  {
   "id": "SnowWyvern",
-  "name": "Snow Wyvern",
+  "name": "Snow Drake",
   "nameKey": "enemy_snow_wyvern_name",
   "descKey": "enemy_snow_wyvern_description",
   "image": "unit_snow_wyvern",
@@ -3867,11 +3867,11 @@
     "weight": 1
    }
   ],
-  "desc": "A majestic flying creature rarely spotted around the frostbite peaks. Unlike other draconids, it spits an ice tempest capable of sweeping away an unprepared army."
+  "desc": "It breathes a white wind. Not every white thing is erased."
  },
  {
   "id": "StoneShaman",
-  "name": "Stone Shaman",
+  "name": "Fire Dancer",
   "nameKey": "enemy_stone_shaman_name",
   "descKey": "enemy_stone_shaman_description",
   "image": "unit_stone_shaman",
@@ -3898,11 +3898,11 @@
     "weight": 4
    }
   ],
-  "desc": "A mystic wielding a unique form of magic derived from stones unlike anything found on the surface. These stones allow them to command wild beasts with ease and grant them some healing powers."
+  "desc": "Dances for the volcano. The volcano has begun to listen."
  },
  {
   "id": "TekeliLiFirstApostle",
-  "name": "Tekeli'li, First Apostle",
+  "name": "The Shapeless",
   "nameKey": "enemy_tekeli_li_first_apostle_name",
   "descKey": "enemy_tekeli_li_first_apostle_description",
   "image": "unit_tekeli_li_first_apostle",
@@ -3938,11 +3938,11 @@
     "weight": 1
    }
   ],
-  "desc": "This vast, amorphous mass of organs and appendages dwells hundreds of meters beneath the Submerged Temple, orchestrating the Ritual. It is the most powerful of the Ancient's original, devoted apostles, it will stop at nothing to restore its master from its cosmic exile."
+  "desc": "It tries to look like everything it has eaten."
  },
  {
   "id": "Terrorsaurus",
-  "name": "Terrorsaurus",
+  "name": "Big Tooth",
   "nameKey": "enemy_terrorsaurus_name",
   "descKey": "enemy_terrorsaurus_description",
   "image": "unit_terrorsaurus",
@@ -3983,11 +3983,11 @@
     "weight": 1
    }
   ],
-  "desc": "An immense, heavily armored dinosaur—slow-moving but with razor-sharp teeth. It can endure staggering amounts of damage before finally succumbing."
+  "desc": "\"The biggest dinosaur in the world,\" says the note next to it."
  },
  {
   "id": "TheAncient",
-  "name": "The Ancient",
+  "name": "The Empty Frame",
   "nameKey": "enemy_the_ancient_name",
   "descKey": "enemy_the_ancient_description",
   "image": "unit_the_ancient",
@@ -4024,11 +4024,11 @@
     "weight": 333
    }
   ],
-  "desc": "To meet it's gaze is to peer into the unfathomable void of cosmic indifference. One glimpse at its figure unravels reason like a fragile thread. The terrified adventurers, however, feel like they already met this nightmare."
+  "desc": "There is nothing in the frame. The nothing looks at you."
  },
  {
   "id": "TheExiled",
-  "name": "The Exiled",
+  "name": "The Quiet Man",
   "nameKey": "enemy_the_exiled_name",
   "descKey": "enemy_the_exiled_description",
   "image": "unit_the_exiled",
@@ -4063,12 +4063,12 @@
     "weight": 666
    }
   ],
-  "desc": "An extremely strong man slightly taller than average, who looks extremely calm. He looks out of place among the other prisoners. What secret is he hiding?",
+  "desc": "A plain portrait. The strongest painting in the room.",
   "flatRed": 40
  },
  {
   "id": "TheMachine",
-  "name": "The Machine",
+  "name": "The Drawing Machine",
   "nameKey": "enemy_the_machine_name",
   "descKey": "enemy_the_machine_description",
   "image": "unit_the_machine",
@@ -4094,11 +4094,11 @@
     "weight": 1000
    }
   ],
-  "desc": "An enormous mechanical construct, an ever-shifting maze of angles and cogs, defying geometry and logic with every change in its configuration."
+  "desc": "It draws by itself, day and night. It once drew a king, a sea and a small island."
  },
  {
   "id": "Thorvus",
-  "name": "Thorvus",
+  "name": "Torben, the Careless",
   "nameKey": "enemy_thorvus_name",
   "descKey": "enemy_thorvus_description",
   "image": "unit_thorvus",
@@ -4145,11 +4145,11 @@
     "weight": 100
    }
   ],
-  "desc": "One of the three cultist rebels. An extremely powerful mage, still couldn't manage to make the Primordial corruption-proof."
+  "desc": "Clara's brother. He carries the glue."
  },
  {
   "id": "Treant",
-  "name": "Treant",
+  "name": "Walking Birch",
   "nameKey": "enemy_treant_name",
   "descKey": "enemy_treant_description",
   "image": "unit_treant",
@@ -4194,11 +4194,11 @@
     "weight": 1
    }
   ],
-  "desc": "These living trees of medium dimensions used to be kind and caring towards wild creatures and travelers alike."
+  "desc": "A young tree that got tired of standing."
  },
  {
   "id": "Troll",
-  "name": "Troll",
+  "name": "Yeti",
   "nameKey": "enemy_troll_name",
   "descKey": "enemy_troll_description",
   "image": "unit_troll",
@@ -4239,11 +4239,11 @@
     "weight": 25
    }
   ],
-  "desc": "The very existence of these creatures baffled lore experts from around the Realms for centuries. They live in small sized tribes and conduct a primitive lifestyle based mainly on hunting. Their natural strength is unparalleled, and killing even one of them is a difficult feat."
+  "desc": "Its wounds close like fresh snow over a footprint."
  },
  {
   "id": "TrollShaman",
-  "name": "Troll Shaman",
+  "name": "Yeti Healer",
   "nameKey": "enemy_troll_shaman_name",
   "descKey": "enemy_troll_shaman_description",
   "image": "unit_troll_shaman",
@@ -4296,11 +4296,11 @@
     "weight": 4
    }
   ],
-  "desc": "These trolls manifest some kind of healing power, different from the traditional white magic used by clerics but very effective in keeping their peers alive. Along with the troll's natural regenerative capabilities, killing a troll while they are alive is a difficult task."
+  "desc": "Hums a low song, and the others stand up again."
  },
  {
   "id": "TrollWarrior",
-  "name": "Troll Warrior",
+  "name": "Yeti Hunter",
   "nameKey": "enemy_troll_warrior_name",
   "descKey": "enemy_troll_warrior_description",
   "image": "unit_troll_warrior",
@@ -4336,11 +4336,11 @@
     "weight": 30
    }
   ],
-  "desc": "In the hierarchy of trolls, these individuals are assigned to the protection of the troll's hunting grounds from external forces. They are usually the strongest trolls of the pack, wielding a huge hammer as a weapon and striking fear into the hearts of explorers unlucky enough to have a close encounter with them"
+  "desc": "It hunts for the whole cave, and the cave is hungry."
  },
  {
   "id": "TrollWhelp",
-  "name": "Troll Whelp",
+  "name": "Young Yeti",
   "nameKey": "enemy_troll_whelp_name",
   "descKey": "enemy_troll_whelp_description",
   "image": "unit_troll_whelp",
@@ -4371,11 +4371,11 @@
     "weight": 15
    }
   ],
-  "desc": "A young troll, not as dangerous as it's older peers, but already presents the defining features of their species, such as enhanced regeneration and a very hard skin."
+  "desc": "Small for a yeti. Large for anything else."
  },
  {
   "id": "TutorialWolf",
-  "name": "Wolf",
+  "name": "Sketch Wolf",
   "nameKey": "enemy_wolf_name",
   "descKey": "enemy_wolf_description",
   "image": "unit_wolf",
@@ -4400,11 +4400,11 @@
     "weight": 1000
    }
   ],
-  "desc": "A wild wolf living in the forest. They can hunt alone or in packs."
+  "desc": "A wolf in quick pencil lines. The teeth were finished first."
  },
  {
   "id": "Ultraslime",
-  "name": "Ultraslime",
+  "name": "The Full Moon",
   "nameKey": "enemy_ultraslime_name",
   "descKey": "enemy_ultraslime_description",
   "image": "unit_ultraslime",
@@ -4430,11 +4430,11 @@
     "weight": 500
    }
   ],
-  "desc": "An endless figure that entirely occupies the immense chamber. Housing this monstrosity must alone be the reason of the sheer size of this tower."
+  "desc": "A painting of the moon. It is not the moon. It is hungry."
  },
  {
   "id": "Undead",
-  "name": "Undead",
+  "name": "Faded Soldier",
   "nameKey": "enemy_undead_name",
   "descKey": "enemy_undead_description",
   "image": "unit_undead",
@@ -4464,11 +4464,11 @@
     "weight": 10
    }
   ],
-  "desc": "The corpse of a fallen infantry soldier, reanimated by the corruption. It feels no pain, so physical damage is less effective."
+  "desc": "A soldier from an old battle picture. Most of the color is gone."
  },
  {
   "id": "UndeadArcher",
-  "name": "Undead Archer",
+  "name": "Faded Archer",
   "nameKey": "enemy_undead_archer_name",
   "descKey": "enemy_undead_archer_description",
   "image": "unit_undead_archer",
@@ -4498,11 +4498,11 @@
     "weight": 10
    }
   ],
-  "desc": "The corpse of a fallen archer, reanimated by the corruption. It feels no pain, so physical damage is less effective."
+  "desc": "Still waits for the order to shoot. You will do."
  },
  {
   "id": "UndeadGeneral",
-  "name": "Undead General",
+  "name": "Faded General",
   "nameKey": "enemy_undead_general_name",
   "descKey": "enemy_undead_general_description",
   "image": "unit_undead_general",
@@ -4537,11 +4537,11 @@
     "weight": 100
    }
   ],
-  "desc": "A reanimated high-rank General of the Imperial Army. During their life they were an exceptionally gifted soldier, deciding the outcome of key battles and leading hundreds of soldiers. It feels no pain, so physical damage is less effective."
+  "desc": "He lost the battle when the page was erased. He would like another try."
  },
  {
   "id": "UndeadWarlord",
-  "name": "Undead Warlord",
+  "name": "Spiked Captain",
   "nameKey": "enemy_undead_warlord_name",
   "descKey": "enemy_undead_warlord_description",
   "image": "unit_undead_warlord",
@@ -4572,11 +4572,11 @@
     "weight": 960
    }
   ],
-  "desc": "This undead was likely a skilled commander, visibly stronger than the normal undead and clad in a spiked armor that hurts attackers. It feels no pain, so physical damage is less effective."
+  "desc": "Someone kept adding spikes and forgot to stop."
  },
  {
   "id": "VampireBat",
-  "name": "Vampire Bat",
+  "name": "Cave Bat",
   "nameKey": "enemy_vampire_bat_name",
   "descKey": "enemy_vampire_bat_description",
   "image": "unit_vampire_bat",
@@ -4613,11 +4613,11 @@
     "weight": 1
    }
   ],
-  "desc": "An extremely agile creature, it flies above its preys striking at the first opportunity, drawing their blood to restore its energy."
+  "desc": "Quiet, fast and always thirsty."
  },
  {
   "id": "VoidSlime",
-  "name": "Void Slime",
+  "name": "Black Blot",
   "nameKey": "enemy_void_slime_name",
   "descKey": "enemy_void_slime_description",
   "image": "unit_void_slime",
@@ -4653,11 +4653,11 @@
     "weight": 160
    }
   ],
-  "desc": "A very unusual slime, with the texture of a starry night. It corrodes every surface in its trail, suggesting a conflict between its matter composition and the surrounding world's one."
+  "desc": "Black paint with small stars in it. It pulls at your boots."
  },
  {
   "id": "WickedTribute",
-  "name": "Wicked Tribute",
+  "name": "Thing in the Circle",
   "nameKey": "enemy_wicked_tribute_name",
   "descKey": "enemy_wicked_tribute_description",
   "image": "unit_wicked_tribute",
@@ -4693,11 +4693,11 @@
     "weight": 1
    }
   ],
-  "desc": "A mysterious being from another world, brought into the fold as a result of Laroxians seeking unconventional alliances to bolster their ranks. The cost of its allegiance demands a sacrifice of untold proportions."
+  "desc": "The students drew a circle to see what would come. It came."
  },
  {
   "id": "WillOWisp",
-  "name": "Will o' Wisp",
+  "name": "Lost Light",
   "nameKey": "enemy_will_o_wisp_name",
   "descKey": "enemy_will_o_wisp_description",
   "image": "unit_will_o_wisp",
@@ -4737,11 +4737,11 @@
     "weight": 1
    }
   ],
-  "desc": "This incorporeal spirit is rarely spotted in large battlefields or cemeteries. There were never reports of them being aggressive towards the living. Completely ignores physical damage."
+  "desc": "A small flame looking for the lamp it came from."
  },
  {
   "id": "WizardOfLarox",
-  "name": "Wizard of Larox",
+  "name": "Compass Mage",
   "nameKey": "enemy_wizard_of_larox_name",
   "descKey": "enemy_wizard_of_larox_description",
   "image": "unit_wizard_of_larox",
@@ -4776,12 +4776,12 @@
     "weight": 2
    }
   ],
-  "desc": "A gifted mage, made even more powerful through the endless knowledge of the Laroxians.",
+  "desc": "Fire, ice or thunder: the needle decides.",
   "randomOnHit": 2
  },
  {
   "id": "Wolf",
-  "name": "Wolf",
+  "name": "Sketch Wolf",
   "nameKey": "enemy_wolf_name",
   "descKey": "enemy_wolf_description",
   "image": "unit_wolf",
@@ -4821,11 +4821,11 @@
     "weight": 1
    }
   ],
-  "desc": "A wild wolf living in the forest. They can hunt alone or in packs."
+  "desc": "A wolf in quick pencil lines. The teeth were finished first."
  },
  {
   "id": "Wurm",
-  "name": "Wurm",
+  "name": "Dune Worm",
   "nameKey": "enemy_wurm_name",
   "descKey": "enemy_wurm_description",
   "image": "unit_wurm",
@@ -4861,6 +4861,6 @@
     "weight": 1
    }
   ],
-  "desc": "Worm-like creatures with razor sharp teeth that dwell in the desert. They usually attack from below, and can draw energy from the flesh of their preys."
+  "desc": "It swims in sand and wakes up for footsteps."
  }
 ]

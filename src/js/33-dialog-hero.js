@@ -21,7 +21,7 @@ function doctrineView(a) {
       .join("");
     return {
       title: "Doctrine",
-      body: `<div class="row"><select id="doc-${a.id}">${opts}</select></div><div class="row" style="margin-top:12px"><button class="primary" data-act="setDoctrine" data-id="${a.id}">Choose doctrine</button></div>`,
+      body: `<div class="row"><select id="doc-${a.id}">${opts}</select></div><div class="row" style="margin-top:12px"><button class="primary" data-act="setDoctrine" data-id="${a.id}">Choose a Way</button></div>`,
     };
   }
   let d = D.doc.doctrines[a.doctrine.cls],
@@ -78,7 +78,7 @@ function viewHeroes() {
     mode = ui.hmode ?? 0,
     open = ui.hmenu === true;
   if (!g.advs.length) {
-    return '<p class="dim" style="text-align:center">No adventurers yet. Recruit one at the Tavern (Headquarters).</p>';
+    return '<p class="dim" style="text-align:center">No adventurers yet. Recruit one at the Tavern (Harbor).</p>';
   }
   let list = g.advs
       .map((a, i) => heroRow(a, `data-open="hero" data-id="${a.id}"`, !mode, mode, i, g.advs.length))

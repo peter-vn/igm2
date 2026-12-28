@@ -571,7 +571,7 @@ function gearScore(u) {
       ((mn + mx) / 2) *
       (1 + crit * (critDamage(u) - 1)) *
       (1 + counterChance(u) * 0.5 + extra * 0.4 + onTargetHitEffects(u).length * 0.1) *
-      (alwaysHits(u) ? 1.1 : 1) *
+      (alwaysHits(u) && !isHealer(u) ? 1.1 : 1) *
       (isHealer(u) ? Math.max(0.1, healingMod(u)) : 1),
     guard = 1 + (stat(u, "def") + stat(u, "mdef")) / 200 + flatReduction(u) / 60,
     hp =

@@ -1,7 +1,7 @@
 {
  "abilities": {
   "IMPROVED_HEALTH": {
-   "name": "Improved Health",
+   "name": "Good Health",
    "desc": "Increase HP by %s.",
    "image": "doctrine_ability_improved_health",
    "cost": 1,
@@ -11,7 +11,7 @@
    "row": 1
   },
   "IMPROVED_CONSTITUTION": {
-   "name": "Improved Constitution",
+   "name": "Strong Arms",
    "desc": "Increase Constitution by %s.",
    "image": "doctrine_ability_improved_constitution",
    "cost": 1,
@@ -21,7 +21,7 @@
    "row": 1
   },
   "IMPROVED_DEXTERITY": {
-   "name": "Improved Dexterity",
+   "name": "Quick Hands",
    "desc": "Increase Dexterity by %s.",
    "image": "doctrine_ability_improved_dexterity",
    "cost": 1,
@@ -31,7 +31,7 @@
    "row": 1
   },
   "IMPROVED_INTELLIGENCE": {
-   "name": "Improved Intelligence",
+   "name": "Clear Mind",
    "desc": "Increase Intelligence by %s.",
    "image": "doctrine_ability_improved_intelligence",
    "cost": 1,
@@ -41,7 +41,7 @@
    "row": 1
   },
   "EXALTED_CONSTITUTION": {
-   "name": "Exalted Constitution",
+   "name": "Mighty Arms",
    "desc": "Increase Constitution by %s.",
    "image": "doctrine_ability_exalted_constitution",
    "cost": 1,
@@ -51,7 +51,7 @@
    "row": 1
   },
   "EXALTED_DEXTERITY": {
-   "name": "Exalted Dexterity",
+   "name": "Lightning Hands",
    "desc": "Increase Dexterity by %s.",
    "image": "doctrine_ability_exalted_dexterity",
    "cost": 1,
@@ -61,7 +61,7 @@
    "row": 1
   },
   "EXALTED_INTELLIGENCE": {
-   "name": "Exalted Intelligence",
+   "name": "Brilliant Mind",
    "desc": "Increase Intelligence by %s.",
    "image": "doctrine_ability_exalted_intelligence",
    "cost": 1,
@@ -71,7 +71,7 @@
    "row": 1
   },
   "EXALTED_HEALTH": {
-   "name": "Exalted Health",
+   "name": "Great Health",
    "desc": "Increase HP by %s.",
    "image": "doctrine_ability_exalted_health",
    "cost": 1,
@@ -81,7 +81,7 @@
    "row": 2
   },
   "EXALTED_MANA": {
-   "name": "Exalted Mana",
+   "name": "Deep Breath",
    "desc": "Increase Mana Regeneration by %s.",
    "image": "doctrine_ability_exalted_mana",
    "cost": 3,
@@ -91,8 +91,8 @@
    "row": 2
   },
   "LORE_MASTER": {
-   "name": "Lore Master",
-   "desc": "Accessories grant double HP, Constitution, Dexterity, Intelligence.",
+   "name": "Good Use of Small Things",
+   "desc": "The item in the Accessory slot grants double HP, Constitution, Dexterity, Intelligence.",
    "image": "doctrine_ability_lore_master",
    "cost": 10,
    "inc": 100,
@@ -101,7 +101,7 @@
    "row": 3
   },
   "SERVUS_SANGUINIS": {
-   "name": "Servus Sanguinis",
+   "name": "Thirst",
    "desc": "Increase lifesteal by %s.",
    "image": "doctrine_ability_servus_sanguinis",
    "cost": 2,
@@ -111,7 +111,7 @@
    "row": 2
   },
   "SERVUS_UMBRAE": {
-   "name": "Servus Umbrae",
+   "name": "Friend of the Dark",
    "desc": "Increase damage by %s per point of Darkness.",
    "image": "doctrine_ability_servus_umbrae",
    "cost": 2,
@@ -121,7 +121,7 @@
    "row": 2
   },
   "NECROSIS_PORPHYRICA": {
-   "name": "Necrosis Porphyrica",
+   "name": "Nothing Left to Hurt",
    "desc": "Ignores %s of extra damage from critical hits.",
    "image": "doctrine_ability_necrosis_porphyrica",
    "cost": 3,
@@ -131,7 +131,7 @@
    "row": 2
   },
   "GENUS_VAMPYRI": {
-   "name": "Genus Vampyri",
+   "name": "Full to the Brim",
    "desc": "Lifesteal can overheal, granting a shield of up to %s the max HP value.",
    "image": "doctrine_ability_genus_vampyri",
    "cost": 5,
@@ -141,7 +141,7 @@
    "row": 3
   },
   "IMPENETRABLE_WILLPOWER": {
-   "name": "Impenetrable Willpower",
+   "name": "Stubborn",
    "desc": "Status immunity %s.",
    "image": "doctrine_ability_impenetrable_willpower",
    "cost": 2,
@@ -151,7 +151,7 @@
    "row": 2
   },
   "CHILLING_FLOW": {
-   "name": "Chilling Flow",
+   "name": "Cold Hands",
    "desc": "%s FREEZE for 1 turn on hit.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.",
    "image": "doctrine_ability_chilling_flow",
    "cost": 3,
@@ -161,7 +161,7 @@
    "row": 2
   },
   "MIND_BENDER": {
-   "name": "Mind Bender",
+   "name": "Strong Words",
    "desc": "%s to ignore status immunities when applying Status Effects.",
    "image": "doctrine_ability_mind_bender",
    "cost": 2,
@@ -171,7 +171,7 @@
    "row": 2
   },
   "STAR_GAZE": {
-   "name": "Star Gaze",
+   "name": "Long Stare",
    "desc": "%s PETRIFY for 1 turn on hit.\nPETRIFY: This unit can't dodge, takes 15%% increased damage and skips its turn.",
    "image": "doctrine_ability_star_gaze",
    "cost": 4,
@@ -181,7 +181,7 @@
    "row": 3
   },
   "ARCANE_SUPPRESSION": {
-   "name": "Arcane Suppression",
+   "name": "Slow Pressure",
    "desc": "Deal %s magical damage per turn for each negative Status Effect inflicted by this unit.",
    "image": "doctrine_ability_arcane_suppression",
    "cost": 6,
@@ -191,7 +191,7 @@
    "row": 3
   },
   "CONDITIONED_REFLEXES": {
-   "name": "Conditioned Reflexes",
+   "name": "Reflexes",
    "desc": "Increase counterattack chance by %s.",
    "image": "doctrine_ability_conditioned_reflexes",
    "cost": 2,
@@ -201,7 +201,7 @@
    "row": 2
   },
   "TACTICAL_KNOWLEDGE": {
-   "name": "Tactical Knowledge",
+   "name": "Find the Gap",
    "desc": "Ignores %s of target's Defense and Magic Defense.",
    "image": "doctrine_ability_tactical_knowledge",
    "cost": 3,
@@ -211,7 +211,7 @@
    "row": 2
   },
   "RELENTLESS_ASSAULT": {
-   "name": "Relentless Assault",
+   "name": "No Rest",
    "desc": "Force its target to counterattack.",
    "image": "doctrine_ability_relentless_assault",
    "cost": 7,
@@ -221,7 +221,7 @@
    "row": 3
   },
   "WEAPON_MASTER": {
-   "name": "Weapon Master",
+   "name": "Any Weapon",
    "desc": "Can equip any weapon.",
    "image": "doctrine_ability_weapon_master",
    "cost": 10,
@@ -231,7 +231,7 @@
    "row": 3
   },
   "EPHEMERAL_PRESENCE": {
-   "name": "Ephemeral Presence",
+   "name": "Not Quite There",
    "desc": "Increase Dodge chance by %s.",
    "image": "doctrine_ability_ephemeral_presence",
    "cost": 2,
@@ -241,7 +241,7 @@
    "row": 2
   },
   "BEAT_THE_ODDS": {
-   "name": "Beat the Odds",
+   "name": "Loaded Dice",
    "desc": "Rolls three times for damage and uses the best result.",
    "image": "doctrine_ability_beat_the_odds",
    "cost": 3,
@@ -251,8 +251,8 @@
    "row": 3
   },
   "FALSE_LIFE": {
-   "name": "False Life",
-   "desc": "After each turn, %s chance to gain the Status False Life. The next time the unit would receive damage, it takes none and this effect is removed.",
+   "name": "Paper Double",
+   "desc": "After each turn, %s chance to gain the Status Paper Double. The next time the unit would receive damage, it takes none and this effect is removed.",
    "image": "doctrine_ability_false_life",
    "cost": 4,
    "inc": 4,
@@ -261,8 +261,8 @@
    "row": 3
   },
   "TRUE_AGONY": {
-   "name": "True Agony",
-   "desc": "When False Life is removed by an enemy, deals %s damage to them as retaliation (magical).",
+   "name": "Sharp Paper",
+   "desc": "When Paper Double is removed by an enemy, deals %s damage to them as retaliation (magical).",
    "image": "doctrine_ability_true_agony",
    "cost": 3,
    "inc": 1500,
@@ -271,7 +271,7 @@
    "row": 3
   },
   "TROLL_RESISTANCE": {
-   "name": "Troll's Resistance",
+   "name": "Yeti Skin",
    "desc": "Increase Defense by %s.",
    "image": "doctrine_ability_troll_resistance",
    "cost": 3,
@@ -281,7 +281,7 @@
    "row": 2
   },
   "WARLOCK_RESILIENCE": {
-   "name": "Warlock's Resilience",
+   "name": "Glass Skin",
    "desc": "Increase Magic Defense by %s.",
    "image": "doctrine_ability_warlock_resilience",
    "cost": 3,
@@ -291,7 +291,7 @@
    "row": 2
   },
   "MANIFEST_DANGER": {
-   "name": "Manifest Danger",
+   "name": "Look at Me",
    "desc": "Increases Threat by %s.",
    "image": "doctrine_ability_manifest_danger",
    "cost": 4,
@@ -301,7 +301,7 @@
    "row": 2
   },
   "MIRROR_OF_ANGUISH": {
-   "name": "Mirror of Anguish",
+   "name": "Sharp Edges",
    "desc": "Gains Retaliate (Physical) equal to Defense, and Retaliate (Magical) equal to Magic Defense.",
    "image": "doctrine_ability_mirror_of_anguish",
    "cost": 8,
@@ -311,7 +311,7 @@
    "row": 3
   },
   "EXPOSE_WEAKNESS": {
-   "name": "Expose Weakness",
+   "name": "Good Aim",
    "desc": "Gains %s critical chance.",
    "image": "doctrine_ability_expose_weakness",
    "cost": 2,
@@ -321,7 +321,7 @@
    "row": 2
   },
   "EXPLOIT_WEAKNESS": {
-   "name": "Exploit Weakness",
+   "name": "Better Aim",
    "desc": "Gains %s critical damage.",
    "image": "doctrine_ability_exploit_weakness",
    "cost": 2,
@@ -331,7 +331,7 @@
    "row": 2
   },
   "LIGHTNING_SPEED": {
-   "name": "Lightning Speed",
+   "name": "Twice as Fast",
    "desc": "%s chance to perform an additional attack at the end of the turn.",
    "image": "doctrine_ability_lightning_speed",
    "cost": 3,
@@ -341,7 +341,7 @@
    "row": 3
   },
   "EYE_FOR_AN_EYE": {
-   "name": "Eye for an Eye",
+   "name": "Now I Am Angry",
    "desc": "When below 50%% HP, gain %s damage.",
    "image": "doctrine_ability_eye_for_an_eye",
    "cost": 4,
@@ -351,7 +351,7 @@
    "row": 3
   },
   "RAGEBOUND": {
-   "name": "Ragebound",
+   "name": "All or Nothing",
    "desc": "%s damage dealt and taken.",
    "image": "doctrine_ability_ragebound",
    "cost": 4,
@@ -361,7 +361,7 @@
    "row": 3
   },
   "DIVINE_INTERVENTION": {
-   "name": "Divine Intervention",
+   "name": "Not Today",
    "desc": "Healing abilities that target all allies have an increased %s chance (additive) of reviving them.",
    "image": "doctrine_ability_divine_intervention",
    "cost": 2,
@@ -371,7 +371,7 @@
    "row": 2
   },
   "SELFLESS_SPIRIT": {
-   "name": "Selfless Spirit",
+   "name": "Kind Heart",
    "desc": "%s healing.",
    "image": "doctrine_ability_selfless_spirit",
    "cost": 2,
@@ -381,7 +381,7 @@
    "row": 2
   },
   "OVERHEAL": {
-   "name": "Overheal",
+   "name": "Extra Bandages",
    "desc": "If the target is healed beyond their maximum HP, a shield is applied, capped at %s HP.",
    "image": "doctrine_ability_overheal",
    "cost": 3,
@@ -391,7 +391,7 @@
    "row": 3
   },
   "HEALING_NOVA": {
-   "name": "Healing Nova",
+   "name": "Shared Relief",
    "desc": "On every enemy death, heal every ally by %s of their missing health.",
    "image": "doctrine_ability_healing_nova",
    "cost": 5,
@@ -403,8 +403,8 @@
  },
  "doctrines": {
   "DoctrineOfAffliction": {
-   "name": "Doctrine of Affliction",
-   "desc": "Followers of this doctrine believe that suffering is synonymous with strength. They willingly inject themselves with an unknown pathogen that brings unrelenting agony and an insatiable thirst for blood. Over time, they have adapted to endure—and even revel in—the torment of their decaying flesh.",
+   "name": "Way of the Black Ink",
+   "desc": "People on this way drink a little black ink each morning. It hurts, and it makes them hungry. After some time they stop minding the first and learn to use the second.",
    "short": "Lifesteal, damage in Darkness, shielding.",
    "abilities": [
     "IMPROVED_HEALTH",
@@ -414,7 +414,7 @@
     "SERVUS_UMBRAE",
     "GENUS_VAMPYRI"
    ],
-   "lp": "Affliction",
+   "lp": "Black Ink",
    "bonuses": {
     "bonusHp": {
      "type": "int",
@@ -449,8 +449,8 @@
    }
   },
   "DoctrineOfControl": {
-   "name": "Doctrine of Control",
-   "desc": "Adherents of the Doctrine of Control seek absolute dominance over themselves and others. They refine techniques to manipulate their enemies by commanding the elements and wield powerful abilities that grant them access to even the most guarded minds.",
+   "name": "Way of the Weather",
+   "desc": "People on this way believe that everything can be told what to do: rain, stone, and other people. They start with the rain.",
    "short": "Status Effects and Status Effects resistance.",
    "abilities": [
     "IMPROVED_INTELLIGENCE",
@@ -460,7 +460,7 @@
     "STAR_GAZE",
     "ARCANE_SUPPRESSION"
    ],
-   "lp": "Control",
+   "lp": "Weather",
    "bonuses": {
     "bonusIntelligence": {
      "type": "int",
@@ -495,8 +495,8 @@
    }
   },
   "DoctrineOfFortitude": {
-   "name": "Doctrine of Fortitude",
-   "desc": "Adherents of the Doctrine of Fortitude regard resilience as the ultimate virtue. They subject their bodies to relentless physical trials, pushing themselves to the brink of destruction and beyond. Through sheer determination and unyielding discipline, they transform pain and exhaustion into unshakable strength, forging a will as unbreakable as steel.",
+   "name": "Way of the Stone",
+   "desc": "People on this way stand under waterfalls and carry rocks up hills. They say it helps. They are still standing, so it must.",
    "short": "Damage resistance, protecting allies, retaliation.",
    "abilities": [
     "IMPROVED_HEALTH",
@@ -506,7 +506,7 @@
     "WARLOCK_RESILIENCE",
     "MIRROR_OF_ANGUISH"
    ],
-   "lp": "Fortitude",
+   "lp": "Stone",
    "bonuses": {
     "bonusConstitution": {
      "type": "int",
@@ -541,8 +541,8 @@
    }
   },
   "DoctrineOfGrace": {
-   "name": "Doctrine of Grace",
-   "desc": "Followers of the Doctrine of Grace are devoted to aiding the injured and the afflicted. They reject violence as a path to power, dedicating themselves instead to alleviating pain and suffering and bringing comfort to those around them.",
+   "name": "Way of the Lamp",
+   "desc": "People on this way keep one lamp burning for others. They would rather mend a friend than beat an enemy, and they are very good at it.",
    "short": "Healing, protection, shielding.",
    "abilities": [
     "IMPROVED_HEALTH",
@@ -552,7 +552,7 @@
     "OVERHEAL",
     "HEALING_NOVA"
    ],
-   "lp": "Grace",
+   "lp": "Lamp",
    "bonuses": {
     "bonusHp": {
      "type": "int",
@@ -587,8 +587,8 @@
    }
   },
   "DoctrineOfIllusion": {
-   "name": "Doctrine of Illusion",
-   "desc": "Adherents of the Doctrine of Illusion devote themselves to mastering the art of deception. They see reality as malleable, shaped not by truth but by perception. To them, control over one's subjective judgment is the key to true power.",
+   "name": "Way of the Mirror",
+   "desc": "People on this way know that you see what you expect to see. So they stand a little to the left of it.",
    "short": "Dodging, redirecting attacks, cheating.",
    "abilities": [
     "IMPROVED_DEXTERITY",
@@ -598,7 +598,7 @@
     "FALSE_LIFE",
     "TRUE_AGONY"
    ],
-   "lp": "Illusion",
+   "lp": "Mirror",
    "bonuses": {
     "bonusDexterity": {
      "type": "int",
@@ -633,8 +633,8 @@
    }
   },
   "DoctrineOfKnowledge": {
-   "name": "Doctrine of Knowledge",
-   "desc": "Followers of this doctrine are jack-of-all-trades, seeking to gain expertise in as many fields as possible. They believe that true power lies in the pursuit of pure knowledge, with its practical application being a secondary—though undeniably valuable—tool.",
+   "name": "Way of the Book",
+   "desc": "People on this way want to learn everything. They are not the best at any one thing, but they are never surprised.",
    "short": "Dynamic stat increase.",
    "abilities": [
     "EXALTED_CONSTITUTION",
@@ -644,7 +644,7 @@
     "EXALTED_MANA",
     "LORE_MASTER"
    ],
-   "lp": "Knowledge",
+   "lp": "Book",
    "bonuses": {
     "bonusConstitution": {
      "type": "int",
@@ -679,8 +679,8 @@
    }
   },
   "DoctrineOfRuin": {
-   "name": "Doctrine of Ruin",
-   "desc": "\"Attack is the best defense\" is the creed of those who follow the Doctrine of Ruin. They swiftly unleash the full potential of their destructive power, paying little to no regards to their own safety.",
+   "name": "Way of the Flame",
+   "desc": "People on this way have one plan: finish the fight before it can finish them.",
    "short": "Damage at the expense of safety.",
    "abilities": [
     "IMPROVED_DEXTERITY",
@@ -690,7 +690,7 @@
     "EYE_FOR_AN_EYE",
     "RAGEBOUND"
    ],
-   "lp": "Ruin",
+   "lp": "Flame",
    "bonuses": {
     "bonusDexterity": {
      "type": "int",
@@ -725,8 +725,8 @@
    }
   },
   "DoctrineOfWar": {
-   "name": "Doctrine of War",
-   "desc": "Adherents of the Doctrine of War revere conflict as the ultimate crucible for growth and dominance. They dedicate their lives to mastering the art of combat, honing their bodies into lethal weapons. For them, battle is not just a means to an end but a sacred pursuit where strength, strategy, and unrelenting willpower define one's worth.",
+   "name": "Way of the Blade",
+   "desc": "People on this way train before breakfast, after breakfast and during breakfast. Any weapon will do.",
    "short": "Dueling, weapon expertise.",
    "abilities": [
     "IMPROVED_CONSTITUTION",
@@ -736,7 +736,7 @@
     "RELENTLESS_ASSAULT",
     "WEAPON_MASTER"
    ],
-   "lp": "War",
+   "lp": "Blade",
    "bonuses": {
     "bonusConstitution": {
      "type": "int",

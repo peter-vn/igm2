@@ -18,8 +18,8 @@
   "icon": "icon_effect_defensive_stance",
   "negative": false,
   "serialized": true,
-  "name": "Defensive Stance",
-  "desc": "in a defensive stance"
+  "name": "Ready Stance",
+  "desc": "ready to block"
  },
  {
   "key": "STUN",
@@ -95,8 +95,8 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Lesser Curse",
-  "desc": "cursed"
+  "name": "Black Mark",
+  "desc": "marked in black"
  },
  {
   "key": "CURSE",
@@ -106,8 +106,8 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Curse",
-  "desc": "cursed"
+  "name": "Second Black Mark",
+  "desc": "marked in black"
  },
  {
   "key": "GREATER_CURSE",
@@ -117,8 +117,8 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Greater Curse",
-  "desc": "cursed"
+  "name": "Third Black Mark",
+  "desc": "marked in black"
  },
  {
   "key": "OMINOUS_CURSE",
@@ -128,8 +128,8 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Ominous Curse",
-  "desc": "cursed"
+  "name": "Fourth Black Mark",
+  "desc": "marked in black"
  },
  {
   "key": "ABHORRENT_CURSE",
@@ -139,8 +139,8 @@
   "icon": "icon_effect_curse",
   "negative": true,
   "serialized": false,
-  "name": "Abhorrent Curse",
-  "desc": "cursed"
+  "name": "Fifth Black Mark",
+  "desc": "marked in black"
  },
  {
   "key": "BLEED",
@@ -194,8 +194,8 @@
   "icon": "skeleton_key",
   "negative": false,
   "serialized": false,
-  "name": "Skeleton Key",
-  "desc": "enhanced by Skeleton Key"
+  "name": "Skull Key",
+  "desc": "stronger because of the Skull Key"
  },
  {
   "key": "FEEBLE_TETHER",
@@ -205,8 +205,8 @@
   "icon": "feeble_tether",
   "negative": false,
   "serialized": true,
-  "name": "Feeble Tether",
-  "desc": "tethered to an ancient power"
+  "name": "White Thread",
+  "desc": "tied to a white thread"
  },
  {
   "key": "INSPIRE",
@@ -249,8 +249,8 @@
   "icon": "icon_effect_false_life",
   "negative": false,
   "serialized": true,
-  "name": "False Life",
-  "desc": "shielded by False Life"
+  "name": "Paper Double",
+  "desc": "covered by a Paper Double"
  },
  {
   "key": "TERRIFY",

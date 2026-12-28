@@ -24,7 +24,7 @@ var REDEEM = {
       }
     }
     return ok({
-      msg: "+9 Intercession, +3 of each Scarlet armor, +1 Mottiphobia. Heroes now need 90% less experience.",
+      msg: "+9 Letter of Honor, +3 of each Thread armor, +1 Moth Swarm Knife. Heroes now need 90% less experience.",
     });
   },
   gem2k: (g) => {
@@ -63,7 +63,7 @@ var REDEEM = {
       }
     }
     return ok({
-      msg: "A level 45 Divine Champion and high-end items.",
+      msg: "A level 45 First Blade and high-end items.",
     });
   },
 };
@@ -87,7 +87,7 @@ defineMethods(Game, {
       if (r.ok) {
         this.redeemed.push("motti");
         return ok({
-          msg: "+1 Mottiphobia.",
+          msg: "+1 Moth Swarm Knife.",
         });
       }
       return r;
@@ -171,11 +171,11 @@ defineMethods(Game, {
   setDoctrine(advId, cls) {
     let a = this.advs.find((x) => x.id === advId);
     return !a || !a.ascended
-      ? fail("Only ascended adventurers can choose a doctrine.")
+      ? fail("Only ascended adventurers can choose a Way.")
       : !D.doc.doctrines[cls] || cls === "EmptyDoctrine"
-        ? fail("Invalid doctrine.")
+        ? fail("Invalid Way.")
         : a.doctrine.cls !== "EmptyDoctrine"
-          ? fail("A doctrine is already set; reset it first.")
+          ? fail("A Way is already set; reset it first.")
           : ((a.doctrine = {
               cls,
               levels: [0, 0, 0, 0, 0, 0],
@@ -186,7 +186,7 @@ defineMethods(Game, {
   levelAbility(advId, idx) {
     let a = this.advs.find((x) => x.id === advId);
     if (!a || a.doctrine.cls === "EmptyDoctrine") {
-      return fail("No doctrine yet.");
+      return fail("No Way chosen yet.");
     }
     let k = D.doc.doctrines[a.doctrine.cls].abilities[idx],
       ab = D.doc.abilities[k];
@@ -201,7 +201,7 @@ defineMethods(Game, {
   resetDoctrine(advId) {
     let a = this.advs.find((x) => x.id === advId);
     return !a || a.doctrine.cls === "EmptyDoctrine"
-      ? fail("No doctrine yet.")
+      ? fail("No Way chosen yet.")
       : this.gems < 50
         ? fail("Resetting needs 50 gems.")
         : ((this.gems -= 50),
@@ -214,7 +214,7 @@ defineMethods(Game, {
   unlevelAbility(advId, idx) {
     let a = this.advs.find((x) => x.id === advId);
     return !a || a.doctrine.cls === "EmptyDoctrine"
-      ? fail("No doctrine yet.")
+      ? fail("No Way chosen yet.")
       : a.doctrine.levels[idx] > 0
         ? (a.doctrine.levels[idx]--, (a.hp = Math.min(a.hp, maxHp(a))), ok())
         : fail("No points to remove.");

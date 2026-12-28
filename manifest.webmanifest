@@ -1,6 +1,6 @@
 {
-  "name": "Idle Guild Master",
-  "short_name": "Guild Master",
+  "name": "The Blank Map",
+  "short_name": "Blank Map",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

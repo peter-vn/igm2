@@ -83,7 +83,7 @@ var VIEWS = {
   raids: () => viewDungeons(true),
 };
 var TITLES = {
-  hq: "Headquarters",
+  hq: "Harbor",
   heroes: "Adventurers",
   dungeons: "Dungeons",
   raids: "Raids",
@@ -160,7 +160,7 @@ function render() {
   document.body.classList.toggle("desk", wide);
   $("#panes").hidden = !wide;
   $("#view").hidden = wide;
-  if (wide) (renderPanes(), ($("#ttl").textContent = "Idle Guild Master"));
+  if (wide) (renderPanes(), ($("#ttl").textContent = "The Blank Map"));
   else {
     let vh = !!ui.dlg && ui.lastView != null ? ui.lastView : VIEWS[ctx.tab]();
     if (vh !== ui.lastView) {

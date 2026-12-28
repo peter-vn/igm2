@@ -157,7 +157,7 @@ var BESTIARY_DLG = {
       gear = equip(m)
         .map((it) => ehb("gear:" + it.id, sprite(it.image, it.name), "lt"))
         .join(""),
-      who = m.summoner ? nameOf(m.summoner) : "a Necromancer",
+      who = m.summoner ? nameOf(m.summoner) : "a mage",
       top = `<div class="eloot msum"><div class="msl"><small>Summoned by</small><b>${esc(who)}</b></div><div class="msl"><small>Gear</small><div class="mgr">${gear || '<span class="dim">None</span>'}</div></div></div>`;
     return {
       title: d.name,

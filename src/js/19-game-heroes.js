@@ -362,7 +362,7 @@ defineMethods(Game, {
             this.removeItem("Intercession", 1),
             this.quests.seen || this.extractQuests(),
             ok())
-        : fail("You do not have an Intercession.")
+        : fail("You do not have a Letter of Honor.")
       : fail("Adventurer not found.");
   },
   useEvo(advId, itemId, choice) {
@@ -388,7 +388,7 @@ defineMethods(Game, {
         return fail(
           a.traitCommon?.endsWith("_PLUS")
             ? 'The main trait is already "+".'
-            : "The adventurer has no main trait yet (use an Evo01 Vial first).",
+            : "The adventurer has no main trait yet (use a Habit Potion first).",
         );
       }
       if (a.traitRare === base + "_PLUS") {

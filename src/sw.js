@@ -1,6 +1,6 @@
-// Offline shell for Idle Guild Master.
+// Offline shell for The Blank Map.
 // index.html: network first (updates arrive at once), cache when offline. Hashed assets (data-*.json, img/sprites-*, fx-*.js): cache first, they never change.
-const C = "igm-{{page}}", ASSETS = ["{{data}}", "{{atlas}}", "{{pack}}", "{{fx}}"];
+const C = "blank-map-{{page}}", ASSETS = ["{{data}}", "{{atlas}}", "{{pack}}", "{{fx}}"];
 const KEY = (r) => (r.mode === "navigate" ? "./index.html" : r);
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(C).then((c) => c.addAll(["./index.html", "./manifest.webmanifest", "./icon-192.png", ...ASSETS.map((a) => "./" + a)]).catch(() => {})).then(() => self.skipWaiting()));

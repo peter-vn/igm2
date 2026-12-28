@@ -272,7 +272,7 @@ var HERO_ACTIONS = {
     render();
   },
   setDoctrine: (b, id, g, advId, e, act) => {
-    res(g.setDoctrine(advId, $(`#doc-${id}`).value), "Doctrine chosen.");
+    res(g.setDoctrine(advId, $(`#doc-${id}`).value), "Way chosen.");
     render();
   },
   unabil: (b, id, g, advId, e, act) => {

@@ -1,7 +1,7 @@
 [
  {
   "id": "Adept",
-  "name": "Adept",
+  "name": "Ink Student",
   "nameKey": "adventurer_adept_name",
   "descKey": "adventurer_adept_description",
   "image": "unit_adept",
@@ -23,11 +23,11 @@
    "Elementalist"
   ],
   "tier": 2,
-  "desc": "A novice who just started to grasp the potential of his gift. His limited knowledge undermines the control over his magic."
+  "desc": "Learned that words written in the right ink become real."
  },
  {
   "id": "Alchemist",
-  "name": "Alchemist",
+  "name": "Field Chemist",
   "nameKey": "adventurer_alchemist_name",
   "descKey": "adventurer_alchemist_description",
   "image": "unit_alchemist",
@@ -65,11 +65,11 @@
    "prob": 0.4
   },
   "tier": 6,
-  "desc": "A gifted archer fascinated by the nature of her concoctions, who decided to focus on the study of Thaumaturgy: replicating magic through scientific means."
+  "desc": "Carries too many bottles. If this archer falls, everyone will notice."
  },
  {
   "id": "AncientLich",
-  "name": "Ancient Lich",
+  "name": "Old Crypt Artist",
   "nameKey": "adventurer_ancient_lich_name",
   "descKey": "adventurer_ancient_lich_description",
   "image": "unit_ancient_lich",
@@ -91,11 +91,11 @@
   "baseLifesteal": 50,
   "healsMinionBound": true,
   "tier": 7,
-  "desc": "Long forgotten by death itself, this Lich survived for eons in a remote corner of the realms, his powers over death growing to unfathomable strength."
+  "desc": "Has not slept, eaten or put down the pen in a very long time."
  },
  {
   "id": "Angel",
-  "name": "Angel",
+  "name": "Winged Healer",
   "nameKey": "adventurer_angel_name",
   "descKey": "adventurer_angel_description",
   "image": "unit_angel",
@@ -117,11 +117,11 @@
   "healer": true,
   "cleanser": true,
   "tier": 8,
-  "desc": "Heralds of the Gods of Light, only the most exceptional and selfless healers can ascend through the divine ranks. They are said to operate in mysterious ways, and even to be able to bring back fallen soldiers from certain death."
+  "desc": "The wings came with the job."
  },
  {
   "id": "AngelOfWar",
-  "name": "Angel of War",
+  "name": "Winged Judge",
   "nameKey": "adventurer_angel_of_war_name",
   "descKey": "adventurer_angel_of_war_description",
   "image": "unit_angel_of_war",
@@ -142,12 +142,12 @@
   "darknessReduction": 50,
   "immunityToStatus": 0.7,
   "tier": 9,
-  "desc": "The feared and revered leader of the Holy Temple, he shapes its doctrine and commands its followers. He must possess the strength to resist all forms of magical and political influence as he wages war against the very source of evil, defeating eldritch gods before they can tighten their hold on the human realms.",
+  "desc": "The last judgement comes from above, on wide wings.",
   "manaBonus": 6
  },
  {
   "id": "Apprentice",
-  "name": "Apprentice",
+  "name": "Page Reader",
   "nameKey": "adventurer_apprentice_name",
   "descKey": "adventurer_apprentice_description",
   "image": "unit_apprentice",
@@ -168,11 +168,11 @@
    "Adept"
   ],
   "tier": 1,
-  "desc": "Untrained in the art of combat, he possesses the spark of something he can't explain yet. Ever since he saw it, he searched for ways to improve his understanding."
+  "desc": "Read about the island in an old book. The last page was blank."
  },
  {
   "id": "Archangel",
-  "name": "Archangel",
+  "name": "Light of the Harbor",
   "nameKey": "adventurer_archangel_name",
   "descKey": "adventurer_archangel_description",
   "image": "unit_archangel",
@@ -192,11 +192,11 @@
   "healer": true,
   "cleanser": true,
   "tier": 9,
-  "desc": "Archangel are divine beings of pure light, embodying hope in the darkest corners of the Realms. Ancient chronicles tell of these powerful beings descending from the sky, restoring entire armies and turning the tide of decisive battles."
+  "desc": "Ships use this healer to find the coast at night."
  },
  {
   "id": "Archer",
-  "name": "Archer",
+  "name": "Bow Hunter",
   "nameKey": "adventurer_archer_name",
   "descKey": "adventurer_archer_description",
   "image": "unit_archer",
@@ -216,11 +216,11 @@
    "Huntress"
   ],
   "tier": 1,
-  "desc": "Armed with a bow and arrows, she provides reliable long-range support, delivering shots to hurt enemies from a distance."
+  "desc": "Hunts for the Harbor kitchen. Has started to hunt bigger things."
  },
  {
   "id": "Assassin",
-  "name": "Assassin",
+  "name": "Silent Knife",
   "nameKey": "adventurer_assassin_name",
   "descKey": "adventurer_assassin_description",
   "image": "unit_assassin",
@@ -243,11 +243,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 4,
-  "desc": "Masters of deception, these individuals are often employed by noble families to discreetly remove troublesome opponents."
+  "desc": "Finds the weakest enemy and makes the fight shorter."
  },
  {
   "id": "Balrog",
-  "name": "Balrog",
+  "name": "Whip of Fire",
   "nameKey": "adventurer_balrog_name",
   "descKey": "adventurer_balrog_description",
   "image": "unit_balrog",
@@ -265,11 +265,11 @@
   "potionDrinker": "MAGE",
   "nextClasses": [],
   "tier": 9,
-  "desc": "The unrestrained embodiment of Chaos, feared even by powerful Gods. This natural force wreaks havoc in the mortal lands as in the depths of hell, often having entire armies failing to stop its march."
+  "desc": "A burning giant that follows the guild's orders, on most days."
  },
  {
   "id": "Bard",
-  "name": "Bard",
+  "name": "Island Bard",
   "nameKey": "adventurer_bard_name",
   "descKey": "adventurer_bard_description",
   "image": "unit_bard",
@@ -291,11 +291,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_II",
   "tier": 6,
-  "desc": "A master entertainer who can play music to heal, harm, or drive soldiers into a holy fury. Used to resort to any means to survive, this traveling storyteller offensive capabilities should not be underestimated, either."
+  "desc": "Writes songs about the team while the team is still fighting."
  },
  {
   "id": "BlackIdol",
-  "name": "Black Idol",
+  "name": "Black Page",
   "nameKey": "adventurer_black_idol_name",
   "descKey": "adventurer_black_idol_description",
   "image": "unit_black_idol",
@@ -315,12 +315,12 @@
   "baseLifesteal": 50,
   "healsMinionBound": true,
   "tier": 9,
-  "desc": "A Lich ascended to his ultimate form. Though his body remains a mere withered shell, the spirit of this dark mage has grown immensely powerful. He can wield magic to shape the world around him and summon horrors beyond imagination.",
+  "desc": "A page so full of ink that nothing white can touch it.",
   "spellAmp": 1.5
  },
  {
   "id": "BlackRegent",
-  "name": "Black Regent",
+  "name": "Lord of Black Ink",
   "nameKey": "adventurer_black_regent_name",
   "descKey": "adventurer_black_regent_description",
   "image": "unit_black_regent",
@@ -340,11 +340,11 @@
   "threat": 2,
   "stunChanceOnLowerHp": 1,
   "tier": 9,
-  "desc": "Fueled solely by his lust for power, this brilliant strategist has transformed his kingdom into a war machine, poised to subjugate neighboring states—whether opposing or neutral—to seize the resources needed for his expansion. With no regard for life and an insatiable hunger for dominance, he poses a grave threat to the peace and stability of the Realms if left unchecked."
+  "desc": "Black ink was made to undo white ink. This is what it looks like when it walks."
  },
  {
   "id": "Blight",
-  "name": "Blight",
+  "name": "Rot Archer",
   "nameKey": "adventurer_blight_name",
   "descKey": "adventurer_blight_description",
   "image": "unit_blight",
@@ -370,11 +370,11 @@
    "prob": 0.4
   },
   "tier": 7,
-  "desc": "Feared even by the most prepared armies, she can render a whole fortress defenseless with a few, accurate shots at its defending troops."
+  "desc": "Even the bow has started to grow moss."
  },
  {
   "id": "BoneHorror",
-  "name": "Bone Horror",
+  "name": "Bone Sketch",
   "nameKey": "summoned_bone_horror_name",
   "descKey": "summoned_bone_horror_description",
   "image": "unit_bone_horror",
@@ -393,11 +393,11 @@
   "nextClasses": [],
   "threat": 3,
   "summonedMinion": true,
-  "desc": "A reanimated bone horror. It feels no pain, so physical damage is less effective."
+  "desc": "A sketch with too many bones in it. It fades fast."
  },
  {
   "id": "BoneHydra",
-  "name": "Bone Hydra",
+  "name": "Many-Head Sketch",
   "nameKey": "summoned_bone_hydra_name",
   "descKey": "summoned_bone_hydra_description",
   "image": "unit_bone_hydra",
@@ -416,11 +416,11 @@
   "nextClasses": [],
   "threat": 3,
   "summonedMinion": true,
-  "desc": "A reanimated bone hydra. It feels no pain, so physical damage is less effective."
+  "desc": "The artist could not choose one head. It fades fast."
  },
  {
   "id": "BoneNightmare",
-  "name": "Bone Nightmare",
+  "name": "Bone Monster",
   "nameKey": "summoned_bone_nightmare_name",
   "descKey": "summoned_bone_nightmare_description",
   "image": "unit_bone_nightmare",
@@ -439,11 +439,11 @@
   "nextClasses": [],
   "threat": 3,
   "summonedMinion": true,
-  "desc": "A reanimated bone nightmare. It feels no pain, so physical damage is less effective."
+  "desc": "Drawn in a hurry and in a bad mood. It fades fast."
  },
  {
   "id": "CelestialRain",
-  "name": "Celestial Rain",
+  "name": "Endless Arrows",
   "nameKey": "adventurer_celestial_rain_name",
   "descKey": "adventurer_celestial_rain_description",
   "image": "unit_celestial_rain",
@@ -462,11 +462,11 @@
   "nextClasses": [],
   "alwaysHits": true,
   "tier": 9,
-  "desc": "A legendary archer that defies the most basic laws of nature. Every arrow crackles with raw energy as it hits the target with extreme force, and her sole presence on the battlefield denies to entire armies the possibility of an open field attack."
+  "desc": "No one has ever seen the quiver empty."
  },
  {
   "id": "Cleric",
-  "name": "Cleric",
+  "name": "Healer's Aide",
   "nameKey": "adventurer_cleric_name",
   "descKey": "adventurer_cleric_description",
   "image": "unit_cleric",
@@ -487,11 +487,11 @@
   ],
   "healer": true,
   "tier": 3,
-  "desc": "After years of magic studies, the Cleric has a solid grasp of healing magic. He is a solid staple of any exploration team of adventurers."
+  "desc": "Carries bandages, clean water and good news."
  },
  {
   "id": "CorrosiveWraith",
-  "name": "Corrosive Wraith",
+  "name": "Acid Archer",
   "nameKey": "adventurer_corrosive_wraith_name",
   "descKey": "adventurer_corrosive_wraith_description",
   "image": "unit_corrosive_wraith",
@@ -519,11 +519,11 @@
    "prob": 0.4
   },
   "tier": 9,
-  "desc": "The poison coursing through her veins has somehow mutated into an even more potent form without harming its host. This unique toxin is stronger, unlike any other, and can only exist through this rare symbiosis. When these creatures defy the law of the land, they are hunted relentlessly—and often, unsuccessfully."
+  "desc": "The arrows leave holes in monsters, armor and the map."
  },
  {
   "id": "Cutthroat",
-  "name": "Cutthroat",
+  "name": "Knife Fighter",
   "nameKey": "adventurer_cutthroat_name",
   "descKey": "adventurer_cutthroat_description",
   "image": "unit_cuttroath",
@@ -544,11 +544,11 @@
   ],
   "saboteur": true,
   "tier": 3,
-  "desc": "Strong and nimble, he stealthily closes in on unsuspecting targets to strike them with considerable force."
+  "desc": "Learned to fight in Harbor back streets, where fair play is expensive."
  },
  {
   "id": "DarkKnight",
-  "name": "Dark Knight",
+  "name": "Ink Knight",
   "nameKey": "adventurer_dark_knight_name",
   "descKey": "adventurer_dark_knight_description",
   "image": "unit_dark_knight",
@@ -569,11 +569,11 @@
   ],
   "threat": 2,
   "tier": 4,
-  "desc": "A knight who has forsaken the path of law, now only loyal to his own principles."
+  "desc": "Drank a drop of old black ink. It never washed off."
  },
  {
   "id": "DarkSorcerer",
-  "name": "Dark Sorcerer",
+  "name": "Black Ink Mage",
   "nameKey": "adventurer_dark_sorcerer_name",
   "descKey": "adventurer_dark_sorcerer_description",
   "image": "unit_dark_sorcerer",
@@ -594,11 +594,11 @@
   ],
   "baseLifesteal": 50,
   "tier": 3,
-  "desc": "Having abandoned the path of knowledge for that of corruption, this mage seeks power not through endless studies and practice, but through communion with evil beings trying to influence the world for their nefarious purposes."
+  "desc": "Draws small helpers in black ink. They fade fast, but they try hard."
  },
  {
   "id": "DeathKnight",
-  "name": "Death Knight",
+  "name": "Black Ink Knight",
   "nameKey": "adventurer_death_knight_name",
   "descKey": "adventurer_death_knight_description",
   "image": "unit_death_knight",
@@ -619,11 +619,11 @@
   ],
   "threat": 2,
   "tier": 5,
-  "desc": "Inspiring fear as he roams the lands, the Death Knight relentlessly obliterates any obstacle that lies in the path of his objectives."
+  "desc": "The ink takes strength from others and gives it to its owner."
  },
  {
   "id": "Demilich",
-  "name": "Demilich",
+  "name": "Grave Sketcher",
   "nameKey": "adventurer_demilich_name",
   "descKey": "adventurer_demilich_description",
   "image": "unit_demilich",
@@ -644,11 +644,11 @@
   ],
   "baseLifesteal": 50,
   "tier": 5,
-  "desc": "In the self-destructive path to become a master of the undead, the necromancer has to face power beyond the mortal's imagination, and resist their corruption. Flesh begins to decompose, as he realizes that the price to pay for the control over Death is eternal suffering."
+  "desc": "The sketches are bigger now, and they look back."
  },
  {
   "id": "Demon",
-  "name": "Demon",
+  "name": "Horned Shape",
   "nameKey": "adventurer_demon_name",
   "descKey": "adventurer_demon_description",
   "image": "unit_demon",
@@ -668,11 +668,11 @@
    "InfernalLord"
   ],
   "tier": 6,
-  "desc": "Awakening from the initial torpor, the inhabitant of this body grasps the rules of this reality and breaks free from its cradle. It obeys no master, and its disgust for earthly creatures weakness only grows with time."
+  "desc": "Half mage, half drawing, with a very long whip."
  },
  {
   "id": "DivineChampion",
-  "name": "Divine Champion",
+  "name": "First Blade",
   "nameKey": "adventurer_divine_champion_name",
   "descKey": "adventurer_divine_champion_description",
   "image": "unit_divine_champion",
@@ -697,7 +697,7 @@
    "prob": 0.3
   },
   "tier": 9,
-  "desc": "Untouchable by most conventional and magical weapons, this divine warrior wields a sword with lightning speed, deflecting both arrows and spells alike. He is the champion of choice to face any adversary, even those of divine power.",
+  "desc": "No one at the Harbor remembers this fighter losing a duel.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -706,7 +706,7 @@
  },
  {
   "id": "DivineDuelist",
-  "name": "Divine Duelist",
+  "name": "Grand Duelist",
   "nameKey": "adventurer_divine_duelist_name",
   "descKey": "adventurer_divine_duelist_description",
   "image": "unit_divine_duelist",
@@ -733,7 +733,7 @@
    "prob": 0.15
   },
   "tier": 8,
-  "desc": "A duelist of unmatched skill in single combat, this warrior—born perhaps once in a generation—wields a sword so swift that his strikes are over before they’re even seen, cutting down opponents with imperceptible speed.",
+  "desc": "Challenges the strongest monster first, out of respect.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -763,11 +763,11 @@
   ],
   "endOfTurnAction": "RIDER_V",
   "tier": 7,
-  "desc": "Only legendary riders could hope to ever tame a drake and learn how to ride it. This deadly duo will ignite the battlefield while hunting down the few survivors with deadly arrows."
+  "desc": "Hatched the drake in a cooking pot. It still likes soup."
  },
  {
   "id": "Eidolon",
-  "name": "Eidolon",
+  "name": "Living Song",
   "nameKey": "adventurer_eidolon_name",
   "descKey": "adventurer_eidolon_description",
   "image": "unit_eidolon",
@@ -787,11 +787,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_II",
   "tier": 9,
-  "desc": "An ethereal embodiment of divine melody, wielding godlike power to protect his allies, able to rally armies to reshape whole kingdoms."
+  "desc": "The singer is gone. The song stayed, and it likes the guild."
  },
  {
   "id": "EldritchAlchemist",
-  "name": "Eldritch Alchemist",
+  "name": "Master of Colors",
   "nameKey": "adventurer_eldritch_alchemist_name",
   "descKey": "adventurer_eldritch_alchemist_description",
   "image": "unit_eldritch_alchemist",
@@ -844,11 +844,11 @@
    "prob": 0.4
   },
   "tier": 9,
-  "desc": "Transcending the border between mortal and divine, her potions incorporate an eldritch god's blessing, obtained through arcane means and without its knowledge."
+  "desc": "Falls once, and paints the whole field on the way down."
  },
  {
   "id": "ElementalAlchemist",
-  "name": "Elemental Alchemist",
+  "name": "Color Mixer",
   "nameKey": "adventurer_elemental_alchemist_name",
   "descKey": "adventurer_elemental_alchemist_description",
   "image": "unit_elemental_alchemist",
@@ -896,11 +896,11 @@
    "prob": 0.4
   },
   "tier": 7,
-  "desc": "A brilliant mind who devoted her life to the study of Thaumaturgy, she has successfully replicated elemental magic in her potions using only natural ingredients and chemical processes."
+  "desc": "Mixes fire red, ice blue and storm yellow in one flask."
  },
  {
   "id": "EsotericAlchemist",
-  "name": "Esoteric Alchemist",
+  "name": "Rare Color Mixer",
   "nameKey": "adventurer_esoteric_alchemist_name",
   "descKey": "adventurer_esoteric_alchemist_description",
   "image": "unit_esoteric_alchemist",
@@ -955,11 +955,11 @@
    "prob": 0.4
   },
   "tier": 8,
-  "desc": "This masterful alchemist not only succeeded in harnessing the power of the elements in her creations but also infused them with blessings typically linked to benevolent deities."
+  "desc": "Uses colors that have no name yet."
  },
  {
   "id": "EternalFortress",
-  "name": "Eternal Fortress",
+  "name": "Living Fortress",
   "nameKey": "adventurer_eternal_fortress_name",
   "descKey": "adventurer_eternal_fortress_description",
   "image": "unit_eternal_fortress",
@@ -978,11 +978,11 @@
   "nextClasses": [],
   "threat": 5,
   "tier": 9,
-  "desc": "A legendary warrior whose armor is unbreakable by conventional means. Able to duel with mortals and deities, able to withstand an unreal amount of damage before even flinching."
+  "desc": "The map marks this fighter with the sign for a castle."
  },
  {
   "id": "FireWizard",
-  "name": "Fire Wizard",
+  "name": "Red Ink Mage",
   "nameKey": "adventurer_fire_wizard_name",
   "descKey": "adventurer_fire_wizard_description",
   "image": "unit_fire_wizard",
@@ -1002,11 +1002,11 @@
    "RedMage"
   ],
   "tier": 3,
-  "desc": "Amids the journey of discovery, the Fire Wizard learned to channel magic to emulate natural forces. Being the most dangerous of them all, he choose fire as the object of his studies."
+  "desc": "Red ink burns when it is angry. So does this mage."
  },
  {
   "id": "Footman",
-  "name": "Footman",
+  "name": "Digger",
   "nameKey": "adventurer_footman_name",
   "descKey": "adventurer_footman_description",
   "image": "unit_footman",
@@ -1026,11 +1026,11 @@
    "Warrior"
   ],
   "tier": 1,
-  "desc": "A novice infantry unit. Lacks experience, but has received a brief training in the Royal Army."
+  "desc": "Came to the island with a spade and a lot of hope. Digs first, asks later."
  },
  {
   "id": "Fury",
-  "name": "Fury",
+  "name": "Rapid Shot",
   "nameKey": "adventurer_fury_name",
   "descKey": "adventurer_fury_description",
   "image": "unit_fury",
@@ -1051,11 +1051,11 @@
   ],
   "alwaysHits": true,
   "tier": 5,
-  "desc": "With a rare mastery of the bow, she makes death rain on the battlefield in the form of the deadliest of arrows."
+  "desc": "Buys arrows by the cart."
  },
  {
   "id": "GoldenRider",
-  "name": "Golden Rider",
+  "name": "Gold Drake Rider",
   "nameKey": "adventurer_golden_rider_name",
   "descKey": "adventurer_golden_rider_description",
   "image": "unit_golden_rider",
@@ -1076,11 +1076,11 @@
   ],
   "endOfTurnAction": "RIDER_VI",
   "tier": 8,
-  "desc": "This fearsome archer rides one of the last remaining Golden Drakes, a nearly extinct subspecies of the more common drake. Distinguished by its brilliant golden scales, the Golden Drake boasts greater strength and a fiercer, hotter flame than its kin."
+  "desc": "The drake was painted gold by a child long ago, and is proud of it."
  },
  {
   "id": "Guard",
-  "name": "Guard",
+  "name": "Gatekeeper",
   "nameKey": "adventurer_guard_name",
   "descKey": "adventurer_guard_description",
   "image": "unit_guard",
@@ -1103,11 +1103,11 @@
   ],
   "threat": 3,
   "tier": 3,
-  "desc": "Specialized in the surveillance of civilians or places of interest, guards are widely employed for the protection of sensitive objectives."
+  "desc": "Stands between the camp and the white fog, day and night."
  },
  {
   "id": "Hailstorm",
-  "name": "Hailstorm",
+  "name": "Arrow Rain",
   "nameKey": "adventurer_hailstorm_name",
   "descKey": "adventurer_hailstorm_description",
   "image": "unit_hailstorm",
@@ -1128,11 +1128,11 @@
   ],
   "alwaysHits": true,
   "tier": 6,
-  "desc": "Having developed an almost superhuman ability with her weapon, she hails arrows on enemy armies with such a speed that surviving is almost impossible"
+  "desc": "Bring a shield, even if you are on the same team."
  },
  {
   "id": "HeavenlyCantor",
-  "name": "Heavenly Cantor",
+  "name": "Grand Singer",
   "nameKey": "adventurer_heavenly_cantor_name",
   "descKey": "adventurer_heavenly_cantor_description",
   "image": "unit_heavenly_cantor",
@@ -1154,11 +1154,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_I",
   "tier": 8,
-  "desc": "A divine musician able to change the fate of a war through his instrument. Not only he will empower his allies, but through a uniquely crafted music, he will make them immune to pain."
+  "desc": "One clear note can turn a monster to stone."
  },
  {
   "id": "HellishSculptor",
-  "name": "Hellish Sculptor",
+  "name": "Red Sculptor",
   "nameKey": "adventurer_hellish_sculptor_name",
   "descKey": "adventurer_hellish_sculptor_description",
   "image": "unit_hellish_sculptor",
@@ -1185,11 +1185,11 @@
    "prob": 1
   },
   "tier": 8,
-  "desc": "Half way between assassin and artist, he draws his target ever closer to death with each strike—leaving behind hauntingly beautiful tributes to Death itself in his wake."
+  "desc": "Says monsters are unfinished work, and offers to finish them."
  },
  {
   "id": "HolyKnight",
-  "name": "Holy Knight",
+  "name": "Lantern Knight",
   "nameKey": "adventurer_holy_knight_name",
   "descKey": "adventurer_holy_knight_description",
   "image": "unit_holy_knight",
@@ -1211,11 +1211,11 @@
   "threat": 2,
   "darknessReduction": 10,
   "tier": 4,
-  "desc": "A knight devoted to the service of the Holy Temple, he is a protector of the righteous and a vanguard of justice, sworn to eradicate evil from every corner of the land."
+  "desc": "Carries a lamp into places where the white fog eats the light."
  },
  {
   "id": "HorseRider",
-  "name": "Horse Rider",
+  "name": "Horse Scout",
   "nameKey": "adventurer_horse_rider_name",
   "descKey": "adventurer_horse_rider_description",
   "image": "unit_horse_rider",
@@ -1236,11 +1236,11 @@
   ],
   "endOfTurnAction": "RIDER_I",
   "tier": 3,
-  "desc": "An archer who shifted the focus of her training to horse riding. Blends the danger of long-range attacks with the ability to deal melee damage with her ride."
+  "desc": "Rides ahead and draws the road on the way back."
  },
  {
   "id": "Huntress",
-  "name": "Huntress",
+  "name": "Tracker",
   "nameKey": "adventurer_huntress_name",
   "descKey": "adventurer_huntress_description",
   "image": "unit_huntress",
@@ -1262,11 +1262,11 @@
    "Tamer"
   ],
   "tier": 2,
-  "desc": "Refining her skills with her hunting experience in the wilderness, she can hit enemies with reliable shots."
+  "desc": "Follows tracks that end in the middle of nowhere, because the ground was erased."
  },
  {
   "id": "Hurricane",
-  "name": "Hurricane",
+  "name": "Arrow Gale",
   "nameKey": "adventurer_hurricane_name",
   "descKey": "adventurer_hurricane_description",
   "image": "unit_hurricane",
@@ -1287,11 +1287,11 @@
   ],
   "alwaysHits": true,
   "tier": 8,
-  "desc": "This archer of unnatural precision is a coveted asset for any army. She can fend off a full-scale assault for hours, and can be reached only by sacrificing an enormous number of soldiers."
+  "desc": "Every target gets an arrow. Then every target gets another."
  },
  {
   "id": "InfernalLord",
-  "name": "Infernal Lord",
+  "name": "Horned Lord",
   "nameKey": "adventurer_infernal_lord_name",
   "descKey": "adventurer_infernal_lord_description",
   "image": "unit_infernal_lord",
@@ -1311,11 +1311,11 @@
    "InfernalPrince"
   ],
   "tier": 7,
-  "desc": "Ascending through infernal ranks through its ruthlessness and cruelty, an Infernal Lord walking the realms is a threat that brings enemy kingdoms together in a desperate effort to prevent the entire world's descent into chaos."
+  "desc": "One swing of the whip reaches everyone who was rude."
  },
  {
   "id": "InfernalPrince",
-  "name": "Infernal Prince",
+  "name": "Horned Prince",
   "nameKey": "adventurer_infernal_prince_name",
   "descKey": "adventurer_infernal_prince_description",
   "image": "unit_infernal_prince",
@@ -1335,11 +1335,11 @@
    "Balrog"
   ],
   "tier": 8,
-  "desc": "Rising from the ashes of conquest and tempered by the fires of countless battles, the Infernal Prince commands legions with a fearsome authority unmatched in the infernal realms. Now no longer a commander but a true sovereign of terror, the Infernal Prince stands as an unstoppable force, against whom resistance is little more than a fleeting hope."
+  "desc": "The horns do not fit through the Tavern door."
  },
  {
   "id": "Inferno",
-  "name": "Inferno",
+  "name": "Great Fire",
   "nameKey": "adventurer_inferno_name",
   "descKey": "adventurer_inferno_description",
   "image": "unit_inferno",
@@ -1362,7 +1362,7 @@
    "prob": 1
   },
   "tier": 9,
-  "desc": "An incredibly powerful, mystical able to invoke firestorms out of thin air, burning entire armies to ashes while meteor falls upon them. An army that can reliably protect him is an army that can win any battle.",
+  "desc": "There is no mage any more. The fire remembers which side it is on.",
   "endOfTurnActions": [
    "EXTRA_ATTACK_1",
    "EXTRA_ATTACK_1"
@@ -1371,7 +1371,7 @@
  },
  {
   "id": "Inquisitor",
-  "name": "Inquisitor",
+  "name": "Truthseeker",
   "nameKey": "adventurer_inquisitor_name",
   "descKey": "adventurer_inquisitor_description",
   "image": "unit_inquisitor",
@@ -1393,12 +1393,12 @@
   "threat": 2,
   "darknessReduction": 40,
   "tier": 7,
-  "desc": "As feared as he is respected, the Inquisitor's might is rarely matched. He stands as the supreme lawgiver, overseeing the realms conquered by the Holy Temple.",
+  "desc": "Asks the island hard questions and does not accept a blank answer.",
   "manaBonus": 2
  },
  {
   "id": "IronDefender",
-  "name": "Iron Defender",
+  "name": "Wallguard",
   "nameKey": "adventurer_iron_defender_name",
   "descKey": "adventurer_iron_defender_description",
   "image": "unit_iron_defender",
@@ -1419,11 +1419,11 @@
   ],
   "threat": 3,
   "tier": 5,
-  "desc": "An enormous warden capable of withstanding a substantial amount of damage before succumbing."
+  "desc": "Monsters run into this fighter and stop. That is the whole plan."
  },
  {
   "id": "IronWarden",
-  "name": "Iron Warden",
+  "name": "Shieldbearer",
   "nameKey": "adventurer_iron_warden_name",
   "descKey": "adventurer_iron_warden_description",
   "image": "unit_iron_warden",
@@ -1444,11 +1444,11 @@
   ],
   "threat": 3,
   "tier": 4,
-  "desc": "A seasoned guard rich in experience, clad in a heavy armor."
+  "desc": "Carries a shield big enough for two people to hide behind."
  },
  {
   "id": "Juggernaut",
-  "name": "Juggernaut",
+  "name": "Stonewall",
   "nameKey": "adventurer_juggernaut_name",
   "descKey": "adventurer_juggernaut_description",
   "image": "unit_juggernaut",
@@ -1469,11 +1469,11 @@
   ],
   "threat": 4,
   "tier": 6,
-  "desc": "A rare sight in the battlefield, these armored giants can easily shrug off strikes from siege weapons with ease."
+  "desc": "So hard to move that the team uses this fighter as a landmark."
  },
  {
   "id": "Justiciar",
-  "name": "Justiciar",
+  "name": "Island Judge",
   "nameKey": "adventurer_justiciar_name",
   "descKey": "adventurer_justiciar_description",
   "image": "unit_justiciar",
@@ -1495,12 +1495,12 @@
   "threat": 2,
   "darknessReduction": 50,
   "tier": 8,
-  "desc": "The Justiciar serves as the Holy Temple’s arbiter, enforcing laws that everyone—from peasants to kings—must obey to avoid incurring the Temple's wrath. A formidable warrior, he leads crusades against evil tyrants and unholy creatures that threaten the Realms.",
+  "desc": "Weighs every monster: is it cruel, or only unfinished?",
   "manaBonus": 4
  },
  {
   "id": "KingsHand",
-  "name": "King's Hand",
+  "name": "Crown Champion",
   "nameKey": "adventurer_kings_hand_name",
   "descKey": "adventurer_kings_hand_description",
   "image": "unit_kings_hand",
@@ -1522,7 +1522,7 @@
   "threat": 3,
   "counterattack": 0.6,
   "tier": 7,
-  "desc": "The king's personal guard. Wreaks havoc during unrests, and singlehandedly guarantees His Majesty safety against any threat.",
+  "desc": "Speaks for the King on an island the King has never seen.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -1531,7 +1531,7 @@
  },
  {
   "id": "Knight",
-  "name": "Knight",
+  "name": "Lone Knight",
   "nameKey": "adventurer_knight_name",
   "descKey": "adventurer_knight_description",
   "image": "unit_knight",
@@ -1553,11 +1553,11 @@
   ],
   "threat": 2,
   "tier": 3,
-  "desc": "Renowned for their steadfast loyalty and honor, they provide a first line for their allies while overpowering their foes."
+  "desc": "Came alone, in old armor, looking for one good cause."
  },
  {
   "id": "Lich",
-  "name": "Lich",
+  "name": "Crypt Artist",
   "nameKey": "adventurer_lich_name",
   "descKey": "adventurer_lich_description",
   "image": "unit_lich",
@@ -1579,11 +1579,11 @@
   "baseLifesteal": 50,
   "healsMinionBound": true,
   "tier": 6,
-  "desc": "Through extraordinary willpower, the Lich endured his transformation for decades, without surrendering to the pain until only bare bones remained. Since muscles and tendons are long gone, this shell of a human is animated entirely by magic."
+  "desc": "Moved the studio into a crypt for the quiet."
  },
  {
   "id": "LightDisciple",
-  "name": "Light Disciple",
+  "name": "Lamp Student",
   "nameKey": "adventurer_light_disciple_name",
   "descKey": "adventurer_light_disciple_description",
   "image": "unit_light_disciple",
@@ -1605,11 +1605,11 @@
   ],
   "healer": true,
   "tier": 2,
-  "desc": "An inexperienced mage who tries to expand his knowledge towards a branch of magic that does not hurt foes, but help allies."
+  "desc": "Studies by lamplight and patches up anyone who walks in."
  },
  {
   "id": "Lorekeeper",
-  "name": "Lorekeeper",
+  "name": "Song Collector",
   "nameKey": "adventurer_lorekeeper_name",
   "descKey": "adventurer_lorekeeper_description",
   "image": "unit_lorekeeper",
@@ -1631,11 +1631,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_I",
   "tier": 7,
-  "desc": "The stories known by this keeper of ancient wisdom are almost endless. Drawing upon myths and legends, he channels forgotten magic through his instrument notes."
+  "desc": "Collects old island songs. Some of them still work."
  },
  {
   "id": "LorfOfDecay",
-  "name": "Lord of Decay",
+  "name": "Lord of Faded Lines",
   "nameKey": "adventurer_lord_of_decay_name",
   "descKey": "adventurer_lord_of_decay_description",
   "image": "unit_lord_of_decay",
@@ -1657,12 +1657,12 @@
   "baseLifesteal": 50,
   "healsMinionBound": true,
   "tier": 8,
-  "desc": "A demigod who mastered the control over death, capable of summoning terrifying monsters never seen before.",
+  "desc": "Old drawings come when this mage calls, even the ones that were thrown away.",
   "spellAmp": 1.25
  },
  {
   "id": "Marksman",
-  "name": "Marksman",
+  "name": "Sharp Eye",
   "nameKey": "adventurer_marksman_name",
   "descKey": "adventurer_marksman_description",
   "image": "unit_marksman",
@@ -1685,11 +1685,11 @@
   ],
   "alwaysHits": true,
   "tier": 3,
-  "desc": "Rigorous training coupled with a keen vision blessed the Marksman with a perfect aim, even in the most hostile conditions."
+  "desc": "Never misses. Says so, often."
  },
  {
   "id": "MeatCarver",
-  "name": "Meat Carver",
+  "name": "Red Carver",
   "nameKey": "adventurer_meat_carver_name",
   "descKey": "adventurer_meat_carver_description",
   "image": "unit_meat_carver",
@@ -1716,11 +1716,11 @@
    "prob": 1
   },
   "tier": 6,
-  "desc": "Working like a seasoned sculptor he meticolously shapes his creation, one precise strike after another. The final outcome is a grim tribute to death itself."
+  "desc": "Was a ship's cook. Still uses the same knives."
  },
  {
   "id": "MeltingElder",
-  "name": "Melting Elder",
+  "name": "Elder of Magma",
   "nameKey": "adventurer_melting_elder_name",
   "descKey": "adventurer_melting_elder_description",
   "image": "unit_melting_elder",
@@ -1746,12 +1746,12 @@
   },
   "endOfTurnAction": "EXTRA_ATTACK_1",
   "tier": 8,
-  "desc": "His blood and flesh turned into elemental fire. This incredibly powerful caster incinerates his enemies with a single gesture.",
+  "desc": "The ground stays warm for days.",
   "spellAmp": 1.25
  },
  {
   "id": "Minstrel",
-  "name": "Minstrel",
+  "name": "Lute Player",
   "nameKey": "adventurer_minstrel_name",
   "descKey": "adventurer_minstrel_description",
   "image": "unit_minstrel",
@@ -1773,11 +1773,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_II",
   "tier": 5,
-  "desc": "A gifted performer whose melodies inspire allies and mislead foes, turning the tides of a battle with a song or a whispered word."
+  "desc": "Plays badly on purpose until an enemy stops to complain."
  },
  {
   "id": "Necromancer",
-  "name": "Necromancer",
+  "name": "Bone Sketcher",
   "nameKey": "adventurer_necromancer_name",
   "descKey": "adventurer_necromancer_description",
   "image": "unit_necromancer",
@@ -1799,11 +1799,11 @@
   ],
   "baseLifesteal": 50,
   "tier": 4,
-  "desc": "Gifted with the magic of decay, antithesis of all that is holy. The Necromancer spells corrupt the flesh of his enemies and condemns them to an afterlife of servitude."
+  "desc": "Turns a fallen enemy into a quick sketch that fights for you."
  },
  {
   "id": "NightBlade",
-  "name": "Night Blade",
+  "name": "Midnight Blade",
   "nameKey": "adventurer_night_blade_name",
   "descKey": "adventurer_night_blade_description",
   "image": "unit_night_blade",
@@ -1826,11 +1826,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.01,
   "tier": 5,
-  "desc": "He adapted to darkness like a nocturnal animal. Campfire stories about them can make the night uneasy for any exploration team in foreign lands."
+  "desc": "The darker the cave, the sharper the knife."
  },
  {
   "id": "NightLament",
-  "name": "Night Lament",
+  "name": "Last Night",
   "nameKey": "adventurer_night_lament_name",
   "descKey": "adventurer_night_lament_description",
   "image": "unit_night_lament",
@@ -1851,11 +1851,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.02,
   "tier": 9,
-  "desc": "Halfway between mortal and divine, entire cults were born to worship this force of death. Its presence in the darkness is revealed only by the laments of its victims."
+  "desc": "The last thing an enemy sees is nothing at all."
  },
  {
   "id": "NightSpecter",
-  "name": "Night Specter",
+  "name": "Midnight Ghost",
   "nameKey": "adventurer_night_specter_name",
   "descKey": "adventurer_night_specter_description",
   "image": "unit_night_specter",
@@ -1878,11 +1878,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.015,
   "tier": 6,
-  "desc": "Blending seamlessly with the night's terrain, in the cover of darkness, no human stands a chance against his ambush."
+  "desc": "Gone before the enemy knows the fight has started."
  },
  {
   "id": "NightTerror",
-  "name": "Night Terror",
+  "name": "Midnight Fear",
   "nameKey": "adventurer_night_terror_name",
   "descKey": "adventurer_night_terror_description",
   "image": "unit_night_terror",
@@ -1905,11 +1905,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.015,
   "tier": 7,
-  "desc": "Ancient myths speak of Night Terrors, and how entire villages could vanish overnight because the wrong person was crossed."
+  "desc": "Even unfinished monsters have learned to be afraid of the dark."
  },
  {
   "id": "NightVeil",
-  "name": "Night Veil",
+  "name": "Moonless Blade",
   "nameKey": "adventurer_night_veil_name",
   "descKey": "adventurer_night_veil_description",
   "image": "unit_night_veil",
@@ -1932,11 +1932,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.02,
   "tier": 8,
-  "desc": "Indistinguishable from the shadows that envelop its prey, every enemy—no matter how powerful—falls before they even sense its approach."
+  "desc": "Works only on nights without a moon. The island has many."
  },
  {
   "id": "Overlord",
-  "name": "Overlord",
+  "name": "Ink Warlord",
   "nameKey": "adventurer_overlord_name",
   "descKey": "adventurer_overlord_description",
   "image": "unit_overlord",
@@ -1958,11 +1958,11 @@
   "threat": 2,
   "stunChanceOnLowerHp": 0.5,
   "tier": 8,
-  "desc": "A ruthless ruler who respects no laws but his own. He will stop at nothing to eliminate his enemies and conquer rival kingdoms."
+  "desc": "The armor is empty at night, some say. Only ink holds it up."
  },
  {
   "id": "Paladin",
-  "name": "Paladin",
+  "name": "Lightkeeper",
   "nameKey": "adventurer_paladin_name",
   "descKey": "adventurer_paladin_description",
   "image": "unit_paladin",
@@ -1984,11 +1984,11 @@
   "threat": 2,
   "darknessReduction": 20,
   "tier": 5,
-  "desc": "An elite warrior of the Holy Temple, a beacon of light to the oppressed, upholds and enforces the laws of the kingdom."
+  "desc": "Keeps one flame burning for every person the island has taken."
  },
  {
   "id": "PlagueSpreader",
-  "name": "Plague Spreader",
+  "name": "Blight Archer",
   "nameKey": "adventurer_plague_spreader_name",
   "descKey": "adventurer_plague_spreader_description",
   "image": "unit_plague_spreader",
@@ -2014,11 +2014,11 @@
    "prob": 0.4
   },
   "tier": 6,
-  "desc": "Equipped with one of the strongest venom known to humanity, she can propagate deadly illnesses among the enemy ranks."
+  "desc": "The enemy feels fine, then weaker, then sorry."
  },
  {
   "id": "PoisonBow",
-  "name": "Poison Bow",
+  "name": "Nettle Archer",
   "nameKey": "adventurer_poison_bow_name",
   "descKey": "adventurer_poison_bow_description",
   "image": "unit_poison_bow",
@@ -2044,11 +2044,11 @@
    "prob": 0.25
   },
   "tier": 4,
-  "desc": "An expert archer who studied the art of poison mixing, she imbues her arrows with an unknown substance capable of weakening enemies."
+  "desc": "Dips every arrow in something green from the woods."
  },
  {
   "id": "RadiantElder",
-  "name": "Radiant Elder",
+  "name": "Bright Healer",
   "nameKey": "adventurer_radiant_elder_name",
   "descKey": "adventurer_radiant_elder_description",
   "image": "unit_radiant_elder",
@@ -2070,11 +2070,11 @@
   "healer": true,
   "cleanser": true,
   "tier": 7,
-  "desc": "Blessed with ancient knowledge and divine powers, few recorded instances of Radiant Elders are present in history books. They are exceptional healers, said to be able to bring anyone back from the brink of death."
+  "desc": "Sometimes the light brings back a friend who had already fallen."
  },
  {
   "id": "RedArchmage",
-  "name": "Red Archmage",
+  "name": "Blaze Writer",
   "nameKey": "adventurer_red_archmage_name",
   "descKey": "adventurer_red_archmage_description",
   "image": "unit_red_archmage",
@@ -2099,11 +2099,11 @@
    "prob": 0.5
   },
   "tier": 5,
-  "desc": "Only the most experienced mages are given the title of Archmage. Decades of training made this mage able to effortlessly wield fire magic to set his enemies ablaze."
+  "desc": "Writes longer words now."
  },
  {
   "id": "RedElder",
-  "name": "Red Elder",
+  "name": "Elder of Flame",
   "nameKey": "adventurer_red_elder_name",
   "descKey": "adventurer_red_elder_description",
   "image": "unit_red_elder",
@@ -2128,11 +2128,11 @@
    "prob": 0.5
   },
   "tier": 6,
-  "desc": "Elders are mages regarded as masters of their art, keepers of dangerous secrets and wise enough to keep them as such. The Red Elder conjure meteors above the enemy ranks, dealing tremendous damage in a large area."
+  "desc": "Fire follows this mage like an old dog."
  },
  {
   "id": "RedMage",
-  "name": "Red Mage",
+  "name": "Flame Writer",
   "nameKey": "adventurer_red_mage_name",
   "descKey": "adventurer_red_mage_description",
   "image": "unit_red_mage",
@@ -2152,11 +2152,11 @@
    "RedArchmage"
   ],
   "tier": 4,
-  "desc": "An experienced mage who can harness his powers to hurl fireballs into the enemy ranks. Can be often found in the ranks of defending armies, being a deterrent for any aggressor choosing to invade through an open field."
+  "desc": "Writes one word in the air, and the word is \"fire\"."
  },
  {
   "id": "RedStalker",
-  "name": "Red Stalker",
+  "name": "Red Hunter",
   "nameKey": "adventurer_red_stalker_name",
   "descKey": "adventurer_red_stalker_description",
   "image": "unit_red_stalker",
@@ -2178,11 +2178,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 5,
-  "desc": "A master of lethality, he waits for the best moment to strike with incredible precision inflicting a grievous wound that hardly heals."
+  "desc": "Small cuts, many of them. The enemy tires first."
  },
  {
   "id": "Rogue",
-  "name": "Rogue",
+  "name": "Stowaway",
   "nameKey": "adventurer_rogue_name",
   "descKey": "adventurer_rogue_description",
   "image": "unit_rogue",
@@ -2202,11 +2202,11 @@
    "Thief"
   ],
   "tier": 1,
-  "desc": "An outcast who resorts to petty crimes to survive. Lacking in strength and cunning, he compensates with his streetwise knowledge and resourcefulness."
+  "desc": "Hid on a supply ship with a sickle and no ticket."
  },
  {
   "id": "RoyalCaptain",
-  "name": "Royal Captain",
+  "name": "Crown Captain",
   "nameKey": "adventurer_royal_captain_name",
   "descKey": "adventurer_royal_captain_description",
   "image": "unit_royal_captain",
@@ -2228,11 +2228,11 @@
   "threat": 3,
   "counterattack": 0.45,
   "tier": 6,
-  "desc": "The most skilled swordsman serving the royal family ascends to the role of Captain, overseeing palace security and determining the strategic tactics to be employed."
+  "desc": "Leads from the front and turns enemy blows into openings."
  },
  {
   "id": "RoyalGuard",
-  "name": "Royal Guard",
+  "name": "Crown Guard",
   "nameKey": "adventurer_royal_guard_name",
   "descKey": "adventurer_royal_guard_description",
   "image": "unit_royal_guard",
@@ -2254,11 +2254,11 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 4,
-  "desc": "Commonly found in noble houses and palaces, these guards offer a balanced blend of offensive and defensive capabilities."
+  "desc": "Sent by the King to keep an eye on the guild. Stayed because the work was honest."
  },
  {
   "id": "RoyalSwordsman",
-  "name": "Royal Swordsman",
+  "name": "Crown Blade",
   "nameKey": "adventurer_royal_swordsman_name",
   "descKey": "adventurer_royal_swordsman_description",
   "image": "unit_royal_swordman",
@@ -2280,11 +2280,11 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 5,
-  "desc": "Highly trained in the art of swordsmanship, these guards are usually assigned to the protection of royal families and their palace."
+  "desc": "Fights by the book, and knows every page of it."
  },
  {
   "id": "ScorchingElder",
-  "name": "Scorching Elder",
+  "name": "Elder of Embers",
   "nameKey": "adventurer_scorching_elder_name",
   "descKey": "adventurer_scorching_elder_description",
   "image": "unit_scorching_elder",
@@ -2309,11 +2309,11 @@
    "prob": 1
   },
   "tier": 7,
-  "desc": "A mythological entity who became one with the flame. The Scorched Elder conjures searing flames so powerful they can melt rocks, and crushes his enemies with the strength of a small star."
+  "desc": "Calls burning stones down from a clear sky."
  },
  {
   "id": "Scourge",
-  "name": "Scourge",
+  "name": "Ink Raider",
   "nameKey": "adventurer_scourge_name",
   "descKey": "adventurer_scourge_description",
   "image": "unit_scourge",
@@ -2334,11 +2334,11 @@
   ],
   "threat": 2,
   "tier": 6,
-  "desc": "A force of nature capable of reshaping the borders of kingdoms. It's said his devastating strikes can annihilate entire legions."
+  "desc": "Leaves a trail of black drops across the white parts of the map."
  },
  {
   "id": "ShadowCrawler",
-  "name": "Shadow Crawler",
+  "name": "Night Prowler",
   "nameKey": "adventurer_shadow_crawler_name",
   "descKey": "adventurer_shadow_crawler_description",
   "image": "unit_shadow_crawler",
@@ -2361,11 +2361,11 @@
   "saboteur": true,
   "nightVision": true,
   "tier": 3,
-  "desc": "Specialized in concealment within the shadows, the Shadow Crawler can be very hard to hit in dark areas"
+  "desc": "Sees better when the lamp goes out."
  },
  {
   "id": "ShadowDancer",
-  "name": "Shadow Dancer",
+  "name": "Night Dancer",
   "nameKey": "adventurer_shadow_dancer_name",
   "descKey": "adventurer_shadow_dancer_description",
   "image": "unit_shadow_dancer",
@@ -2388,11 +2388,11 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.01,
   "tier": 4,
-  "desc": "Uses darkness as his hideout, and strike enemies when they least expect it."
+  "desc": "Moves through the dark as if it were music."
  },
  {
   "id": "SilverTongue",
-  "name": "Silver Tongue",
+  "name": "Smooth Talker",
   "nameKey": "adventurer_silver_tongue_name",
   "descKey": "adventurer_silver_tongue_description",
   "image": "unit_silver_tongue",
@@ -2414,11 +2414,11 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_I",
   "tier": 4,
-  "desc": "A persuasive manipulator who bends hearts and minds, able to inspire his allies and push them over their limits."
+  "desc": "Can cheer up a wet, lost and hungry team in one minute."
  },
  {
   "id": "Skeleton",
-  "name": "Skeleton",
+  "name": "Stick Figure",
   "nameKey": "summoned_skeleton_name",
   "descKey": "summoned_skeleton_description",
   "image": "unit_skeleton",
@@ -2437,11 +2437,11 @@
   "nextClasses": [],
   "threat": 2,
   "summonedMinion": true,
-  "desc": "A reanimated skeleton. It feels no pain, so physical damage is less effective."
+  "desc": "A simple drawing with a simple wish: to help. It fades fast."
  },
  {
   "id": "SpireAcolyte",
-  "name": "Spire Acolyte",
+  "name": "Map Agent",
   "nameKey": "adventurer_spire_acolyte_name",
   "descKey": "adventurer_spire_acolyte_description",
   "image": "unit_spire_acolyte",
@@ -2463,11 +2463,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 6,
-  "desc": "Acolytes, as full-fledged members of the Spire, have mastered the organization's secret technique. They are pivotal agents dispatched across the Realms, ensuring no target is beyond the reach of the Spire."
+  "desc": "Knows which enemy is about to fall, and helps."
  },
  {
   "id": "SpireInitiate",
-  "name": "Spire Initiate",
+  "name": "Map Spy",
   "nameKey": "adventurer_spire_initiate_name",
   "descKey": "adventurer_spire_initiate_description",
   "image": "unit_spire_initiate",
@@ -2489,11 +2489,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 5,
-  "desc": "The Spire, an age-old clandestine organization, recruits only the realm's most skilled assassins. Its select few members wield profound influence over the political landscape of kingdoms, capable of eliminating virtually any target with a secretive technique known solely to them."
+  "desc": "Sells secret paths to people who pay, and closes them to people who do not."
  },
  {
   "id": "SpireLeader",
-  "name": "Spire Leader",
+  "name": "Spy Leader",
   "nameKey": "adventurer_spire_leader_name",
   "descKey": "adventurer_spire_leader_description",
   "image": "unit_spire_leader",
@@ -2515,11 +2515,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 7,
-  "desc": "Upon the passing of the former Spire leader, often under circumstances far from the natural, the most experienced Acolyte is entrusted with assuming their role, and the organization's deepest secrets are revealed to them. Deployed only for exceptionally difficult tasks, and throughout history, they have been credited with toppling rulers and deities alike."
+  "desc": "Runs a ring of spies from a table at the Tavern."
  },
  {
   "id": "SpireSage",
-  "name": "Spire Sage",
+  "name": "Spymaster",
   "nameKey": "adventurer_spire_sage_name",
   "descKey": "adventurer_spire_sage_description",
   "image": "unit_spire_sage",
@@ -2541,11 +2541,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 8,
-  "desc": "Spire Sages are those who advance the lethal techniques of the spire assassins. New Sages may not emerge for centuries, as the cynical resolve needed to pursue such knowledge is extremely uncommon."
+  "desc": "Ends fights nobody else knew had begun."
  },
  {
   "id": "SpiritEngraver",
-  "name": "Spirit Engraver",
+  "name": "Red Engraver",
   "nameKey": "adventurer_spirit_engraver_name",
   "descKey": "adventurer_spirit_engraver_description",
   "image": "unit_spirit_engraver",
@@ -2570,11 +2570,11 @@
    "prob": 1
   },
   "tier": 9,
-  "desc": "This one-of-a-kind assassin, gifted with unparalleled skill, can strike at the very essence of a being's consciousness, reaching beyond mere flesh. No living creature, mortal or divine, is safe from his dark art."
+  "desc": "Signs every fight with one thin red line."
  },
  {
   "id": "SpitfangRider",
-  "name": "Spitfang Rider",
+  "name": "Viper Rider",
   "nameKey": "adventurer_spitfang_rider_name",
   "descKey": "adventurer_spitfang_rider_description",
   "image": "unit_spitfang_rider",
@@ -2595,11 +2595,11 @@
   ],
   "endOfTurnAction": "RIDER_IV",
   "tier": 6,
-  "desc": "Displaying an incredible riding ability, Spitfang Riders managed to tame the fearsome Spitfang Snakes, a fearsome beast that can attack from a distance."
+  "desc": "Rides a giant snake from the Bramble Reach. Do not ask how it is fed."
  },
  {
   "id": "Sureshot",
-  "name": "Sureshot",
+  "name": "Quick Shot",
   "nameKey": "adventurer_sureshot_name",
   "descKey": "adventurer_sureshot_description",
   "image": "unit_sureshot",
@@ -2620,11 +2620,11 @@
   ],
   "alwaysHits": true,
   "tier": 4,
-  "desc": "A master of archery, a Sureshot with a good positioning can take out even small groups of enemies all by herself."
+  "desc": "Two arrows in the air before the first one lands."
  },
  {
   "id": "Tempest",
-  "name": "Tempest",
+  "name": "Arrow Storm",
   "nameKey": "adventurer_tempest_name",
   "descKey": "adventurer_tempest_description",
   "image": "unit_tempest",
@@ -2645,11 +2645,11 @@
   ],
   "alwaysHits": true,
   "tier": 7,
-  "desc": "Bane of invading armies, the Tempest will haul barrages of arrows shot with devastating strength and precision, singlehandedly defending strategic hideouts from entire regiments."
+  "desc": "The sky goes dark, then loud."
  },
  {
   "id": "Templar",
-  "name": "Templar",
+  "name": "Beacon Guard",
   "nameKey": "adventurer_templar_name",
   "descKey": "adventurer_templar_description",
   "image": "unit_templar",
@@ -2671,11 +2671,11 @@
   "threat": 2,
   "darknessReduction": 30,
   "tier": 6,
-  "desc": "Among the strongest crusaders of the Holy Temple, the Templar serves as a commander of the vanguard that enforces the law in undiscovered lands."
+  "desc": "Lights the way for the team and burns what waits in the dark."
  },
  {
   "id": "Thief",
-  "name": "Thief",
+  "name": "Pickpocket",
   "nameKey": "adventurer_thief_name",
   "descKey": "adventurer_thief_description",
   "image": "unit_thief",
@@ -2698,11 +2698,11 @@
   ],
   "saboteur": true,
   "tier": 2,
-  "desc": "A nimble outlaw whose skills are invaluable for detecting dangers well in advance."
+  "desc": "Opens locks, bags and traps with the same two fingers."
  },
  {
   "id": "Titan",
-  "name": "Titan",
+  "name": "Bastion",
   "nameKey": "adventurer_titan_name",
   "descKey": "adventurer_titan_description",
   "image": "unit_titan",
@@ -2723,11 +2723,11 @@
   ],
   "threat": 4,
   "tier": 7,
-  "desc": "An unbreakable warrior, renowned for traversing the chaos of battle unscathed. Whole armies have attempted, yet failed, to inflict even the slightest injury upon him."
+  "desc": "One person, as solid as a small fort."
  },
  {
   "id": "ToxicStalker",
-  "name": "Toxic Stalker",
+  "name": "Venom Archer",
   "nameKey": "adventurer_toxic_stalker_name",
   "descKey": "adventurer_toxic_stalker_description",
   "image": "unit_toxic_stalker",
@@ -2754,11 +2754,11 @@
    "prob": 0.4
   },
   "tier": 5,
-  "desc": "The Toxic Stalker has perfected her art of creating deadly toxins, and can severely disrupt the activity of unaware hostile entities."
+  "desc": "Keeps a small garden that no one else may touch."
  },
  {
   "id": "Trickster",
-  "name": "Trickster",
+  "name": "Street Actor",
   "nameKey": "adventurer_trickster_name",
   "descKey": "adventurer_trickster_description",
   "image": "unit_trickster",
@@ -2780,12 +2780,12 @@
   ],
   "saboteur": true,
   "tier": 3,
-  "desc": "A cunning rogue who thrives on deception, adept at distracting foes and seizing unexpected opportunities in the chaos of battle.",
+  "desc": "Plays a hero on stage. The island gave the part for real.",
   "endOfTurnAction": "SHIELD_INSPIRE_I"
  },
  {
   "id": "Tyrant",
-  "name": "Tyrant",
+  "name": "Ink Tyrant",
   "nameKey": "adventurer_tyrant_name",
   "descKey": "adventurer_tyrant_description",
   "image": "unit_tyrant",
@@ -2806,11 +2806,11 @@
   ],
   "threat": 2,
   "tier": 7,
-  "desc": "A leader capable of unspeakable evil, he stands as the unrivaled champion in realms where only the mightiest prevail."
+  "desc": "Monsters step out of the way of the ink. The team does too."
  },
  {
   "id": "Unchained",
-  "name": "Unchained",
+  "name": "Broken Seal",
   "nameKey": "adventurer_unchained_name",
   "descKey": "adventurer_unchained_description",
   "image": "unit_unchained",
@@ -2830,11 +2830,11 @@
    "Demon"
   ],
   "tier": 5,
-  "desc": "Most of those who aspire to become a Lich through the forgotten rituals realize too late they cannot pay the price required. The necromancer who begs for the release of death is confronted with a grim offer: his mortal body as an instrument for the entities he communed with."
+  "desc": "Opened a sealed book. Something in it said thank you."
  },
  {
   "id": "UndyingBastion",
-  "name": "Undying Bastion",
+  "name": "Great Bastion",
   "nameKey": "adventurer_undying_bastion_name",
   "descKey": "adventurer_undying_bastion_description",
   "image": "unit_undying_bastion",
@@ -2855,11 +2855,11 @@
   ],
   "threat": 4,
   "tier": 8,
-  "desc": "A walking, impenetrable fortress clad in unbreakable battle gear. Deployed in epic battles to stabilize the frontline on newly conquered lands, he is able to withstand a full charge from opposing armies alone."
+  "desc": "Has been knocked down a hundred times and never once stayed down."
  },
  {
   "id": "Warrior",
-  "name": "Warrior",
+  "name": "Swordhand",
   "nameKey": "adventurer_warrior_name",
   "descKey": "adventurer_warrior_description",
   "image": "unit_warrior",
@@ -2882,11 +2882,11 @@
   ],
   "threat": 2,
   "tier": 2,
-  "desc": "An infantry unit with some experience in the battlefield. Warriors constitutes the bulk of regular armies."
+  "desc": "Traded the spade for a real sword. Learns fast because the island gives no second lesson."
  },
  {
   "id": "Whisper",
-  "name": "Whisper",
+  "name": "Nameless Spy",
   "nameKey": "adventurer_whisper_name",
   "descKey": "adventurer_whisper_description",
   "image": "unit_whisper",
@@ -2906,11 +2906,11 @@
   "saboteur": true,
   "flatDodgeChance": 0.1,
   "tier": 9,
-  "desc": "Mythological beings from whom the Spire assassins appear to draw their powers, they exist on the boundary between realms, slaying their prey through mysterious means."
+  "desc": "Asked to be left off every list. The guild agreed, quickly."
  },
  {
   "id": "WhiteArchmage",
-  "name": "White Archmage",
+  "name": "Senior Healer",
   "nameKey": "adventurer_white_archmage_name",
   "descKey": "adventurer_white_archmage_description",
   "image": "unit_white_archmage",
@@ -2932,11 +2932,11 @@
   "healer": true,
   "cleanser": true,
   "tier": 5,
-  "desc": "Only the most experienced mages are given the title of Archmage. With their exceptional mastery of white magic, White Archmages are strategic units that can turn the tides of a battle."
+  "desc": "Wounds close before anyone has time to complain."
  },
  {
   "id": "WhiteElder",
-  "name": "White Elder",
+  "name": "Elder Healer",
   "nameKey": "adventurer_white_elder_name",
   "descKey": "adventurer_white_elder_description",
   "image": "unit_white_elder",
@@ -2958,11 +2958,11 @@
   "healer": true,
   "cleanser": true,
   "tier": 6,
-  "desc": "Elders are mages regarded as masters of their art, keepers of dangerous secrets and wise enough to keep them as such. White elders unleash an unending stream of healing, making any frontline extremely resilient."
+  "desc": "Has healed three guilds, two crews and one very surprised monster."
  },
  {
   "id": "WhiteMage",
-  "name": "White mage",
+  "name": "Field Healer",
   "nameKey": "adventurer_white_mage_name",
   "descKey": "adventurer_white_mage_description",
   "image": "unit_white_mage",
@@ -2983,11 +2983,11 @@
   ],
   "healer": true,
   "tier": 4,
-  "desc": "Widely used in the ranks of any army, white mages divisions provide reliable healing from the backlines to the most exposed soldiers."
+  "desc": "Heals the whole team in the middle of the fight."
  },
  {
   "id": "WolfRider",
-  "name": "Wolf Rider",
+  "name": "Wolf Scout",
   "nameKey": "adventurer_wolf_rider_name",
   "descKey": "adventurer_wolf_rider_description",
   "image": "unit_wolf_rider",
@@ -3008,11 +3008,11 @@
   ],
   "endOfTurnAction": "RIDER_II",
   "tier": 4,
-  "desc": "Not indicated for beginner riders, wolves provide a formidable companion that can viciously bite enemies already overwhelmed by arrows."
+  "desc": "Found a wolf pup that someone had only half drawn. It grew up well."
  },
  {
   "id": "WorgRider",
-  "name": "Worg Rider",
+  "name": "Dire Wolf Scout",
   "nameKey": "adventurer_worg_rider_name",
   "descKey": "adventurer_worg_rider_description",
   "image": "unit_worg_rider",
@@ -3033,11 +3033,11 @@
   ],
   "endOfTurnAction": "RIDER_III",
   "tier": 5,
-  "desc": "An extremely vicious beast, the worg will tear apart the flesh of its enemies while his rider shoots with deadly aim."
+  "desc": "The wolf now chooses the road. The rider agrees."
  },
  {
   "id": "WoundsWeaver",
-  "name": "Wounds Weaver",
+  "name": "Red Weaver",
   "nameKey": "adventurer_wounds_weaver_name",
   "descKey": "adventurer_wounds_weaver_description",
   "image": "unit_wound_weaver",
@@ -3064,11 +3064,11 @@
    "prob": 1
   },
   "tier": 7,
-  "desc": "Unparalleled in the knowledge of anatomy, his enemies are a living canvas to him. While victim's realization rises with each stroke, his art comes to life while life comes to an end."
+  "desc": "Each cut leads to the next, like thread through cloth."
  },
  {
   "id": "Wraith",
-  "name": "Wraith",
+  "name": "Grey Archer",
   "nameKey": "adventurer_wraith_name",
   "descKey": "adventurer_wraith_description",
   "image": "unit_wraith",
@@ -3097,11 +3097,11 @@
    "prob": 0.4
   },
   "tier": 8,
-  "desc": "Gradually altered by constant exposure to various toxins, she has developed complete immunity to poison. This venomous demon slips through enemy towns under cover of night, hidden in shadows, leaving soldiers helpless before the coming invasion."
+  "desc": "Has worked with poison so long that it no longer has any effect."
  },
  {
   "id": "WyrmRider",
-  "name": "Wyrm Rider",
+  "name": "Sky Drake Rider",
   "nameKey": "adventurer_wyrm_rider_name",
   "descKey": "adventurer_wyrm_rider_description",
   "image": "unit_wyrm_rider",
@@ -3120,11 +3120,11 @@
   "nextClasses": [],
   "endOfTurnAction": "RIDER_VII",
   "tier": 9,
-  "desc": "Wyrms are colossal, legendary creatures famed for the chaos they unleash in myths and folklore. These magical beasts possess elemental breath powerful enough to level entire towns, which led to them being relentlessly hunted in centuries past. No human has ever been known to ride a wyrm—except, perhaps, in the tales told by bards."
+  "desc": "From up here the whole island fits on one page."
  },
  {
   "id": "Zombie",
-  "name": "Zombie",
+  "name": "Scribble",
   "nameKey": "summoned_zombie_name",
   "descKey": "summoned_zombie_description",
   "image": "unit_zombie",
@@ -3142,11 +3142,11 @@
   "potionDrinker": "NONE",
   "nextClasses": [],
   "summonedMinion": true,
-  "desc": "A reanimated zombie. It feels no pain, so physical damage is less effective."
+  "desc": "A few quick lines that stood up. It fades fast."
  },
  {
   "id": "Elementalist",
-  "name": "Elementalist",
+  "name": "Weather Student",
   "nameKey": "adventurer_elementalist_name",
   "descKey": "adventurer_elementalist_description",
   "image": "unit_elementalist",
@@ -3166,11 +3166,11 @@
    "ElementalAdept"
   ],
   "tier": 3,
-  "desc": "A student of the Laroxian schools who keeps every element side by side (fire, frost, lightning and earth) instead of narrowing down to one like the Fire Wizard does, trading raw power for versatility. The choice comes at tier 6."
+  "desc": "Keeps a weather diary. The weather has started to write back."
  },
  {
   "id": "ElementalAdept",
-  "name": "Elemental Adept",
+  "name": "Weather Reader",
   "nameKey": "adventurer_elemental_adept_name",
   "descKey": "adventurer_elemental_adept_description",
   "image": "unit_elemental_adept",
@@ -3190,11 +3190,11 @@
    "ElementalMagus"
   ],
   "tier": 4,
-  "desc": "Trained by the Wizards of Larox, this caster weaves the elements into a single, unstable bolt."
+  "desc": "Knows when it will rain, snow or burn."
  },
  {
   "id": "ElementalMagus",
-  "name": "Elemental Magus",
+  "name": "Weather Mage",
   "nameKey": "adventurer_elemental_magus_name",
   "descKey": "adventurer_elemental_magus_description",
   "image": "unit_elemental_magus",
@@ -3217,11 +3217,11 @@
    "RedElder"
   ],
   "tier": 5,
-  "desc": "A master of the raw elements, ready to devote the rest of a lifetime to one of them."
+  "desc": "Has stopped guessing the weather and started choosing it."
  },
  {
   "id": "Cryomancer",
-  "name": "Cryomancer",
+  "name": "Frost Mage",
   "nameKey": "adventurer_cryomancer_name",
   "descKey": "adventurer_cryomancer_description",
   "image": "unit_cryomancer",
@@ -3241,12 +3241,12 @@
    "FrostElder"
   ],
   "tier": 6,
-  "desc": "Winter itself answers this caster. Frozen enemies cannot dodge, fall from the sky and shatter under every blow.",
+  "desc": "Brings winter to places that have never seen snow.",
   "shatter": 0.2
  },
  {
   "id": "FrostElder",
-  "name": "Frost Elder",
+  "name": "Snow Elder",
   "nameKey": "adventurer_frost_elder_name",
   "descKey": "adventurer_frost_elder_description",
   "image": "unit_frost_elder",
@@ -3266,12 +3266,12 @@
    "GlacialElder"
   ],
   "tier": 7,
-  "desc": "Winter itself answers this caster. Frozen enemies cannot dodge, fall from the sky and shatter under every blow.",
+  "desc": "Frozen enemies break more easily. This mage finds that useful.",
   "shatter": 0.2
  },
  {
   "id": "GlacialElder",
-  "name": "Glacial Elder",
+  "name": "Glacier Elder",
   "nameKey": "adventurer_glacial_elder_name",
   "descKey": "adventurer_glacial_elder_description",
   "image": "unit_glacial_elder",
@@ -3291,13 +3291,13 @@
    "FrostSovereign"
   ],
   "tier": 8,
-  "desc": "Winter itself answers this caster. Frozen enemies cannot dodge, fall from the sky and shatter under every blow.",
+  "desc": "Slow, quiet and impossible to stop.",
   "spellAmp": 1.25,
   "shatter": 0.35
  },
  {
   "id": "FrostSovereign",
-  "name": "Frost Sovereign",
+  "name": "Winter Ruler",
   "nameKey": "adventurer_frost_sovereign_name",
   "descKey": "adventurer_frost_sovereign_description",
   "image": "unit_frost_sovereign",
@@ -3315,13 +3315,13 @@
   "potionDrinker": "MAGE",
   "nextClasses": [],
   "tier": 9,
-  "desc": "Winter itself answers this caster. Frozen enemies cannot dodge, fall from the sky and shatter under every blow.",
+  "desc": "Where this mage walks, the map is white again, but only with snow.",
   "spellAmp": 1.5,
   "shatter": 0.35
  },
  {
   "id": "Stormcaller",
-  "name": "Stormcaller",
+  "name": "Storm Mage",
   "nameKey": "adventurer_stormcaller_name",
   "descKey": "adventurer_stormcaller_description",
   "image": "unit_stormcaller",
@@ -3341,7 +3341,7 @@
    "ThunderElder"
   ],
   "tier": 6,
-  "desc": "Lightning leaps from one foe to the next at this caster's command, leaving the survivors stunned.",
+  "desc": "Lightning strikes twice when it is asked politely.",
   "staticChain": 0.35
  },
  {
@@ -3366,7 +3366,7 @@
    "TempestElder"
   ],
   "tier": 7,
-  "desc": "Lightning leaps from one foe to the next at this caster's command, leaving the survivors stunned.",
+  "desc": "Speaks once. The sky repeats it.",
   "staticChain": 0.35
  },
  {
@@ -3391,13 +3391,13 @@
    "StormSovereign"
   ],
   "tier": 8,
-  "desc": "Lightning leaps from one foe to the next at this caster's command, leaving the survivors stunned.",
+  "desc": "One bolt, three enemies, no apologies.",
   "spellAmp": 1.25,
   "staticChain": 0.5
  },
  {
   "id": "StormSovereign",
-  "name": "Storm Sovereign",
+  "name": "Storm Ruler",
   "nameKey": "adventurer_storm_sovereign_name",
   "descKey": "adventurer_storm_sovereign_description",
   "image": "unit_storm_sovereign",
@@ -3415,13 +3415,13 @@
   "potionDrinker": "MAGE",
   "nextClasses": [],
   "tier": 9,
-  "desc": "Lightning leaps from one foe to the next at this caster's command, leaving the survivors stunned.",
+  "desc": "The storm took one look and bowed.",
   "spellAmp": 1.5,
   "staticChain": 0.5
  },
  {
   "id": "Geomancer",
-  "name": "Geomancer",
+  "name": "Stone Mage",
   "nameKey": "adventurer_geomancer_name",
   "descKey": "adventurer_geomancer_description",
   "image": "unit_geomancer",
@@ -3441,12 +3441,12 @@
    "StoneElder"
   ],
   "tier": 6,
-  "desc": "A caster as sturdy as the mountains, shielding allies with stone while the ground swallows the enemy.",
+  "desc": "Asks the ground for help, and the ground stands up.",
   "endOfTurnAction": "SHIELD_STONE_I"
  },
  {
   "id": "StoneElder",
-  "name": "Stone Elder",
+  "name": "Boulder Elder",
   "nameKey": "adventurer_stone_elder_name",
   "descKey": "adventurer_stone_elder_description",
   "image": "unit_stone_elder",
@@ -3466,12 +3466,12 @@
    "MountainElder"
   ],
   "tier": 7,
-  "desc": "A caster as sturdy as the mountains, shielding allies with stone while the ground swallows the enemy.",
+  "desc": "Gives every friend a thin coat of stone.",
   "endOfTurnAction": "SHIELD_STONE_I"
  },
  {
   "id": "MountainElder",
-  "name": "Mountain Elder",
+  "name": "Cliff Elder",
   "nameKey": "adventurer_mountain_elder_name",
   "descKey": "adventurer_mountain_elder_description",
   "image": "unit_mountain_elder",
@@ -3491,13 +3491,13 @@
    "EarthSovereign"
   ],
   "tier": 8,
-  "desc": "A caster as sturdy as the mountains, shielding allies with stone while the ground swallows the enemy.",
+  "desc": "Has moved two mountains. One of them by accident.",
   "spellAmp": 1.25,
   "endOfTurnAction": "SHIELD_STONE_II"
  },
  {
   "id": "EarthSovereign",
-  "name": "Earth Sovereign",
+  "name": "Mountain Ruler",
   "nameKey": "adventurer_earth_sovereign_name",
   "descKey": "adventurer_earth_sovereign_description",
   "image": "unit_earth_sovereign",
@@ -3515,13 +3515,13 @@
   "potionDrinker": "MAGE",
   "nextClasses": [],
   "tier": 9,
-  "desc": "A caster as sturdy as the mountains, shielding allies with stone while the ground swallows the enemy.",
+  "desc": "Draws the mountains first, then tells the ground to follow.",
   "spellAmp": 1.5,
   "endOfTurnAction": "SHIELD_STONE_II"
  },
  {
   "id": "Cleaver",
-  "name": "Cleaver",
+  "name": "Woodcutter",
   "nameKey": "adventurer_cleaver_name",
   "descKey": "adventurer_cleaver_description",
   "image": "unit_cleaver",
@@ -3542,14 +3542,14 @@
   ],
   "threat": 3,
   "tier": 3,
-  "desc": "A young soldier who swings a two-handed sword in wide arcs, catching whoever stands too close.",
+  "desc": "One wide swing, two fallen trees. It works on monsters too.",
   "counterattack": 0.3,
   "staticChain": 0.3,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Reaver",
-  "name": "Reaver",
+  "name": "Axeman",
   "nameKey": "adventurer_reaver_name",
   "descKey": "adventurer_reaver_description",
   "image": "unit_reaver",
@@ -3571,13 +3571,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 4,
-  "desc": "A scarred veteran who has learned that one swing can settle two arguments.",
+  "desc": "The axe got bigger. So did the swing.",
   "staticChain": 0.35,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Ravager",
-  "name": "Ravager",
+  "name": "Treefeller",
   "nameKey": "adventurer_ravager_name",
   "descKey": "adventurer_ravager_description",
   "image": "unit_ravager",
@@ -3599,13 +3599,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 5,
-  "desc": "Heavier armor and a notched blade turn every advance into a threat to the whole front line.",
+  "desc": "Clears a path through forests that were never drawn in full.",
   "staticChain": 0.4,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Warbringer",
-  "name": "Warbringer",
+  "name": "Ridgebreaker",
   "nameKey": "adventurer_warbringer_name",
   "descKey": "adventurer_warbringer_description",
   "image": "unit_warbringer",
@@ -3627,13 +3627,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 6,
-  "desc": "Where the Warbringer walks, enemy formations break apart.",
+  "desc": "Breaks the high ground instead of climbing it.",
   "staticChain": 0.45,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Warlord",
-  "name": "Warlord",
+  "name": "Hillsplitter",
   "nameKey": "adventurer_warlord_name",
   "descKey": "adventurer_warlord_description",
   "image": "unit_warlord",
@@ -3655,13 +3655,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 7,
-  "desc": "A commander who leads from the middle of the enemy ranks.",
+  "desc": "Two new valleys on the map are this fighter's fault.",
   "staticChain": 0.5,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Dreadbreaker",
-  "name": "Dreadbreaker",
+  "name": "Mountain Splitter",
   "nameKey": "adventurer_dreadbreaker_name",
   "descKey": "adventurer_dreadbreaker_description",
   "image": "unit_dreadbreaker",
@@ -3683,13 +3683,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 8,
-  "desc": "Clad in black steel, he breaks shields and courage with the same blow.",
+  "desc": "Mapmakers now wait for this fighter to finish before they draw.",
   "staticChain": 0.55,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Worldsplitter",
-  "name": "Worldsplitter",
+  "name": "Worldcutter",
   "nameKey": "adventurer_worldsplitter_name",
   "descKey": "adventurer_worldsplitter_description",
   "image": "unit_worldsplitter",
@@ -3709,13 +3709,13 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 9,
-  "desc": "His blade glows with the heat of a hundred battles and cleaves the ground itself.",
+  "desc": "One swing reaches from edge to edge of the page.",
   "staticChain": 0.6,
   "chainKey": "CLEAVE"
  },
  {
   "id": "Votary",
-  "name": "Votary",
+  "name": "Hymn Reader",
   "nameKey": "adventurer_votary_name",
   "descKey": "adventurer_votary_description",
   "image": "unit_votary",
@@ -3736,12 +3736,12 @@
   ],
   "healer": true,
   "tier": 3,
-  "desc": "A humble novice whose small bell reminds the party that someone is praying for them.",
+  "desc": "Reads old hymns that make tired people stand up straight.",
   "manaBonus": 6
  },
  {
   "id": "Chanter",
-  "name": "Chanter",
+  "name": "Hymn Singer",
   "nameKey": "adventurer_chanter_name",
   "descKey": "adventurer_chanter_description",
   "image": "unit_chanter",
@@ -3762,12 +3762,12 @@
   ],
   "healer": true,
   "tier": 4,
-  "desc": "Her song carries across the battlefield and lifts tired arms.",
+  "desc": "The hymn is short, so the whole team learns it.",
   "manaBonus": 6
  },
  {
   "id": "Oracle",
-  "name": "Oracle",
+  "name": "Dawn Speaker",
   "nameKey": "adventurer_oracle_name",
   "descKey": "adventurer_oracle_description",
   "image": "unit_oracle",
@@ -3789,12 +3789,12 @@
   "healer": true,
   "cleanser": true,
   "tier": 5,
-  "desc": "Blindfolded, she sees the moment an ally is about to strike.",
+  "desc": "Promises that morning will come. So far this has been correct.",
   "manaBonus": 6
  },
  {
   "id": "Hierophant",
-  "name": "Hierophant",
+  "name": "Dawn Priest",
   "nameKey": "adventurer_hierophant_name",
   "descKey": "adventurer_hierophant_description",
   "image": "unit_hierophant",
@@ -3816,12 +3816,12 @@
   "healer": true,
   "cleanser": true,
   "tier": 6,
-  "desc": "Keeper of the old litanies, he reads them aloud while steel rings around him.",
+  "desc": "Two friends feel braver after every verse.",
   "manaBonus": 6
  },
  {
   "id": "Exarch",
-  "name": "Exarch",
+  "name": "Dawn Elder",
   "nameKey": "adventurer_exarch_name",
   "descKey": "adventurer_exarch_description",
   "image": "unit_exarch",
@@ -3843,12 +3843,12 @@
   "healer": true,
   "cleanser": true,
   "tier": 7,
-  "desc": "The smoke of her censer wraps the whole company in resolve.",
+  "desc": "Speaks softly, and the fog moves back a little.",
   "manaBonus": 6
  },
  {
   "id": "Saint",
-  "name": "Saint",
+  "name": "Dawn Saint",
   "nameKey": "adventurer_saint_name",
   "descKey": "adventurer_saint_description",
   "image": "unit_saint",
@@ -3870,12 +3870,12 @@
   "healer": true,
   "cleanser": true,
   "tier": 8,
-  "desc": "Those who stand near the Saint find they can still fight.",
+  "desc": "Everyone who hears the hymn fights as if it were the first day.",
   "manaBonus": 6
  },
  {
   "id": "Lightbringer",
-  "name": "Lightbringer",
+  "name": "First Dawn",
   "nameKey": "adventurer_lightbringer_name",
   "descKey": "adventurer_lightbringer_description",
   "image": "unit_lightbringer",
@@ -3895,12 +3895,12 @@
   "healer": true,
   "cleanser": true,
   "tier": 9,
-  "desc": "A radiant lantern that turns a retreat back into an assault.",
+  "desc": "The island had no sunrise until someone remembered how it looked.",
   "manaBonus": 6
  },
  {
   "id": "Tamer",
-  "name": "Tamer",
+  "name": "Dog Handler",
   "nameKey": "adventurer_tamer_name",
   "descKey": "adventurer_tamer_description",
   "image": "unit_tamer",
@@ -3921,12 +3921,12 @@
   ],
   "endOfTurnAction": "BEAST_I",
   "tier": 3,
-  "desc": "A young hunter whose first whistle brought a loyal hound out of the woods.",
+  "desc": "The dog does half the work and gets half the pay.",
   "companion": "unit_beast_hound"
  },
  {
   "id": "Falconer",
-  "name": "Falconer",
+  "name": "Hound Master",
   "nameKey": "adventurer_falconer_name",
   "descKey": "adventurer_falconer_description",
   "image": "unit_falconer",
@@ -3947,12 +3947,12 @@
   ],
   "endOfTurnAction": "BEAST_II",
   "tier": 4,
-  "desc": "Keeps a hawk on the glove and a hound at the heel.",
+  "desc": "The dog learned to track by smell across blank ground.",
   "companion": "unit_beast_hound"
  },
  {
   "id": "Beastmaster",
-  "name": "Beastmaster",
+  "name": "Lynx Friend",
   "nameKey": "adventurer_beastmaster_name",
   "descKey": "adventurer_beastmaster_description",
   "image": "unit_beastmaster",
@@ -3973,12 +3973,12 @@
   ],
   "endOfTurnAction": "BEAST_III",
   "tier": 5,
-  "desc": "A spotted lynx now hunts beside her and waits for her signal.",
+  "desc": "Shared a fish with a lynx. The lynx decided to stay.",
   "companion": "unit_beast_lynx"
  },
  {
   "id": "Beastlord",
-  "name": "Beastlord",
+  "name": "Lynx Master",
   "nameKey": "adventurer_beastlord_name",
   "descKey": "adventurer_beastlord_description",
   "image": "unit_beastlord",
@@ -3999,12 +3999,12 @@
   ],
   "endOfTurnAction": "BEAST_IV",
   "tier": 6,
-  "desc": "Crowned with antlers, she speaks to beasts as equals.",
+  "desc": "The lynx throws things now. No one taught it that.",
   "companion": "unit_beast_lynx"
  },
  {
   "id": "Warden",
-  "name": "Warden",
+  "name": "Bear Friend",
   "nameKey": "adventurer_warden_name",
   "descKey": "adventurer_warden_description",
   "image": "unit_warden",
@@ -4025,12 +4025,12 @@
   ],
   "endOfTurnAction": "BEAST_V",
   "tier": 7,
-  "desc": "The great bear carries her supplies and guards her flank.",
+  "desc": "Woke a sleeping bear and apologized. It worked.",
   "companion": "unit_beast_bear"
  },
  {
   "id": "PrimalWarden",
-  "name": "Primal Warden",
+  "name": "Bear Master",
   "nameKey": "adventurer_primal_warden_name",
   "descKey": "adventurer_primal_warden_description",
   "image": "unit_primal_warden",
@@ -4051,12 +4051,12 @@
   ],
   "endOfTurnAction": "BEAST_VI",
   "tier": 8,
-  "desc": "Leaf and bark armor her, and the forest seems to move when she does.",
+  "desc": "The bear sleeps in the Quarters. No one has complained to its face.",
   "companion": "unit_beast_bear"
  },
  {
   "id": "Wildheart",
-  "name": "Wildheart",
+  "name": "Heart of the Wild",
   "nameKey": "adventurer_wildheart_name",
   "descKey": "adventurer_wildheart_description",
   "image": "unit_wildheart",
@@ -4075,12 +4075,12 @@
   "nextClasses": [],
   "endOfTurnAction": "BEAST_VII",
   "tier": 9,
-  "desc": "The wild itself answers her call.",
+  "desc": "When this archer whistles, half the forest stands up.",
   "companion": "unit_beast_bear"
  },
  {
   "id": "Banneret",
-  "name": "Banneret",
+  "name": "Flag Bearer",
   "nameKey": "adventurer_banneret_name",
   "descKey": "adventurer_banneret_description",
   "image": "unit_banneret",
@@ -4102,12 +4102,12 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 4,
-  "desc": "A guard who carries a small pennant and never lets it touch the ground.",
+  "desc": "Carries the guild flag so the team always knows where to stand.",
   "manaBonus": 6
  },
  {
   "id": "StandardBearer",
-  "name": "Standard Bearer",
+  "name": "Standard Guard",
   "nameKey": "adventurer_standard_bearer_name",
   "descKey": "adventurer_standard_bearer_description",
   "image": "unit_standard_bearer",
@@ -4129,12 +4129,12 @@
   "threat": 3,
   "counterattack": 0.3,
   "tier": 5,
-  "desc": "The tall war banner tells the company where to stand.",
+  "desc": "Where the flag stands, the line holds.",
   "manaBonus": 6
  },
  {
   "id": "Vanguard",
-  "name": "Vanguard",
+  "name": "Frontliner",
   "nameKey": "adventurer_vanguard_name",
   "descKey": "adventurer_vanguard_description",
   "image": "unit_vanguard",
@@ -4156,12 +4156,12 @@
   "threat": 3,
   "counterattack": 0.45,
   "tier": 6,
-  "desc": "First into the breach, shield raised for those behind.",
+  "desc": "First through every door, last to step back.",
   "manaBonus": 6
  },
  {
   "id": "WarMarshal",
-  "name": "War Marshal",
+  "name": "Field Marshal",
   "nameKey": "adventurer_war_marshal_name",
   "descKey": "adventurer_war_marshal_description",
   "image": "unit_war_marshal",
@@ -4183,7 +4183,7 @@
   "threat": 3,
   "counterattack": 0.6,
   "tier": 7,
-  "desc": "A seasoned officer who places himself between the enemy and the wounded.",
+  "desc": "Reads a fight the way others read a map.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -4193,7 +4193,7 @@
  },
  {
   "id": "HighMarshal",
-  "name": "High Marshal",
+  "name": "Grand Marshal",
   "nameKey": "adventurer_high_marshal_name",
   "descKey": "adventurer_high_marshal_description",
   "image": "unit_high_marshal",
@@ -4220,7 +4220,7 @@
    "prob": 0.15
   },
   "tier": 8,
-  "desc": "Two banners and a long cloak mark the marshal no enemy gets past.",
+  "desc": "Can protect half the team with one raised hand.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -4230,7 +4230,7 @@
  },
  {
   "id": "Warcrown",
-  "name": "Warcrown",
+  "name": "Flag of the King",
   "nameKey": "adventurer_warcrown_name",
   "descKey": "adventurer_warcrown_description",
   "image": "unit_warcrown",
@@ -4255,7 +4255,7 @@
    "prob": 0.3
   },
   "tier": 9,
-  "desc": "Crowned in gold, his standard alone holds the line.",
+  "desc": "The flag was torn, burned and lost. This fighter became the flag.",
   "onTargetHit": {
    "type": "TAUNT",
    "turns": 1,
@@ -4265,7 +4265,7 @@
  },
  {
   "id": "Sniper",
-  "name": "Sniper",
+  "name": "Far Shot",
   "nameKey": "adventurer_sniper_name",
   "descKey": "adventurer_sniper_description",
   "image": "unit_sniper",
@@ -4286,11 +4286,11 @@
   ],
   "alwaysHits": true,
   "tier": 4,
-  "desc": "Waits, breathes, and puts a single arrow where it matters."
+  "desc": "One arrow, one breath, one hit."
  },
  {
   "id": "Longshot",
-  "name": "Longshot",
+  "name": "Cliff Shooter",
   "nameKey": "adventurer_longshot_name",
   "descKey": "adventurer_longshot_description",
   "image": "unit_longshot",
@@ -4311,11 +4311,11 @@
   ],
   "alwaysHits": true,
   "tier": 5,
-  "desc": "Distance stopped being a problem long ago."
+  "desc": "Waits on a high rock for hours and calls it a rest."
  },
  {
   "id": "Deadeye",
-  "name": "Deadeye",
+  "name": "Perfect Eye",
   "nameKey": "adventurer_deadeye_name",
   "descKey": "adventurer_deadeye_description",
   "image": "unit_deadeye",
@@ -4336,11 +4336,11 @@
   ],
   "alwaysHits": true,
   "tier": 6,
-  "desc": "One eye closed, one arrow, no second try needed."
+  "desc": "Has never needed a second arrow for the same target."
  },
  {
   "id": "Hawkeye",
-  "name": "Hawkeye",
+  "name": "Falcon Eye",
   "nameKey": "adventurer_hawkeye_name",
   "descKey": "adventurer_hawkeye_description",
   "image": "unit_hawkeye",
@@ -4361,11 +4361,11 @@
   ],
   "alwaysHits": true,
   "tier": 7,
-  "desc": "Sees the gap in the armor before the enemy knows it is there."
+  "desc": "Can count the legs of a spider across the valley."
  },
  {
   "id": "Farstrider",
-  "name": "Farstrider",
+  "name": "Horizon Shooter",
   "nameKey": "adventurer_farstrider_name",
   "descKey": "adventurer_farstrider_description",
   "image": "unit_farstrider",
@@ -4386,11 +4386,11 @@
   ],
   "alwaysHits": true,
   "tier": 8,
-  "desc": "Has hunted across every horizon and missed on none."
+  "desc": "Shoots at things the rest of the team has not reached yet."
  },
  {
   "id": "Starpiercer",
-  "name": "Starpiercer",
+  "name": "Star Shooter",
   "nameKey": "adventurer_starpiercer_name",
   "descKey": "adventurer_starpiercer_description",
   "image": "unit_starpiercer",
@@ -4409,11 +4409,11 @@
   "nextClasses": [],
   "alwaysHits": true,
   "tier": 9,
-  "desc": "Her arrow flies like a falling star."
+  "desc": "One star is missing from the sky. This archer will not talk about it."
  },
  {
   "id": "MirageBlade",
-  "name": "Mirage Blade",
+  "name": "Mirror Blade",
   "nameKey": "adventurer_mirage_blade_name",
   "descKey": "adventurer_mirage_blade_description",
   "image": "unit_mirage_blade",
@@ -4436,12 +4436,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.01,
   "tier": 4,
-  "desc": "His blade leaves a second, fainter cut a heartbeat later.",
+  "desc": "Found a mirror in the ruins. The reflection drew its own knife.",
   "mirage": 0.05
  },
  {
   "id": "Phantom",
-  "name": "Phantom",
+  "name": "Mirror Walker",
   "nameKey": "adventurer_phantom_name",
   "descKey": "adventurer_phantom_description",
   "image": "unit_phantom",
@@ -4464,12 +4464,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.01,
   "tier": 5,
-  "desc": "Enemies are never sure which of him they saw.",
+  "desc": "Attacks once. The mirror attacks again.",
   "mirage": 0.08
  },
  {
   "id": "Twinshade",
-  "name": "Twinshade",
+  "name": "Mirror Twin",
   "nameKey": "adventurer_twinshade_name",
   "descKey": "adventurer_twinshade_description",
   "image": "unit_twinshade",
@@ -4492,12 +4492,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.015,
   "tier": 6,
-  "desc": "A shadow twin strikes where he struck.",
+  "desc": "No one is sure which of the two joined the guild.",
   "mirage": 0.1
  },
  {
   "id": "Thousandfold",
-  "name": "Thousandfold",
+  "name": "Hundred Mirrors",
   "nameKey": "adventurer_thousandfold_name",
   "descKey": "adventurer_thousandfold_description",
   "image": "unit_thousandfold",
@@ -4520,12 +4520,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.015,
   "tier": 7,
-  "desc": "Surrounded by flickering blades that are not quite there.",
+  "desc": "A room full of enemies becomes a room full of reflections.",
   "mirage": 0.15
  },
  {
   "id": "VeilWalker",
-  "name": "Veil Walker",
+  "name": "Glass Walker",
   "nameKey": "adventurer_veil_walker_name",
   "descKey": "adventurer_veil_walker_description",
   "image": "unit_veil_walker",
@@ -4548,12 +4548,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.02,
   "tier": 8,
-  "desc": "Walks behind a veil where reflections have weight.",
+  "desc": "Steps out of any shiny surface, knife first.",
   "mirage": 0.18
  },
  {
   "id": "EternalEcho",
-  "name": "Eternal Echo",
+  "name": "Endless Mirror",
   "nameKey": "adventurer_eternal_echo_name",
   "descKey": "adventurer_eternal_echo_description",
   "image": "unit_eternal_echo",
@@ -4574,12 +4574,12 @@
   "nightVision": true,
   "darknessDamageAmplification": 0.02,
   "tier": 9,
-  "desc": "Every move he makes happens twice.",
+  "desc": "Two mirrors face each other, and the knife goes on forever.",
   "mirage": 0.2
  },
  {
   "id": "Bomber",
-  "name": "Bomber",
+  "name": "Powder Hand",
   "nameKey": "adventurer_bomber_name",
   "descKey": "adventurer_bomber_description",
   "image": "unit_bomber",
@@ -4601,12 +4601,12 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_I",
   "tier": 4,
-  "desc": "Carries more powder than sense, and shares both with friends.",
+  "desc": "Keeps powder in one pocket and lunch in the other. Mixed them up once.",
   "manaBonus": 6
  },
  {
   "id": "Powderwright",
-  "name": "Powderwright",
+  "name": "Powder Maker",
   "nameKey": "adventurer_powderwright_name",
   "descKey": "adventurer_powderwright_description",
   "image": "unit_powderwright",
@@ -4628,12 +4628,12 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_II",
   "tier": 5,
-  "desc": "Mixes his own charges and tests them on whoever is nearest.",
+  "desc": "Mixes a new powder every week. The Workshop has a new roof every week.",
   "manaBonus": 6
  },
  {
   "id": "Smokecaller",
-  "name": "Smokecaller",
+  "name": "Smoke Maker",
   "nameKey": "adventurer_smokecaller_name",
   "descKey": "adventurer_smokecaller_description",
   "image": "unit_smokecaller",
@@ -4655,12 +4655,12 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_INSPIRE_II",
   "tier": 6,
-  "desc": "His smoke pots choke the enemy while his friends press on.",
+  "desc": "Smoke for the enemy, cover for the team.",
   "manaBonus": 6
  },
  {
   "id": "Demolisher",
-  "name": "Demolisher",
+  "name": "Rockblaster",
   "nameKey": "adventurer_demolisher_name",
   "descKey": "adventurer_demolisher_description",
   "image": "unit_demolisher",
@@ -4682,12 +4682,12 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_I",
   "tier": 7,
-  "desc": "No wall and no formation survives a proper charge.",
+  "desc": "Opens blocked roads, blocked caves and blocked monsters.",
   "manaBonus": 6
  },
  {
   "id": "Blastmaster",
-  "name": "Blastmaster",
+  "name": "Blast Captain",
   "nameKey": "adventurer_blastmaster_name",
   "descKey": "adventurer_blastmaster_description",
   "image": "unit_blastmaster",
@@ -4709,12 +4709,12 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_I",
   "tier": 8,
-  "desc": "A master of fuses who never counts wrong.",
+  "desc": "Counts down from three, and sometimes reaches one.",
   "manaBonus": 6
  },
  {
   "id": "Havocmaker",
-  "name": "Havocmaker",
+  "name": "Thunder Captain",
   "nameKey": "adventurer_havocmaker_name",
   "descKey": "adventurer_havocmaker_description",
   "image": "unit_havocmaker",
@@ -4734,7 +4734,7 @@
   "saboteur": true,
   "endOfTurnAction": "SHIELD_EXALT_II",
   "tier": 9,
-  "desc": "Chaos follows him, and he keeps it in a satchel.",
+  "desc": "Sailors far out at sea think it is a storm.",
   "manaBonus": 6
  }
 ]

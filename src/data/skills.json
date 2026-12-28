@@ -13,7 +13,7 @@
   "ordinal": 1,
   "nameKey": "active_mighty_strike_name",
   "descKey": "active_mighty_strike_description",
-  "name": "Mighty Strike",
+  "name": "Hard Swing",
   "kind": "active",
   "switchCase": 2,
   "steps": [
@@ -31,14 +31,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy for 200% damage"
+  "desc": "Hits an enemy for 200% damage"
  },
  {
   "key": "ACTIVE_CRUSHING_STRIKE",
   "ordinal": 2,
   "nameKey": "active_crushing_strike_name",
   "descKey": "active_crushing_strike_description",
-  "name": "Crushing Strike",
+  "name": "Heavy Swing",
   "kind": "active",
   "switchCase": 3,
   "steps": [
@@ -56,14 +56,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy for 250% damage"
+  "desc": "Hits an enemy for 250% damage"
  },
  {
   "key": "ACTIVE_TAUNT_I",
   "ordinal": 3,
   "nameKey": "active_taunt_i_name",
   "descKey": "active_taunt_i_description",
-  "name": "Taunt",
+  "name": "Come Here",
   "kind": "active",
   "switchCase": 4,
   "steps": [
@@ -85,14 +85,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "TAUNTS an enemy for 2 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+  "desc": "TAUNTS an enemy for 2 turns, then hits it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
  },
  {
   "key": "ACTIVE_TAUNT_II",
   "ordinal": 4,
   "nameKey": "active_taunt_ii_name",
   "descKey": "active_taunt_ii_description",
-  "name": "Taunt II",
+  "name": "Come Here II",
   "kind": "active",
   "switchCase": 5,
   "steps": [
@@ -114,14 +114,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "TAUNTS an enemy for 4 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+  "desc": "TAUNTS an enemy for 4 turns, then hits it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
  },
  {
   "key": "ACTIVE_TAUNT_III",
   "ordinal": 5,
   "nameKey": "active_taunt_iii_name",
   "descKey": "active_taunt_iii_description",
-  "name": "Taunt III",
+  "name": "Come Here III",
   "kind": "active",
   "switchCase": 6,
   "steps": [
@@ -143,14 +143,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "TAUNTS an enemy for 8 turns, then strikes it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+  "desc": "TAUNTS an enemy for 8 turns, then hits it for 200% damage.\n\nTAUNT: the taunting unit is always chosen as target"
  },
  {
   "key": "ACTIVE_TAUNT_IV",
   "ordinal": 6,
   "nameKey": "active_taunt_iv_name",
   "descKey": "active_taunt_iv_description",
-  "name": "Taunt IV",
+  "name": "Come Here IV",
   "kind": "active",
   "switchCase": 7,
   "steps": [
@@ -172,14 +172,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "TAUNTS an enemy for 8 turns, then strikes it for 600% damage.\n\nTAUNT: the taunting unit is always chosen as target"
+  "desc": "TAUNTS an enemy for 8 turns, then hits it for 600% damage.\n\nTAUNT: the taunting unit is always chosen as target"
  },
  {
   "key": "ACTIVE_EN_GARDE",
   "ordinal": 7,
   "nameKey": "active_en_garde_name",
   "descKey": "active_en_garde_description",
-  "name": "En Garde",
+  "name": "Ready Stance",
   "kind": "active",
   "switchCase": 8,
   "steps": [
@@ -205,14 +205,14 @@
     "prob": 1
    }
   ],
-  "desc": "Gains DEFENSIVE STANCE, then strikes an enemy for 200% damage.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed"
+  "desc": "Gains READY STANCE, then strikes an enemy for 200% damage.\n\nREADY STANCE: the next time the unit would receive damage, it takes none and this effect is removed"
  },
  {
   "key": "ACTIVE_OVERWHELM",
   "ordinal": 8,
   "nameKey": "active_overwhelm_name",
   "descKey": "active_overwhelm_description",
-  "name": "Overwhelm",
+  "name": "Knock Down",
   "kind": "active",
   "switchCase": 9,
   "steps": [
@@ -234,14 +234,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy for 300% damage. Then, it has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Hits an enemy for 300% damage. Then, it has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_DECIMATE_I",
   "ordinal": 9,
   "nameKey": "active_decimate_i_name",
   "descKey": "active_decimate_i_description",
-  "name": "Decimate",
+  "name": "Sweep the Field",
   "kind": "active",
   "switchCase": 10,
   "steps": [
@@ -263,14 +263,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all enemies for 300% damage. Then, each has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Hits all enemies for 300% damage. Then, each has 70% chance of being STUNNED.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_DECIMATE_II",
   "ordinal": 10,
   "nameKey": "active_decimate_ii_name",
   "descKey": "active_decimate_ii_description",
-  "name": "Decimate II",
+  "name": "Sweep the Field II",
   "kind": "active",
   "switchCase": 11,
   "steps": [
@@ -292,14 +292,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all enemies for 300% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Hits all enemies for 300% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_DECIMATE_III",
   "ordinal": 11,
   "nameKey": "active_decimate_iii_name",
   "descKey": "active_decimate_iii_description",
-  "name": "Decimate III",
+  "name": "Sweep the Field III",
   "kind": "active",
   "switchCase": 12,
   "steps": [
@@ -321,14 +321,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all enemies for 400% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Hits all enemies for 400% damage, then STUNS them.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_CONDEMN",
   "ordinal": 12,
   "nameKey": "active_condemn_name",
   "descKey": "active_condemn_description",
-  "name": "Condemn",
+  "name": "Hush",
   "kind": "active",
   "switchCase": 13,
   "steps": [
@@ -350,14 +350,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "SILENCE an enemy for 1 turn, then strikes it for 250% damage.\n\nSILENCE: the unit can't gain any mana"
+  "desc": "SILENCE an enemy for 1 turn, then hits it for 250% damage.\n\nSILENCE: the unit can't gain any mana"
  },
  {
   "key": "ACTIVE_CONDEMN_ALL_I",
   "ordinal": 13,
   "nameKey": "active_condemn_all_i_name",
   "descKey": "active_condemn_all_i_description",
-  "name": "Condemn All",
+  "name": "Hush All",
   "kind": "active",
   "switchCase": 14,
   "steps": [
@@ -386,7 +386,7 @@
   "ordinal": 14,
   "nameKey": "active_condemn_all_ii_name",
   "descKey": "active_condemn_all_ii_description",
-  "name": "Condemn All II",
+  "name": "Hush All II",
   "kind": "active",
   "switchCase": 15,
   "steps": [
@@ -415,7 +415,7 @@
   "ordinal": 15,
   "nameKey": "active_barrage_i_name",
   "descKey": "active_barrage_i_description",
-  "name": "Barrage",
+  "name": "Arrow Fan",
   "kind": "active",
   "switchCase": 16,
   "steps": [
@@ -442,7 +442,7 @@
   "ordinal": 16,
   "nameKey": "active_barrage_ii_name",
   "descKey": "active_barrage_ii_description",
-  "name": "Barrage II",
+  "name": "Arrow Fan II",
   "kind": "active",
   "switchCase": 17,
   "steps": [
@@ -475,7 +475,7 @@
   "ordinal": 17,
   "nameKey": "active_barrage_iii_name",
   "descKey": "active_barrage_iii_description",
-  "name": "Barrage III",
+  "name": "Arrow Fan III",
   "kind": "active",
   "switchCase": 18,
   "steps": [
@@ -502,7 +502,7 @@
   "ordinal": 18,
   "nameKey": "active_focused_barrage_name",
   "descKey": "active_focused_barrage_description",
-  "name": "Focused Barrage",
+  "name": "Double Arrow Fan",
   "kind": "active",
   "switchCase": 24,
   "steps": [
@@ -540,7 +540,7 @@
   "ordinal": 19,
   "nameKey": "active_barrage_iv_name",
   "descKey": "active_barrage_iv_description",
-  "name": "Barrage IV",
+  "name": "Arrow Fan IV",
   "kind": "active",
   "switchCase": 19,
   "steps": [
@@ -567,7 +567,7 @@
   "ordinal": 20,
   "nameKey": "active_barrage_v_name",
   "descKey": "active_barrage_v_description",
-  "name": "Barrage V",
+  "name": "Arrow Fan V",
   "kind": "active",
   "switchCase": 20,
   "steps": [
@@ -594,7 +594,7 @@
   "ordinal": 21,
   "nameKey": "active_barrage_vi_name",
   "descKey": "active_barrage_vi_description",
-  "name": "Barrage VI",
+  "name": "Arrow Fan VI",
   "kind": "active",
   "switchCase": 21,
   "steps": [
@@ -621,7 +621,7 @@
   "ordinal": 22,
   "nameKey": "active_barrage_vii_name",
   "descKey": "active_barrage_vii_description",
-  "name": "Barrage VII",
+  "name": "Arrow Fan VII",
   "kind": "active",
   "switchCase": 22,
   "steps": [
@@ -648,7 +648,7 @@
   "ordinal": 23,
   "nameKey": "active_barrage_viii_name",
   "descKey": "active_barrage_viii_description",
-  "name": "Barrage VIII",
+  "name": "Arrow Fan VIII",
   "kind": "active",
   "switchCase": 23,
   "steps": [
@@ -675,7 +675,7 @@
   "ordinal": 24,
   "nameKey": "active_incinerate_name",
   "descKey": "active_incinerate_description",
-  "name": "Incinerate",
+  "name": "Red Page",
   "kind": "active",
   "switchCase": 25,
   "steps": [
@@ -704,7 +704,7 @@
   "ordinal": 25,
   "nameKey": "active_incinerate_ii_name",
   "descKey": "active_incinerate_ii_description",
-  "name": "Incinerate II",
+  "name": "Red Page II",
   "kind": "active",
   "switchCase": 26,
   "steps": [
@@ -733,7 +733,7 @@
   "ordinal": 26,
   "nameKey": "active_sublimate_name",
   "descKey": "active_sublimate_description",
-  "name": "Sublimate",
+  "name": "Red and Blue Page",
   "kind": "active",
   "switchCase": 27,
   "steps": [
@@ -779,7 +779,7 @@
   "ordinal": 27,
   "nameKey": "active_backstab_i_name",
   "descKey": "active_backstab_i_description",
-  "name": "Backstab",
+  "name": "Back Cut",
   "kind": "active",
   "switchCase": 28,
   "steps": [
@@ -797,14 +797,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy.\nCritical hit bonus damage × 1.5"
+  "desc": "Cuts an enemy.\nCritical hit bonus damage × 1.5"
  },
  {
   "key": "ACTIVE_BACKSTAB_II",
   "ordinal": 28,
   "nameKey": "active_backstab_ii_name",
   "descKey": "active_backstab_ii_description",
-  "name": "Backstab II",
+  "name": "Back Cut II",
   "kind": "active",
   "switchCase": 29,
   "steps": [
@@ -822,14 +822,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy.\nCritical hit bonus damage × 2"
+  "desc": "Cuts an enemy.\nCritical hit bonus damage × 2"
  },
  {
   "key": "ACTIVE_BACKSTAB_III",
   "ordinal": 29,
   "nameKey": "active_backstab_iii_name",
   "descKey": "active_backstab_iii_description",
-  "name": "Backstab III",
+  "name": "Back Cut III",
   "kind": "active",
   "switchCase": 30,
   "steps": [
@@ -847,14 +847,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy.\nCritical hit bonus damage × 3"
+  "desc": "Cuts an enemy.\nCritical hit bonus damage × 3"
  },
  {
   "key": "ACTIVE_UMBRAL_STRIKE_I",
   "ordinal": 30,
   "nameKey": "active_umbral_strike_i_name",
   "descKey": "active_umbral_strike_i_description",
-  "name": "Umbral Strike",
+  "name": "Night Cut",
   "kind": "active",
   "switchCase": 31,
   "steps": [
@@ -874,14 +874,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy for [200% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
+  "desc": "Cuts an enemy for [200% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
  },
  {
   "key": "ACTIVE_UMBRAL_STRIKE_II",
   "ordinal": 31,
   "nameKey": "active_umbral_strike_ii_name",
   "descKey": "active_umbral_strike_ii_description",
-  "name": "Umbral Strike II",
+  "name": "Night Cut II",
   "kind": "active",
   "switchCase": 32,
   "steps": [
@@ -901,14 +901,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy for [500% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
+  "desc": "Cuts an enemy for [500% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 1.5"
  },
  {
   "key": "ACTIVE_UMBRAL_STRIKE_III",
   "ordinal": 32,
   "nameKey": "active_umbral_strike_iii_name",
   "descKey": "active_umbral_strike_iii_description",
-  "name": "Umbral Strike III",
+  "name": "Night Cut III",
   "kind": "active",
   "switchCase": 33,
   "steps": [
@@ -928,14 +928,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy for [600% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 2"
+  "desc": "Cuts an enemy for [600% × (1 + Darkness/100)] damage.\nCritical hit bonus damage × 2"
  },
  {
   "key": "ACTIVE_ECLIPSE_I",
   "ordinal": 33,
   "nameKey": "active_eclipse_i_name",
   "descKey": "active_eclipse_i_description",
-  "name": "Eclipse",
+  "name": "Lights Off",
   "kind": "active",
   "switchCase": 34,
   "steps": [
@@ -953,14 +953,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs the lowest health enemy. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+  "desc": "Cuts the lowest health enemy. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
  },
  {
   "key": "ACTIVE_ECLIPSE_II",
   "ordinal": 34,
   "nameKey": "active_eclipse_ii_name",
   "descKey": "active_eclipse_ii_description",
-  "name": "Eclipse II",
+  "name": "Lights Off II",
   "kind": "active",
   "switchCase": 35,
   "steps": [
@@ -978,14 +978,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 10% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+  "desc": "Cuts the lowest health enemy, executing them if health is reduced to 10% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
  },
  {
   "key": "ACTIVE_ECLIPSE_III",
   "ordinal": 35,
   "nameKey": "active_eclipse_iii_name",
   "descKey": "active_eclipse_iii_description",
-  "name": "Eclipse III",
+  "name": "Lights Off III",
   "kind": "active",
   "switchCase": 36,
   "steps": [
@@ -1003,14 +1003,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 20% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+  "desc": "Cuts the lowest health enemy, executing them if health is reduced to 20% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
  },
  {
   "key": "ACTIVE_ECLIPSE_IV",
   "ordinal": 36,
   "nameKey": "active_eclipse_iv_name",
   "descKey": "active_eclipse_iv_description",
-  "name": "Eclipse IV",
+  "name": "Lights Off IV",
   "kind": "active",
   "switchCase": 37,
   "steps": [
@@ -1028,14 +1028,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs the lowest health enemy, executing them if health is reduced to 25% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
+  "desc": "Cuts the lowest health enemy, executing them if health is reduced to 25% or less. Instantly recasts on enemy kill.\nCritical hit bonus damage × 3"
  },
  {
   "key": "ACTIVE_FEINT",
   "ordinal": 37,
   "nameKey": "active_feint_name",
   "descKey": "active_feint_description",
-  "name": "Feint",
+  "name": "False Step",
   "kind": "active",
   "switchCase": 38,
   "steps": [
@@ -1057,14 +1057,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Feigns a movement and strikes unexpectedly, dealing 100% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Steps the wrong way on purpose, then deals 100% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_PETRIFYING_MELODY",
   "ordinal": 38,
   "nameKey": "active_petrifying_melody_name",
   "descKey": "active_petrifying_melody_description",
-  "name": "Petrifying Melody",
+  "name": "Stone Song",
   "kind": "active",
   "switchCase": 39,
   "steps": [
@@ -1086,14 +1086,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Plays a string of notes with his lute, dealing 100% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn."
+  "desc": "Plays one clear note, dealing 100% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn."
  },
  {
   "key": "ACTIVE_THOUSAND_CUTS",
   "ordinal": 39,
   "nameKey": "active_thousand_cuts_name",
   "descKey": "active_thousand_cuts_description",
-  "name": "Thousand Cuts",
+  "name": "Many Small Cuts",
   "kind": "active",
   "switchCase": 40,
   "steps": [
@@ -1115,7 +1115,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy and applies a charges of BLEED for every 3 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "desc": "Cuts an enemy and applies a charge of BLEED for every 3 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
   "bleedPer": 3
  },
  {
@@ -1123,7 +1123,7 @@
   "ordinal": 40,
   "nameKey": "active_thousand_cuts_ii_name",
   "descKey": "active_thousand_cuts_ii_description",
-  "name": "Thousand Cuts III",
+  "name": "Many Small Cuts III",
   "kind": "active",
   "switchCase": 41,
   "steps": [
@@ -1145,7 +1145,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Stabs an enemy and applies a charges of BLEED for every 2 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "desc": "Cuts an enemy and applies a charge of BLEED for every 2 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
   "bleedPer": 2
  },
  {
@@ -1153,7 +1153,7 @@
   "ordinal": 41,
   "nameKey": "active_energy_burst_i_name",
   "descKey": "active_energy_burst_i_description",
-  "name": "Energy Burst",
+  "name": "Ink Splash",
   "kind": "active",
   "switchCase": 42,
   "steps": [
@@ -1171,14 +1171,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 150% damage"
+  "desc": "Hits an enemy for 150% damage"
  },
  {
   "key": "ACTIVE_ENERGY_BURST_II",
   "ordinal": 42,
   "nameKey": "active_energy_burst_ii_name",
   "descKey": "active_energy_burst_ii_description",
-  "name": "Energy Burst II",
+  "name": "Ink Splash II",
   "kind": "active",
   "switchCase": 43,
   "steps": [
@@ -1196,14 +1196,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 200% damage"
+  "desc": "Hits an enemy for 200% damage"
  },
  {
   "key": "ACTIVE_FIRE_BURST",
   "ordinal": 43,
   "nameKey": "active_fire_burst_name",
   "descKey": "active_fire_burst_description",
-  "name": "Fire Burst",
+  "name": "Red Splash",
   "kind": "active",
   "switchCase": 44,
   "steps": [
@@ -1225,14 +1225,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 200% damage and sets it ABLAZE for one turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+  "desc": "Hits an enemy for 200% damage and sets it ABLAZE for one turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "ACTIVE_FIREBALL",
   "ordinal": 44,
   "nameKey": "active_fireball_name",
   "descKey": "active_fireball_description",
-  "name": "Fireball",
+  "name": "Fire Blot",
   "kind": "active",
   "switchCase": 45,
   "steps": [
@@ -1261,7 +1261,7 @@
   "ordinal": 45,
   "nameKey": "active_meteor_i_name",
   "descKey": "active_meteor_i_description",
-  "name": "Meteor",
+  "name": "Falling Ember",
   "kind": "active",
   "switchCase": 46,
   "steps": [
@@ -1290,7 +1290,7 @@
   "ordinal": 46,
   "nameKey": "active_meteor_ii_name",
   "descKey": "active_meteor_ii_description",
-  "name": "Meteor II",
+  "name": "Falling Ember II",
   "kind": "active",
   "switchCase": 47,
   "steps": [
@@ -1319,7 +1319,7 @@
   "ordinal": 47,
   "nameKey": "active_heal_name",
   "descKey": "active_heal_description",
-  "name": "Heal",
+  "name": "Bandage",
   "kind": "active",
   "switchCase": 48,
   "steps": [
@@ -1344,7 +1344,7 @@
   "ordinal": 48,
   "nameKey": "active_mass_heal_i_name",
   "descKey": "active_mass_heal_i_description",
-  "name": "Mass Heal",
+  "name": "Bandages for All",
   "kind": "active",
   "switchCase": 49,
   "steps": [
@@ -1369,7 +1369,7 @@
   "ordinal": 49,
   "nameKey": "active_mass_heal_ii_name",
   "descKey": "active_mass_heal_ii_description",
-  "name": "Mass Heal II",
+  "name": "Bandages for All II",
   "kind": "active",
   "switchCase": 50,
   "steps": [
@@ -1398,7 +1398,7 @@
   "ordinal": 50,
   "nameKey": "active_mass_heal_iii_name",
   "descKey": "active_mass_heal_iii_description",
-  "name": "Mass Heal III",
+  "name": "Bandages for All III",
   "kind": "active",
   "switchCase": 51,
   "steps": [
@@ -1427,7 +1427,7 @@
   "ordinal": 51,
   "nameKey": "active_restoration_i_name",
   "descKey": "active_restoration_i_description",
-  "name": "Restoration",
+  "name": "Bright Light",
   "kind": "active",
   "switchCase": 52,
   "steps": [
@@ -1456,7 +1456,7 @@
   "ordinal": 52,
   "nameKey": "active_restoration_ii_name",
   "descKey": "active_restoration_ii_description",
-  "name": "Restoration II",
+  "name": "Bright Light II",
   "kind": "active",
   "switchCase": 53,
   "steps": [
@@ -1485,7 +1485,7 @@
   "ordinal": 53,
   "nameKey": "active_curse_i_name",
   "descKey": "active_curse_i_description",
-  "name": "Curse",
+  "name": "Black Mark",
   "kind": "active",
   "switchCase": 54,
   "steps": [
@@ -1507,14 +1507,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 300% damage and inflicts LESSER CURSE on them. LESSER CURSE: When the unit dies, a Zombie spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+  "desc": "Hits an enemy for 300% damage and inflicts BLACK MARK on them. BLACK MARK: When the unit dies, a Scribble appears and fights for the mage's team. It suffers a 25% max HP decay per turn. Each mage keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
  },
  {
   "key": "ACTIVE_CURSE_II",
   "ordinal": 54,
   "nameKey": "active_curse_ii_name",
   "descKey": "active_curse_ii_description",
-  "name": "Curse II",
+  "name": "Black Mark II",
   "kind": "active",
   "switchCase": 55,
   "steps": [
@@ -1536,14 +1536,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 325% damage and inflicts CURSE on them.\n\nCURSE: When the unit dies, a Skeleton spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn and is twice as likely to be chosen as target. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+  "desc": "Hits an enemy for 325% damage and inflicts SECOND BLACK MARK on them.\n\nSECOND BLACK MARK: When the unit dies, a Stick Figure appears and fights for the mage's team. It suffers a 25% max HP decay per turn and is twice as likely to be chosen as target. Each mage keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
  },
  {
   "key": "ACTIVE_CURSE_III",
   "ordinal": 55,
   "nameKey": "active_curse_iii_name",
   "descKey": "active_curse_iii_description",
-  "name": "Curse III",
+  "name": "Black Mark III",
   "kind": "active",
   "switchCase": 56,
   "steps": [
@@ -1565,14 +1565,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 350% damage and inflicts GREATER CURSE on them.\n\nGREATER CURSE: When the unit dies, a Bone Horror spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn and is three times as likely to be chosen as target. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+  "desc": "Hits an enemy for 350% damage and inflicts THIRD BLACK MARK on them.\n\nTHIRD BLACK MARK: When the unit dies, a Bone Sketch appears and fights for the mage's team. It suffers a 25% max HP decay per turn and is three times as likely to be chosen as target. Each mage keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
  },
  {
   "key": "ACTIVE_CURSE_IV",
   "ordinal": 56,
   "nameKey": "active_curse_iv_name",
   "descKey": "active_curse_iv_description",
-  "name": "Curse IV",
+  "name": "Black Mark IV",
   "kind": "active",
   "switchCase": 57,
   "steps": [
@@ -1594,14 +1594,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts an enemy for 375% damage and inflicts OMINOUS CURSE on them.\n\nOMINOUS CURSE: When the unit dies, a Bone Nightmare spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target and has a 35% counterattack chance. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+  "desc": "Hits an enemy for 375% damage and inflicts FOURTH BLACK MARK on them.\n\nFOURTH BLACK MARK: When the unit dies, a Bone Monster appears and fights for the mage's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target and has a 35% counterattack chance. Each mage keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
  },
  {
   "key": "ACTIVE_CURSE_V",
   "ordinal": 57,
   "nameKey": "active_curse_v_name",
   "descKey": "active_curse_v_description",
-  "name": "Curse V",
+  "name": "Black Mark V",
   "kind": "active",
   "switchCase": 58,
   "steps": [
@@ -1625,14 +1625,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bursts 2 enemies for 400% damage and inflicts ABHORRENT CURSE on them.\n\nABHORRENT CURSE: When the unit dies, a Bone Hydra spawns and fights for the summoner's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target, has a 35% counterattack chance and deals 50 physical retaliation damages to melee attackers. Each summoner keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
+  "desc": "Hits 2 enemies for 400% damage and inflicts FIFTH BLACK MARK on them.\n\nFIFTH BLACK MARK: When the unit dies, a Many-Head Sketch appears and fights for the mage's team. It suffers a 25% max HP decay per turn, is three times as likely to be chosen as target, has a 35% counterattack chance and deals 50 physical retaliation damage to melee attackers. Each mage keeps one minion; a party holds at most 2 minions in a dungeon and 3 in a raid."
  },
  {
   "key": "ACTIVE_FLAY",
   "ordinal": 58,
   "nameKey": "active_flay_name",
   "descKey": "active_flay_description",
-  "name": "Flay",
+  "name": "Whip",
   "kind": "active",
   "switchCase": 59,
   "steps": [
@@ -1650,14 +1650,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes a unit for 1000% damage. Range is always melee."
+  "desc": "Hits a unit for 1000% damage. Range is always melee."
  },
  {
   "key": "ACTIVE_ANNIHILATE",
   "ordinal": 59,
   "nameKey": "active_annihilate_name",
   "descKey": "active_annihilate_description",
-  "name": "Annihilate",
+  "name": "Wide Whip",
   "kind": "active",
   "switchCase": 60,
   "steps": [
@@ -1675,14 +1675,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all units for 1000% damage. Range is always melee."
+  "desc": "Hits all units for 1000% damage. Range is always melee."
  },
  {
   "key": "ACTIVE_OBLITERATE",
   "ordinal": 60,
   "nameKey": "active_obliterate_name",
   "descKey": "active_obliterate_description",
-  "name": "Obliterate",
+  "name": "Great Whip",
   "kind": "active",
   "switchCase": 61,
   "steps": [
@@ -1700,14 +1700,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all units for 2000% damage. Range is always melee."
+  "desc": "Hits all units for 2000% damage. Range is always melee."
  },
  {
   "key": "ACTIVE_EXTIRPATE",
   "ordinal": 61,
   "nameKey": "active_extirpate_name",
   "descKey": "active_extirpate_description",
-  "name": "Extirpate",
+  "name": "Burning Whip",
   "kind": "active",
   "switchCase": 62,
   "steps": [
@@ -1725,14 +1725,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all units for 3000% damage. Range is always melee."
+  "desc": "Hits all units for 3000% damage. Range is always melee."
  },
  {
   "key": "ACTIVE_WHIP_AND_TEAR",
   "ordinal": 62,
   "nameKey": "active_whip_and_tear_name",
   "descKey": "active_whip_and_tear_description",
-  "name": "Whip and Tear",
+  "name": "Double Burning Whip",
   "kind": "active",
   "switchCase": 63,
   "steps": [
@@ -1763,7 +1763,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes all units for 3000% damage. Range is always melee. Then, whips a surviving enemy for 3000% damage."
+  "desc": "Hits all units for 3000% damage. Range is always melee. Then, whips a surviving enemy for 3000% damage."
  },
  {
   "key": "ACTIVE_STOMP",
@@ -1799,7 +1799,7 @@
   "ordinal": 64,
   "nameKey": "active_escape_name",
   "descKey": "active_escape_description",
-  "name": "Escape",
+  "name": "Run Away",
   "kind": "active",
   "switchCase": 65,
   "steps": [],
@@ -1815,7 +1815,7 @@
   "ordinal": 65,
   "nameKey": "active_soothing_winds_name",
   "descKey": "active_soothing_winds_description",
-  "name": "Soothing Winds",
+  "name": "Sleepy Wind",
   "kind": "active",
   "switchCase": 66,
   "steps": [
@@ -1844,7 +1844,7 @@
   "ordinal": 66,
   "nameKey": "active_quicksand_grasp_name",
   "descKey": "active_quicksand_grasp_description",
-  "name": "Quicksand Grasp",
+  "name": "Sand Grip",
   "kind": "active",
   "switchCase": 67,
   "steps": [
@@ -1902,7 +1902,7 @@
   "ordinal": 68,
   "nameKey": "active_restore_order_name",
   "descKey": "active_restore_order_description",
-  "name": "Restore Order",
+  "name": "Clear the Street",
   "kind": "active",
   "switchCase": 69,
   "steps": [
@@ -1927,7 +1927,7 @@
   "ordinal": 69,
   "nameKey": "active_protect_the_weak_name",
   "descKey": "active_protect_the_weak_description",
-  "name": "Protect the Weak",
+  "name": "Stand Behind Me",
   "kind": "active",
   "switchCase": 70,
   "steps": [
@@ -1956,7 +1956,7 @@
   "ordinal": 70,
   "nameKey": "active_static_surge_name",
   "descKey": "active_static_surge_description",
-  "name": "Static Surge",
+  "name": "Gold Lightning",
   "kind": "active",
   "switchCase": 71,
   "steps": [
@@ -1985,7 +1985,7 @@
   "ordinal": 71,
   "nameKey": "active_arcane_strike_name",
   "descKey": "active_arcane_strike_description",
-  "name": "Arcane Strike",
+  "name": "Clean Erase",
   "kind": "active",
   "switchCase": 72,
   "steps": [
@@ -2010,7 +2010,7 @@
   "ordinal": 72,
   "nameKey": "active_flintlock_shot_name",
   "descKey": "active_flintlock_shot_description",
-  "name": "Flintlock Shot",
+  "name": "Pistol Shot",
   "kind": "active",
   "switchCase": 73,
   "steps": [
@@ -2039,7 +2039,7 @@
   "ordinal": 73,
   "nameKey": "active_ice_tomb_name",
   "descKey": "active_ice_tomb_description",
-  "name": "Ice Tomb",
+  "name": "Ice Coffin",
   "kind": "active",
   "switchCase": 74,
   "steps": [
@@ -2068,7 +2068,7 @@
   "ordinal": 74,
   "nameKey": "active_frozen_breath_name",
   "descKey": "active_frozen_breath_description",
-  "name": "Frozen Breath",
+  "name": "White Breath",
   "kind": "active",
   "switchCase": 75,
   "steps": [
@@ -2097,7 +2097,7 @@
   "ordinal": 75,
   "nameKey": "active_arcane_barrage_name",
   "descKey": "active_arcane_barrage_description",
-  "name": "Arcane Barrage",
+  "name": "Hundred Looks",
   "kind": "active",
   "switchCase": 76,
   "steps": [
@@ -2117,14 +2117,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Shoots 12 magic missiles at random enemies, each dealing 100% damage"
+  "desc": "Shoots 12 magic rays at random enemies, each dealing 100% damage"
  },
  {
   "key": "ACTIVE_DESERT_JUDGEMENT",
   "ordinal": 76,
   "nameKey": "active_desert_judgement_name",
   "descKey": "active_desert_judgement_description",
-  "name": "Desert Judgement",
+  "name": "Four Swords",
   "kind": "active",
   "switchCase": 77,
   "steps": [
@@ -2151,7 +2151,7 @@
   "ordinal": 77,
   "nameKey": "active_disembody_name",
   "descKey": "active_disembody_description",
-  "name": "Disembody",
+  "name": "End of the Hour",
   "kind": "active",
   "switchCase": 78,
   "steps": [
@@ -2176,7 +2176,7 @@
   "ordinal": 78,
   "nameKey": "active_pandemonium_name",
   "descKey": "active_pandemonium_description",
-  "name": "Pandemonium",
+  "name": "Golden Rage",
   "kind": "active",
   "switchCase": 79,
   "steps": [
@@ -2201,7 +2201,7 @@
   "ordinal": 79,
   "nameKey": "active_arcane_diffusion_name",
   "descKey": "active_arcane_diffusion_description",
-  "name": "Arcane Diffusion",
+  "name": "Cut and Paste",
   "kind": "active",
   "switchCase": 81,
   "steps": [
@@ -2226,7 +2226,7 @@
   "ordinal": 80,
   "nameKey": "active_fragmentation_name",
   "descKey": "active_fragmentation_description",
-  "name": "Fragmentation",
+  "name": "Break Apart",
   "kind": "active",
   "switchCase": 80,
   "steps": [
@@ -2262,14 +2262,14 @@
     "note": "dealDamage đặt hút máu = 1000 cho kỹ năng này"
    }
   ],
-  "desc": "Loses 5000 HP. Then, shoots 5 marble splinters at random enemies, each dealing 100% damage. Heal for 1000 HP for every fragment that hits the target. Caster's HP can't be reduced below 1 with this ability."
+  "desc": "Loses 5000 HP. Then, shoots 5 stone splinters at random enemies, each dealing 100% damage. Heal for 1000 HP for every fragment that hits the target. Caster's HP can't be reduced below 1 with this ability."
  },
  {
   "key": "ACTIVE_SACRIFICE",
   "ordinal": 81,
   "nameKey": "active_sacrifice_name",
   "descKey": "active_sacrifice_description",
-  "name": "Sacrifice",
+  "name": "Call to Play",
   "kind": "active",
   "switchCase": 82,
   "steps": [
@@ -2287,14 +2287,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Makes an offering to the Great Serpent."
+  "desc": "Calls for someone to come and play."
  },
  {
   "key": "ACTIVE_BOTCHED_SACRIFICE",
   "ordinal": 82,
   "nameKey": "active_sacrifice_name",
   "descKey": "active_sacrifice_description",
-  "name": "Sacrifice",
+  "name": "Call to Play",
   "kind": "active",
   "switchCase": 92,
   "steps": [],
@@ -2303,14 +2303,14 @@
     "op": "log_botched"
    }
   ],
-  "desc": "Makes an offering to the Great Serpent."
+  "desc": "Calls for someone to come and play."
  },
  {
   "key": "ACTIVE_CHOKING_POWDER",
   "ordinal": 83,
   "nameKey": "active_choking_powder_name",
   "descKey": "active_choking_powder_description",
-  "name": "Choking Powder",
+  "name": "Moth Dust",
   "kind": "active",
   "switchCase": 83,
   "steps": [
@@ -2339,7 +2339,7 @@
   "ordinal": 84,
   "nameKey": "active_daze_name",
   "descKey": "active_daze_description",
-  "name": "Daze",
+  "name": "Soft Humming",
   "kind": "active",
   "switchCase": 84,
   "steps": [
@@ -2361,14 +2361,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 10% magic damage to all enemies and STUNS them for 2 turns.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Deals 10% magic damage to all enemies and STUNS them for 2 turns.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_FLEECE",
   "ordinal": 85,
   "nameKey": "active_fleece_name",
   "descKey": "active_fleece_description",
-  "name": "Fleece",
+  "name": "Thorn Storm",
   "kind": "active",
   "switchCase": 85,
   "steps": [
@@ -2397,7 +2397,7 @@
   "ordinal": 86,
   "nameKey": "active_disassemble_name",
   "descKey": "active_disassemble_description",
-  "name": "Disassemble",
+  "name": "Fall to Pieces",
   "kind": "active",
   "switchCase": 86,
   "steps": [
@@ -2426,7 +2426,7 @@
   "ordinal": 87,
   "nameKey": "active_overdrive_name",
   "descKey": "active_overdrive_description",
-  "name": "Overdrive",
+  "name": "Wind It Up",
   "kind": "active",
   "switchCase": 87,
   "steps": [
@@ -2465,14 +2465,14 @@
     "key": "log_hidden_city_of_larox_overdrive"
    }
   ],
-  "desc": "If a Magic Armor is present, deals 300 damage to it and launches its components towards the enemies, stunning them for 1 turn and dealing 70% magic damage. The Magic Armor HP cannot be reduced below 1.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "If a Clockwork Armor is present, deals 300 damage to it and throws its parts at the enemies, stunning them for 1 turn and dealing 70% magic damage. The Clockwork Armor HP cannot be reduced below 1.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_RAYS_OF_DESTRUCTION",
   "ordinal": 88,
   "nameKey": "active_rays_of_destruction_name",
   "descKey": "active_rays_of_destruction_description",
-  "name": "Rays of Destruction",
+  "name": "Needle Rays",
   "kind": "active",
   "switchCase": 88,
   "steps": [
@@ -2492,14 +2492,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Blasts 8 enemies for 40% damage."
+  "desc": "Hits 8 enemies for 40% damage."
  },
  {
   "key": "ACTIVE_THE_TEN_HELLS",
   "ordinal": 89,
   "nameKey": "active_the_ten_hells_name",
   "descKey": "active_the_ten_hells_description",
-  "name": "The Ten Hells",
+  "name": "Into the Circle",
   "kind": "active",
   "switchCase": 89,
   "steps": [
@@ -2517,14 +2517,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Casts all enemies into a forgotten realm, killing them instantly."
+  "desc": "Pulls all enemies into the circle. No one comes back."
  },
  {
   "key": "ACTIVE_INSTILL_TERROR",
   "ordinal": 90,
   "nameKey": "active_instill_terror_name",
   "descKey": "active_instill_terror_description",
-  "name": "Instill Terror",
+  "name": "Read Aloud",
   "kind": "active",
   "switchCase": 90,
   "steps": [
@@ -2548,7 +2548,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bends the minds of all enemies, having a chance to STUN them equal to the amount of darkness. Then, deals 15% magic damage to them.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Reads a page aloud. All enemies have a chance to STUN them equal to the amount of darkness. Then, deals 15% magic damage to them.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_FIRE_DANCE",
@@ -2565,14 +2565,14 @@
     "note": "event.progress = min(100, progress + 1 + int(random()*5)); tự gắn ABLAZE 3 lượt"
    }
   ],
-  "desc": "Sets himself ABLAZE for 3 turns. Advances the Fire Ritual progress by 1.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
+  "desc": "Sets itself ABLAZE for 3 turns. Advances the fire dance progress by 1.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
  {
   "key": "ACTIVE_DREAM_FORGE",
   "ordinal": 92,
   "nameKey": "active_dream_forge_name",
   "descKey": "active_dream_forge_description",
-  "name": "Dream Forge",
+  "name": "Dream Hammer",
   "kind": "active",
   "switchCase": 93,
   "steps": [
@@ -2599,14 +2599,14 @@
     "log": true
    }
   ],
-  "desc": "Heals itself for 10000 HP. Then, forges 10 cosmic blades that descend on random enemies, dealing 200% damage."
+  "desc": "Heals itself for 10000 HP. Then drops 10 dream blades on random enemies, each dealing 200% damage."
  },
  {
   "key": "ACTIVE_GRAVITY_SHIFT",
   "ordinal": 93,
   "nameKey": "active_gravity_shift_name",
   "descKey": "active_gravity_shift_description",
-  "name": "Gravity Shift",
+  "name": "Turn in Its Sleep",
   "kind": "active",
   "switchCase": 94,
   "steps": [
@@ -2624,7 +2624,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Quickly changes its mass distribution to generate a wave that deals 50% damage to all enemies."
+  "desc": "Turns over and makes a wave that deals 50% damage to all enemies."
  },
  {
   "key": "ACTIVE_SMASH",
@@ -2656,7 +2656,7 @@
   "ordinal": 95,
   "nameKey": "active_lights_out_name",
   "descKey": "active_lights_out_description",
-  "name": "Lights Out",
+  "name": "Knife in the Dark",
   "kind": "active",
   "switchCase": 96,
   "steps": [
@@ -2681,7 +2681,7 @@
   "ordinal": 96,
   "nameKey": "active_live_test_name",
   "descKey": "active_live_test_description",
-  "name": "Live Test",
+  "name": "Needle and Thread",
   "kind": "active",
   "switchCase": 97,
   "steps": [
@@ -2710,7 +2710,7 @@
   "ordinal": 97,
   "nameKey": "active_at_the_stake_name",
   "descKey": "active_at_the_stake_description",
-  "name": "At the Stake",
+  "name": "Burn the Letters",
   "kind": "active",
   "switchCase": 98,
   "steps": [
@@ -2739,7 +2739,7 @@
   "ordinal": 98,
   "nameKey": "active_tabula_rasa_name",
   "descKey": "active_tabula_rasa_description",
-  "name": "Tabula Rasa",
+  "name": "Burn the Canvas",
   "kind": "active",
   "switchCase": 99,
   "steps": [
@@ -2768,7 +2768,7 @@
   "ordinal": 99,
   "nameKey": "active_bounce_name",
   "descKey": "active_bounce_description",
-  "name": "Bounce",
+  "name": "Moonfall",
   "kind": "active",
   "switchCase": 100,
   "steps": [
@@ -2792,14 +2792,14 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Bounces 10 times, dealing 50% damage to a random enemy each time and STUNNING them for 4 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Bounces 10 times, dealing 50% damage to a random enemy each time and STUNNING them for 4 turns.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_DEVOUR_SPIRIT",
   "ordinal": 100,
   "nameKey": "active_devour_spirit_name",
   "descKey": "active_devour_spirit_description",
-  "name": "Devour Spirit",
+  "name": "Look Into the Frame",
   "kind": "active",
   "switchCase": 101,
   "steps": [
@@ -2837,7 +2837,7 @@
   "ordinal": 102,
   "nameKey": "passive_threatening_i_name",
   "descKey": "passive_threatening_i_description",
-  "name": "Threatening",
+  "name": "Hard to Ignore",
   "kind": "passive",
   "desc": "This unit has a 2× chance of being targeted by enemies"
  },
@@ -2846,7 +2846,7 @@
   "ordinal": 104,
   "nameKey": "passive_threatening_iii_name",
   "descKey": "passive_threatening_iii_description",
-  "name": "Threatening III",
+  "name": "Hard to Ignore III",
   "kind": "passive",
   "desc": "This unit has a 4× chance of being targeted by enemies"
  },
@@ -2855,7 +2855,7 @@
   "ordinal": 105,
   "nameKey": "passive_threatening_iv_name",
   "descKey": "passive_threatening_iv_description",
-  "name": "Threatening IV",
+  "name": "Hard to Ignore IV",
   "kind": "passive",
   "desc": "This unit has a 5× chance of being targeted by enemies"
  },
@@ -2864,7 +2864,7 @@
   "ordinal": 108,
   "nameKey": "passive_sword_mastery_i_name",
   "descKey": "passive_sword_mastery_i_description",
-  "name": "Sword Mastery",
+  "name": "Answering Blow",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack"
  },
@@ -2873,7 +2873,7 @@
   "ordinal": 109,
   "nameKey": "passive_sword_mastery_ii_name",
   "descKey": "passive_sword_mastery_ii_description",
-  "name": "Sword Mastery II",
+  "name": "Answering Blow II",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 45% chance of striking back with a basic attack"
  },
@@ -2882,16 +2882,16 @@
   "ordinal": 121,
   "nameKey": "passive_rider_iii_name",
   "descKey": "passive_rider_iii_description",
-  "name": "Rider III",
+  "name": "Mount III",
   "kind": "passive",
-  "desc": "Every time this unit acts, the worg mauls an enemy for 55 physical damage"
+  "desc": "Every time this unit acts, the dire wolf bites an enemy for 55 physical damage"
  },
  {
   "key": "PASSIVE_RIDER_IV",
   "ordinal": 122,
   "nameKey": "passive_rider_iv_name",
   "descKey": "passive_rider_iv_description",
-  "name": "Rider IV",
+  "name": "Mount IV",
   "kind": "passive",
   "desc": "Every time this unit acts, the mount spits from a distance for 55 physical damage"
  },
@@ -2900,7 +2900,7 @@
   "ordinal": 123,
   "nameKey": "passive_rider_v_name",
   "descKey": "passive_rider_v_description",
-  "name": "Rider V",
+  "name": "Mount V",
   "kind": "passive",
   "desc": "Every time this unit acts, the mount performs a ranged attack for 70 physical damage"
  },
@@ -2909,7 +2909,7 @@
   "ordinal": 125,
   "nameKey": "passive_rider_vii_name",
   "descKey": "passive_rider_vii_description",
-  "name": "Rider VII",
+  "name": "Mount VII",
   "kind": "passive",
   "desc": "Every time this unit acts, the mount performs a ranged attack for 100 physical damage"
  },
@@ -2918,7 +2918,7 @@
   "ordinal": 126,
   "nameKey": "passive_keen_vision_name",
   "descKey": "passive_keen_vision_description",
-  "name": "Keen Vision",
+  "name": "Sharp Eyes",
   "kind": "passive",
   "desc": "Attacks always hit the target"
  },
@@ -2927,7 +2927,7 @@
   "ordinal": 128,
   "nameKey": "passive_poisonous_arrows_ii_name",
   "descKey": "passive_poisonous_arrows_ii_description",
-  "name": "Poisonous Arrows II",
+  "name": "Nettle Arrows II",
   "kind": "passive",
   "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn.\n\nPOISON: damage reduced by 20%"
  },
@@ -2936,7 +2936,7 @@
   "ordinal": 129,
   "nameKey": "passive_poisonous_arrows_iii_name",
   "descKey": "passive_poisonous_arrows_iii_description",
-  "name": "Poisonous Arrows III",
+  "name": "Nettle Arrows III",
   "kind": "passive",
   "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\n\nPOISON: damage reduced by 20%"
  },
@@ -2945,43 +2945,43 @@
   "ordinal": 130,
   "nameKey": "passive_thaumaturgy_i_name",
   "descKey": "passive_thaumaturgy_i_description",
-  "name": "Thaumaturgy I",
+  "name": "Broken Bottles I",
   "kind": "passive",
-  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_THAUMATURGY_II",
   "ordinal": 131,
   "nameKey": "passive_thaumaturgy_ii_name",
   "descKey": "passive_thaumaturgy_ii_description",
-  "name": "Thaumaturgy II",
+  "name": "Broken Bottles II",
   "kind": "passive",
-  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns and STUNS them for 1 turn.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_THAUMATURGY_III",
   "ordinal": 132,
   "nameKey": "passive_thaumaturgy_iii_name",
   "descKey": "passive_thaumaturgy_iii_description",
-  "name": "Thaumaturgy III",
+  "name": "Broken Bottles III",
   "kind": "passive",
-  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
  },
  {
   "key": "PASSIVE_THAUMATURGY_IV",
   "ordinal": 133,
   "nameKey": "passive_thaumaturgy_iv_name",
   "descKey": "passive_thaumaturgy_iv_description",
-  "name": "Thaumaturgy IV",
+  "name": "Broken Bottles IV",
   "kind": "passive",
-  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns. Then, she is allowed by an ancient power to cast her ability one last time for 3× damage.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
+  "desc": "Attacks always hit, and have a 40% chance to POISON the target for 1 turn. On death, POISONS, FREEZES, sets ABLAZE every enemy for 5 turns, STUNS them for 1 turn and confers ANOINTED to allies for 10 turns. Then the archer uses the active skill one last time for 3× damage.\n\nPOISON: damage reduced by 20%\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\nANOINTED: This unit deals 25% increased damage."
  },
  {
   "key": "PASSIVE_POISONOUS_BLOOD",
   "ordinal": 134,
   "nameKey": "passive_poisonous_blood_name",
   "descKey": "passive_poisonous_blood_description",
-  "name": "Poisonous Blood",
+  "name": "Used to Poison",
   "kind": "passive",
   "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\nImmunity to POISON.\n\nPOISON: damage reduced by 20%"
  },
@@ -2990,7 +2990,7 @@
   "ordinal": 135,
   "nameKey": "passive_corrosive_blood_name",
   "descKey": "passive_corrosive_blood_description",
-  "name": "Corrosive Blood",
+  "name": "Acid Hands",
   "kind": "passive",
   "desc": "Attacks always hit, and have a 40% chance to POISON the target for 2 turns.\nImmunity to POISON.\nPOISON damage reduction +5% (additive).\n\nPOISON: damage reduced by 20%"
  },
@@ -2999,142 +2999,142 @@
   "ordinal": 136,
   "nameKey": "passive_saboteur_name",
   "descKey": "passive_saboteur_description",
-  "name": "Saboteur",
+  "name": "Quick Fingers",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed."
  },
  {
   "key": "PASSIVE_INFILTRATOR",
   "ordinal": 137,
   "nameKey": "passive_infiltrator_name",
   "descKey": "passive_infiltrator_description",
-  "name": "Infiltrator",
+  "name": "Light Feet",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDodge chance increased by 10% (additive)"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDodge chance increased by 10% (additive)"
  },
  {
   "key": "PASSIVE_DESPISE_WEAKNESS",
   "ordinal": 138,
   "nameKey": "passive_despise_weakness_name",
   "descKey": "passive_despise_weakness_description",
-  "name": "Despise Weakness",
+  "name": "Find the Weak One",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDodge chance increased by 10% (additive)\nAttacks target the lowest health enemy."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDodge chance increased by 10% (additive)\nAttacks target the lowest health enemy."
  },
  {
   "key": "PASSIVE_NIGHT_VISION_I",
   "ordinal": 139,
   "nameKey": "passive_night_vision_i_name",
   "descKey": "passive_night_vision_i_description",
-  "name": "Night Vision",
+  "name": "Night Eyes",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them."
  },
  {
   "key": "PASSIVE_NIGHT_VISION_II",
   "ordinal": 140,
   "nameKey": "passive_night_vision_ii_name",
   "descKey": "passive_night_vision_ii_description",
-  "name": "Night Vision II",
+  "name": "Night Eyes II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%"
  },
  {
   "key": "PASSIVE_NIGHT_VISION_III",
   "ordinal": 141,
   "nameKey": "passive_night_vision_iii_name",
   "descKey": "passive_night_vision_iii_description",
-  "name": "Night Vision III",
+  "name": "Night Eyes III",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%"
  },
  {
   "key": "PASSIVE_NIGHT_VISION_IV",
   "ordinal": 142,
   "nameKey": "passive_night_vision_iv_name",
   "descKey": "passive_night_vision_iv_description",
-  "name": "Night Vision IV",
+  "name": "Night Eyes IV",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%"
  },
  {
   "key": "PASSIVE_DEADLY_FINESSE_I",
   "ordinal": 143,
   "nameKey": "passive_deadly_finesse_i_name",
   "descKey": "passive_deadly_finesse_i_description",
-  "name": "Deadly Finesse",
+  "name": "Red Line",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 15 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nOn hit, apply 15 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
  {
   "key": "PASSIVE_DEADLY_FINESSE_II",
   "ordinal": 144,
   "nameKey": "passive_deadly_finesse_ii_name",
   "descKey": "passive_deadly_finesse_ii_description",
-  "name": "Deadly Finesse II",
+  "name": "Red Line II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 30 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nOn hit, apply 30 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
  {
   "key": "PASSIVE_DEADLY_FINESSE_III",
   "ordinal": 145,
   "nameKey": "passive_deadly_finesse_iii_name",
   "descKey": "passive_deadly_finesse_iii_description",
-  "name": "Deadly Finesse III",
+  "name": "Red Line III",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nOn hit, apply 60 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nOn hit, apply 60 charges of BLEED.\n+10% dodge (additive)\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
  {
   "key": "PASSIVE_INSPIRING_I",
   "ordinal": 146,
   "nameKey": "passive_inspiring_i_name",
   "descKey": "passive_inspiring_i_description",
-  "name": "Inspiring",
+  "name": "Cheerful Tune",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turn.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
  },
  {
   "key": "PASSIVE_INSPIRING_II",
   "ordinal": 147,
   "nameKey": "passive_inspiring_ii_name",
   "descKey": "passive_inspiring_ii_description",
-  "name": "Inspiring II",
+  "name": "Cheerful Tune II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
  },
  {
   "key": "PASSIVE_INSPIRING_III",
   "ordinal": 148,
   "nameKey": "passive_inspiring_iii_name",
   "descKey": "passive_inspiring_iii_description",
-  "name": "Inspiring III",
+  "name": "Cheerful Tune III",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 75 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 75 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage."
  },
  {
   "key": "PASSIVE_EXALTING_I",
   "ordinal": 149,
   "nameKey": "passive_exalting_i_name",
   "descKey": "passive_exalting_i_description",
-  "name": "Exalting",
+  "name": "Grand Tune",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
  },
  {
   "key": "PASSIVE_EXALTING_II",
   "ordinal": 150,
   "nameKey": "passive_exalting_ii_name",
   "descKey": "passive_exalting_ii_description",
-  "name": "Exalting II",
+  "name": "Grand Tune II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage."
  },
  {
   "key": "PASSIVE_HEALER_I",
   "ordinal": 151,
   "nameKey": "passive_healer_i_name",
   "descKey": "passive_healer_i_description",
-  "name": "Healer",
+  "name": "Healing Hands",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. When no ally needs healing, attacks a foe instead.\nCan be used while exploring"
  },
@@ -3143,7 +3143,7 @@
   "ordinal": 152,
   "nameKey": "passive_healer_ii_name",
   "descKey": "passive_healer_ii_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. When no ally needs healing, attacks a foe instead. Healing an ally also removes a negative condition. Can be used while exploring"
  },
@@ -3152,7 +3152,7 @@
   "ordinal": 153,
   "nameKey": "passive_fire_magic_i_name",
   "descKey": "passive_fire_magic_i_description",
-  "name": "Fire Magic",
+  "name": "Red Ink",
   "kind": "passive",
   "desc": "Attacks have 50% chance to set ABLAZE for 1 turn\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
@@ -3161,7 +3161,7 @@
   "ordinal": 154,
   "nameKey": "passive_fire_magic_ii_name",
   "descKey": "passive_fire_magic_ii_description",
-  "name": "Fire Magic II",
+  "name": "Red Ink II",
   "kind": "passive",
   "desc": "Attacks set ABLAZE for 1 turn\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
@@ -3170,25 +3170,25 @@
   "ordinal": 155,
   "nameKey": "passive_pyromancy_i_name",
   "descKey": "passive_pyromancy_i_description",
-  "name": "Pyromancy",
+  "name": "Flying Sparks",
   "kind": "passive",
-  "desc": "Attacks set ABLAZE for 1 turn. Pokes a random enemy for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+  "desc": "Attacks set ABLAZE for 1 turn. Sparks hit a random enemy for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "PASSIVE_PYROMANCY_II",
   "ordinal": 156,
   "nameKey": "passive_pyromancy_ii_name",
   "descKey": "passive_pyromancy_ii_description",
-  "name": "Pyromancy II",
+  "name": "Flying Sparks II",
   "kind": "passive",
-  "desc": "Attacks set ABLAZE for 1 turn. Pokes 2 random enemies for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
+  "desc": "Attacks set ABLAZE for 1 turn. Sparks hit 2 random enemies for 1 damage after each basic attack, applying status effects.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "PASSIVE_WITHERING_TOUCH",
   "ordinal": 157,
   "nameKey": "passive_withering_touch_name",
   "descKey": "passive_withering_touch_description",
-  "name": "Withering Touch",
+  "name": "Draining Ink",
   "kind": "passive",
   "desc": "Dealing damage heals the unit for half the amount"
  },
@@ -3197,7 +3197,7 @@
   "ordinal": 159,
   "nameKey": "passive_chaotic_name",
   "descKey": "passive_chaotic_description",
-  "name": "Chaotic",
+  "name": "Hits Everyone",
   "kind": "passive",
   "desc": "Attacks allies and enemies alike"
  },
@@ -3206,7 +3206,7 @@
   "ordinal": 160,
   "nameKey": "passive_leech_name",
   "descKey": "passive_leech_description",
-  "name": "Leech",
+  "name": "Thirsty",
   "kind": "passive",
   "desc": "Heals for the damage dealt"
  },
@@ -3215,7 +3215,7 @@
   "ordinal": 161,
   "nameKey": "passive_flying_leech_name",
   "descKey": "passive_flying_leech_description",
-  "name": "Flying Leech",
+  "name": "Thirsty Wings",
   "kind": "passive",
   "desc": "Can't be hit by melee attacks or abilities. Heals for the damage dealt"
  },
@@ -3224,7 +3224,7 @@
   "ordinal": 162,
   "nameKey": "passive_red_hot_name",
   "descKey": "passive_red_hot_description",
-  "name": "Red Hot",
+  "name": "Hot Paint",
   "kind": "passive",
   "desc": "Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
@@ -3233,16 +3233,16 @@
   "ordinal": 163,
   "nameKey": "passive_positive_charge_name",
   "descKey": "passive_positive_charge_description",
-  "name": "Positive Charge",
+  "name": "Buzzing Paint",
   "kind": "passive",
-  "desc": "Melee attacks to and from this target STUN for 2 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "Melee attacks to and from this target STUN for 2 turns.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_SUB_ZERO",
   "ordinal": 164,
   "nameKey": "passive_sub_zero_name",
   "descKey": "passive_sub_zero_description",
-  "name": "Sub Zero",
+  "name": "Freezing Cold",
   "kind": "passive",
   "desc": "Melee attacks to and from this target FREEZE the attacker for 4 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
  },
@@ -3251,7 +3251,7 @@
   "ordinal": 165,
   "nameKey": "passive_void_pull_name",
   "descKey": "passive_void_pull_description",
-  "name": "Void Pull",
+  "name": "Empty Paint",
   "kind": "passive",
   "desc": "Melee attacks deal 33 magic damage to the attacker."
  },
@@ -3260,16 +3260,16 @@
   "ordinal": 166,
   "nameKey": "passive_dissolve_by_decree_name",
   "descKey": "passive_dissolve_by_decree_description",
-  "name": "Dissolve by decree",
+  "name": "All Colors at Once",
   "kind": "passive",
-  "desc": "50% immunity to status effects.\nAttacks from this unit can't be dodged, and have 70% chance of inflicting each of the following statuses for 3 turns: POISON, SILENCE, FREEZE, ABLAZE, STUN.\n\nPOISON: damage reduced by 20%\nSILENCE: the unit can't gain any mana\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "50% immunity to status effects.\nAttacks from this unit can't be dodged, and have 70% chance of inflicting each of the following statuses for 3 turns: POISON, SILENCE, FREEZE, ABLAZE, STUN.\n\nPOISON: damage reduced by 20%\nSILENCE: the unit can't gain any mana\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_IMMUNITY",
   "ordinal": 167,
   "nameKey": "passive_immunity_name",
   "descKey": "passive_immunity_description",
-  "name": "Immunity",
+  "name": "Tough",
   "kind": "passive",
   "desc": "50% immunity to status effects."
  },
@@ -3278,7 +3278,7 @@
   "ordinal": 168,
   "nameKey": "passive_enhanced_immunity_name",
   "descKey": "passive_enhanced_immunity_description",
-  "name": "Enhanced Immunity",
+  "name": "Very Tough",
   "kind": "passive",
   "desc": "75% immunity to status effects."
  },
@@ -3287,7 +3287,7 @@
   "ordinal": 169,
   "nameKey": "passive_perfect_immunity_name",
   "descKey": "passive_perfect_immunity_description",
-  "name": "Perfect Immunity",
+  "name": "Untouchable",
   "kind": "passive",
   "desc": "100% immunity to status effects."
  },
@@ -3314,7 +3314,7 @@
   "ordinal": 172,
   "nameKey": "passive_sharp_spikes_name",
   "descKey": "passive_sharp_spikes_description",
-  "name": "Sharp Spikes",
+  "name": "Garden of Thorns",
   "kind": "passive",
   "desc": "Inflicts BLEED 25 to melee attackers. BLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
@@ -3323,16 +3323,16 @@
   "ordinal": 173,
   "nameKey": "passive_desert_archer_name",
   "descKey": "passive_desert_archer_description",
-  "name": "Desert Archer",
+  "name": "Stunning Arrow",
   "kind": "passive",
-  "desc": "10% STUN on hit.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "10% STUN on hit.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_INCORPOREAL",
   "ordinal": 174,
   "nameKey": "passive_incorporeal_name",
   "descKey": "passive_incorporeal_description",
-  "name": "Incorporeal",
+  "name": "Only Light",
   "kind": "passive",
   "desc": "Every physical damage is reduced to 1."
  },
@@ -3341,7 +3341,7 @@
   "ordinal": 175,
   "nameKey": "passive_deflect_magic_name",
   "descKey": "passive_deflect_magic_description",
-  "name": "Deflect Magic",
+  "name": "Glass Skin",
   "kind": "passive",
   "desc": "Every magical damage is reduced to 1."
  },
@@ -3350,7 +3350,7 @@
   "ordinal": 176,
   "nameKey": "passive_massive_name",
   "descKey": "passive_massive_description",
-  "name": "Massive",
+  "name": "Huge Fists",
   "kind": "passive",
   "desc": "Stuns for 2 turns with every basic attack."
  },
@@ -3359,7 +3359,7 @@
   "ordinal": 177,
   "nameKey": "passive_retaliate_name",
   "descKey": "passive_retaliate_description",
-  "name": "Retaliate",
+  "name": "Hit Back",
   "kind": "passive",
   "desc": "Every time this unit is hit by a melee attack, it has a 50% chance of striking back with a basic attack"
  },
@@ -3368,7 +3368,7 @@
   "ordinal": 178,
   "nameKey": "passive_retaliate_ii_name",
   "descKey": "passive_retaliate_ii_description",
-  "name": "Retaliate II",
+  "name": "Hit Back II",
   "kind": "passive",
   "desc": "Every time this unit is hit by a melee attack, it strikes back with a basic attack"
  },
@@ -3377,7 +3377,7 @@
   "ordinal": 179,
   "nameKey": "passive_regeneration_i_name",
   "descKey": "passive_regeneration_i_description",
-  "name": "Regeneration I",
+  "name": "Closing Wounds I",
   "kind": "passive",
   "desc": "Regenerates 15 HP per turn"
  },
@@ -3386,7 +3386,7 @@
   "ordinal": 180,
   "nameKey": "passive_regeneration_ii_name",
   "descKey": "passive_regeneration_ii_description",
-  "name": "Regeneration II",
+  "name": "Closing Wounds II",
   "kind": "passive",
   "desc": "Regenerates 30 HP per turn"
  },
@@ -3395,7 +3395,7 @@
   "ordinal": 181,
   "nameKey": "passive_regeneration_iii_name",
   "descKey": "passive_regeneration_iii_description",
-  "name": "Regeneration III",
+  "name": "Closing Wounds III",
   "kind": "passive",
   "desc": "Regenerates 50 HP per turn"
  },
@@ -3404,7 +3404,7 @@
   "ordinal": 182,
   "nameKey": "passive_troll_magic_name",
   "descKey": "passive_troll_magic_description",
-  "name": "Troll Magic",
+  "name": "Low Song",
   "kind": "passive",
   "desc": "Regenerates 20 HP per turn. Attacks remove a negative status and heal an ally, prioritizing those affected by a negative status."
  },
@@ -3413,7 +3413,7 @@
   "ordinal": 183,
   "nameKey": "passive_venomous_bite_name",
   "descKey": "passive_venomous_bite_description",
-  "name": "Venomous Bite",
+  "name": "Poison Bite",
   "kind": "passive",
   "desc": "Attacks from this unit inflict POISON for 10 turns.\n\nPOISON: damage reduced by 20%"
  },
@@ -3422,7 +3422,7 @@
   "ordinal": 184,
   "nameKey": "passive_night_hunter_name",
   "descKey": "passive_night_hunter_description",
-  "name": "Night Hunter",
+  "name": "Hunts in the Dark",
   "kind": "passive",
   "desc": "This unit starts the fight first. Damage increased by [Darkness]%."
  },
@@ -3431,7 +3431,7 @@
   "ordinal": 185,
   "nameKey": "passive_elemental_duality_name",
   "descKey": "passive_elemental_duality_description",
-  "name": "Elemental Duality",
+  "name": "Two Brushes",
   "kind": "passive",
   "desc": "Attacks from this enemy FREEZE and set ABLAZE for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
@@ -3440,7 +3440,7 @@
   "ordinal": 186,
   "nameKey": "passive_static_affinity_name",
   "descKey": "passive_static_affinity_description",
-  "name": "Static Affinity",
+  "name": "Sharp Scissors",
   "kind": "passive",
   "desc": "Attacks from this enemy STUN for 3 turns.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
@@ -3449,16 +3449,16 @@
   "ordinal": 187,
   "nameKey": "passive_clairvoyance_name",
   "descKey": "passive_clairvoyance_description",
-  "name": "Clairvoyance",
+  "name": "Has Seen This Before",
   "kind": "passive",
-  "desc": "Peers into the future. Extremely hard to hit. Attacks from this unit can't miss. 50% status immunity."
+  "desc": "Has seen this fight before. Extremely hard to hit. Attacks from this unit can't miss. 50% status immunity."
  },
  {
   "key": "PASSIVE_LICH_CURSE",
   "ordinal": 188,
   "nameKey": "passive_lich_curse_name",
   "descKey": "passive_lich_curse_description",
-  "name": "Lich Curse",
+  "name": "Old Hunger",
   "kind": "passive",
   "desc": "25% lifesteal"
  },
@@ -3467,7 +3467,7 @@
   "ordinal": 189,
   "nameKey": "passive_lesser_psyonic_name",
   "descKey": "passive_lesser_psyonic_description",
-  "name": "Lesser Psyonic",
+  "name": "Strange Mind",
   "kind": "passive",
   "desc": "Melee attacks deal 20 magic damage to the attacker."
  },
@@ -3476,7 +3476,7 @@
   "ordinal": 190,
   "nameKey": "passive_purifier_name",
   "descKey": "passive_purifier_description",
-  "name": "Purifier",
+  "name": "Burn the Page",
   "kind": "passive",
   "desc": "Attacks twice. Attacks set ABLAZE for 3 turns.\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
@@ -3485,7 +3485,7 @@
   "ordinal": 191,
   "nameKey": "passive_inorganic_name",
   "descKey": "passive_inorganic_description",
-  "name": "Inorganic",
+  "name": "Not Alive",
   "kind": "passive",
   "desc": "Immune to BLEED, POISON and ABLAZE."
  },
@@ -3494,7 +3494,7 @@
   "ordinal": 192,
   "nameKey": "passive_flying_fortress_name",
   "descKey": "passive_flying_fortress_description",
-  "name": "Flying Fortress",
+  "name": "Flying Fort",
   "kind": "passive",
   "desc": "Can't be hit by melee attacks or abilities. After its basic attack, it fires a barrage of 5 cannonballs at random enemies, each dealing 90 physical damage."
  },
@@ -3503,7 +3503,7 @@
   "ordinal": 193,
   "nameKey": "passive_territorial_name",
   "descKey": "passive_territorial_description",
-  "name": "Territorial",
+  "name": "Hates Everyone",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies. To them, every unit of a different type is considered an enemy."
  },
@@ -3512,7 +3512,7 @@
   "ordinal": 194,
   "nameKey": "passive_behemoth_name",
   "descKey": "passive_behemoth_description",
-  "name": "Behemoth",
+  "name": "Bigger Than Hills",
   "kind": "passive",
   "desc": "Immunity to STUN and PETRIFY. When it spawns the ground above collapses, swallowing anyone that doesn't get out of the way enough quickly."
  },
@@ -3521,7 +3521,7 @@
   "ordinal": 195,
   "nameKey": "passive_flying_disease_name",
   "descKey": "passive_flying_disease_description",
-  "name": "Flying Disease",
+  "name": "Dirty Claws",
   "kind": "passive",
   "desc": "Can't be hit by melee attacks or abilities. Attacks inflict POISON and BLEED for 12 turns on the target.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge\nPOISON: damage reduced by 20%"
  },
@@ -3530,7 +3530,7 @@
   "ordinal": 196,
   "nameKey": "passive_animated_guardian_name",
   "descKey": "passive_animated_guardian_description",
-  "name": "Iron Guardian",
+  "name": "Iron Guard",
   "kind": "passive",
   "desc": "This unit has a 2× chance of being targeted by enemies. Deals 105 magic damage to any melee attacker."
  },
@@ -3539,34 +3539,34 @@
   "ordinal": 197,
   "nameKey": "passive_reverse_entropy_name",
   "descKey": "passive_reverse_entropy_description",
-  "name": "Reverse Entropy",
+  "name": "Good Mechanic",
   "kind": "passive",
-  "desc": "Attacks heal the ally with the lowest health for 50% damage. Heals two times as much if the target is a Magic Armor."
+  "desc": "Attacks heal the ally with the lowest health for 50% damage. Heals two times as much if the target is a Clockwork Armor."
  },
  {
   "key": "PASSIVE_ELEMENTAL_CONTROL",
   "ordinal": 198,
   "nameKey": "passive_elemental_control_name",
   "descKey": "passive_elemental_control_description",
-  "name": "Elemental Control",
+  "name": "The Needle Decides",
   "kind": "passive",
-  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_ELEMENTAL_MASTERY",
   "ordinal": 199,
   "nameKey": "passive_elemental_mastery_name",
   "descKey": "passive_elemental_mastery_description",
-  "name": "Elemental Mastery",
+  "name": "The Needle Obeys",
   "kind": "passive",
-  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_WICKED_APPETITE",
   "ordinal": 200,
   "nameKey": "passive_wicked_appetite_name",
   "descKey": "passive_wicked_appetite_description",
-  "name": "Wicked Appetite",
+  "name": "Smells the Weak",
   "kind": "passive",
   "desc": "Damage increased by [Darkness]%. Attacks target the lowest health enemy."
  },
@@ -3575,7 +3575,7 @@
   "ordinal": 201,
   "nameKey": "passive_teratogen_name",
   "descKey": "passive_teratogen_description",
-  "name": "Teratogen",
+  "name": "Deep Blessing",
   "kind": "passive",
   "desc": "Attacks heal the lowest health ally, and grants ANOINTED for 5 turns.\nANOINTED: This unit deals 25% increased damage."
  },
@@ -3584,7 +3584,7 @@
   "ordinal": 202,
   "nameKey": "passive_cosmic_projection_name",
   "descKey": "passive_cosmic_projection_description",
-  "name": "Cosmic Projection",
+  "name": "Just a Shadow",
   "kind": "passive",
   "desc": "60% bonus dodge chance. Immunity to every status effect."
  },
@@ -3593,7 +3593,7 @@
   "ordinal": 203,
   "nameKey": "passive_primordial_hunger_name",
   "descKey": "passive_primordial_hunger_description",
-  "name": "Primordial Hunger",
+  "name": "Eats Everything",
   "kind": "passive",
   "desc": "Attacks allies and enemies alike. 100% lifesteal."
  },
@@ -3602,16 +3602,16 @@
   "ordinal": 204,
   "nameKey": "passive_neurotoxicity_name",
   "descKey": "passive_neurotoxicity_description",
-  "name": "Neurotoxicity",
+  "name": "Purple Is Dangerous",
   "kind": "passive",
-  "desc": "Melee attacks to and from this target STUN for 1 turn and POISON for 3 turns.\n\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee.\nPOISON: damage reduced by 20%"
+  "desc": "Melee attacks to and from this target STUN for 1 turn and POISON for 3 turns.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\nPOISON: damage reduced by 20%"
  },
  {
   "key": "PASSIVE_BERSERKER_RAGE",
   "ordinal": 205,
   "nameKey": "passive_berserker_rage_name",
   "descKey": "passive_berserker_rage_description",
-  "name": "Berserker Rage",
+  "name": "Harder and Harder",
   "kind": "passive",
   "desc": "Attacks twice per turn when its health is below 50%."
  },
@@ -3620,7 +3620,7 @@
   "ordinal": 206,
   "nameKey": "passive_prehistoric_avian_name",
   "descKey": "passive_prehistoric_avian_description",
-  "name": "Prehistoric Avian",
+  "name": "Wings and Teeth",
   "kind": "passive",
   "desc": "Can't be hit by melee attacks. Attacks allies and enemies alike"
  },
@@ -3629,7 +3629,7 @@
   "ordinal": 207,
   "nameKey": "passive_prehistoric_colossus_name",
   "descKey": "passive_prehistoric_colossus_description",
-  "name": "Prehistoric Colossus",
+  "name": "Biggest in the World",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies. Attacks allies and enemies alike"
  },
@@ -3638,16 +3638,16 @@
   "ordinal": 208,
   "nameKey": "passive_natural_empathy_name",
   "descKey": "passive_natural_empathy_description",
-  "name": "Natural Empathy",
+  "name": "Friend of Dinosaurs",
   "kind": "passive",
-  "desc": "Attacks heal the ally with the lowest health for 50% damage, and remove a negative condition. Prehistoric units will never attack this unit's allies."
+  "desc": "Attacks heal the ally with the lowest health for 50% damage, and remove a negative condition. Dinosaurs will never attack this unit's allies."
  },
  {
   "key": "PASSIVE_FIRE_GIANT",
   "ordinal": 209,
   "nameKey": "passive_fire_giant_name",
   "descKey": "passive_fire_giant_description",
-  "name": "Fire Giant",
+  "name": "Made of Fire",
   "kind": "passive",
   "desc": "Immune to ABLAZE. Melee attacks directed at this target set ABLAZE for 1 turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
@@ -3656,16 +3656,16 @@
   "ordinal": 210,
   "nameKey": "passive_bioenhanced_name",
   "descKey": "passive_bioenhanced_description",
-  "name": "Bioenhanced",
+  "name": "Better Parts",
   "kind": "passive",
-  "desc": "Displays a stronger version of every trait."
+  "desc": "Every trait is stronger."
  },
  {
   "key": "PASSIVE_SWARM",
   "ordinal": 211,
   "nameKey": "passive_swarm_name",
   "descKey": "passive_swarm_description",
-  "name": "Swarm",
+  "name": "Too Many to Count",
   "kind": "passive",
   "desc": "Immune to BLEED, STUN, PETRIFY. Reduces all damage to 1. Attacks once per HP point."
  },
@@ -3674,7 +3674,7 @@
   "ordinal": 212,
   "nameKey": "passive_infinity_name",
   "descKey": "passive_infinity_description",
-  "name": "Infinity",
+  "name": "Never Wakes",
   "kind": "passive",
   "desc": "80% immunity to status effects. Does not consume mana."
  },
@@ -3683,7 +3683,7 @@
   "ordinal": 213,
   "nameKey": "passive_sharp_blades_name",
   "descKey": "passive_sharp_blades_description",
-  "name": "Sharp Blades",
+  "name": "Loose Needles",
   "kind": "passive",
   "desc": "BLEED 40 on hit\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
@@ -3692,7 +3692,7 @@
   "ordinal": 214,
   "nameKey": "passive_elusive_name",
   "descKey": "passive_elusive_description",
-  "name": "Elusive",
+  "name": "Hard to See",
   "kind": "passive",
   "desc": "50% bonus dodge chance."
  },
@@ -3701,7 +3701,7 @@
   "ordinal": 215,
   "nameKey": "passive_mind_flay_name",
   "descKey": "passive_mind_flay_description",
-  "name": "Mind Flay",
+  "name": "Will Not Stop Talking",
   "kind": "passive",
   "desc": "Attacks twice. PETRIFY 2 turns on hit.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn."
  },
@@ -3710,7 +3710,7 @@
   "ordinal": 216,
   "nameKey": "passive_unethical_conduct_name",
   "descKey": "passive_unethical_conduct_description",
-  "name": "Unethical Conduct",
+  "name": "Steady Hands",
   "kind": "passive",
   "desc": "80% immunity to status effects.\nPOISON damage reduction +30% (additive).\nAttacks heal the ally with the lowest health for 50% damage, and cleanse every negative status effect."
  },
@@ -3719,16 +3719,16 @@
   "ordinal": 217,
   "nameKey": "passive_gargantuan_name",
   "descKey": "passive_gargantuan_description",
-  "name": "Gargantuan",
+  "name": "Pasted Too Big",
   "kind": "passive",
-  "desc": "STUNS 4 turns on hit.\nSTUN: the unit skips its turn A stunned flying unit falls and can be hit in melee."
+  "desc": "STUNS 4 turns on hit.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_ABLAZE",
   "ordinal": 218,
   "nameKey": "passive_ablaze_name",
   "descKey": "passive_ablaze_description",
-  "name": "Ablaze",
+  "name": "On Fire",
   "kind": "passive",
   "desc": "Can't be set ABLAZE. Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
@@ -3737,16 +3737,16 @@
   "ordinal": 219,
   "nameKey": "passive_true_lifesteal_name",
   "descKey": "passive_true_lifesteal_description",
-  "name": "True Lifesteal",
+  "name": "Wet Paint",
   "kind": "passive",
-  "desc": "Heals himself for 200% of damage dealt"
+  "desc": "Heals itself for 200% of damage dealt"
  },
  {
   "key": "PASSIVE_ABSURD_GENEALOGY",
   "ordinal": 220,
   "nameKey": "passive_absurd_genealogy_name",
   "descKey": "passive_absurd_genealogy_description",
-  "name": "Absurd Genealogy",
+  "name": "Paints Itself Again",
   "kind": "passive",
   "desc": "Cannot be hit by melee attacks. On death, 65% chance of coming back to life with full HP and mana, indefinitely."
  },
@@ -3755,7 +3755,7 @@
   "ordinal": 221,
   "nameKey": "passive_blind_rage_name",
   "descKey": "passive_blind_rage_description",
-  "name": "Blind Rage",
+  "name": "Lost His Head",
   "kind": "passive",
   "desc": "100% Critical Chance. Attacks three times per turn. Immunity to STUN, PETRIFY."
  },
@@ -3764,25 +3764,25 @@
   "ordinal": 222,
   "nameKey": "passive_bioenhanced_ii_name",
   "descKey": "passive_bioenhanced_ii_description",
-  "name": "Bioenhanced II",
+  "name": "Better Parts II",
   "kind": "passive",
-  "desc": "Displays a much stronger version of every trait."
+  "desc": "Every trait is much stronger."
  },
  {
   "key": "PASSIVE_INSCRUTABLE",
   "ordinal": 223,
   "nameKey": "passive_inscrutable_name",
   "descKey": "passive_inscrutable_description",
-  "name": "Inscrutable",
+  "name": "Nothing There",
   "kind": "passive",
-  "desc": "Immune to TAUNT, SILENCE, STUN, CURSE.\nStarts the fight first."
+  "desc": "Immune to TAUNT, SILENCE, STUN, SECOND BLACK MARK.\nStarts the fight first."
  },
  {
   "key": "PASSIVE_BEND_REALITY",
   "ordinal": 224,
   "nameKey": "passive_bend_reality_name",
   "descKey": "passive_bend_reality_description",
-  "name": "Bend Reality",
+  "name": "Redraws You",
   "kind": "passive",
   "desc": "Attacks always hit. Every status effect inflicted upon this unit is instead inflicted on the attacker."
  },
@@ -3791,7 +3791,7 @@
   "ordinal": 225,
   "nameKey": "passive_initiative_i_name",
   "descKey": "passive_initiative_i_description",
-  "name": "Initiative",
+  "name": "First Move",
   "kind": "passive",
   "desc": "This unit starts the fight first"
  },
@@ -3800,7 +3800,7 @@
   "ordinal": 226,
   "nameKey": "passive_initiative_ii_name",
   "descKey": "passive_initiative_ii_description",
-  "name": "Initiative II",
+  "name": "First Move II",
   "kind": "passive",
   "desc": "This unit starts the fight first, and with a full mana bar"
  },
@@ -3809,7 +3809,7 @@
   "ordinal": 1110,
   "nameKey": "active_meteor_iii_name",
   "descKey": "active_meteor_iii_description",
-  "name": "Meteor III",
+  "name": "Falling Ember III",
   "kind": "active",
   "desc": "Deals 260% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 47,
@@ -3838,7 +3838,7 @@
   "ordinal": 1111,
   "nameKey": "active_meteor_iv_name",
   "descKey": "active_meteor_iv_description",
-  "name": "Meteor IV",
+  "name": "Falling Ember IV",
   "kind": "active",
   "desc": "Deals 300% damage to all enemies and sets them ABLAZE for 3 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 47,
@@ -3867,9 +3867,9 @@
   "ordinal": 1112,
   "nameKey": "active_feint_ii_name",
   "descKey": "active_feint_ii_description",
-  "name": "Feint II",
+  "name": "False Step II",
   "kind": "active",
-  "desc": "Feigns a movement and strikes unexpectedly, dealing 125% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "desc": "Steps the wrong way on purpose, then deals 125% damage and STUNNING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
   "switchCase": 38,
   "steps": [
    {
@@ -3896,9 +3896,9 @@
   "ordinal": 1113,
   "nameKey": "active_petrifying_melody_ii_name",
   "descKey": "active_petrifying_melody_ii_description",
-  "name": "Petrifying Melody II",
+  "name": "Stone Song II",
   "kind": "active",
-  "desc": "Plays a string of notes with his lute, dealing 130% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
+  "desc": "Plays one clear note, dealing 130% damage and PETRIFYING an enemy for 1 turn.\nCritical hit bonus damage × 1.5.\nThis ability is always ranged.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
   "switchCase": 39,
   "steps": [
    {
@@ -3925,9 +3925,9 @@
   "ordinal": 1114,
   "nameKey": "active_thousand_cuts_mid_name",
   "descKey": "active_thousand_cuts_mid_description",
-  "name": "Thousand Cuts II",
+  "name": "Many Small Cuts II",
   "kind": "active",
-  "desc": "Stabs an enemy and applies a charges of BLEED for every 2.5 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
+  "desc": "Cuts an enemy and applies a charge of BLEED for every 2.5 damage dealt.\nCritical hit bonus damage × 3.\n\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge",
   "bleedPer": 2.5,
   "switchCase": 41,
   "steps": [
@@ -3955,9 +3955,9 @@
   "ordinal": 1115,
   "nameKey": "active_elemental_bolt_i_name",
   "descKey": "active_elemental_bolt_i_description",
-  "name": "Elemental Bolt",
+  "name": "Wild Weather",
   "kind": "active",
-  "desc": "Hurls a bolt of raw elements at an enemy for 200% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "desc": "Throws wild weather at an enemy for 200% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 44,
   "steps": [
    {
@@ -3984,9 +3984,9 @@
   "ordinal": 1116,
   "nameKey": "active_elemental_bolt_ii_name",
   "descKey": "active_elemental_bolt_ii_description",
-  "name": "Elemental Bolt II",
+  "name": "Wild Weather II",
   "kind": "active",
-  "desc": "Hurls a bolt of raw elements at an enemy for 230% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "desc": "Throws wild weather at an enemy for 230% damage, with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 44,
   "steps": [
    {
@@ -4013,7 +4013,7 @@
   "ordinal": 1117,
   "nameKey": "active_frost_nova_name",
   "descKey": "active_frost_nova_description",
-  "name": "Frost Nova",
+  "name": "Sudden Frost",
   "kind": "active",
   "desc": "Deals 210% damage to all enemies and FREEZES them for 2 turns.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.",
   "switchCase": 45,
@@ -4071,9 +4071,9 @@
   "ordinal": 1119,
   "nameKey": "active_chain_lightning_i_name",
   "descKey": "active_chain_lightning_i_description",
-  "name": "Chain Lightning",
+  "name": "Jumping Lightning",
   "kind": "active",
-  "desc": "Strikes 3 different enemies for 240% damage, with 20% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "desc": "Hits 3 different enemies for 240% damage, with 20% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
   "switchCase": 45,
   "steps": [
    {
@@ -4102,9 +4102,9 @@
   "ordinal": 1120,
   "nameKey": "active_chain_lightning_ii_name",
   "descKey": "active_chain_lightning_ii_description",
-  "name": "Chain Lightning II",
+  "name": "Jumping Lightning II",
   "kind": "active",
-  "desc": "Strikes 4 different enemies for 300% damage, with 25% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "desc": "Hits 4 different enemies for 300% damage, with 25% chance to STUN each for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
   "switchCase": 45,
   "steps": [
    {
@@ -4133,7 +4133,7 @@
   "ordinal": 1121,
   "nameKey": "active_tremor_name",
   "descKey": "active_tremor_description",
-  "name": "Tremor",
+  "name": "Shaking Ground",
   "kind": "active",
   "desc": "Deals 195% damage to all enemies, with 35% chance to PETRIFY each for 1 turn.\n\nPETRIFY: This unit can't dodge, takes 15% increased damage and skips its turn.",
   "switchCase": 45,
@@ -4191,7 +4191,7 @@
   "ordinal": 1123,
   "nameKey": "passive_shatter_i_name",
   "descKey": "passive_shatter_i_description",
-  "name": "Shatter",
+  "name": "Thin Ice",
   "kind": "passive",
   "desc": "Enemies FROZEN by this unit take 20% more damage from every source."
  },
@@ -4200,7 +4200,7 @@
   "ordinal": 1124,
   "nameKey": "passive_shatter_ii_name",
   "descKey": "passive_shatter_ii_description",
-  "name": "Shatter II",
+  "name": "Thin Ice II",
   "kind": "passive",
   "desc": "Enemies FROZEN by this unit take 35% more damage from every source."
  },
@@ -4209,7 +4209,7 @@
   "ordinal": 1125,
   "nameKey": "passive_static_i_name",
   "descKey": "passive_static_i_description",
-  "name": "Static",
+  "name": "Jumping Sparks",
   "kind": "passive",
   "desc": "Basic attacks jump to a second random enemy for 35% damage."
  },
@@ -4218,7 +4218,7 @@
   "ordinal": 1126,
   "nameKey": "passive_static_ii_name",
   "descKey": "passive_static_ii_description",
-  "name": "Static II",
+  "name": "Jumping Sparks II",
   "kind": "passive",
   "desc": "Basic attacks jump to a second random enemy for 50% damage."
  },
@@ -4227,7 +4227,7 @@
   "ordinal": 1127,
   "nameKey": "passive_stoneskin_i_name",
   "descKey": "passive_stoneskin_i_description",
-  "name": "Stoneskin",
+  "name": "Coat of Stone",
   "kind": "passive",
   "desc": "At the end of its turn, shields itself and the ally with the lowest shield for 4% of its max HP.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP."
  },
@@ -4236,7 +4236,7 @@
   "ordinal": 1128,
   "nameKey": "passive_stoneskin_ii_name",
   "descKey": "passive_stoneskin_ii_description",
-  "name": "Stoneskin II",
+  "name": "Coat of Stone II",
   "kind": "passive",
   "desc": "At the end of its turn, shields itself and the 2 allies with the lowest shield for 5% of its max HP.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP."
  },
@@ -4244,9 +4244,9 @@
   "key": "ACTIVE_ELEMENTAL_BLAST_I",
   "nameKey": "active_elemental_blast_i_name",
   "descKey": "active_elemental_blast_i_description",
-  "name": "Elemental Blast",
+  "name": "Wild Storm",
   "kind": "active",
-  "desc": "Unleashes raw elements on all enemies for 170% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "desc": "Hits all enemies with wild weather for 170% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 44,
   "steps": [
    {
@@ -4272,9 +4272,9 @@
   "key": "ACTIVE_ELEMENTAL_BLAST_II",
   "nameKey": "active_elemental_blast_ii_name",
   "descKey": "active_elemental_blast_ii_description",
-  "name": "Elemental Blast II",
+  "name": "Wild Storm II",
   "kind": "active",
-  "desc": "Unleashes raw elements on all enemies for 195% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
+  "desc": "Hits all enemies with wild weather for 195% damage, each with 20% chance to FREEZE, STUN or set it ABLAZE for 1 turn.\n\nFREEZE: this unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn",
   "switchCase": 44,
   "steps": [
    {
@@ -4300,7 +4300,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_I",
   "nameKey": "active_cleave_wave_i_name",
   "descKey": "active_cleave_wave_i_description",
-  "name": "Cleave Wave",
+  "name": "Long Swing",
   "kind": "active",
   "steps": [
    {
@@ -4320,13 +4320,13 @@
     "sideAmp": 0.2
    }
   ],
-  "desc": "Strikes an enemy for 140% damage and 2 other enemies for 20% damage"
+  "desc": "Hits an enemy for 140% damage and 2 other enemies for 20% damage"
  },
  {
   "key": "PASSIVE_CLEAVER",
   "nameKey": "passive_cleaver_name",
   "descKey": "passive_cleaver_description",
-  "name": "Cleave",
+  "name": "Wide Axe",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 30% damage"
  },
@@ -4334,7 +4334,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_II",
   "nameKey": "active_cleave_wave_ii_name",
   "descKey": "active_cleave_wave_ii_description",
-  "name": "Cleave Wave II",
+  "name": "Long Swing II",
   "kind": "active",
   "steps": [
    {
@@ -4354,13 +4354,13 @@
     "sideAmp": 0.25
    }
   ],
-  "desc": "Strikes an enemy for 150% damage and 2 other enemies for 25% damage"
+  "desc": "Hits an enemy for 150% damage and 2 other enemies for 25% damage"
  },
  {
   "key": "PASSIVE_REAVER",
   "nameKey": "passive_reaver_name",
   "descKey": "passive_reaver_description",
-  "name": "Cleave II",
+  "name": "Wide Axe II",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 35% damage"
  },
@@ -4368,7 +4368,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_III",
   "nameKey": "active_cleave_wave_iii_name",
   "descKey": "active_cleave_wave_iii_description",
-  "name": "Cleave Wave III",
+  "name": "Long Swing III",
   "kind": "active",
   "steps": [
    {
@@ -4388,13 +4388,13 @@
     "sideAmp": 0.3
    }
   ],
-  "desc": "Strikes an enemy for 160% damage and 2 other enemies for 30% damage"
+  "desc": "Hits an enemy for 160% damage and 2 other enemies for 30% damage"
  },
  {
   "key": "PASSIVE_RAVAGER",
   "nameKey": "passive_ravager_name",
   "descKey": "passive_ravager_description",
-  "name": "Cleave III",
+  "name": "Wide Axe III",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 40% damage"
  },
@@ -4402,7 +4402,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_IV",
   "nameKey": "active_cleave_wave_iv_name",
   "descKey": "active_cleave_wave_iv_description",
-  "name": "Cleave Wave IV",
+  "name": "Long Swing IV",
   "kind": "active",
   "steps": [
    {
@@ -4422,13 +4422,13 @@
     "sideAmp": 0.35
    }
   ],
-  "desc": "Strikes an enemy for 170% damage and 2 other enemies for 35% damage"
+  "desc": "Hits an enemy for 170% damage and 2 other enemies for 35% damage"
  },
  {
   "key": "PASSIVE_WARBRINGER",
   "nameKey": "passive_warbringer_name",
   "descKey": "passive_warbringer_description",
-  "name": "Cleave IV",
+  "name": "Wide Axe IV",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 45% damage"
  },
@@ -4436,7 +4436,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_V",
   "nameKey": "active_cleave_wave_v_name",
   "descKey": "active_cleave_wave_v_description",
-  "name": "Cleave Wave V",
+  "name": "Long Swing V",
   "kind": "active",
   "steps": [
    {
@@ -4456,13 +4456,13 @@
     "sideAmp": 0.4
    }
   ],
-  "desc": "Strikes an enemy for 180% damage and 2 other enemies for 40% damage"
+  "desc": "Hits an enemy for 180% damage and 2 other enemies for 40% damage"
  },
  {
   "key": "PASSIVE_WARLORD",
   "nameKey": "passive_warlord_name",
   "descKey": "passive_warlord_description",
-  "name": "Cleave V",
+  "name": "Wide Axe V",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 50% damage"
  },
@@ -4470,7 +4470,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_VI",
   "nameKey": "active_cleave_wave_vi_name",
   "descKey": "active_cleave_wave_vi_description",
-  "name": "Cleave Wave VI",
+  "name": "Long Swing VI",
   "kind": "active",
   "steps": [
    {
@@ -4490,13 +4490,13 @@
     "sideAmp": 0.45
    }
   ],
-  "desc": "Strikes an enemy for 190% damage and 2 other enemies for 45% damage"
+  "desc": "Hits an enemy for 190% damage and 2 other enemies for 45% damage"
  },
  {
   "key": "PASSIVE_DREADBREAKER",
   "nameKey": "passive_dreadbreaker_name",
   "descKey": "passive_dreadbreaker_description",
-  "name": "Cleave VI",
+  "name": "Wide Axe VI",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 55% damage"
  },
@@ -4504,7 +4504,7 @@
   "key": "ACTIVE_CLEAVE_WAVE_VII",
   "nameKey": "active_cleave_wave_vii_name",
   "descKey": "active_cleave_wave_vii_description",
-  "name": "Cleave Wave VII",
+  "name": "Long Swing VII",
   "kind": "active",
   "steps": [
    {
@@ -4524,13 +4524,13 @@
     "sideAmp": 0.5
    }
   ],
-  "desc": "Strikes an enemy for 200% damage and 2 other enemies for 50% damage"
+  "desc": "Hits an enemy for 200% damage and 2 other enemies for 50% damage"
  },
  {
   "key": "PASSIVE_WORLDSPLITTER",
   "nameKey": "passive_worldsplitter_name",
   "descKey": "passive_worldsplitter_description",
-  "name": "Cleave VII",
+  "name": "Wide Axe VII",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack.\nEvery basic attack also hits a second enemy for 60% damage"
  },
@@ -4538,7 +4538,7 @@
   "key": "ACTIVE_PRAYER_I",
   "nameKey": "active_prayer_i_name",
   "descKey": "active_prayer_i_description",
-  "name": "Prayer",
+  "name": "Hymn",
   "kind": "active",
   "steps": [
    {
@@ -4581,7 +4581,7 @@
   "key": "PASSIVE_VOTARY",
   "nameKey": "passive_votary_name",
   "descKey": "passive_votary_description",
-  "name": "Healer",
+  "name": "Healing Hands",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage.\nCan be used while exploring\nGains 6 more mana per turn."
  },
@@ -4589,7 +4589,7 @@
   "key": "ACTIVE_PRAYER_II",
   "nameKey": "active_prayer_ii_name",
   "descKey": "active_prayer_ii_description",
-  "name": "Prayer II",
+  "name": "Hymn II",
   "kind": "active",
   "steps": [
    {
@@ -4632,7 +4632,7 @@
   "key": "PASSIVE_CHANTER",
   "nameKey": "passive_chanter_name",
   "descKey": "passive_chanter_description",
-  "name": "Healer",
+  "name": "Healing Hands",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage.\nCan be used while exploring\nGains 6 more mana per turn."
  },
@@ -4640,7 +4640,7 @@
   "key": "ACTIVE_PRAYER_III",
   "nameKey": "active_prayer_iii_name",
   "descKey": "active_prayer_iii_description",
-  "name": "Prayer III",
+  "name": "Hymn III",
   "kind": "active",
   "steps": [
    {
@@ -4683,7 +4683,7 @@
   "key": "PASSIVE_ORACLE",
   "nameKey": "passive_oracle_name",
   "descKey": "passive_oracle_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
  },
@@ -4691,7 +4691,7 @@
   "key": "ACTIVE_PRAYER_IV",
   "nameKey": "active_prayer_iv_name",
   "descKey": "active_prayer_iv_description",
-  "name": "Prayer IV",
+  "name": "Hymn IV",
   "kind": "active",
   "steps": [
    {
@@ -4734,7 +4734,7 @@
   "key": "PASSIVE_HIEROPHANT",
   "nameKey": "passive_hierophant_name",
   "descKey": "passive_hierophant_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
  },
@@ -4742,7 +4742,7 @@
   "key": "ACTIVE_PRAYER_V",
   "nameKey": "active_prayer_v_name",
   "descKey": "active_prayer_v_description",
-  "name": "Prayer V",
+  "name": "Hymn V",
   "kind": "active",
   "steps": [
    {
@@ -4785,7 +4785,7 @@
   "key": "PASSIVE_EXARCH",
   "nameKey": "passive_exarch_name",
   "descKey": "passive_exarch_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
  },
@@ -4793,7 +4793,7 @@
   "key": "ACTIVE_PRAYER_VI",
   "nameKey": "active_prayer_vi_name",
   "descKey": "active_prayer_vi_description",
-  "name": "Prayer VI",
+  "name": "Hymn VI",
   "kind": "active",
   "steps": [
    {
@@ -4834,7 +4834,7 @@
   "key": "PASSIVE_SAINT",
   "nameKey": "passive_saint_name",
   "descKey": "passive_saint_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
  },
@@ -4842,7 +4842,7 @@
   "key": "ACTIVE_PRAYER_VII",
   "nameKey": "active_prayer_vii_name",
   "descKey": "active_prayer_vii_description",
-  "name": "Prayer VII",
+  "name": "Hymn VII",
   "kind": "active",
   "steps": [
    {
@@ -4883,7 +4883,7 @@
   "key": "PASSIVE_LIGHTBRINGER",
   "nameKey": "passive_lightbringer_name",
   "descKey": "passive_lightbringer_description",
-  "name": "Healer II",
+  "name": "Healing Hands II",
   "kind": "passive",
   "desc": "Attacks heal the ally with the lowest health for 50% damage. Healing an ally also removes a negative condition. Can be used while exploring\nGains 6 more mana per turn."
  },
@@ -4891,7 +4891,7 @@
   "key": "ACTIVE_HUNTERS_CALL_I",
   "nameKey": "active_hunters_call_i_name",
   "descKey": "active_hunters_call_i_description",
-  "name": "Hunter's Call",
+  "name": "Whistle and Shoot",
   "kind": "active",
   "steps": [
    {
@@ -4916,7 +4916,7 @@
   "key": "PASSIVE_TAMER",
   "nameKey": "passive_tamer_name",
   "descKey": "passive_tamer_description",
-  "name": "Companion",
+  "name": "Good Friend",
   "kind": "passive",
   "desc": "Every time this unit acts, the hound bites an enemy for 25 physical damage"
  },
@@ -4924,7 +4924,7 @@
   "key": "ACTIVE_HUNTERS_CALL_II",
   "nameKey": "active_hunters_call_ii_name",
   "descKey": "active_hunters_call_ii_description",
-  "name": "Hunter's Call II",
+  "name": "Whistle and Shoot II",
   "kind": "active",
   "steps": [
    {
@@ -4949,7 +4949,7 @@
   "key": "PASSIVE_FALCONER",
   "nameKey": "passive_falconer_name",
   "descKey": "passive_falconer_description",
-  "name": "Companion II",
+  "name": "Good Friend II",
   "kind": "passive",
   "desc": "Every time this unit acts, the hound bites an enemy for 40 physical damage"
  },
@@ -4957,7 +4957,7 @@
   "key": "ACTIVE_HUNTERS_CALL_III",
   "nameKey": "active_hunters_call_iii_name",
   "descKey": "active_hunters_call_iii_description",
-  "name": "Hunter's Call III",
+  "name": "Whistle and Shoot III",
   "kind": "active",
   "steps": [
    {
@@ -4982,7 +4982,7 @@
   "key": "PASSIVE_BEASTMASTER",
   "nameKey": "passive_beastmaster_name",
   "descKey": "passive_beastmaster_description",
-  "name": "Companion III",
+  "name": "Good Friend III",
   "kind": "passive",
   "desc": "Every time this unit acts, the lynx bites an enemy for 55 physical damage"
  },
@@ -4990,7 +4990,7 @@
   "key": "ACTIVE_HUNTERS_CALL_IV",
   "nameKey": "active_hunters_call_iv_name",
   "descKey": "active_hunters_call_iv_description",
-  "name": "Hunter's Call IV",
+  "name": "Whistle and Shoot IV",
   "kind": "active",
   "steps": [
    {
@@ -5015,7 +5015,7 @@
   "key": "PASSIVE_BEASTLORD",
   "nameKey": "passive_beastlord_name",
   "descKey": "passive_beastlord_description",
-  "name": "Companion IV",
+  "name": "Good Friend IV",
   "kind": "passive",
   "desc": "Every time this unit acts, the lynx performs a ranged attack for 55 physical damage"
  },
@@ -5023,7 +5023,7 @@
   "key": "ACTIVE_HUNTERS_CALL_V",
   "nameKey": "active_hunters_call_v_name",
   "descKey": "active_hunters_call_v_description",
-  "name": "Hunter's Call V",
+  "name": "Whistle and Shoot V",
   "kind": "active",
   "steps": [
    {
@@ -5048,7 +5048,7 @@
   "key": "PASSIVE_WARDEN",
   "nameKey": "passive_warden_name",
   "descKey": "passive_warden_description",
-  "name": "Companion V",
+  "name": "Good Friend V",
   "kind": "passive",
   "desc": "Every time this unit acts, the bear performs a ranged attack for 70 physical damage"
  },
@@ -5056,7 +5056,7 @@
   "key": "ACTIVE_HUNTERS_CALL_VI",
   "nameKey": "active_hunters_call_vi_name",
   "descKey": "active_hunters_call_vi_description",
-  "name": "Hunter's Call VI",
+  "name": "Whistle and Shoot VI",
   "kind": "active",
   "steps": [
    {
@@ -5081,7 +5081,7 @@
   "key": "PASSIVE_PRIMALWARDEN",
   "nameKey": "passive_primalwarden_name",
   "descKey": "passive_primalwarden_description",
-  "name": "Companion VI",
+  "name": "Good Friend VI",
   "kind": "passive",
   "desc": "Every time this unit acts, the bear performs a ranged attack for 85 physical damage"
  },
@@ -5089,7 +5089,7 @@
   "key": "ACTIVE_HUNTERS_CALL_VII",
   "nameKey": "active_hunters_call_vii_name",
   "descKey": "active_hunters_call_vii_description",
-  "name": "Hunter's Call VII",
+  "name": "Whistle and Shoot VII",
   "kind": "active",
   "steps": [
    {
@@ -5114,7 +5114,7 @@
   "key": "PASSIVE_WILDHEART",
   "nameKey": "passive_wildheart_name",
   "descKey": "passive_wildheart_description",
-  "name": "Companion VII",
+  "name": "Good Friend VII",
   "kind": "passive",
   "desc": "Every time this unit acts, the bear performs a ranged attack for 100 physical damage"
  },
@@ -5122,7 +5122,7 @@
   "key": "ACTIVE_GUARDIAN_BANNER_I",
   "nameKey": "active_guardian_banner_i_name",
   "descKey": "active_guardian_banner_i_description",
-  "name": "Guardian Banner",
+  "name": "Under the Flag",
   "kind": "active",
   "steps": [
    {
@@ -5159,13 +5159,13 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_BANNERET",
   "nameKey": "passive_banneret_name",
   "descKey": "passive_banneret_description",
-  "name": "Sword Mastery",
+  "name": "Answering Blow",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack\nGains 6 more mana per turn."
  },
@@ -5173,7 +5173,7 @@
   "key": "ACTIVE_GUARDIAN_BANNER_II",
   "nameKey": "active_guardian_banner_ii_name",
   "descKey": "active_guardian_banner_ii_description",
-  "name": "Guardian Banner II",
+  "name": "Under the Flag II",
   "kind": "active",
   "steps": [
    {
@@ -5210,13 +5210,13 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 165% damage and protects the most wounded ally: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_STANDARDBEARER",
   "nameKey": "passive_standardbearer_name",
   "descKey": "passive_standardbearer_description",
-  "name": "Sword Mastery",
+  "name": "Answering Blow",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 30% chance of striking back with a basic attack\nGains 6 more mana per turn."
  },
@@ -5224,7 +5224,7 @@
   "key": "ACTIVE_GUARDIAN_BANNER_III",
   "nameKey": "active_guardian_banner_iii_name",
   "descKey": "active_guardian_banner_iii_description",
-  "name": "Guardian Banner III",
+  "name": "Under the Flag III",
   "kind": "active",
   "steps": [
    {
@@ -5261,13 +5261,13 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 175% damage and protects the most wounded ally: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 175% damage and protects the most wounded ally: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_VANGUARD",
   "nameKey": "passive_vanguard_name",
   "descKey": "passive_vanguard_description",
-  "name": "Sword Mastery II",
+  "name": "Answering Blow II",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 45% chance of striking back with a basic attack\nGains 6 more mana per turn."
  },
@@ -5275,7 +5275,7 @@
   "key": "ACTIVE_GUARDIAN_BANNER_IV",
   "nameKey": "active_guardian_banner_iv_name",
   "descKey": "active_guardian_banner_iv_description",
-  "name": "Guardian Banner IV",
+  "name": "Under the Flag IV",
   "kind": "active",
   "steps": [
    {
@@ -5312,13 +5312,13 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 175% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 175% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_WARMARSHAL",
   "nameKey": "passive_warmarshal_name",
   "descKey": "passive_warmarshal_description",
-  "name": "Sword Mastery III",
+  "name": "Answering Blow III",
   "kind": "passive",
   "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by a melee attack, it has a 60% chance of striking back with a basic attack\nEvery attack by this unit has a 20% chance to TAUNT the target for 1 turn.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
  },
@@ -5326,7 +5326,7 @@
   "key": "ACTIVE_GUARDIAN_BANNER_V",
   "nameKey": "active_guardian_banner_v_name",
   "descKey": "active_guardian_banner_v_description",
-  "name": "Guardian Banner V",
+  "name": "Under the Flag V",
   "kind": "active",
   "steps": [
    {
@@ -5363,21 +5363,21 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_HIGHMARSHAL",
   "nameKey": "passive_highmarshal_name",
   "descKey": "passive_highmarshal_description",
-  "name": "Sword Expertise",
+  "name": "Perfect Guard",
   "kind": "passive",
-  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 15% chance of gaining Defensive Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 25% chance to TAUNT the target for 1 turn.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 15% chance of gaining Ready Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 25% chance to TAUNT the target for 1 turn.\n\nREADY STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_GUARDIAN_BANNER_VI",
   "nameKey": "active_guardian_banner_vi_name",
   "descKey": "active_guardian_banner_vi_description",
-  "name": "Guardian Banner VI",
+  "name": "Under the Flag VI",
   "kind": "active",
   "steps": [
    {
@@ -5414,21 +5414,21 @@
     "statusOnly": true
    }
   ],
-  "desc": "Strikes an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
+  "desc": "Hits an enemy for 195% damage and protects the 2 most wounded allies: the next damage they would receive is blocked"
  },
  {
   "key": "PASSIVE_WARCROWN",
   "nameKey": "passive_warcrown_name",
   "descKey": "passive_warcrown_description",
-  "name": "Sword Expertise II",
+  "name": "Perfect Guard II",
   "kind": "passive",
-  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 30% chance of gaining Defensive Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 30% chance to TAUNT the target for 1 turn.\n\nDEFENSIVE STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
+  "desc": "This unit has a 3× chance of being targeted by enemies.\nEvery time this unit is hit by an attack, it has a 30% chance of gaining Ready Stance. If the attack was melee, it has a 60% chance of striking back with a basic attack.\nEvery attack by this unit has a 30% chance to TAUNT the target for 1 turn.\n\nREADY STANCE: the next time the unit would receive damage, it takes none and this effect is removed.\n\nTAUNT: the taunting unit is always chosen as target\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_HEARTSEEKER_I",
   "nameKey": "active_heartseeker_i_name",
   "descKey": "active_heartseeker_i_description",
-  "name": "Heartseeker",
+  "name": "One Good Arrow",
   "kind": "active",
   "steps": [
    {
@@ -5451,7 +5451,7 @@
   "key": "ACTIVE_HEARTSEEKER_II",
   "nameKey": "active_heartseeker_ii_name",
   "descKey": "active_heartseeker_ii_description",
-  "name": "Heartseeker II",
+  "name": "One Good Arrow II",
   "kind": "active",
   "steps": [
    {
@@ -5474,7 +5474,7 @@
   "key": "ACTIVE_HEARTSEEKER_III",
   "nameKey": "active_heartseeker_iii_name",
   "descKey": "active_heartseeker_iii_description",
-  "name": "Heartseeker III",
+  "name": "One Good Arrow III",
   "kind": "active",
   "steps": [
    {
@@ -5497,7 +5497,7 @@
   "key": "ACTIVE_HEARTSEEKER_IV",
   "nameKey": "active_heartseeker_iv_name",
   "descKey": "active_heartseeker_iv_description",
-  "name": "Heartseeker IV",
+  "name": "One Good Arrow IV",
   "kind": "active",
   "steps": [
    {
@@ -5520,7 +5520,7 @@
   "key": "ACTIVE_HEARTSEEKER_V",
   "nameKey": "active_heartseeker_v_name",
   "descKey": "active_heartseeker_v_description",
-  "name": "Heartseeker V",
+  "name": "One Good Arrow V",
   "kind": "active",
   "steps": [
    {
@@ -5543,7 +5543,7 @@
   "key": "ACTIVE_HEARTSEEKER_VI",
   "nameKey": "active_heartseeker_vi_name",
   "descKey": "active_heartseeker_vi_description",
-  "name": "Heartseeker VI",
+  "name": "One Good Arrow VI",
   "kind": "active",
   "steps": [
    {
@@ -5566,7 +5566,7 @@
   "key": "ACTIVE_MIRROR_STRIKE_I",
   "nameKey": "active_mirror_strike_i_name",
   "descKey": "active_mirror_strike_i_description",
-  "name": "Mirror Strike",
+  "name": "Mirror Cut",
   "kind": "active",
   "steps": [
    {
@@ -5583,21 +5583,21 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 110% damage"
+  "desc": "Hits an enemy together with every mirror image for 110% damage"
  },
  {
   "key": "PASSIVE_MIRAGEBLADE",
   "nameKey": "passive_mirageblade_name",
   "descKey": "passive_mirageblade_description",
-  "name": "Mirage",
+  "name": "Second You",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirage for 5% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirror image for 5% of the damage dealt"
  },
  {
   "key": "ACTIVE_MIRROR_STRIKE_II",
   "nameKey": "active_mirror_strike_ii_name",
   "descKey": "active_mirror_strike_ii_description",
-  "name": "Mirror Strike II",
+  "name": "Mirror Cut II",
   "kind": "active",
   "steps": [
    {
@@ -5614,21 +5614,21 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 130% damage"
+  "desc": "Hits an enemy together with every mirror image for 130% damage"
  },
  {
   "key": "PASSIVE_PHANTOM",
   "nameKey": "passive_phantom_name",
   "descKey": "passive_phantom_description",
-  "name": "Mirage II",
+  "name": "Second You II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirage for 8% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [Darkness]%\nEvery basic attack is repeated by a mirror image for 8% of the damage dealt"
  },
  {
   "key": "ACTIVE_MIRROR_STRIKE_III",
   "nameKey": "active_mirror_strike_iii_name",
   "descKey": "active_mirror_strike_iii_description",
-  "name": "Mirror Strike III",
+  "name": "Mirror Cut III",
   "kind": "active",
   "steps": [
    {
@@ -5645,21 +5645,21 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 160% damage"
+  "desc": "Hits an enemy together with every mirror image for 160% damage"
  },
  {
   "key": "PASSIVE_TWINSHADE",
   "nameKey": "passive_twinshade_name",
   "descKey": "passive_twinshade_description",
-  "name": "Mirage III",
+  "name": "Second You III",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirage for 10% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirror image for 10% of the damage dealt"
  },
  {
   "key": "ACTIVE_MIRROR_STRIKE_IV",
   "nameKey": "active_mirror_strike_iv_name",
   "descKey": "active_mirror_strike_iv_description",
-  "name": "Mirror Strike IV",
+  "name": "Mirror Cut IV",
   "kind": "active",
   "steps": [
    {
@@ -5676,21 +5676,21 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 350% damage"
+  "desc": "Hits an enemy together with every mirror image for 350% damage"
  },
  {
   "key": "PASSIVE_THOUSANDFOLD",
   "nameKey": "passive_thousandfold_name",
   "descKey": "passive_thousandfold_description",
-  "name": "Mirage IV",
+  "name": "Second You IV",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirage for 15% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [1.5 × Darkness]%\nEvery basic attack is repeated by a mirror image for 15% of the damage dealt"
  },
  {
   "key": "ACTIVE_MIRROR_STRIKE_V",
   "nameKey": "active_mirror_strike_v_name",
   "descKey": "active_mirror_strike_v_description",
-  "name": "Mirror Strike V",
+  "name": "Mirror Cut V",
   "kind": "active",
   "steps": [
    {
@@ -5707,21 +5707,21 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 400% damage"
+  "desc": "Hits an enemy together with every mirror image for 400% damage"
  },
  {
   "key": "PASSIVE_VEILWALKER",
   "nameKey": "passive_veilwalker_name",
   "descKey": "passive_veilwalker_description",
-  "name": "Mirage V",
+  "name": "Second You V",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirage for 18% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirror image for 18% of the damage dealt"
  },
  {
   "key": "ACTIVE_MIRROR_STRIKE_VI",
   "nameKey": "active_mirror_strike_vi_name",
   "descKey": "active_mirror_strike_vi_description",
-  "name": "Mirror Strike VI",
+  "name": "Mirror Cut VI",
   "kind": "active",
   "steps": [
    {
@@ -5738,15 +5738,15 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Strikes an enemy together with every reflection for 500% damage"
+  "desc": "Hits an enemy together with every mirror image for 500% damage"
  },
  {
   "key": "PASSIVE_ETERNALECHO",
   "nameKey": "passive_eternalecho_name",
   "descKey": "passive_eternalecho_description",
-  "name": "Mirage VI",
+  "name": "Second You VI",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirage for 20% of the damage dealt"
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nDarkness increases accuracy and dodge instead of reducing them.\nDamage increased by [2 × Darkness]%\nEvery basic attack is repeated by a mirror image for 20% of the damage dealt"
  },
  {
   "key": "ACTIVE_POWDER_BOMB_I",
@@ -5775,9 +5775,9 @@
   "key": "PASSIVE_BOMBER",
   "nameKey": "passive_bomber_name",
   "descKey": "passive_bomber_description",
-  "name": "Inspiring",
+  "name": "Cheerful Tune",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 30 HP and INSPIRES them for 1 turn.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_POWDER_BOMB_II",
@@ -5806,9 +5806,9 @@
   "key": "PASSIVE_POWDERWRIGHT",
   "nameKey": "passive_powderwright_name",
   "descKey": "passive_powderwright_description",
-  "name": "Inspiring II",
+  "name": "Cheerful Tune II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_POWDER_BOMB_III",
@@ -5837,9 +5837,9 @@
   "key": "PASSIVE_SMOKECALLER",
   "nameKey": "passive_smokecaller_name",
   "descKey": "passive_smokecaller_description",
-  "name": "Inspiring II",
+  "name": "Cheerful Tune II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the ally with the lowest shield for 50 HP and INSPIRES them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nINSPIRED: this unit deals 25% more damage.\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_POWDER_BOMB_IV",
@@ -5872,9 +5872,9 @@
   "key": "PASSIVE_DEMOLISHER",
   "nameKey": "passive_demolisher_name",
   "descKey": "passive_demolisher_description",
-  "name": "Exalting",
+  "name": "Grand Tune",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_POWDER_BOMB_V",
@@ -5907,9 +5907,9 @@
   "key": "PASSIVE_BLASTMASTER",
   "nameKey": "passive_blastmaster_name",
   "descKey": "passive_blastmaster_description",
-  "name": "Exalting",
+  "name": "Grand Tune",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 3 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
  },
  {
   "key": "ACTIVE_POWDER_BOMB_VI",
@@ -5942,8 +5942,8 @@
   "key": "PASSIVE_HAVOCMAKER",
   "nameKey": "passive_havocmaker_name",
   "descKey": "passive_havocmaker_description",
-  "name": "Exalting II",
+  "name": "Grand Tune II",
   "kind": "passive",
-  "desc": "Tries to avoid traps first and always rolls with dexterity. If successful, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
+  "desc": "Checks for traps first, using Dexterity. On a success, the trap is disarmed.\nAt the end of its turn, shields the 2 allies with the lowest shield for 75 HP and EXALTS them for 5 turns.\nThe amount shielded is affected by healing modifiers, and cannot exceed 20% max HP.\n\nEXALTED: this unit deals 25% more damage, and is dealt 5 less damage.\nGains 6 more mana per turn."
  }
 ]

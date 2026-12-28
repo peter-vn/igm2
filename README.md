@@ -1,16 +1,18 @@
-# Idle Guild Master (web) — multi-file build
+# The Blank Map (web)
 
-Since 1.1.0 the game is split so that an update only downloads the small page:
+An idle guild game about drawing an island that someone erased. It uses the game systems of the `igm` repository (1.6.7) with a new story, new names and six gear slots per hero.
+
+Everything is static files, no server and no account:
 
 | File | Purpose |
 |---|---|
 | `index.html` | the game code (small, changes with every update) |
 | `data-xxxxxxxx.json` | game data (the name changes only when the data changes) |
-| `img/sprites-xxxxxxxx.wasm` + `img/sprites-xxxxxxxx.json` | all original pictures in one pack + its index |
+| `img/sprites-xxxxxxxx.wasm` + `img/sprites-xxxxxxxx.json` | all pictures in one pack + its index |
 | `fx-xxxxxxxx.js` | battle effect drawing code (pixelfx, MIT: see `LICENSE-pixelfx.txt`) |
 | `sw.js` | offline cache: the data and pictures are kept by the browser, the page is refreshed from the network |
 | `manifest.webmanifest`, `icon-*.png` | name and icon for "Add to Home Screen" |
-| `.nojekyll` | GitHub Pages only |
+| `_headers` | cache rules for Cloudflare |
 | `src/` | the source: edit here, never in `index.html`, `sw.js` or `data-*.json` |
 
 ## Change the game

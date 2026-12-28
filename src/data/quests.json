@@ -2,8 +2,8 @@
  {
   "id": "ActiveDeterrent",
   "key": "activeDeterrent",
-  "name": "Active Deterrent",
-  "desc": "Use True Agony on %d enemies",
+  "name": "Paper Cuts",
+  "desc": "Use Sharp Paper on %d enemies",
   "rarity": 3,
   "minDiff": 10,
   "target": "10",
@@ -12,8 +12,8 @@
  {
   "id": "AndStayDead",
   "key": "andStayDead",
-  "name": "And Stay Dead",
-  "desc": "Defeat Ka'Bar, the Rotten %d times",
+  "name": "Good Night, Oskar",
+  "desc": "Defeat Oskar, the Bone Keeper %d times",
   "rarity": 2,
   "minDiff": 5,
   "target": "5",
@@ -22,7 +22,7 @@
  {
   "id": "Annihilator",
   "key": "annihilator",
-  "name": "Annihilator",
+  "name": "One Big Hit",
   "desc": "Deal over %d damage in a single hit",
   "rarity": 1,
   "minDiff": 1,
@@ -32,8 +32,8 @@
  {
   "id": "BotchedRitual",
   "key": "botchedRitual",
-  "name": "Botched Ritual",
-  "desc": "Defeat Claris and Thorvus %d times",
+  "name": "Stop the Tests",
+  "desc": "Defeat Clara and Torben %d times",
   "rarity": 2,
   "minDiff": 8,
   "target": "5",
@@ -42,8 +42,8 @@
  {
   "id": "ClashOfTitans",
   "key": "clashOfTitans",
-  "name": "Clash of Titans",
-  "desc": "Defeat %d Banshee",
+  "name": "Beast Against Beast",
+  "desc": "Defeat %d Cinderback",
   "rarity": 2,
   "minDiff": 9,
   "target": "((i - 9) * 25) + 50",
@@ -52,8 +52,8 @@
  {
   "id": "Conqueror",
   "key": "conqueror",
-  "name": "Conqueror",
-  "desc": "Defeat %d Sha'huri",
+  "name": "Sand in Your Boots",
+  "desc": "Defeat %d Dune fighters",
   "rarity": 1,
   "minDiff": 2,
   "target": "(i - 1) * 1500",
@@ -62,8 +62,8 @@
  {
   "id": "CoupDEtat",
   "key": "coupDEtat",
-  "name": "Coup d'Etat",
-  "desc": "Defeat %d Archmage of Larox",
+  "name": "New Directions",
+  "desc": "Defeat %d Compass Master",
   "rarity": 1,
   "minDiff": 10,
   "target": "100",
@@ -72,7 +72,7 @@
  {
   "id": "CriticalHit",
   "key": "criticalHit",
-  "name": "Critical Hit!",
+  "name": "Right on the Line",
   "desc": "Perform %d Critical Hits",
   "rarity": 1,
   "minDiff": 1,
@@ -82,7 +82,7 @@
  {
   "id": "CrystalClear",
   "key": "crystalClear",
-  "name": "Crystal Clear",
+  "name": "It Did Not Stick",
   "desc": "Avoid a status effect through Status Immunity %d times",
   "rarity": 3,
   "minDiff": 5,
@@ -92,8 +92,8 @@
  {
   "id": "DarknessWithin",
   "key": "darknessWithin",
-  "name": "Darkness Within",
-  "desc": "Defeat %d Pale Hermit",
+  "name": "Do Not Turn Around",
+  "desc": "Defeat %d Pale One",
   "rarity": 4,
   "minDiff": 8,
   "target": "10",
@@ -102,7 +102,7 @@
  {
   "id": "Delirious",
   "key": "delirious",
-  "name": "Delirious",
+  "name": "Too Many Voices",
   "desc": "Defeat %d enemies affected by Delirium",
   "rarity": 4,
   "minDiff": 4,
@@ -112,8 +112,8 @@
  {
   "id": "EldritchHorror",
   "key": "eldritchHorror",
-  "name": "Eldritch Horror",
-  "desc": "Defeat %d Avatar of the Ancient",
+  "name": "Only a Shadow",
+  "desc": "Defeat %d Shadow of the Deep",
   "rarity": 2,
   "minDiff": 9,
   "target": "5",
@@ -122,8 +122,8 @@
  {
   "id": "EndlessAgony",
   "key": "endlessAgony",
-  "name": "Endless Agony",
-  "desc": "Defeat %d Primordial Titans",
+  "name": "Finish the Giant",
+  "desc": "Defeat %d Unfinished Giants",
   "rarity": 2,
   "minDiff": 8,
   "target": "5",
@@ -132,8 +132,8 @@
  {
   "id": "Exorcism",
   "key": "exorcism",
-  "name": "Exorcism",
-  "desc": "Defeat %d Will o' Wisps",
+  "name": "Send Them Home",
+  "desc": "Defeat %d Lost Lights",
   "rarity": 4,
   "minDiff": 3,
   "target": "(i) * 20",
@@ -142,7 +142,7 @@
  {
   "id": "ExpertDuelist",
   "key": "expertDuelist",
-  "name": "Expert Duelist",
+  "name": "Hit Me and See",
   "desc": "Counterattack %d times",
   "rarity": 1,
   "minDiff": 4,
@@ -162,7 +162,7 @@
  {
   "id": "FastLearner",
   "key": "fastLearner",
-  "name": "Fast Learner",
+  "name": "Quick Study",
   "desc": "Gain experience %d times with a multiplier of at least 150%%",
   "rarity": 3,
   "minDiff": 4,
@@ -172,8 +172,8 @@
  {
   "id": "FromHell",
   "key": "fromHell",
-  "name": "From Hell",
-  "desc": "Defeat %d Wicked Tribute",
+  "name": "Close the Circle",
+  "desc": "Defeat %d Thing in the Circle",
   "rarity": 2,
   "minDiff": 10,
   "target": "((i - 10) * 5) + 15",
@@ -182,8 +182,8 @@
  {
   "id": "GodFeared",
   "key": "godFeared",
-  "name": "God Feared",
-  "desc": "Defeat %d enemies while the Sha'huri defense system mechanism is active",
+  "name": "Wake the Desert",
+  "desc": "Defeat %d enemies while the sand army is awake",
   "rarity": 4,
   "minDiff": 2,
   "target": "300",
@@ -192,7 +192,7 @@
  {
   "id": "HeavyArmor",
   "key": "heavyArmor",
-  "name": "Heavy Armor",
+  "name": "Good Armor",
   "desc": "Mitigate %d damage",
   "rarity": 1,
   "minDiff": 1,
@@ -202,7 +202,7 @@
  {
   "id": "HitOrMiss",
   "key": "hitOrMiss",
-  "name": "Hit or Miss",
+  "name": "Missed Me",
   "desc": "Dodge %d times",
   "rarity": 1,
   "minDiff": 1,
@@ -212,8 +212,8 @@
  {
   "id": "IceBreaker",
   "key": "iceBreaker",
-  "name": "Ice Breaker",
-  "desc": "Defeat %d Ice Elemental",
+  "name": "Break the Ice",
+  "desc": "Defeat %d Living Ice",
   "rarity": 1,
   "minDiff": 6,
   "target": "(i - 5) * 5",
@@ -222,8 +222,8 @@
  {
   "id": "Innocence",
   "key": "innocence",
-  "name": "Innocence",
-  "desc": "Defeat %d Dryad",
+  "name": "Stop the Humming",
+  "desc": "Defeat %d Bramble Maid",
   "rarity": 1,
   "minDiff": 8,
   "target": "((i - 8) * 10) + 15",
@@ -232,7 +232,7 @@
  {
   "id": "ItsATrap",
   "key": "itsATrap",
-  "name": "It's a trap",
+  "name": "Watch Your Step",
   "desc": "Avoid a trap %d times",
   "rarity": 1,
   "minDiff": 1,
@@ -242,7 +242,7 @@
  {
   "id": "LaroxianPower",
   "key": "laroxianPower",
-  "name": "Laroxian Power",
+  "name": "Ask the Compass",
   "desc": "Cast %d skills with a magic amplification of at least 60%%",
   "rarity": 4,
   "minDiff": 10,
@@ -252,7 +252,7 @@
  {
   "id": "LightBringer",
   "key": "lightBringer",
-  "name": "Light Bringer",
+  "name": "More Lamps",
   "desc": "Have a team with a total Darkness Reduction of at least %d",
   "rarity": 1,
   "minDiff": 3,
@@ -262,7 +262,7 @@
  {
   "id": "LongMarch",
   "key": "longMarch",
-  "name": "Long March",
+  "name": "Long Walk",
   "desc": "Clear %d areas in any dungeon",
   "rarity": 1,
   "minDiff": 1,
@@ -272,7 +272,7 @@
  {
   "id": "LuckyRoll",
   "key": "luckyRoll",
-  "name": "Lucky Roll",
+  "name": "Lucky Day",
   "desc": "Roll the highest possible damage %d times",
   "rarity": 1,
   "minDiff": 1,
@@ -282,8 +282,8 @@
  {
   "id": "Marathon",
   "key": "marathon",
-  "name": "Marathon",
-  "desc": "Clear %d areas in the Southern Grove without getting caught by the Primeval Wurm",
+  "name": "Outrun the Worm",
+  "desc": "Clear %d areas in the Bramble Reach without getting caught by the Old Worm",
   "rarity": 4,
   "minDiff": 9,
   "target": "60",
@@ -292,7 +292,7 @@
  {
   "id": "MasterCrafter",
   "key": "masterCrafter",
-  "name": "Master Crafter",
+  "name": "Fine Work",
   "desc": "Craft an item worth %d silver or more",
   "rarity": 1,
   "minDiff": 2,
@@ -302,7 +302,7 @@
  {
   "id": "Medic",
   "key": "medic",
-  "name": "Medic",
+  "name": "Clean Bandages",
   "desc": "Heal a total of %d HP",
   "rarity": 1,
   "minDiff": 1,
@@ -312,7 +312,7 @@
  {
   "id": "Miracle",
   "key": "miracle",
-  "name": "Miracle",
+  "name": "Not Today",
   "desc": "Resurrect %d dead adventurers with a skill",
   "rarity": 3,
   "minDiff": 9,
@@ -322,8 +322,8 @@
  {
   "id": "Myopia",
   "key": "myopia",
-  "name": "Myopia",
-  "desc": "Defeat %d Beholder",
+  "name": "Eye Test",
+  "desc": "Defeat %d Many-Eye",
   "rarity": 1,
   "minDiff": 7,
   "target": "((i - 7) * 50) + 300",
@@ -332,8 +332,8 @@
  {
   "id": "NiceTry",
   "key": "niceTry",
-  "name": "Nice Try!",
-  "desc": "Defeat %d Mimic",
+  "name": "Not a Chest",
+  "desc": "Defeat %d Hungry Chest",
   "rarity": 1,
   "minDiff": 5,
   "target": "10",
@@ -342,7 +342,7 @@
  {
   "id": "Paleontologist",
   "key": "paleontologist",
-  "name": "Paleontologist",
+  "name": "Crack a Stone",
   "desc": "Crack open %d Geode",
   "rarity": 1,
   "minDiff": 3,
@@ -352,7 +352,7 @@
  {
   "id": "Protector",
   "key": "protector",
-  "name": "Protector",
+  "name": "Take the Hits",
   "desc": "Receive %d cumulative damage",
   "rarity": 1,
   "minDiff": 1,
@@ -362,8 +362,8 @@
  {
   "id": "Psychiatrist",
   "key": "psychiatrist",
-  "name": "Psychiatrist",
-  "desc": "Defeat %d Insane Citizen",
+  "name": "Calm the Crowd",
+  "desc": "Defeat %d Lost Townsman",
   "rarity": 1,
   "minDiff": 4,
   "target": "1000",
@@ -372,7 +372,7 @@
  {
   "id": "Pulverization",
   "key": "pulverization",
-  "name": "Pulverization",
+  "name": "Flat as Paper",
   "desc": "Perform %d critical hit with a modifier over 2.5×",
   "rarity": 3,
   "minDiff": 7,
@@ -382,8 +382,8 @@
  {
   "id": "RagingVolcano",
   "key": "ragingVolcano",
-  "name": "Raging Volcano",
-  "desc": "Defeat %d Smoldering Titan",
+  "name": "Put Out the Volcano",
+  "desc": "Defeat %d Volcano Man",
   "rarity": 4,
   "minDiff": 11,
   "target": "5",
@@ -392,8 +392,8 @@
  {
   "id": "Regicide",
   "key": "regicide",
-  "name": "Regicide",
-  "desc": "Defeat the Slime King %d times",
+  "name": "Clean the Brushes",
+  "desc": "Defeat the Blot King %d times",
   "rarity": 2,
   "minDiff": 3,
   "target": "5",
@@ -402,7 +402,7 @@
  {
   "id": "Shocking",
   "key": "shocking",
-  "name": "Shocking!",
+  "name": "Seeing Stars",
   "desc": "STUN enemies %d times",
   "rarity": 1,
   "minDiff": 4,
@@ -412,7 +412,7 @@
  {
   "id": "SlowBurn",
   "key": "slowBurn",
-  "name": "Slow Burn",
+  "name": "Slow and Sure",
   "desc": "Deal %d damage with status effects",
   "rarity": 1,
   "minDiff": 4,
@@ -422,7 +422,7 @@
  {
   "id": "SmartFighter",
   "key": "smartFighter",
-  "name": "Smart Fighter",
+  "name": "Aim Well",
   "desc": "Deal %d damage with Critical Hits",
   "rarity": 1,
   "minDiff": 1,
@@ -432,7 +432,7 @@
  {
   "id": "SmokingHot",
   "key": "smokingHot",
-  "name": "Smoking Hot",
+  "name": "Red Paint",
   "desc": "Set enemies ABLAZE %d times",
   "rarity": 1,
   "minDiff": 4,
@@ -442,8 +442,8 @@
  {
   "id": "SoftAndFluffy",
   "key": "softAndFluffy",
-  "name": "Soft and Fluffy",
-  "desc": "Defeat %d Golden Rabbit",
+  "name": "Fast and Fluffy",
+  "desc": "Defeat %d Gold Rabbit",
   "rarity": 2,
   "minDiff": 3,
   "target": "(i - 2) * 5",
@@ -452,7 +452,7 @@
  {
   "id": "SoothingRemedy",
   "key": "soothingRemedy",
-  "name": "Soothing Remedy",
+  "name": "Time Heals",
   "desc": "Heal %d HP through regeneration",
   "rarity": 1,
   "minDiff": 6,
@@ -462,8 +462,8 @@
  {
   "id": "SpeedyHare",
   "key": "speedyHare",
-  "name": "Speedy Hare",
-  "desc": "Defeat %d Giant Tortoise",
+  "name": "Slow but Sharp",
+  "desc": "Defeat %d Thorn Tortoise",
   "rarity": 1,
   "minDiff": 8,
   "target": "((i - 8) * 20) + 50",
@@ -472,7 +472,7 @@
  {
   "id": "Spiky",
   "key": "spiky",
-  "name": "Spiky",
+  "name": "Do Not Touch",
   "desc": "Deal %d damage through Retaliation",
   "rarity": 1,
   "minDiff": 3,
@@ -482,7 +482,7 @@
  {
   "id": "Student",
   "key": "student",
-  "name": "Student",
+  "name": "First Lessons",
   "desc": "Earn a total of %d experience",
   "rarity": 1,
   "minDiff": 1,
@@ -492,7 +492,7 @@
  {
   "id": "TabulaRasa",
   "key": "tabulaRasa",
-  "name": "Tabula Rasa",
+  "name": "Clean Page",
   "desc": "Defeat 4 or more enemies in a single turn %d times",
   "rarity": 3,
   "minDiff": 3,
@@ -502,8 +502,8 @@
  {
   "id": "Thalassophobia",
   "key": "thalassophobia",
-  "name": "Thalassophobia",
-  "desc": "Defeat the horror below Blackwater Port %d times",
+  "name": "Under the Dock",
+  "desc": "Defeat the thing below Inkwater Port %d times",
   "rarity": 4,
   "minDiff": 6,
   "target": "5",
@@ -512,7 +512,7 @@
  {
   "id": "TheEnd",
   "key": "theEnd",
-  "name": "The End",
+  "name": "Learn by Falling",
   "desc": "Faint %d times",
   "rarity": 1,
   "minDiff": 1,
@@ -522,7 +522,7 @@
  {
   "id": "Tormentor",
   "key": "tormentor",
-  "name": "Tormentor",
+  "name": "Show Off",
   "desc": "Cast an offensive skill %d times",
   "rarity": 3,
   "minDiff": 1,
@@ -532,7 +532,7 @@
  {
   "id": "Unscathed",
   "key": "unscathed",
-  "name": "Unscathed",
+  "name": "Did You Feel That?",
   "desc": "Reduce to 1 the damage of %d attacks",
   "rarity": 3,
   "minDiff": 3,
@@ -542,7 +542,7 @@
  {
   "id": "VampiricThirst",
   "key": "vampiricThirst",
-  "name": "Vampiric Thirst",
+  "name": "Drink Up",
   "desc": "Restore a total of %d HP through lifesteal",
   "rarity": 1,
   "minDiff": 4,
@@ -552,7 +552,7 @@
  {
   "id": "Warrior",
   "key": "warrior",
-  "name": "Warrior",
+  "name": "Keep Swinging",
   "desc": "Hit enemies %d times",
   "rarity": 1,
   "minDiff": 1,

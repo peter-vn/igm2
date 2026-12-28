@@ -1,7 +1,7 @@
 [
  {
   "id": "BarrenWastelands",
-  "name": "Barren Wastelands",
+  "name": "Cinder Plains",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -296,7 +296,7 @@
  },
  {
   "id": "BlackwaterPort",
-  "name": "Blackwater Port",
+  "name": "Inkwater Port",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -688,7 +688,7 @@
  },
  {
   "id": "EnchantedForest",
-  "name": "Enchanted Forest",
+  "name": "Millbrook Woods",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -1038,7 +1038,7 @@
  },
  {
   "id": "EternalBattlefield",
-  "name": "Eternal Battlefield",
+  "name": "Ash Field",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 20,
@@ -1413,7 +1413,7 @@
  },
  {
   "id": "FrostbitePeaks",
-  "name": "Frostbite Peaks",
+  "name": "Whitecap Peaks",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -1726,7 +1726,7 @@
  },
  {
   "id": "HiddenCityOfLarox",
-  "name": "Hidden City of Larox",
+  "name": "Compass City",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 8,
@@ -2048,7 +2048,7 @@
  },
  {
   "id": "LostLands",
-  "name": "Lost Lands",
+  "name": "Crayon Valley",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 12,
@@ -2277,7 +2277,7 @@
  },
  {
   "id": "ObsidianMines",
-  "name": "Obsidian Mines",
+  "name": "Charcoal Mines",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 10,
@@ -2565,7 +2565,7 @@
  },
  {
   "id": "TheDesert",
-  "name": "The Desert",
+  "name": "Dry Page Desert",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -2907,7 +2907,7 @@
  },
  {
   "id": "TheGoldenCity",
-  "name": "The Golden City",
+  "name": "Gold Leaf City",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 0,
@@ -3368,7 +3368,7 @@
  },
  {
   "id": "TheSouthernGrove",
-  "name": "The Southern Grove",
+  "name": "Bramble Reach",
   "kind": "dungeon",
   "areaType": 0,
   "darkness": 15,
@@ -3666,7 +3666,7 @@
  },
  {
   "id": "AncientGraveDigging",
-  "name": "Ancient Grave Digging",
+  "name": "Bone Keeper's Crypt",
   "kind": "raid",
   "areaType": 1,
   "darkness": null,
@@ -3695,7 +3695,7 @@
  },
  {
   "id": "CelestialMothership",
-  "name": "Celestial Mothership",
+  "name": "Brass Observatory",
   "kind": "raid",
   "areaType": 2,
   "darkness": 0,
@@ -3722,7 +3722,7 @@
  },
  {
   "id": "DivineArcheology",
-  "name": "Divine Archeology",
+  "name": "Pyramid of Hours",
   "kind": "raid",
   "areaType": 2,
   "darkness": 0,
@@ -3749,7 +3749,7 @@
  },
  {
   "id": "ImperialRescue",
-  "name": "Imperial Rescue",
+  "name": "Gold Leaf Palace",
   "kind": "raid",
   "areaType": 2,
   "darkness": 0,
@@ -3776,7 +3776,7 @@
  },
  {
   "id": "Kaunis",
-  "name": "Kaunis",
+  "name": "The Torn Kingdom",
   "kind": "raid",
   "areaType": 1,
   "darkness": 18,
@@ -3804,7 +3804,7 @@
  },
  {
   "id": "SleepingPlanet",
-  "name": "Sleeping Planet",
+  "name": "The Dream Page",
   "kind": "raid",
   "areaType": 1,
   "darkness": 0,
@@ -3830,7 +3830,7 @@
  },
  {
   "id": "TheCultistRebels",
-  "name": "The Cultist Rebels",
+  "name": "Frozen Workshop",
   "kind": "raid",
   "areaType": 1,
   "darkness": 0,
@@ -3876,7 +3876,7 @@
  },
  {
   "id": "TheDireDescent",
-  "name": "The Dire Descent",
+  "name": "The First Page",
   "kind": "raid",
   "areaType": 2,
   "darkness": 0,
@@ -3905,7 +3905,7 @@
  },
  {
   "id": "TheDreadfulAscent",
-  "name": "The Dreadful Ascent",
+  "name": "Paper Mountain",
   "kind": "raid",
   "areaType": 2,
   "darkness": 0,
@@ -3934,7 +3934,7 @@
  },
  {
   "id": "TheLostExpedition",
-  "name": "The Lost Expedition",
+  "name": "Drowned Temple",
   "kind": "raid",
   "areaType": 1,
   "darkness": 100,
@@ -3961,7 +3961,7 @@
  },
  {
   "id": "TheSlimePond",
-  "name": "The Slime Pond",
+  "name": "Paint Pond",
   "kind": "raid",
   "areaType": 1,
   "darkness": 0,
@@ -4002,7 +4002,7 @@
  },
  {
   "id": "TheTower",
-  "name": "The Tower",
+  "name": "The Long Gallery",
   "kind": "raid",
   "areaType": 1,
   "darkness": 50,
