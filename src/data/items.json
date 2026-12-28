@@ -41,7 +41,7 @@
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 310,
+   "maxHp": 248,
    "defense": 16
   },
   "idEffect": "armor_heavy_absolute_zero_effect",
@@ -57,7 +57,7 @@
   "price": 375,
   "sources": [],
   "stats": {
-   "intelligence": 15
+   "intelligence": 10
   },
   "desc": "A book listing forgotten techniques of spellweaving, learned from eldritch entities at a great price."
  },
@@ -270,7 +270,7 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 25,
+   "constitution": 17,
    "counterattack": 0.25,
    "alwaysHits": true
   },
@@ -302,7 +302,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 330,
+   "maxHp": 264,
    "constitution": 11
   },
   "desc": "Extremely durable armor made with the hardest known metal, lined with remains of prehistoric giants."
@@ -310,14 +310,15 @@
  {
   "id": "AncientBoots",
   "name": "Ancient Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_ancient_boots_name",
   "descKey": "accessory_ancient_boots_description",
   "image": "ancient_boots",
   "price": 465,
   "sources": [],
   "stats": {
-   "dexterity": 33
+   "dexterity": 8,
+   "constitution": 3
   },
   "desc": "Boots sewn together using the resistant and flexible hide of prehistoric giants."
  },
@@ -341,15 +342,15 @@
  {
   "id": "AncientGloves",
   "name": "Ancient Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_ancient_gloves_name",
   "descKey": "accessory_ancient_gloves_description",
   "image": "ancient_gloves",
   "price": 468,
   "sources": [],
   "stats": {
-   "constitution": 27,
-   "dexterity": 22
+   "constitution": 6,
+   "dexterity": 6
   },
   "desc": "Gloves sewn together using the resistant and flexible hide of prehistoric giants."
  },
@@ -377,9 +378,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 220,
-   "constitution": 11,
-   "dexterity": 11
+   "maxHp": 154,
+   "constitution": 6,
+   "dexterity": 6
   },
   "desc": "Extremely versatile jacket made with the remains of prehistoric giants."
  },
@@ -407,8 +408,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 110,
-   "intelligence": 33
+   "maxHp": 44,
+   "intelligence": 27
   },
   "desc": "Extremely light robe made with the remains of a prehistoric wing."
  },
@@ -459,7 +460,7 @@
   "price": 500,
   "sources": [],
   "stats": {
-   "constitution": 30
+   "constitution": 20
   },
   "desc": "Round shield made from Animated Metal, pulsating in a pale blue light."
  },
@@ -474,7 +475,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 300,
+   "maxHp": 240,
    "constitution": 10
   },
   "desc": "Heavy armor made from Animated Metal, pulsating in a pale blue light."
@@ -507,14 +508,14 @@
  {
   "id": "AnimatedHelm",
   "name": "Animated Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_animated_helm_name",
   "descKey": "accessory_animated_helm_description",
   "image": "animated_helm",
   "price": 471,
   "sources": [],
   "stats": {
-   "maxHp": 200
+   "maxHp": 90
   },
   "desc": "Helm made from Animated Metal, pulsating in a pale blue light."
  },
@@ -653,7 +654,7 @@
   "sources": [],
   "stats": {
    "livingCompanionBonusDamage": 40,
-   "maxHp": 140
+   "maxHp": 93
   },
   "idEffect": "accessory_archaic_amulet_effect",
   "desc": "A fiery gem embedded in this pendant attracts wildlife, enhancing the holder's empathy and connection with animals they're close with. Grants Animal Affinity, which increases the damage of living creatures controlled by 1% for each point."
@@ -661,7 +662,7 @@
  {
   "id": "ArchmageHat",
   "name": "Archmage Hat",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_archmage_hat_name",
   "descKey": "accessory_archmage_hat_description",
   "image": "archmage_hat",
@@ -670,8 +671,8 @@
    "dungeon_name_hidden_city_of_larox"
   ],
   "stats": {
-   "intelligence": 35,
-   "criticalDamage": 0.2
+   "intelligence": 12,
+   "criticalDamage": 0.07
   },
   "idEffect": "accessory_archmage_hat_effect",
   "desc": "Extremely powerful, magic-enhancing artifact worn only by Laroxian's Council members."
@@ -692,7 +693,7 @@
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 240
+   "maxHp": 192
   },
   "idEffect": "armor_heavy_armor_of_the_dryad_effect",
   "desc": "Incorporates a single, long Dryad hair that works as a powerful, permanent healing spell."
@@ -713,7 +714,7 @@
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 350,
+   "maxHp": 280,
    "regenerationBonus": 5
   },
   "idEffect": "armor_heavy_armor_of_the_undying_effect",
@@ -897,15 +898,15 @@
  {
   "id": "BansheeGloves",
   "name": "Banshee Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_banshee_gloves_name",
   "descKey": "accessory_banshee_gloves_description",
   "image": "banshee_gloves",
   "price": 468,
   "sources": [],
   "stats": {
-   "constitution": 22,
-   "dexterity": 18
+   "constitution": 5,
+   "dexterity": 5
   },
   "desc": "Made from Banshee scales grafted together. Allows for superior protection while granting a great range of movements."
  },
@@ -933,9 +934,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 180,
-   "constitution": 9,
-   "dexterity": 9
+   "maxHp": 126,
+   "constitution": 5,
+   "dexterity": 5
   },
   "desc": "Made of resilient Banshee scales, one of the hardest known organic materials that can bend enough to not reduce the wearer's mobility too much."
  },
@@ -1028,9 +1029,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 220,
-   "constitution": 10,
-   "dexterity": 10,
+   "maxHp": 154,
+   "constitution": 5,
+   "dexterity": 5,
    "livingCompanionBonusDamage": 50
   },
   "idEffect": "armor_medium_beastmaster_jacket_effect",
@@ -1047,9 +1048,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 80,
-   "constitution": 4,
-   "dexterity": 4
+   "maxHp": 56,
+   "constitution": 2,
+   "dexterity": 2
   },
   "desc": "Crafted from the belts in use by the Golden City Wardens, this equipment is surprisingly resilient despite its improvised nature."
  },
@@ -1077,7 +1078,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 150,
+   "maxHp": 120,
    "constitution": 5
   },
   "desc": "Very hard plates made with the pirate's Black Iron make this armor difficult to break."
@@ -1134,29 +1135,29 @@
  {
   "id": "BlackIronGauntlets",
   "name": "Black Iron Gauntlets",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_black_iron_gauntlets_name",
   "descKey": "accessory_black_iron_gauntlets_description",
   "image": "black_iron_gauntlets",
   "price": 278,
   "sources": [],
   "stats": {
-   "constitution": 13,
-   "dexterity": 11
+   "constitution": 3,
+   "dexterity": 3
   },
   "desc": "Gauntlets made of disjointed plates of Black Iron."
  },
  {
   "id": "BlackIronHelm",
   "name": "Black Iron Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_black_iron_helm_name",
   "descKey": "accessory_black_iron_helm_description",
   "image": "black_iron_helm",
   "price": 279,
   "sources": [],
   "stats": {
-   "maxHp": 100
+   "maxHp": 45
   },
   "desc": "Resistant helm made with Black Iron."
  },
@@ -1224,15 +1225,16 @@
  {
   "id": "BleakBoots",
   "name": "Bleak Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_bleak_boots_name",
   "descKey": "accessory_bleak_boots_description",
   "image": "bleak_boots",
   "price": 2016,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.2,
-   "dexterity": 34
+   "flatDodgeChance": 0.07,
+   "dexterity": 8,
+   "constitution": 3
   },
   "idEffect": "accessory_bleak_boots_effect",
   "desc": "Boots made from unknown materials, glowing with an evil light and blessed by an ancient power."
@@ -1240,16 +1242,16 @@
  {
   "id": "BleakGloves",
   "name": "Bleak Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_bleak_gloves_name",
   "descKey": "accessory_bleak_gloves_description",
   "image": "bleak_gloves",
   "price": 1584,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.2,
-   "constitution": 18,
-   "dexterity": 19
+   "flatDodgeChance": 0.07,
+   "constitution": 4,
+   "dexterity": 5
   },
   "idEffect": "accessory_bleak_gloves_effect",
   "desc": "Gloves made from unknown materials, glowing with an evil light and blessed by an ancient power."
@@ -1360,8 +1362,8 @@
     "turns": 2,
     "prob": 1
    },
-   "maxHp": 100,
-   "intelligence": 25
+   "maxHp": 40,
+   "intelligence": 19
   },
   "idEffect": "armor_light_breathtaking_robe_effect",
   "desc": "A robe made with the wings of a Giant Moth treated to increase the normal amount of choking powder present by several orders of magnitude. Causes swelling in the airways of enemies getting too close, SILENCING them for 2 turns.\nSILENCE: the unit can't gain any mana"
@@ -1376,7 +1378,7 @@
   "price": 564,
   "sources": [],
   "stats": {
-   "intelligence": 12,
+   "intelligence": 8,
    "darknessReduction": 10,
    "healingModifier": 0.2
   },
@@ -1393,7 +1395,7 @@
   "price": 43598,
   "sources": [],
   "stats": {
-   "constitution": 34,
+   "constitution": 23,
    "defense": 9,
    "magicDefense": 9,
    "threat": 3
@@ -1447,7 +1449,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 270,
+   "maxHp": 216,
    "constitution": 9
   },
   "desc": "Armor made with alien Celestial Metal. Its superior properties grant an increase in protection from almost any armor crafted with metals found in the Realms."
@@ -1455,14 +1457,14 @@
  {
   "id": "CelestialHelmet",
   "name": "Celestial Helmet",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_celestial_helmet_name",
   "descKey": "accessory_celestial_helmet_description",
   "image": "celestial_helmet",
   "price": 438,
   "sources": [],
   "stats": {
-   "maxHp": 180
+   "maxHp": 81
   },
   "desc": "Helmet crafted from a metal not from this world. Offers higher standards of protection than any alloy made from ordinary metals."
  },
@@ -1528,7 +1530,7 @@
   "price": 473,
   "sources": [],
   "stats": {
-   "constitution": 27
+   "constitution": 18
   },
   "desc": "Shield crafted from a metal not from this world. Offers higher standards of protection than any alloy made from ordinary metals."
  },
@@ -1630,7 +1632,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 120,
+   "maxHp": 96,
    "constitution": 28,
    "counterattack": 0.4
   },
@@ -1702,7 +1704,7 @@
   "armorKind": "light",
   "stats": {
    "healingModifier": 0.25,
-   "intelligence": 72
+   "intelligence": 64
   },
   "idEffect": "armor_light_chief_scientist_coat_effect",
   "desc": "An apparently simple coat that belonged to the brightest mind of Kaunis. It increases the wearer attributes in an unknown way that doesn't rely on magic."
@@ -1745,7 +1747,7 @@
   "armorKind": "light",
   "stats": {
    "onFireBonusDamage": 2,
-   "maxHp": 110,
+   "maxHp": 44,
    "defense": 20,
    "magicDefense": 10
   },
@@ -1776,7 +1778,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 10,
+   "maxHp": 4,
    "intelligence": 3
   },
   "desc": "A light robe made of cloth derived from plants."
@@ -1916,7 +1918,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 30,
+   "maxHp": 24,
    "constitution": 1
   },
   "desc": "A heavy armor made of copper held together with leather straps."
@@ -1924,14 +1926,14 @@
  {
   "id": "CopperHelmet",
   "name": "Copper Helmet",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_copper_helmet_name",
   "descKey": "accessory_copper_helmet_description",
   "image": "copper_helmet",
   "price": 24,
   "sources": [],
   "stats": {
-   "maxHp": 20
+   "maxHp": 9
   },
   "desc": "Regular helmet made with copper for some extra protection."
  },
@@ -2076,9 +2078,9 @@
   ],
   "stats": {
    "exaltInspireBonusTurns": 3,
-   "constitution": 25,
-   "dexterity": 25,
-   "intelligence": 25
+   "constitution": 17,
+   "dexterity": 17,
+   "intelligence": 17
   },
   "idEffect": "accessory_cosmic_violin_effect",
   "desc": "A violin as old as time itself, played by ancient horrors during their abject rituals."
@@ -2107,7 +2109,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 20,
+   "maxHp": 14,
    "constitution": 1,
    "dexterity": 1,
    "bonusExperience": 35
@@ -2263,9 +2265,9 @@
     "turns": 1,
     "prob": 0.125
    },
-   "maxHp": 160,
-   "constitution": 7,
-   "dexterity": 7
+   "maxHp": 112,
+   "constitution": 3,
+   "dexterity": 3
   },
   "idEffect": "armor_medium_cunning_demise_effect",
   "desc": "This armor components, harmonized by a central magical seal to build the most disruptive interference, modifies the properties of the air around to make transmission of sound impossible, hindering spellcasters effectiveness.\nSILENCE: the unit can't gain any mana"
@@ -2286,9 +2288,9 @@
     "turns": 1,
     "prob": 0.1
    },
-   "maxHp": 140,
-   "constitution": 5,
-   "dexterity": 5
+   "maxHp": 98,
+   "constitution": 2,
+   "dexterity": 2
   },
   "idEffect": "armor_medium_cunning_downfall_effect",
   "desc": "This armor components can vibrate so fast they disrupt the propagation of sound in the air, making spellcasters unable to cast their spells.\nSILENCE: the unit can't gain any mana"
@@ -2329,8 +2331,8 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "BLEED_POKE",
-   "dexterity": 12,
-   "constitution": 12
+   "dexterity": 8,
+   "constitution": 8
   },
   "idEffect": "accessory_cursed_claws_effect",
   "desc": "Forged from a metal worn by undead beings for unfathomable time, will open a grievous wound on an enemy with the slightest touch. The attack has to be melee for this to happen.\nThe bleed also applies when the wearer counterattacks in melee.\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
@@ -2338,15 +2340,15 @@
  {
   "id": "CursedHelm",
   "name": "Cursed Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_cursed_helm_name",
   "descKey": "accessory_cursed_helm_description",
   "image": "cursed_helm",
   "price": 2880,
   "sources": [],
   "stats": {
-   "maxHp": 105,
-   "retaliationPhysicalDamage": 15
+   "maxHp": 47,
+   "retaliationPhysicalDamage": 5
   },
   "idEffect": "accessory_cursed_helm_effect",
   "desc": "Forged from a metal worn by undead beings for unfathomable time, its sharp edges deter any melee attacker, promising devastating wounds to those who dare approach."
@@ -2362,8 +2364,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 100,
-   "constitution": 10,
+   "maxHp": 70,
+   "constitution": 5,
    "criticalDamage": 0.5
   },
   "idEffect": "armor_medium_cursed_jacket_effect",
@@ -2465,9 +2467,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 100,
-   "constitution": 5,
-   "dexterity": 5,
+   "maxHp": 70,
+   "constitution": 3,
+   "dexterity": 3,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_medium_deep_sea_jacket_effect",
@@ -2484,8 +2486,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 50,
-   "intelligence": 15,
+   "maxHp": 20,
+   "intelligence": 12,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_light_deep_sea_robe_effect",
@@ -2538,7 +2540,7 @@
   "sources": [],
   "stats": {
    "bonusExperience": 55,
-   "maxHp": 175
+   "maxHp": 117
   },
   "idEffect": "accessory_diamond_amulet_effect",
   "desc": "An elegant amulet adorned with a polished diamond, radiating timeless beauty."
@@ -2568,9 +2570,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 20,
-   "dexterity": 20,
-   "intelligence": 20,
+   "constitution": 13,
+   "dexterity": 13,
+   "intelligence": 13,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineZygote",
@@ -2588,9 +2590,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 25,
-   "dexterity": 25,
-   "intelligence": 25,
+   "constitution": 17,
+   "dexterity": 17,
+   "intelligence": 17,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineEmbryo",
@@ -2610,9 +2612,9 @@
   ],
   "notSellable": true,
   "stats": {
-   "constitution": 7,
-   "dexterity": 7,
-   "intelligence": 7,
+   "constitution": 5,
+   "dexterity": 5,
+   "intelligence": 5,
    "immunityToStatus": 1
   },
   "uniqueOrigin": {
@@ -2631,9 +2633,9 @@
   "price": 233,
   "sources": [],
   "stats": {
-   "maxHp": 15,
-   "constitution": 4,
-   "intelligence": 4,
+   "maxHp": 10,
+   "constitution": 3,
+   "intelligence": 3,
    "immunityToStatus": 0.2
   },
   "idEffect": "accessory_djinn_tonic_effect",
@@ -2682,9 +2684,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 3,
-   "dexterity": 3,
-   "intelligence": 3,
+   "constitution": 2,
+   "dexterity": 2,
+   "intelligence": 2,
    "bonusExperience": 50
   },
   "idEffect": "accessory_dreamcatcher_effect",
@@ -2701,7 +2703,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 338,
+   "maxHp": 270,
    "constitution": 26
   },
   "desc": "Heavy armor made from a metal dreamt by a powerful being. Its ethereal nature makes it less hard than its alternatives, but allows far more mobility."
@@ -2709,14 +2711,15 @@
  {
   "id": "DreamwroughtBoots",
   "name": "Dreamwrought Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_dreamwrought_boots_name",
   "descKey": "accessory_dreamwrought_boots_description",
   "image": "dreamwrought_boots",
   "price": 789,
   "sources": [],
   "stats": {
-   "dexterity": 42
+   "dexterity": 10,
+   "constitution": 4
   },
   "desc": "Made from a material dreamt and materialized by an otherworldly entity, these boots display surprising properties that can't be replicated with ordinary matter."
  },
@@ -2747,15 +2750,15 @@
  {
   "id": "DreamwroughtGloves",
   "name": "Dreamwrought Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_dreamwrought_gloves_name",
   "descKey": "accessory_dreamwrought_gloves_description",
   "image": "dreamwrought_gloves",
   "price": 884,
   "sources": [],
   "stats": {
-   "constitution": 34,
-   "dexterity": 28
+   "constitution": 7,
+   "dexterity": 7
   },
   "desc": "Made from a material dreamt and materialized by an otherworldly entity, these gloves display surprising properties that can't be replicated with ordinary matter."
  },
@@ -2783,9 +2786,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 208,
-   "constitution": 26,
-   "dexterity": 26
+   "maxHp": 146,
+   "constitution": 19,
+   "dexterity": 19
   },
   "desc": "Jacket assembled from materials dreamt by an otherworldly being. Sacrifices defense to grant a superior mobility to the wearer."
  },
@@ -2826,8 +2829,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 46,
-   "intelligence": 60
+   "maxHp": 18,
+   "intelligence": 52
   },
   "desc": "An ethereal robe woven from cloth dreamt by an otherworldly being. Sacrifices resistance to grant a better intelligence improvement."
  },
@@ -2941,7 +2944,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 75,
+   "maxHp": 60,
    "constitution": 20,
    "counterattack": 0.25
   },
@@ -2967,14 +2970,15 @@
  {
   "id": "ElasticBoots",
   "name": "Elastic Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_elastic_boots_name",
   "descKey": "accessory_elastic_boots_description",
   "image": "elastic_boots",
   "price": 312,
   "sources": [],
   "stats": {
-   "dexterity": 27
+   "dexterity": 6,
+   "constitution": 3
   },
   "desc": "Sewn together using a mysterious membrane, almost unbreakable but able to be stretched beyond ordinary limits."
  },
@@ -3003,24 +3007,24 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 90,
-   "intelligence": 27
+   "maxHp": 36,
+   "intelligence": 22
   },
   "desc": "An unknown light, elastic material sewn in the shape of a robe. Offers great protection, without hindering the wearer mobility, which is vital for spellcasting."
  },
  {
   "id": "EldritchMitre",
   "name": "Eldritch Mitre",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_eldritch_mitre_name",
   "descKey": "accessory_eldritch_mitre_description",
   "image": "eldritch_mitre",
   "price": 2255,
   "sources": [],
   "stats": {
-   "maxHp": 50,
-   "intelligence": 45,
-   "healingModifier": -0.99
+   "maxHp": 23,
+   "intelligence": 15,
+   "healingModifier": -0.33
   },
   "idEffect": "accessory_eldritch_mitre_effect",
   "desc": "This unholy relic amplifies one’s understanding of the universe to extraordinary levels, channeling ancient and forbidden powers."
@@ -3188,8 +3192,8 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "EXTRA_ATTACK_200_MAGIC",
-   "maxHp": 150,
-   "constitution": 40
+   "maxHp": 100,
+   "constitution": 27
   },
   "idEffect": "accessory_enlighted_servant_effect",
   "desc": "A spark of light and a drop of darkness were infused in this empty shell, gifting it its very own soul. Having now achieved independent thinking, it is not faster, smarter, and capable of improvising in difficult situations."
@@ -3249,7 +3253,7 @@
    "raid_name_the_cultist_rebels"
   ],
   "stats": {
-   "intelligence": 5,
+   "intelligence": 3,
    "lifesteal": 50
   },
   "idEffect": "accessory_eternal_hunger_effect",
@@ -3299,14 +3303,15 @@
  {
   "id": "ExoticBoots",
   "name": "Exotic Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_exotic_boots_name",
   "descKey": "accessory_exotic_boots_description",
   "image": "exotic_boots",
   "price": 396,
   "sources": [],
   "stats": {
-   "dexterity": 15
+   "dexterity": 4,
+   "constitution": 2
   },
   "desc": "Durable but comfortable boots made with soft velvet."
  },
@@ -3333,8 +3338,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 50,
-   "intelligence": 15
+   "maxHp": 20,
+   "intelligence": 12
   },
   "desc": "Woven with Velvet imported by pirates, these robes are sought after by all the mages and nobles in the highest spheres."
  },
@@ -3447,8 +3452,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 20,
-   "intelligence": 6
+   "maxHp": 8,
+   "intelligence": 5
   },
   "desc": "A light robe made of feathers, displaying the color of the desert birds."
  },
@@ -3501,7 +3506,7 @@
   "armorKind": "heavy",
   "stats": {
    "flatDodgeChance": 0.12,
-   "maxHp": 240,
+   "maxHp": 192,
    "constitution": 5,
    "dexterity": 1
   },
@@ -3511,15 +3516,16 @@
  {
   "id": "FleetfootBoots",
   "name": "Fleetfoot Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_fleetfoot_boots_name",
   "descKey": "accessory_fleetfoot_boots_description",
   "image": "fleetfoot_boots",
   "price": 999,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.16,
-   "dexterity": 16
+   "flatDodgeChance": 0.05,
+   "dexterity": 4,
+   "constitution": 2
   },
   "idEffect": "accessory_fleetfoot_boots_effect",
   "desc": "Boots made with a textile material that can magically reduce the wearer weight, enhancing its agility."
@@ -3540,16 +3546,16 @@
  {
   "id": "FleetfootGloves",
   "name": "Fleetfoot Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_fleetfoot_gloves_name",
   "descKey": "accessory_fleetfoot_gloves_description",
   "image": "fleetfoot_gloves",
   "price": 1031,
   "sources": [],
   "stats": {
-   "flatDodgeChance": 0.16,
-   "constitution": 10,
-   "dexterity": 12
+   "flatDodgeChance": 0.05,
+   "constitution": 2,
+   "dexterity": 3
   },
   "idEffect": "accessory_fleetfoot_gloves_effect",
   "desc": "Gloves made with a textile material that can magically reduce the wearer weight, enhancing its agility."
@@ -3566,9 +3572,9 @@
   "armorKind": "medium",
   "stats": {
    "flatDodgeChance": 0.2,
-   "maxHp": 160,
-   "constitution": 4,
-   "dexterity": 8
+   "maxHp": 112,
+   "constitution": 1,
+   "dexterity": 4
   },
   "idEffect": "armor_medium_fleetfoot_jacket_effect",
   "desc": "Jacket padded with a textile material that can magically reduce the wearer weight, enhancing its agility."
@@ -3585,8 +3591,8 @@
   "armorKind": "light",
   "stats": {
    "flatDodgeChance": 0.24,
-   "maxHp": 80,
-   "intelligence": 12,
+   "maxHp": 32,
+   "intelligence": 8,
    "dexterity": 4
   },
   "idEffect": "armor_light_fleetfoot_robe_effect",
@@ -3605,9 +3611,9 @@
   ],
   "stats": {
    "exaltInspireBonusTurns": 1,
-   "constitution": 5,
-   "dexterity": 5,
-   "intelligence": 5
+   "constitution": 3,
+   "dexterity": 3,
+   "intelligence": 3
   },
   "idEffect": "accessory_flute_effect",
   "desc": "A finely crafted flute, the work of master artisans from the Golden City."
@@ -3742,7 +3748,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 180,
+   "maxHp": 144,
    "constitution": 5,
    "regeneration": 6
   },
@@ -3858,7 +3864,7 @@
   "sources": [],
   "stats": {
    "freezeBonusDamage": 40,
-   "maxHp": 90,
+   "maxHp": 60,
    "defense": 7
   },
   "idEffect": "accessory_frozen_egg_pendant_effect",
@@ -3880,7 +3886,7 @@
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 200,
+   "maxHp": 160,
    "defense": 12
   },
   "idEffect": "armor_heavy_frozen_embrace_effect",
@@ -3974,7 +3980,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 90,
+   "maxHp": 72,
    "constitution": 6,
    "magicDefense": 10,
    "threat": 1
@@ -4018,8 +4024,8 @@
   "price": 155,
   "sources": [],
   "stats": {
-   "maxHp": 25,
-   "constitution": 9,
+   "maxHp": 17,
+   "constitution": 6,
    "magicDefense": 8,
    "retaliationMagicalDamage": 10
   },
@@ -4037,8 +4043,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 30,
-   "intelligence": 9,
+   "maxHp": 12,
+   "intelligence": 8,
    "bonusExperience": 35
   },
   "idEffect": "armor_light_ghost_rabbit_cloak_effect",
@@ -4091,7 +4097,7 @@
   "price": 203,
   "sources": [],
   "stats": {
-   "constitution": 15
+   "constitution": 10
   },
   "desc": "Shield made of ancient, refined ghostwood planks."
  },
@@ -4231,7 +4237,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 120,
+   "maxHp": 96,
    "constitution": 4
   },
   "desc": "Standard, high quality equipment issued to the Empire Army soldiers."
@@ -4239,43 +4245,44 @@
  {
   "id": "GoldenBoots",
   "name": "Golden Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_golden_boots_name",
   "descKey": "accessory_golden_boots_description",
   "image": "golden_boots",
   "price": 312,
   "sources": [],
   "stats": {
-   "dexterity": 12
+   "dexterity": 3,
+   "constitution": 1
   },
   "desc": "Boots made of gold, worn by the Imperial Army infantry and archers."
  },
  {
   "id": "GoldenGauntlets",
   "name": "Golden Gauntlets",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_golden_gauntlets_name",
   "descKey": "accessory_golden_gauntlets_description",
   "image": "golden_gauntlets",
   "price": 228,
   "sources": [],
   "stats": {
-   "constitution": 11,
-   "dexterity": 9
+   "constitution": 2,
+   "dexterity": 2
   },
   "desc": "Gauntlets made of gold, worn by the Imperial Army infantry and archers."
  },
  {
   "id": "GoldenHelm",
   "name": "Golden Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_golden_helm_name",
   "descKey": "accessory_golden_helm_description",
   "image": "golden_helm",
   "price": 363,
   "sources": [],
   "stats": {
-   "maxHp": 80
+   "maxHp": 36
   },
   "desc": "Helm made of gold, worn by the Imperial Army infantrymen."
  },
@@ -4289,7 +4296,7 @@
   "price": 414,
   "sources": [],
   "stats": {
-   "constitution": 12
+   "constitution": 8
   },
   "desc": "Shield made of gold, worn by the Imperial Army infantrymen."
  },
@@ -4437,7 +4444,7 @@
     "turns": 1,
     "prob": 1
    },
-   "maxHp": 215,
+   "maxHp": 172,
    "defense": 16
   },
   "idEffect": "armor_heavy_ice_cage_effect",
@@ -4509,8 +4516,8 @@
   "sources": [],
   "stats": {
    "onFireBonusDamage": 2,
-   "maxHp": 70,
-   "intelligence": 8
+   "maxHp": 47,
+   "intelligence": 5
   },
   "idEffect": "accessory_ignition_orb_effect",
   "desc": "A river of Aether dances and twists in beautiful patterns inside the orb, contained by a powerful magic. Any caster with a good experience in the field of fire magic can tap into the Aether contained within to increase the temperature of their flames."
@@ -4525,8 +4532,8 @@
   "price": 564,
   "sources": [],
   "stats": {
-   "constitution": 16,
-   "dexterity": 5,
+   "constitution": 11,
+   "dexterity": 3,
    "defense": 15
   },
   "desc": "Decorated kite shield employed by the higher generals of the Empire Army. Engineered by the best blacksmiths to provide the highest standards of protection."
@@ -4663,7 +4670,7 @@
  {
   "id": "InfinityHat",
   "name": "Infinity Hat",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_infinity_hat_name",
   "descKey": "accessory_infinity_hat_description",
   "image": "infinity_hat",
@@ -4672,9 +4679,9 @@
    "raid_name_sleeping_planet"
   ],
   "stats": {
-   "maxHp": 60,
-   "intelligence": 35,
-   "criticalDamage": 0.25
+   "maxHp": 27,
+   "intelligence": 12,
+   "criticalDamage": 0.08
   },
   "idEffect": "accessory_infinity_hat_effect",
   "desc": "This mysterious headgear came out of a crack in the fabric of space and time. It's both stylish and powerful."
@@ -4691,7 +4698,7 @@
   "stats": {
    "constitution": 1,
    "dexterity": 1,
-   "intelligence": 2,
+   "intelligence": 1,
    "bonusExperience": 10
   },
   "idEffect": "accessory_infused_necklace_effect",
@@ -4761,8 +4768,8 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "EXTRA_ATTACK_140_MAGIC",
-   "maxHp": 135,
-   "constitution": 35
+   "maxHp": 90,
+   "constitution": 23
   },
   "idEffect": "accessory_invisible_servant_effect",
   "desc": "An invisible sphere summoned upon a small altar, once bound to cosmic powers but now loyal to its owner's will. It can carry out simple tasks, protect its master and unleash powerful attacks. Attacks from this source are always ranged, and magic."
@@ -4778,7 +4785,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 60,
+   "maxHp": 48,
    "constitution": 2
   },
   "desc": "Iron rings woven together to confer basic protection in battle."
@@ -4786,14 +4793,14 @@
  {
   "id": "IronHelm",
   "name": "Iron Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_iron_helm_name",
   "descKey": "accessory_iron_helm_description",
   "image": "iron_helm",
   "price": 39,
   "sources": [],
   "stats": {
-   "maxHp": 40
+   "maxHp": 18
   },
   "desc": "The most common helm worn by regular soldiers."
  },
@@ -4833,9 +4840,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 90,
-   "constitution": 8,
-   "dexterity": 4,
+   "maxHp": 63,
+   "constitution": 4,
+   "dexterity": 1,
    "criticalChance": 0.12
   },
   "idEffect": "armor_medium_ivory_jacket_effect",
@@ -4870,7 +4877,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 105,
+   "maxHp": 84,
    "constitution": 20,
    "darknessReduction": 20
   },
@@ -4888,8 +4895,8 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "BLEED_POKE_II",
-   "dexterity": 16,
-   "constitution": 15
+   "dexterity": 11,
+   "constitution": 10
   },
   "idEffect": "accessory_kabelian_claws_effect",
   "desc": "Gloves forged with ancient iron, padded with a metal that shows psyonic capabilities. Vibrates in a way that allows to cut through flesh with extreme ease. The attack has to be melee for the effect to take place.\nThe bleed also applies when the wearer counterattacks in melee.\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
@@ -4931,8 +4938,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 206,
-   "intelligence": 20
+   "maxHp": 122,
+   "intelligence": 12
   },
   "desc": "Extremely resistant robe woven from cloth employed by Kaunis elite troops. Grants increased protection to the wearer, but the lack of magic used in its making will reduce the boost to intelligence."
  },
@@ -4965,14 +4972,15 @@
  {
   "id": "LaroxianBoots",
   "name": "Laroxian Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_laroxian_boots_name",
   "descKey": "accessory_laroxian_boots_description",
   "image": "laroxian_boots",
   "price": 447,
   "sources": [],
   "stats": {
-   "dexterity": 30
+   "dexterity": 7,
+   "constitution": 3
   },
   "desc": "Light and resistant boots woven from a magic infused cloth produced in Larox, and padded with a magical cloth."
  },
@@ -4992,15 +5000,15 @@
  {
   "id": "LaroxianGloves",
   "name": "Laroxian Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_laroxian_gloves_name",
   "descKey": "accessory_laroxian_gloves_description",
   "image": "laroxian_gloves",
   "price": 393,
   "sources": [],
   "stats": {
-   "constitution": 25,
-   "dexterity": 20
+   "constitution": 5,
+   "dexterity": 5
   },
   "desc": "Light and resistant gloves woven from a magic infused cloth produced in Larox, and padded with a magical cloth."
  },
@@ -5015,8 +5023,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 100,
-   "intelligence": 30
+   "maxHp": 40,
+   "intelligence": 24
   },
   "desc": "Light and versatile robe woven from a magic infused cloth produced in Larox."
  },
@@ -5034,29 +5042,29 @@
  {
   "id": "LeatherBoots",
   "name": "Leather Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_leather_boots_name",
   "descKey": "accessory_leather_boots_description",
   "image": "leather_boots",
   "price": 27,
   "sources": [],
   "stats": {
-   "dexterity": 3
+   "dexterity": 1
   },
   "desc": "Common footwear made of leather"
  },
  {
   "id": "LeatherGloves",
   "name": "Leather Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_leather_gloves_name",
   "descKey": "accessory_leather_gloves_description",
   "image": "leather_gloves",
   "price": 41,
   "sources": [],
   "stats": {
-   "dexterity": 2,
-   "constitution": 2
+   "dexterity": 1,
+   "constitution": 1
   },
   "desc": "Basic gloves made of leather."
  },
@@ -5071,7 +5079,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 20,
+   "maxHp": 14,
    "constitution": 1,
    "dexterity": 1
   },
@@ -5273,7 +5281,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 140,
+   "maxHp": 112,
    "constitution": 5,
    "retaliationPhysicalDamage": 10
   },
@@ -5304,7 +5312,7 @@
   "price": 143,
   "sources": [],
   "stats": {
-   "constitution": 8,
+   "constitution": 5,
    "retaliationPhysicalDamage": 6
   },
   "idEffect": "accessory_metamorphic_shield_effect",
@@ -5403,14 +5411,14 @@
  {
   "id": "MithrilHelm",
   "name": "Mithril Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_mithril_helm_name",
   "descKey": "accessory_mithril_helm_description",
   "image": "mithril_helm",
   "price": 750,
   "sources": [],
   "stats": {
-   "maxHp": 220
+   "maxHp": 99
   },
   "desc": "An incredibly light and resistant helm crafted from the legendary Mithril."
  },
@@ -5424,7 +5432,7 @@
   "price": 810,
   "sources": [],
   "stats": {
-   "constitution": 33
+   "constitution": 22
   },
   "desc": "An incredibly light and resistant shield crafted from the legendary Mithril."
  },
@@ -5455,7 +5463,7 @@
  {
   "id": "MitreHat",
   "name": "Mitre Hat",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_mitre_hat_name",
   "descKey": "accessory_mitre_hat_description",
   "image": "mitre_hat",
@@ -5464,9 +5472,9 @@
    "dungeon_name_the_golden_city"
   ],
   "stats": {
-   "maxHp": 60,
-   "intelligence": 9,
-   "healingModifier": 0.2
+   "maxHp": 27,
+   "intelligence": 3,
+   "healingModifier": 0.07
   },
   "idEffect": "accessory_mitre_hat_effect",
   "desc": "A head covering traditionally worn by the Golden City priests. This hat, blessed with an ancient ritual exclusive to their creed, amplifies all healing spells cast by the wearer."
@@ -5518,9 +5526,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 100,
-   "constitution": 5,
-   "dexterity": 5
+   "maxHp": 70,
+   "constitution": 3,
+   "dexterity": 3
   },
   "desc": "Very flexible and resilient armor made with monkey hides."
  },
@@ -5535,8 +5543,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 80,
-   "intelligence": 24
+   "maxHp": 32,
+   "intelligence": 20
   },
   "desc": "Resistant but very light robe made from the wings of a Giant Moth."
  },
@@ -5627,9 +5635,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 316,
-   "constitution": 6,
-   "dexterity": 6
+   "maxHp": 232,
+   "constitution": 1,
+   "dexterity": 1
   },
   "desc": "Jacket made from a monster mutated through the use of alien technology. Extremely resistant at the cost of a lower mobility."
  },
@@ -5698,9 +5706,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 140,
-   "constitution": 7,
-   "dexterity": 7
+   "maxHp": 98,
+   "constitution": 4,
+   "dexterity": 4
   },
   "desc": "Made with a type of leather that comes from giant bats rarely found in very deep caverns, allows for superior mobility and protection."
  },
@@ -5726,7 +5734,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 350,
+   "maxHp": 280,
    "defense": 15,
    "magicDefense": 15
   },
@@ -5826,7 +5834,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 210,
+   "maxHp": 168,
    "constitution": 7
   },
   "desc": "Very heavy chest armor that grants the wearer with the highest levels of protection."
@@ -5859,14 +5867,14 @@
  {
   "id": "ObsidianHelm",
   "name": "Obsidian Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_obsidian_helm_name",
   "descKey": "accessory_obsidian_helm_description",
   "image": "obsidian_helm",
   "price": 270,
   "sources": [],
   "stats": {
-   "maxHp": 140
+   "maxHp": 63
   },
   "desc": "A thick helm made of obsidian, extremely hard to break with conventional weapons."
  },
@@ -5903,7 +5911,7 @@
   "price": 252,
   "sources": [],
   "stats": {
-   "constitution": 21
+   "constitution": 14
   },
   "desc": "Big, heavy shield made in obsidian. Offers a degree of protection vastly superior than the more common ones."
  },
@@ -5955,7 +5963,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 442
+   "maxHp": 358
   },
   "desc": "Incredibly resistant armor made from Orichalcum, an unbreakable metal. While this material offers the best available protection, It may limit the wearer's mobility."
  },
@@ -5987,14 +5995,14 @@
  {
   "id": "OrichalcumHelm",
   "name": "Orichalcum Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_orichalcum_helm_name",
   "descKey": "accessory_orichalcum_helm_description",
   "image": "orichalcum_helm",
   "price": 1755,
   "sources": [],
   "stats": {
-   "maxHp": 280
+   "maxHp": 126
   },
   "desc": "Made from a metal seemingly impossible to destroy, This helm offers unmatched protection to the wearer."
  },
@@ -6032,7 +6040,7 @@
   "price": 1440,
   "sources": [],
   "stats": {
-   "constitution": 42
+   "constitution": 28
   },
   "desc": "Made from a metal seemingly impossible to destroy, this shield offers unmatched protection to the wearer."
  },
@@ -6120,7 +6128,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 120,
+   "maxHp": 96,
    "constitution": 4,
    "bonusExperience": 35
   },
@@ -6211,7 +6219,7 @@
   "price": 10100,
   "sources": [],
   "stats": {
-   "maxHp": 80,
+   "maxHp": 53,
    "regenerationBonus": 5
   },
   "idEffect": "accessory_phylactery_effect",
@@ -6248,17 +6256,17 @@
  {
   "id": "PirateKingTricorn",
   "name": "Pirate King Tricorn",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_pirate_king_tricorn_name",
   "descKey": "accessory_pirate_king_tricorn_description",
   "image": "pirate_king_tricorn",
   "price": 14600,
   "sources": [],
   "stats": {
-   "maxHp": 100,
-   "dexterity": 15,
-   "intelligence": 10,
-   "criticalDamage": 0.5
+   "maxHp": 45,
+   "dexterity": 5,
+   "intelligence": 3,
+   "criticalDamage": 0.17
   },
   "idEffect": "accessory_pirate_king_tricorn_effect",
   "desc": "Hat historically worn by the highest rank pirate captains, whose thirst for blood is legendary. Made with both regular and enchanted velvet, to provide additional offensive bonuses."
@@ -6523,7 +6531,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 270,
+   "maxHp": 216,
    "constitution": 9,
    "defense": 15
   },
@@ -6532,15 +6540,15 @@
  {
   "id": "PrimevalHelm",
   "name": "Primeval Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_primeval_helm_name",
   "descKey": "accessory_primeval_helm_description",
   "image": "primeval_helm",
   "price": 1020,
   "sources": [],
   "stats": {
-   "maxHp": 180,
-   "defense": 12
+   "maxHp": 81,
+   "defense": 4
   },
   "desc": "Helm made from the scale of an enormous creature, capable of withstanding the hardest blows without breaking."
  },
@@ -6567,7 +6575,7 @@
   "price": 675,
   "sources": [],
   "stats": {
-   "constitution": 27,
+   "constitution": 18,
    "defense": 12
   },
   "desc": "Shield made from the scale of an enormous creature, capable of withstanding the hardest blows without breaking."
@@ -6596,7 +6604,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 230,
+   "maxHp": 184,
    "defense": 15,
    "magicDefense": 15
   },
@@ -6695,9 +6703,9 @@
   "stats": {
    "immunityToStatus": 0.3,
    "regeneration": 40,
-   "maxHp": 200,
-   "constitution": 25,
-   "dexterity": 7
+   "maxHp": 140,
+   "constitution": 18,
+   "dexterity": 1
   },
   "idEffect": "armor_medium_reassembling_jacket_effect",
   "desc": "Jacket enhanced with a powerful rune through the manipulation of its ethereal aspect, often achieved using a powerful instrument."
@@ -6863,8 +6871,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 120,
-   "intelligence": 40,
+   "maxHp": 48,
+   "intelligence": 32,
    "magicDefense": 6
   },
   "desc": "A robe enchanted with powerful protection spells, usually worn by members of the High Council of Larox."
@@ -6882,8 +6890,8 @@
   ],
   "armorKind": "light",
   "stats": {
-   "maxHp": 75,
-   "intelligence": 27,
+   "maxHp": 30,
+   "intelligence": 22,
    "lifestealWithMinion": 35
   },
   "idEffect": "armor_light_robe_of_the_lich_effect",
@@ -6945,9 +6953,9 @@
   ],
   "stats": {
    "endOfTurnAction": "EXTRA_ATTACK_MELEE",
-   "maxHp": 20,
-   "constitution": 5,
-   "dexterity": 5
+   "maxHp": 13,
+   "constitution": 3,
+   "dexterity": 3
   },
   "idEffect": "accessory_spider_effect",
   "desc": "A mechanical set of legs operating on alien technology. Can move the user extremely quick, provide an extra layer of protection for the lower part of the body and will even kick nearby enemies."
@@ -6963,7 +6971,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 210,
+   "maxHp": 168,
    "constitution": 7,
    "bonusExperience": 60
   },
@@ -6981,8 +6989,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 70,
-   "intelligence": 21,
+   "maxHp": 28,
+   "intelligence": 17,
    "bonusExperience": 60
   },
   "idEffect": "armor_light_sage_cloak_effect",
@@ -6999,9 +7007,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 140,
-   "constitution": 7,
-   "dexterity": 7,
+   "maxHp": 98,
+   "constitution": 4,
+   "dexterity": 4,
    "bonusExperience": 60
   },
   "idEffect": "armor_medium_sage_jacket_effect",
@@ -7110,9 +7118,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 300,
-   "constitution": 50,
-   "dexterity": 40,
+   "maxHp": 216,
+   "constitution": 43,
+   "dexterity": 33,
    "criticalChance": 0.21,
    "criticalDamage": 0.21
   },
@@ -7141,9 +7149,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 270,
-   "constitution": 30,
-   "dexterity": 24,
+   "maxHp": 189,
+   "constitution": 23,
+   "dexterity": 17,
    "criticalChance": 0.18
   },
   "idEffect": "armor_medium_scarlet_veil_effect",
@@ -7213,7 +7221,7 @@
   ],
   "stats": {
    "alwaysHits": true,
-   "intelligence": 25
+   "intelligence": 17
   },
   "idEffect": "accessory_seeking_glass_effect",
   "desc": "A jewel once worn by the Slime King, ensures perfect accuracy under all conditions."
@@ -7403,9 +7411,9 @@
   "sources": [],
   "notSellable": true,
   "stats": {
-   "constitution": 40,
-   "dexterity": 40,
-   "intelligence": 40,
+   "constitution": 27,
+   "dexterity": 27,
+   "intelligence": 27,
    "immunityToStatus": 1
   },
   "uniqueOrigin": "DivineLarvae",
@@ -7500,7 +7508,7 @@
   "price": 93,
   "sources": [],
   "stats": {
-   "dexterity": 24,
+   "dexterity": 16,
    "initiative": true,
    "criticalChance": 0.12
   },
@@ -7575,7 +7583,7 @@
   "price": 26500,
   "sources": [],
   "stats": {
-   "constitution": 22,
+   "constitution": 15,
    "defense": 8,
    "magicDefense": 8,
    "threat": 2
@@ -7593,7 +7601,7 @@
   "price": 2700,
   "sources": [],
   "stats": {
-   "constitution": 16,
+   "constitution": 11,
    "defense": 5,
    "magicDefense": 5,
    "threat": 1
@@ -7613,7 +7621,7 @@
   "armorKind": "heavy",
   "stats": {
    "immunityToStatus": 0.3,
-   "maxHp": 300,
+   "maxHp": 240,
    "constitution": 15
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
@@ -7622,16 +7630,16 @@
  {
   "id": "ShieldingHelm",
   "name": "Shielding Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_shielding_helm_name",
   "descKey": "accessory_shielding_helm_description",
   "image": "shielding_helm",
   "price": 797,
   "sources": [],
   "stats": {
-   "immunityToStatus": 0.25,
-   "maxHp": 200,
-   "constitution": 3
+   "immunityToStatus": 0.08,
+   "maxHp": 90,
+   "constitution": 1
   },
   "idEffect": "accessory_shielding_helm_effect",
   "desc": "Helm enhanced with an endless source of magic power, to shield the user from external influences."
@@ -7648,9 +7656,9 @@
   "armorKind": "medium",
   "stats": {
    "immunityToStatus": 0.3,
-   "maxHp": 200,
-   "constitution": 15,
-   "dexterity": 10
+   "maxHp": 140,
+   "constitution": 8,
+   "dexterity": 3
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
   "desc": "Padded jacket enhanced with an endless source of magic power, to shield the user from external influences."
@@ -7666,7 +7674,7 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "STUN_FLAT",
-   "dexterity": 25
+   "dexterity": 17
   },
   "idEffect": "accessory_short_circuit_effect",
   "desc": "Able to reproduce electric magic without tapping into any magic source. Will be thrown at a random enemy at the end of the turn, dealing damage and having a small chance to STUN them.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
@@ -7718,8 +7726,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 40,
-   "intelligence": 12
+   "maxHp": 16,
+   "intelligence": 10
   },
   "desc": "Garment made with precious fabric, provides little protection but grants a wide range of movements."
  },
@@ -7780,7 +7788,7 @@
   ],
   "notSellable": true,
   "stats": {
-   "intelligence": 36
+   "intelligence": 24
   },
   "uniqueOrigin": {
    "_raw": "getTrueClass()"
@@ -7800,8 +7808,8 @@
   "stats": {
    "criticalChance": 0.15,
    "criticalDamage": 0.15,
-   "constitution": 24,
-   "dexterity": 20
+   "constitution": 16,
+   "dexterity": 13
   },
   "idEffect": "accessory_skin_blender_effect",
   "desc": "Glove that replicates the dreaded Banshee strike. Will cut through your foes like a knife through water, inflicting tremendous damage with each strike"
@@ -7816,7 +7824,7 @@
   "price": 69,
   "sources": [],
   "stats": {
-   "intelligence": 4,
+   "intelligence": 3,
    "darknessReduction": 10
   },
   "idEffect": "accessory_skull_candle_effect",
@@ -7833,7 +7841,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 150,
+   "maxHp": 120,
    "defense": 5
   },
   "desc": "Protective armor made with sticky, green slime that can dissipate the force of any impact, lowering their effectiveness."
@@ -7849,7 +7857,7 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 130,
+   "maxHp": 91,
    "defense": 5
   },
   "desc": "Dissipate the force of incoming blows very effectively, but sacrifices some mobility."
@@ -7857,7 +7865,7 @@
  {
   "id": "SlimeKingsCrown",
   "name": "Slime King's Crown",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_slime_kings_crown_name",
   "descKey": "accessory_slime_kings_crown_description",
   "image": "slime_kings_crown",
@@ -7866,7 +7874,7 @@
    "raid_name_the_slime_pond"
   ],
   "stats": {
-   "bonusExperience": 35
+   "bonusExperience": 12
   },
   "idEffect": "accessory_slime_kings_crown_effect",
   "desc": "The crown of the legendary Slime King. Provides a large amount of extra experience to the wearer."
@@ -7882,7 +7890,7 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 80,
+   "maxHp": 32,
    "defense": 5
   },
   "desc": "Peculiar light equipment that sacrifices mobility to grant increased protection."
@@ -7948,8 +7956,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 30,
-   "intelligence": 9
+   "maxHp": 12,
+   "intelligence": 8
   },
   "desc": "Cloak made with mysterious, ethereal fabric of unknown origin."
  },
@@ -7965,7 +7973,7 @@
    "dungeon_name_hidden_city_of_larox"
   ],
   "stats": {
-   "intelligence": 30
+   "intelligence": 20
   },
   "desc": "A rare book given only to the most powerful Laroxian mages, contains all kinds of spells discovered by their people."
  },
@@ -7993,9 +8001,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 200,
-   "constitution": 10,
-   "dexterity": 10
+   "maxHp": 140,
+   "constitution": 5,
+   "dexterity": 5
   },
   "desc": "Jacket made from a very resistant type of leather, produced by magical means."
  },
@@ -8027,29 +8035,30 @@
  {
   "id": "SpiderBoots",
   "name": "Spider Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_spider_boots_name",
   "descKey": "accessory_spider_boots_description",
   "image": "spider_boots",
   "price": 378,
   "sources": [],
   "stats": {
-   "dexterity": 21
+   "dexterity": 5,
+   "constitution": 2
   },
   "desc": "Thanks to the peculiar fabric from which they have been woven, those who wear them can move with extraordinary agility."
  },
  {
   "id": "SpiderGloves",
   "name": "Spider Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_spider_gloves_name",
   "descKey": "accessory_spider_gloves_description",
   "image": "spider_gloves",
   "price": 378,
   "sources": [],
   "stats": {
-   "constitution": 17,
-   "dexterity": 14
+   "constitution": 4,
+   "dexterity": 4
   },
   "desc": "Made from the coveted Giant Spider silk, these gloves allow for superior mobility without sacrificing the safety of the wearer."
  },
@@ -8077,8 +8086,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 70,
-   "intelligence": 21
+   "maxHp": 28,
+   "intelligence": 17
   },
   "desc": "Made entirely with Giant Spider silk, whose elasticity and resistance is unparalleled."
  },
@@ -8104,7 +8113,7 @@
   "sources": [],
   "stats": {
    "retaliationPhysicalDamage": 25,
-   "constitution": 27,
+   "constitution": 18,
    "defense": 12
   },
   "idEffect": "accessory_spiked_primeval_shield_effect",
@@ -8138,7 +8147,7 @@
   "sources": [],
   "stats": {
    "retaliationPhysicalDamage": 25,
-   "constitution": 24
+   "constitution": 16
   },
   "idEffect": "accessory_spiked_tortoise_shield_effect",
   "desc": "A shield made with a Giant Tortoise shell with spikes attached, offers great defensive capabilities while hurting melee attackers with its razor sharp spikes."
@@ -8168,7 +8177,7 @@
    "dungeon_name_eternal_battlefield"
   ],
   "stats": {
-   "intelligence": 9
+   "intelligence": 6
   },
   "desc": "Otherworldly book found in possession of an ethereal being. Tells of tales from another plane, giving insight into different forms of magic."
  },
@@ -8183,9 +8192,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 160,
-   "constitution": 8,
-   "dexterity": 8
+   "maxHp": 112,
+   "constitution": 4,
+   "dexterity": 4
   },
   "desc": "Made entirely with Spitfang's scales and padded with fabric made by Moth wings. Will allow for great mobility while offering extremely good protection."
  },
@@ -8253,7 +8262,7 @@
   "price": 31500,
   "sources": [],
   "stats": {
-   "intelligence": 5,
+   "intelligence": 3,
    "lifesteal": 75
   },
   "idEffect": "accessory_starvation_effect",
@@ -8465,7 +8474,7 @@
   "armorKind": "heavy",
   "stats": {
    "retaliationMagicalDamage": 100,
-   "maxHp": 390,
+   "maxHp": 312,
    "constitution": 13
   },
   "idEffect": "armor_heavy_swarmkeeper_armor_effect",
@@ -8521,9 +8530,9 @@
   ],
   "stats": {
    "exaltInspireBonusTurns": 2,
-   "constitution": 10,
-   "dexterity": 10,
-   "intelligence": 10
+   "constitution": 7,
+   "dexterity": 7,
+   "intelligence": 7
   },
   "idEffect": "accessory_sylvan_flute_effect",
   "desc": "An intricate flute, fashioned with a mysterious technique by the reclusive dryads of the Southern Grove."
@@ -8584,16 +8593,16 @@
  {
   "id": "TacticalHelmet",
   "name": "Tactical Helmet",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_tactical_helmet_name",
   "descKey": "accessory_tactical_helmet_description",
   "image": "tactical_helmet",
   "price": 1152,
   "sources": [],
   "stats": {
-   "darknessDamageAmplification": 0.005,
-   "maxHp": 120,
-   "dexterity": 12
+   "darknessDamageAmplification": 0.0017,
+   "maxHp": 54,
+   "dexterity": 4
   },
   "idEffect": "accessory_tactical_helmet_effect",
   "desc": "An alien helmet that integrates unknown technology to provide the wearer with far more information that the naked eye can perceive."
@@ -8703,7 +8712,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 240,
+   "maxHp": 192,
    "constitution": 8
   },
   "desc": "Heavy armor made with the thick, resilient shell of a large tortoise."
@@ -8718,7 +8727,7 @@
   "price": 240,
   "sources": [],
   "stats": {
-   "constitution": 24
+   "constitution": 16
   },
   "desc": "Heavy, resistant shield made from giant tortoise shells."
  },
@@ -8746,8 +8755,8 @@
   "sources": [],
   "stats": {
    "poisonBonus": 4,
-   "maxHp": 90,
-   "intelligence": 15
+   "maxHp": 60,
+   "intelligence": 10
   },
   "idEffect": "accessory_toxin_pouch_effect",
   "desc": "A small bag holding an extract from the flesh of a poisonous mushroom. While too weak to act on its own, it enhances existing poisons by introducing an additional mechanism of action."
@@ -8799,9 +8808,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 120,
-   "constitution": 5,
-   "dexterity": 5,
+   "maxHp": 84,
+   "constitution": 2,
+   "dexterity": 2,
    "regeneration": 6
   },
   "idEffect": "armor_medium_trollskin_jacket_effect",
@@ -8843,7 +8852,7 @@
   "armorKind": "light",
   "stats": {
    "onFireBonusDamage": 2,
-   "maxHp": 100,
+   "maxHp": 40,
    "defense": 10
   },
   "idEffect": "armor_light_tunica_ignis_effect",
@@ -8861,7 +8870,7 @@
   "armorKind": "light",
   "stats": {
    "onFireBonusDamage": 2,
-   "maxHp": 150,
+   "maxHp": 66,
    "defense": 20,
    "magicDefense": 12
   },
@@ -8895,7 +8904,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 90,
+   "maxHp": 72,
    "constitution": 3
   },
   "desc": "Heavy chest armor made from undead remains."
@@ -8903,43 +8912,44 @@
  {
   "id": "UndeadGloves",
   "name": "Undead Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_undead_gloves_name",
   "descKey": "accessory_undead_gloves_description",
   "image": "undead_gloves",
   "price": 75,
   "sources": [],
   "stats": {
-   "constitution": 7,
-   "dexterity": 6
+   "constitution": 1,
+   "dexterity": 2
   },
   "desc": "Gloves made with undead remains. A little too sticky, but allows for a good range of movements."
  },
  {
   "id": "UndeadGreaves",
   "name": "Undead Greaves",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_undead_greaves_name",
   "descKey": "accessory_undead_greaves_description",
   "image": "undead_greaves",
   "price": 75,
   "sources": [],
   "stats": {
-   "dexterity": 9
+   "dexterity": 2,
+   "constitution": 1
   },
   "desc": "Sturdy footwear made from undead remains."
  },
  {
   "id": "UndeadHelm",
   "name": "Undead Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_undead_helm_name",
   "descKey": "accessory_undead_helm_description",
   "image": "undead_helm",
   "price": 42,
   "sources": [],
   "stats": {
-   "maxHp": 60
+   "maxHp": 27
   },
   "desc": "Helm made with undead remains. Offers more protection than more traditional ones."
  },
@@ -8954,9 +8964,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 60,
-   "constitution": 3,
-   "dexterity": 3
+   "maxHp": 42,
+   "constitution": 2,
+   "dexterity": 2
   },
   "desc": "Grim piece of equipment made with undead remains. Offers good protection against external attacks maintaining some mobility."
  },
@@ -8997,7 +9007,7 @@
   "price": 53,
   "sources": [],
   "stats": {
-   "constitution": 9
+   "constitution": 6
   },
   "desc": "Large shield made with undead remains."
  },
@@ -9059,7 +9069,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 230,
+   "maxHp": 184,
    "constitution": 8,
    "retaliationMagicalDamage": 15
   },
@@ -9088,7 +9098,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 320,
+   "maxHp": 256,
    "constitution": 9,
    "retaliationMagicalDamage": 60
   },
@@ -9440,14 +9450,15 @@
  {
   "id": "VerdantBoots",
   "name": "Verdant Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_verdant_boots_name",
   "descKey": "accessory_verdant_boots_description",
   "image": "verdant_boots",
   "price": 477,
   "sources": [],
   "stats": {
-   "dexterity": 24
+   "dexterity": 6,
+   "constitution": 2
   },
   "desc": "Boots made of a rare, extremely resilient type of wood. Keeps sprouting new leaves that have to be periodically trimmed by the owner."
  },
@@ -9478,29 +9489,29 @@
  {
   "id": "VerdantGloves",
   "name": "Verdant Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_verdant_gloves_name",
   "descKey": "accessory_verdant_gloves_description",
   "image": "verdant_gloves",
   "price": 498,
   "sources": [],
   "stats": {
-   "constitution": 20,
-   "dexterity": 16
+   "constitution": 4,
+   "dexterity": 4
   },
   "desc": "Gloves made of a rare, extremely resilient type of wood. Keeps sprouting new leaves that have to be periodically trimmed by the owner."
  },
  {
   "id": "VerdantHelm",
   "name": "Verdant Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_verdant_helm_name",
   "descKey": "accessory_verdant_helm_description",
   "image": "verdant_helm",
   "price": 372,
   "sources": [],
   "stats": {
-   "maxHp": 160
+   "maxHp": 72
   },
   "desc": "Helm made of a rare, extremely resilient type of wood. Keeps sprouting new leaves that have to be periodically trimmed by the owner."
  },
@@ -9530,7 +9541,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 280,
+   "maxHp": 224,
    "defense": 15,
    "magicDefense": 15
   },
@@ -9604,8 +9615,8 @@
   "sources": [],
   "stats": {
    "endOfTurnAction": "STUN_FLAT_II",
-   "dexterity": 30,
-   "intelligence": 10
+   "dexterity": 20,
+   "intelligence": 7
   },
   "idEffect": "accessory_voltaic_shock_effect",
   "desc": "The power of this hook was increased by a core that can amplify and focus the electrical magic simulated within. Will be thrown at a random enemy at the end of the turn, dealing damage and having a small chance to STUN them.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
@@ -9769,15 +9780,16 @@
  {
   "id": "WinterBoots",
   "name": "Winter Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_winter_boots_name",
   "descKey": "accessory_winter_boots_description",
   "image": "winter_boots",
   "price": 204,
   "sources": [],
   "stats": {
-   "dexterity": 18,
-   "regeneration": 4
+   "dexterity": 4,
+   "regeneration": 1,
+   "constitution": 2
   },
   "idEffect": "accessory_winter_boots_effect",
   "desc": "Extremely durable boots made with materials found in high altitudes. Confer extra regeneration to the wearer due to the Troll skin present in their weave."
@@ -9793,24 +9805,24 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 60,
-   "intelligence": 18
+   "maxHp": 24,
+   "intelligence": 15
   },
   "desc": "The peculiar properties of the troll's Wintercloth allows to craft this very light albeit resilient light clothing"
  },
  {
   "id": "WinterGloves",
   "name": "Winter Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_winter_gloves_name",
   "descKey": "accessory_winter_gloves_description",
   "image": "winter_gloves",
   "price": 264,
   "sources": [],
   "stats": {
-   "constitution": 16,
-   "dexterity": 13,
-   "regeneration": 4
+   "constitution": 3,
+   "dexterity": 3,
+   "regeneration": 1
   },
   "idEffect": "accessory_winter_gloves_effect",
   "desc": "Gloves that can boost the regeneration of wounds thanks to the oils impregnating their inner side."
@@ -9818,14 +9830,14 @@
  {
   "id": "WinterHelm",
   "name": "Winter Helm",
-  "type": "accessory",
+  "type": "helmet",
   "nameKey": "accessory_winter_helm_name",
   "descKey": "accessory_winter_helm_description",
   "image": "winter_helm",
   "price": 378,
   "sources": [],
   "stats": {
-   "maxHp": 120
+   "maxHp": 54
   },
   "desc": "Very hard helm made with uncommon materials, can withstand blows otherwise fatal."
  },
@@ -9839,7 +9851,7 @@
   "price": 261,
   "sources": [],
   "stats": {
-   "constitution": 18
+   "constitution": 12
   },
   "desc": "Very hard but light shield made with metal and wood only found at very high altitudes."
  },
@@ -9961,7 +9973,7 @@
   "price": 9,
   "sources": [],
   "stats": {
-   "constitution": 3
+   "constitution": 2
   },
   "desc": "Round, lightweight shield made of wood"
  },
@@ -10022,29 +10034,30 @@
  {
   "id": "WurmscalesBoots",
   "name": "Wurmscales Boots",
-  "type": "accessory",
+  "type": "boots",
   "nameKey": "accessory_wurmscales_boots_name",
   "descKey": "accessory_wurmscales_boots_description",
   "image": "wurmscales_boots",
   "price": 30,
   "sources": [],
   "stats": {
-   "dexterity": 6
+   "dexterity": 1,
+   "constitution": 1
   },
   "desc": "Sturdy boots made with wurm scales."
  },
  {
   "id": "WurmscalesGloves",
   "name": "Wurmscales Gloves",
-  "type": "accessory",
+  "type": "gloves",
   "nameKey": "accessory_wurmscales_gloves_name",
   "descKey": "accessory_wurmscales_gloves_description",
   "image": "wurmscales_gloves",
   "price": 36,
   "sources": [],
   "stats": {
-   "constitution": 4,
-   "dexterity": 4
+   "constitution": 1,
+   "dexterity": 1
   },
   "desc": "Sturdy gloves made with wurm scales."
  },
@@ -10059,9 +10072,9 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "maxHp": 40,
-   "constitution": 2,
-   "dexterity": 2
+   "maxHp": 28,
+   "constitution": 1,
+   "dexterity": 1
   },
   "desc": "Made with wurm scales for increased integrity, padded with feathers."
  },
@@ -10075,7 +10088,7 @@
   "price": 35,
   "sources": [],
   "stats": {
-   "constitution": 6
+   "constitution": 4
   },
   "desc": "Round, light shield made from wurm scales."
  },
@@ -10090,8 +10103,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 80,
-   "intelligence": 15,
+   "maxHp": 32,
+   "intelligence": 11,
    "healingModifier": 0.15
   },
   "idEffect": "armor_light_wyvern_cape_effect",
@@ -10134,7 +10147,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 320,
+   "maxHp": 256,
    "constitution": 46,
    "defense": 11,
    "magicDefense": 11
@@ -10152,8 +10165,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 200,
-   "intelligence": 50,
+   "maxHp": 116,
+   "intelligence": 42,
    "dexterity": 10,
    "healingModifier": 0.25
   },
@@ -10170,7 +10183,7 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "maxHp": 355,
+   "maxHp": 284,
    "constitution": 70,
    "defense": 14,
    "magicDefense": 14,
@@ -10190,8 +10203,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "maxHp": 225,
-   "intelligence": 75,
+   "maxHp": 141,
+   "intelligence": 67,
    "dexterity": 16,
    "healingModifier": 0.32,
    "immunityToStatus": 0.25
@@ -10373,5 +10386,306 @@
   },
   "idEffect": "weapon_dagger_flying_reaper_effect",
   "desc": "A crescent blade of Infernite mounted on a throwing haft. Returns to its wielder trailing embers."
+ },
+ {
+  "id": "ClothWraps",
+  "name": "ClothWraps",
+  "type": "gloves",
+  "nameKey": "gloves_cloth_wraps_name",
+  "descKey": "gloves_cloth_wraps_description",
+  "image": "cloth_wraps",
+  "price": 54,
+  "sources": [],
+  "stats": {
+   "intelligence": 1
+  },
+  "desc": ""
+ },
+ {
+  "id": "ClothSlippers",
+  "name": "ClothSlippers",
+  "type": "boots",
+  "nameKey": "boots_cloth_slippers_name",
+  "descKey": "boots_cloth_slippers_description",
+  "image": "cloth_slippers",
+  "price": 41,
+  "sources": [],
+  "stats": {
+   "intelligence": 1
+  },
+  "desc": ""
+ },
+ {
+  "id": "SpectralWraps",
+  "name": "SpectralWraps",
+  "type": "gloves",
+  "nameKey": "gloves_spectral_wraps_name",
+  "descKey": "gloves_spectral_wraps_description",
+  "image": "spectral_wraps",
+  "price": 99,
+  "sources": [],
+  "stats": {
+   "intelligence": 2
+  },
+  "desc": ""
+ },
+ {
+  "id": "SpectralSlippers",
+  "name": "SpectralSlippers",
+  "type": "boots",
+  "nameKey": "boots_spectral_slippers_name",
+  "descKey": "boots_spectral_slippers_description",
+  "image": "spectral_slippers",
+  "price": 90,
+  "sources": [],
+  "stats": {
+   "intelligence": 2
+  },
+  "desc": ""
+ },
+ {
+  "id": "SilkWraps",
+  "name": "SilkWraps",
+  "type": "gloves",
+  "nameKey": "gloves_silk_wraps_name",
+  "descKey": "gloves_silk_wraps_description",
+  "image": "silk_wraps",
+  "price": 162,
+  "sources": [],
+  "stats": {
+   "intelligence": 3
+  },
+  "desc": ""
+ },
+ {
+  "id": "SilkSlippers",
+  "name": "SilkSlippers",
+  "type": "boots",
+  "nameKey": "boots_silk_slippers_name",
+  "descKey": "boots_silk_slippers_description",
+  "image": "silk_slippers",
+  "price": 153,
+  "sources": [],
+  "stats": {
+   "intelligence": 3
+  },
+  "desc": ""
+ },
+ {
+  "id": "WinterWraps",
+  "name": "WinterWraps",
+  "type": "gloves",
+  "nameKey": "gloves_winter_wraps_name",
+  "descKey": "gloves_winter_wraps_description",
+  "image": "winter_wraps",
+  "price": 351,
+  "sources": [],
+  "stats": {
+   "intelligence": 5
+  },
+  "desc": ""
+ },
+ {
+  "id": "WinterSlippers",
+  "name": "WinterSlippers",
+  "type": "boots",
+  "nameKey": "boots_winter_slippers_name",
+  "descKey": "boots_winter_slippers_description",
+  "image": "winter_slippers",
+  "price": 294,
+  "sources": [],
+  "stats": {
+   "intelligence": 5
+  },
+  "desc": ""
+ },
+ {
+  "id": "MothWraps",
+  "name": "MothWraps",
+  "type": "gloves",
+  "nameKey": "gloves_moth_wraps_name",
+  "descKey": "gloves_moth_wraps_description",
+  "image": "moth_wraps",
+  "price": 540,
+  "sources": [],
+  "stats": {
+   "intelligence": 6
+  },
+  "desc": ""
+ },
+ {
+  "id": "MothSlippers",
+  "name": "MothSlippers",
+  "type": "boots",
+  "nameKey": "boots_moth_slippers_name",
+  "descKey": "boots_moth_slippers_description",
+  "image": "moth_slippers",
+  "price": 513,
+  "sources": [],
+  "stats": {
+   "intelligence": 6
+  },
+  "desc": ""
+ },
+ {
+  "id": "LaroxianWraps",
+  "name": "LaroxianWraps",
+  "type": "gloves",
+  "nameKey": "gloves_laroxian_wraps_name",
+  "descKey": "gloves_laroxian_wraps_description",
+  "image": "laroxian_wraps",
+  "price": 345,
+  "sources": [],
+  "stats": {
+   "intelligence": 8
+  },
+  "desc": ""
+ },
+ {
+  "id": "LaroxianSlippers",
+  "name": "LaroxianSlippers",
+  "type": "boots",
+  "nameKey": "boots_laroxian_slippers_name",
+  "descKey": "boots_laroxian_slippers_description",
+  "image": "laroxian_slippers",
+  "price": 336,
+  "sources": [],
+  "stats": {
+   "intelligence": 8
+  },
+  "desc": ""
+ },
+ {
+  "id": "DreamwroughtWraps",
+  "name": "DreamwroughtWraps",
+  "type": "gloves",
+  "nameKey": "gloves_dreamwrought_wraps_name",
+  "descKey": "gloves_dreamwrought_wraps_description",
+  "image": "dreamwrought_wraps",
+  "price": 690,
+  "sources": [],
+  "stats": {
+   "intelligence": 11
+  },
+  "desc": ""
+ },
+ {
+  "id": "DreamwroughtSlippers",
+  "name": "DreamwroughtSlippers",
+  "type": "boots",
+  "nameKey": "boots_dreamwrought_slippers_name",
+  "descKey": "boots_dreamwrought_slippers_description",
+  "image": "dreamwrought_slippers",
+  "price": 621,
+  "sources": [],
+  "stats": {
+   "intelligence": 11
+  },
+  "desc": ""
+ },
+ {
+  "id": "WurmscalesCharm",
+  "name": "WurmscalesCharm",
+  "type": "accessory",
+  "nameKey": "accessory_wurmscales_charm_name",
+  "descKey": "accessory_wurmscales_charm_description",
+  "image": "wurmscales_charm",
+  "price": 36,
+  "sources": [],
+  "stats": {
+   "constitution": 3,
+   "dexterity": 3
+  },
+  "desc": ""
+ },
+ {
+  "id": "GoldenCharm",
+  "name": "GoldenCharm",
+  "type": "accessory",
+  "nameKey": "accessory_golden_charm_name",
+  "descKey": "accessory_golden_charm_description",
+  "image": "golden_charm",
+  "price": 278,
+  "sources": [],
+  "stats": {
+   "constitution": 6,
+   "dexterity": 6
+  },
+  "desc": ""
+ },
+ {
+  "id": "WinterCharm",
+  "name": "WinterCharm",
+  "type": "accessory",
+  "nameKey": "accessory_winter_charm_name",
+  "descKey": "accessory_winter_charm_description",
+  "image": "winter_charm",
+  "price": 240,
+  "sources": [],
+  "stats": {
+   "constitution": 8,
+   "dexterity": 8
+  },
+  "desc": ""
+ },
+ {
+  "id": "NightwingCharm",
+  "name": "NightwingCharm",
+  "type": "accessory",
+  "nameKey": "accessory_nightwing_charm_name",
+  "descKey": "accessory_nightwing_charm_description",
+  "image": "nightwing_charm",
+  "price": 351,
+  "sources": [],
+  "stats": {
+   "constitution": 10,
+   "dexterity": 10
+  },
+  "desc": ""
+ },
+ {
+  "id": "BansheeCharm",
+  "name": "BansheeCharm",
+  "type": "accessory",
+  "nameKey": "accessory_banshee_charm_name",
+  "descKey": "accessory_banshee_charm_description",
+  "image": "banshee_charm",
+  "price": 468,
+  "sources": [],
+  "stats": {
+   "constitution": 13,
+   "dexterity": 13
+  },
+  "desc": ""
+ },
+ {
+  "id": "AncientCharm",
+  "name": "AncientCharm",
+  "type": "accessory",
+  "nameKey": "accessory_ancient_charm_name",
+  "descKey": "accessory_ancient_charm_description",
+  "image": "ancient_charm",
+  "price": 465,
+  "sources": [],
+  "stats": {
+   "constitution": 15,
+   "dexterity": 15
+  },
+  "desc": ""
+ },
+ {
+  "id": "DreamwroughtCharm",
+  "name": "DreamwroughtCharm",
+  "type": "accessory",
+  "nameKey": "accessory_dreamwrought_charm_name",
+  "descKey": "accessory_dreamwrought_charm_description",
+  "image": "dreamwrought_charm",
+  "price": 858,
+  "sources": [],
+  "stats": {
+   "constitution": 20,
+   "dexterity": 20
+  },
+  "desc": ""
  }
 ]

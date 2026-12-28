@@ -154,8 +154,7 @@ var BESTIARY_DLG = {
         ["Attack dmg", `${mn} - ${mx}`],
         ["", `${isRanged(m) ? "Ranged" : "Melee"}, ${isMagic(m) ? "Magical" : "Physical"}`],
       ],
-      gear = [m.weapon, m.armor, m.accessory]
-        .filter(Boolean)
+      gear = equip(m)
         .map((it) => ehb("gear:" + it.id, sprite(it.image, it.name), "lt"))
         .join(""),
       who = m.summoner ? nameOf(m.summoner) : "a Necromancer",

@@ -125,9 +125,7 @@ defineMethods(Game, {
     let a = makeAdv(o.cls, {
       ...o,
       id: this.nextAdvId++,
-      weapon: null,
-      armor: null,
-      accessory: null,
+      ...bySlot(() => null),
     });
     a.weapon = D.items[DEFAULT_WEAPON[a.def.weaponType]] ?? null;
     a.hp = maxHp(a);
@@ -141,9 +139,7 @@ defineMethods(Game, {
         ? item.type === "weapon" && (item.weaponKind === WEAPON_KIND[adv.def.weaponType] || dv(adv, "canUseAllWeapons"))
         : slot === "armor"
           ? item.type === "armor" && item.armorKind === ARMOR_KIND[adv.def.armorType]
-          : slot === "accessory"
-            ? item.type === "accessory"
-            : false
+          : item.type === slot
       : true;
   },
   equip(advId, slot, itemId) {
@@ -174,6 +170,41 @@ defineMethods(Game, {
       this.progressTavern(28800);
     }
     return ok();
+  },
+  equipBest(advId) {
+    let a = this.advs.find((x) => x.id === advId);
+    if (!a) {
+      return fail("Adventurer not found.");
+    }
+    let n = 0;
+    for (let round = 0; round < 2; round++) {
+      for (let slot of SLOTS) {
+        let old = a[slot],
+          best = old,
+          top = gearScore(a);
+        for (let id of Object.keys(this.items)) {
+          let it = D.items[id];
+          if (it.type !== slot || !this.canEquip(a, it, slot)) {
+            continue;
+          }
+          a[slot] = it;
+          let v = gearScore(a);
+          if (v > top + 1e-9) {
+            top = v;
+            best = it;
+          }
+        }
+        a[slot] = old;
+        if (best !== old) {
+          let r = this.equip(advId, slot, best.id);
+          if (!r.ok) {
+            return r;
+          }
+          n++;
+        }
+      }
+    }
+    return ok({ n });
   },
   unequip(advId, slot) {
     let a = this.advs.find((x) => x.id === advId);

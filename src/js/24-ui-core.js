@@ -50,7 +50,7 @@ var loadSet = () => {
   try {
     return {
       ...SET_DEF,
-      ...JSON.parse(localStorage.getItem("igm_web_settings") ?? "{}"),
+      ...JSON.parse(localStorage.getItem("blank_map_settings") ?? "{}"),
     };
   } catch {
     return {
@@ -61,7 +61,7 @@ var loadSet = () => {
 var set = loadSet();
 var saveSet = () => {
   try {
-    localStorage.setItem("igm_web_settings", JSON.stringify(set));
+    localStorage.setItem("blank_map_settings", JSON.stringify(set));
   } catch {}
   document.body.classList.toggle("cb", set.colorblind);
 };

@@ -148,14 +148,14 @@ var HQ_DLG = {
       ord = ui.rcOrd ?? "type",
       only = ui.rcOnly ?? true,
       TY = {
-        weapons: "weapon",
-        armors: "armor",
-        accessories: "accessory",
-        materials: "material",
+        weapons: ["weapon"],
+        armors: ["armor", "helmet", "gloves", "boots"],
+        accessories: ["accessory"],
+        materials: ["material"],
       },
       rs = Object.values(D.recipes).filter(
         (r) =>
-          g.recipeKnown(r) && (vis === "all" || D.items[r.result].type === TY[vis]) && (!only || g.maxCraftable(r) > 0),
+          g.recipeKnown(r) && (vis === "all" || TY[vis].includes(D.items[r.result].type)) && (!only || g.maxCraftable(r) > 0),
       );
     rs.sort((x, y) =>
       ord === "alphabetical"
@@ -209,7 +209,7 @@ var HQ_DLG = {
       ord = ui.stOrd ?? "type",
       TY = {
         weapons: ["weapon"],
-        armors: ["armor"],
+        armors: ["armor", "helmet", "gloves", "boots"],
         accessories: ["accessory"],
         consumables: ["food", "potion", "consumable", "egg", "upgrade"],
         materials: ["material"],

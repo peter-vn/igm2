@@ -1,4 +1,4 @@
-var SAVE_KEY = "igm_web_save_v1";
+var SAVE_KEY = "blank_map_save_v1";
 var weekStart = (t) => {
   let d = new Date(t);
   d.setHours(0, 0, 0, 0);
@@ -89,7 +89,8 @@ var ARMOR_KIND = {
   type_armor_medium: "medium",
   type_armor_light: "light",
 };
-var SLOTS = ["weapon", "armor", "accessory"];
+var SLOTS = ["weapon", "helmet", "armor", "gloves", "boots", "accessory"];
+var bySlot = (fn) => Object.fromEntries(SLOTS.map((s) => [s, fn(s)]));
 var fail = (msg) => ({
   ok: false,
   msg,

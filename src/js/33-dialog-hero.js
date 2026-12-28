@@ -69,7 +69,7 @@ function heroRow(a, attrs = "", gear = false, mode = 0, pos = 0, total = 0) {
     traits = heroTraits(a).join(", "),
     gb = (s) => `<span class="gb">${a[s] ? sprite(a[s].image, a[s].name) : pic("empty_equipment")}</span>`;
   return `<button class="hrow ${a.ascended ? "asc" : ""}" ${attrs}><span class="hpt">${sprite(a.def.image, a.def.name)}<i${a.level >= a.def.maxLevel ? ' class="mx"' : ""}>${a.level}</i>${dbw}</span>
-    <span class="hmid"><b class="cn"><span class="cnm">${esc(a.def.name)}</span></b><span class="hn">${esc(a.nick)}</span>${traits ? `<em>${esc(traits)}</em>` : ""}</span>${icon}${gear ? `<span class="hgear">${gb("weapon")}${gb("armor")}${gb("accessory")}</span>` : ""}</button>`;
+    <span class="hmid"><b class="cn"><span class="cnm">${esc(a.def.name)}</span></b><span class="hn">${esc(a.nick)}</span>${traits ? `<em>${esc(traits)}</em>` : ""}</span>${icon}${gear ? `<span class="hgear">${SLOTS.map(gb).join("")}</span>` : ""}</button>`;
 }
 var CHEV = (up) =>
   `<svg viewBox="0 0 24 24" width="30" height="30"><path d="${up ? "M5 12l7-7 7 7M5 20l7-7 7 7" : "M5 4l7 7 7-7M5 12l7 7 7-7"}" fill="none" stroke="#e6e6e6" stroke-width="2.5"/></svg>`;
@@ -122,8 +122,8 @@ function equipPicker(a, slot) {
         .join(" "),
     eff = (it) => esc(it.idEffect ? S2(it.idEffect) : ""),
     title2 =
-      slot === "accessory"
-        ? S2("select_accessory_title")
+      slot !== "weapon" && slot !== "armor"
+        ? S2("select_" + slot + "_title")
         : S2(
             "select_equipment_variable_title",
             S2(slot === "weapon" ? (dv(a, "canUseAllWeapons") ? "type_generic" : a.def.weaponType) : a.def.armorType),
@@ -235,11 +235,10 @@ function heroHelp(a, k) {
       return S2("help_mana", 100);
     case "attack":
       return S2("help_attack", S2(WEAPON_HELP[a.weapon?.weaponKind] ?? "help_attack_swords"));
-    case "weapon":
-    case "armor":
-    case "accessory":
-      return eqHelp(a[k]);
     default:
+      if (SLOTS.includes(k)) {
+        return eqHelp(a[k]);
+      }
       return k.startsWith("pot") ? S2("help_potion_" + POT_HELP[Number(k.slice(3))]) : S2("help_" + k);
   }
 }
@@ -280,8 +279,8 @@ var HERO_DLG = {
     }
     let [mn, mx] = attackRange(a),
       pg = ui.hpage ?? 0,
-      slot = (s, ic) =>
-        `<button class="slotb" ${isG ? "disabled" : `data-act="hpick" data-slot="${s}"`}>${a[s] ? sprite(a[s].image, a[s].name) : pic("empty_equipment") || `<span class="dim">${ic}</span>`}</button>`,
+      slot = (s) =>
+        `<span class="slotc"><button class="slotb" ${isG ? "disabled" : `data-act="hpick" data-slot="${s}"`} aria-label="${esc(S2("type_" + s))}">${a[s] ? sprite(a[s].image, a[s].name) : pic("empty_equipment")}</button><small>${esc(S2("slot_" + s))}</small></span>`,
       c = (k, t) => hhb(k, "", t),
       P1 = [
         ["hp", `HP: ${maxHp(a)}`],
@@ -332,7 +331,7 @@ var HERO_DLG = {
       body: `<div class="hp"><div class="hport hh ${a.ascended ? "asc" : ""} ${ui.hh === "img" ? "sel" : ""}" data-act="hh" data-k="img">${sprite(a.def.image, a.def.name)}</div>${promoHtml(a)}<div class="hinfo">
         <div>${esc(a.def.name)}</div><div>${hhb("level", "", `Level: ${a.level}/${a.def.maxLevel}`)}</div><div>${hhb("exp", "", a.level >= a.def.maxLevel ? "Exp: MAX" : `Exp: ${a.exp}/${kf(need)}`)}</div>
         <div class="orange" style="margin-top:6px">${hhb("traits", "", esc(heroTraits(a).join(", ")))}</div></div>${doctrineSlot(a)}</div>
-      <div class="slots">${slot("weapon", "Weapon")}${slot("armor", "Armor")}${slot("accessory", "Accessory")}</div>
+      <div class="slots">${SLOTS.map(slot).join("")}</div>${isG ? "" : `<button class="wide eqbest" data-act="equipBest" data-id="${a.id}">${esc(S2("equip_best"))}</button>`}
       <div class="row skr"><div class="skb hh ${ui.hh === "active" ? "sel" : ""}" data-act="hh" data-k="active">Active Skill<small>${esc(nm(String(a.def.active || "").toLowerCase() + "_name"))}</small></div><div class="skb hh ${ui.hh === "passive" ? "sel" : ""}" data-act="hh" data-k="passive">Passive Skill<small>${esc(nm(String(a.def.passive || "").toLowerCase() + "_name"))}</small></div></div>
       <div class="hpage">${pages[pg]}</div>
       <div class="pnav">${pg > 0 ? '<button class="tri" data-act="hpage" data-d="-1"><svg viewBox="0 0 16 16"><path d="M11 2L4 8l7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}<span>${pg + 1}/3</span>${pg < 2 ? '<button class="tri" data-act="hpage" data-d="1"><svg viewBox="0 0 16 16"><path d="M5 2l7 6-7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}</div>

@@ -210,7 +210,7 @@ var TRAIT_MULT = {
     con: 1.15,
   },
 };
-var equip = (u) => (u.kind === "adv" ? [u.weapon, u.armor, u.accessory].filter(Boolean) : []);
+var equip = (u) => (u.kind === "adv" ? SLOTS.map((s) => u[s]).filter(Boolean) : []);
 var esum = (u, k) => equip(u).reduce((s, e) => s + (typeof e.stats?.[k] == "number" ? e.stats[k] : 0), 0);
 var eany = (u, k) => equip(u).some((e) => e.stats?.[k] === true);
 var dnum = (u, k, d = 0) => (typeof u.def[k] == "number" ? u.def[k] : d);
@@ -561,6 +561,24 @@ function potionMax(a, i) {
     post = i === 4 || i === 5 ? 1 : pre * half;
   return Math.trunc(pre + post + 1e-9);
 }
+// Fighting power used by Equip Best: damage x toughness, with rough weights for special effects.
+function gearScore(u) {
+  let [mn, mx] = attackRange(u),
+    tank = u.def.armorType === "type_armor_heavy",
+    crit = Math.min(1, critChance(u)),
+    extra = endOfTurnActions(u).length,
+    dmg =
+      ((mn + mx) / 2) *
+      (1 + crit * (critDamage(u) - 1)) *
+      (1 + counterChance(u) * 0.5 + extra * 0.4 + onTargetHitEffects(u).length * 0.1) *
+      (alwaysHits(u) ? 1.1 : 1) *
+      (isHealer(u) ? Math.max(0.1, healingMod(u)) : 1),
+    guard = 1 + (stat(u, "def") + stat(u, "mdef")) / 200 + flatReduction(u) / 60,
+    hp =
+      (maxHp(u) * guard * (1 + Math.min(1, immunity(u)) * 0.2) * (1 + lifesteal(u) / 100 + regeneration(u) / 100)) /
+      (1 - Math.min(0.7, flatDodge(u) * 0.8));
+  return Math.log(Math.max(1, dmg)) * (tank ? 0.4 : 0.6) + Math.log(Math.max(1, hp)) * (tank ? 0.6 : 0.4);
+}
 function newFx(type, cause, turns, prob = 1) {
   return {
     type,
@@ -596,9 +614,7 @@ function makeAdv(cls, o = {}) {
       cls: "EmptyDoctrine",
       levels: [0, 0, 0, 0, 0, 0],
     },
-    weapon: o.weapon ? D.items[o.weapon] : null,
-    armor: o.armor ? D.items[o.armor] : null,
-    accessory: o.accessory ? D.items[o.accessory] : null,
+    ...bySlot((s) => D.items[o[s]] ?? null),
     traitCommon: o.traitCommon ?? null,
     traitRare: o.traitRare ?? null,
     row: o.row,

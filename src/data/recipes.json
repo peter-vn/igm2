@@ -4163,5 +4163,234 @@
     "n": 5
    }
   ]
+ },
+ {
+  "result": "ClothWraps",
+  "ingredients": [
+   {
+    "item": "Cloth",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "result": "ClothSlippers",
+  "ingredients": [
+   {
+    "item": "Cloth",
+    "n": 2
+   },
+   {
+    "item": "Leather",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "result": "SpectralWraps",
+  "ingredients": [
+   {
+    "item": "SpectralCloth",
+    "n": 11
+   }
+  ]
+ },
+ {
+  "result": "SpectralSlippers",
+  "ingredients": [
+   {
+    "item": "SpectralCloth",
+    "n": 8
+   },
+   {
+    "item": "TatteredHide",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "SilkWraps",
+  "ingredients": [
+   {
+    "item": "SilkFabric",
+    "n": 9
+   }
+  ]
+ },
+ {
+  "result": "SilkSlippers",
+  "ingredients": [
+   {
+    "item": "SilkFabric",
+    "n": 7
+   },
+   {
+    "item": "CorsairLeather",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "WinterWraps",
+  "ingredients": [
+   {
+    "item": "Wintercloth",
+    "n": 13
+   }
+  ]
+ },
+ {
+  "result": "WinterSlippers",
+  "ingredients": [
+   {
+    "item": "Wintercloth",
+    "n": 10
+   },
+   {
+    "item": "TrollHide",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "result": "MothWraps",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "MothSlippers",
+  "ingredients": [
+   {
+    "item": "WingFabric",
+    "n": 19
+   }
+  ]
+ },
+ {
+  "result": "LaroxianWraps",
+  "ingredients": [
+   {
+    "item": "LaroxianFabric",
+    "n": 115
+   }
+  ]
+ },
+ {
+  "result": "LaroxianSlippers",
+  "ingredients": [
+   {
+    "item": "LaroxianFabric",
+    "n": 112
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtWraps",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtSlippers",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 18
+   }
+  ]
+ },
+ {
+  "result": "WurmscalesCharm",
+  "ingredients": [
+   {
+    "item": "WurmScale",
+    "n": 12
+   },
+   {
+    "item": "Feather",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "GoldenCharm",
+  "ingredients": [
+   {
+    "item": "GoldIngot",
+    "n": 7
+   },
+   {
+    "item": "SilkFabric",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "result": "WinterCharm",
+  "ingredients": [
+   {
+    "item": "TrollHide",
+    "n": 26
+   },
+   {
+    "item": "Wintercloth",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "result": "NightwingCharm",
+  "ingredients": [
+   {
+    "item": "NightwingLeather",
+    "n": 18
+   },
+   {
+    "item": "SpiderSilk",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "result": "BansheeCharm",
+  "ingredients": [
+   {
+    "item": "BansheeScale",
+    "n": 104
+   }
+  ]
+ },
+ {
+  "result": "AncientCharm",
+  "ingredients": [
+   {
+    "item": "AncientHide",
+    "n": 110
+   },
+   {
+    "item": "AncientMembrane",
+    "n": 45
+   }
+  ]
+ },
+ {
+  "result": "DreamwroughtCharm",
+  "ingredients": [
+   {
+    "item": "DreamwroughtSilk",
+    "n": 14
+   },
+   {
+    "item": "DreamwroughtHide",
+    "n": 10
+   }
+  ]
  }
 ]

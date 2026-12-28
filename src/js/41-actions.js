@@ -108,6 +108,11 @@ var HERO_ACTIONS = {
       go();
     }
   },
+  equipBest: (b, id, g, advId, e, act) => {
+    let r = g.equipBest(advId);
+    res(r, r.n ? S2("equip_best_done", r.n) : S2("equip_best_none"));
+    render();
+  },
   hire: (b, id, g, advId, e, act) => {
     res(g.hire(Number(b.dataset.i)), "Hired!");
     render();
@@ -682,8 +687,8 @@ var ACCOUNT_ACTIONS = {
       () => {
         g.noSave = true;
         try {
-          g.storage.removeItem("igm_web_save_v1");
-          localStorage.removeItem("igm_web_settings");
+          g.storage.removeItem(SAVE_KEY);
+          localStorage.removeItem("blank_map_settings");
         } catch {}
         location.reload();
       },
