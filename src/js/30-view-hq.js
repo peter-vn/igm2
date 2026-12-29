@@ -47,11 +47,11 @@ function viewHQ() {
     .join("")}</div>`;
 }
 var ICO_OK =
-  '<svg viewBox="0 0 40 40"><path d="M6 21l10 10L34 9" fill="none" stroke="#e0993f" stroke-width="4"/></svg>';
+  '<svg viewBox="0 0 40 40"><path d="M6 21l10 10L34 9" fill="none" stroke="var(--org)" stroke-width="4"/></svg>';
 var ICO_LOCK = (on) =>
-  `<svg viewBox="0 0 24 24"><path fill="${on ? "#e03a3a" : "#fff"}" d="${on ? "M18,8h-1L17,6c0,-2.76 -2.24,-5 -5,-5S7,3.24 7,6v2L6,8c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2L20,10c0,-1.1 -0.9,-2 -2,-2zM12,17c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2 2,0.9 2,2 -0.9,2 -2,2zM15.1,8L8.9,8L8.9,6c0,-1.71 1.39,-3.1 3.1,-3.1 1.71,0 3.1,1.39 3.1,3.1v2z" : "M12,17c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM18,8h-1L17,6c0,-2.76 -2.24,-5 -5,-5S7,3.24 7,6h1.9c0,-1.71 1.39,-3.1 3.1,-3.1 1.71,0 3.1,1.39 3.1,3.1v2L6,8c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2L20,10c0,-1.1 -0.9,-2 -2,-2zM18,20L6,20L6,10h12v10z"}"/></svg>`;
+  `<svg viewBox="0 0 24 24"><path fill="${on ? "var(--neg)" : "var(--k10)"}" d="${on ? "M18,8h-1L17,6c0,-2.76 -2.24,-5 -5,-5S7,3.24 7,6v2L6,8c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2L20,10c0,-1.1 -0.9,-2 -2,-2zM12,17c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2 2,0.9 2,2 -0.9,2 -2,2zM15.1,8L8.9,8L8.9,6c0,-1.71 1.39,-3.1 3.1,-3.1 1.71,0 3.1,1.39 3.1,3.1v2z" : "M12,17c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM18,8h-1L17,6c0,-2.76 -2.24,-5 -5,-5S7,3.24 7,6h1.9c0,-1.71 1.39,-3.1 3.1,-3.1 1.71,0 3.1,1.39 3.1,3.1v2L6,8c-1.1,0 -2,0.9 -2,2v10c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2L20,10c0,-1.1 -0.9,-2 -2,-2zM18,20L6,20L6,10h12v10z"}"/></svg>`;
 var ICO_NO =
-  '<svg viewBox="0 0 40 40"><path d="M8 8l24 24M32 8L8 32" fill="none" stroke="#e03a3a" stroke-width="4"/></svg>';
+  '<svg viewBox="0 0 40 40"><path d="M8 8l24 24M32 8L8 32" fill="none" stroke="var(--neg)" stroke-width="4"/></svg>';
 var queueRow = (it, n, mid, act, extra = "") =>
   `<div class="wq"><span class="qi">${sprite(it.image, it.name)}<i>${n}</i></span><div class="wqm"><b class="wqn">${esc(it.name)}</b>${mid}</div>${act}</div>`;
 var runMid = (left, tot, passed, price = "") =>
@@ -199,7 +199,7 @@ var HQ_DLG = {
       foot: '<button class="tx lft" data-open="workshop">BACK</button>',
       body: `<div class="fgrid"><div><b class="fl">Show:</b>${open ? radios("rcVis", vis, VIS) : lab1(vis, VIS)}</div>
         <div><b class="fl">Order by:</b>${open ? radios("rcOrd", ord, ORD) : lab1(ord, ORD)}${open ? `<label class="chk"><input type="checkbox" data-act="rcOnly" ${only ? "checked" : ""}><i></i><span>${esc(S2("headquarters_workshop_recipes_hide_insufficient_ingredients"))}</span></label>` : ""}</div></div>
-      <button class="fbar" data-act="rcToggle"><svg class="chev ${open ? "up" : ""}" viewBox="0 0 24 16"><path d="M3 4l9 8 9-8M3 9l9 8 9-8" fill="none" stroke="#ddd" stroke-width="2.4"/></svg></button>
+      <button class="fbar" data-act="rcToggle"><svg class="chev ${open ? "up" : ""}" viewBox="0 0 24 16"><path d="M3 4l9 8 9-8M3 9l9 8 9-8" fill="none" stroke="var(--k9)" stroke-width="2.4"/></svg></button>
       <div class="glist rlist">${recipes || `<span class="dim">${esc(S2("headquarters_workshop_recipes_no_recipes"))}</span>`}</div>`,
     };
   },
@@ -275,7 +275,7 @@ var HQ_DLG = {
         : '<button class="tx lft" data-act="stSelect">SELECT</button>',
       body: `<div class="fgrid"><div><b class="fl">${esc(S2("headquarters_storage_description_visibility"))}</b>${(ui.stOpen ?? false) ? radios("stVis", vis, VIS) : `<label class="rad"><i class="on"></i>${lab(vis, VIS)}</label>`}</div>
       <div><b class="fl">${esc(S2("headquarters_storage_description_order_by"))}</b>${(ui.stOpen ?? false) ? radios("stOrd", ord, ORD) : `<label class="rad"><i class="on"></i>${lab(ord, ORD)}</label>`}</div></div>
-      <button class="fbar" data-act="stToggle"><svg class="chev ${(ui.stOpen ?? false) ? "up" : ""}" viewBox="0 0 24 16"><path d="M3 4l9 8 9-8M3 9l9 8 9-8" fill="none" stroke="#ddd" stroke-width="2.4"/></svg></button>
+      <button class="fbar" data-act="stToggle"><svg class="chev ${(ui.stOpen ?? false) ? "up" : ""}" viewBox="0 0 24 16"><path d="M3 4l9 8 9-8M3 9l9 8 9-8" fill="none" stroke="var(--k9)" stroke-width="2.4"/></svg></button>
       ${upgBox(["storage"])}<p>${esc(S2("headquarters_storage_description_long", g.distinct(), cap.storage(g)))}</p>${sel ? `<p class="orange">${sel.size >= free ? "No more free Market listings" : "Tap the items to sell"}: ${sel.size} of ${free}</p>` : `<p><i>${esc(S2("headquarters_storage_description_1"))}</i></p>`}
       <div class="glist"><div class="igrid">${tiles || `<span class="dim">${esc(S2("headquarters_storage_no_items"))}</span>`}</div></div>`,
     };

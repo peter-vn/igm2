@@ -6,9 +6,9 @@
   align-items: stretch;
   width: 100%;
   padding: 0;
-  color: #e8e8e8;
-  background: #2b2b2b;
-  border: 2px solid #8d8d8d;
+  color: var(--k10);
+  background: var(--k1);
+  border: 2px solid var(--k7);
   border-radius: 14px;
   overflow: hidden;
   text-align: left;
@@ -17,8 +17,8 @@
 }
 .hpt {
   position: relative;
-  background: #3a3a3a;
-  border-right: 2px solid #8d8d8d;
+  background: var(--k3);
+  border-right: 2px solid var(--k7);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -31,18 +31,18 @@
   bottom: 1px;
   font-style: normal;
   font-weight: 700;
-  color: #fff;
-  text-shadow: 0 1px 2px #000, 0 0 3px #000;
+  color: var(--k10);
+  text-shadow: var(--halo);
   font-size: var(--fs-xs);
 }
-.hpt i.mx { color: rgba(250, 160, 62, .75); }
+.hpt i.mx { color: var(--org); }
 /* level at the max of the tier: brass_border (#befaa03e) */
 .hmid { display: flex; flex-direction: column; justify-content: center; min-width: 0; gap: 0; padding: 4px 10px; overflow: hidden; }
-.hmid b { font-weight: 700; color: #f2f2f2; overflow-wrap: anywhere; line-height: 1.15; letter-spacing: .01em; display: block; }
+.hmid b { font-weight: 700; color: var(--k10); overflow-wrap: anywhere; line-height: 1.15; letter-spacing: .01em; display: block; }
 .hmid em {
   min-height: 0;
   font-style: normal;
-  color: #c8873a;
+  color: var(--gold);
   display: block;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -53,8 +53,8 @@
 .hmid em:empty { display: none; }
 .hgear { display: flex; align-items: center; padding: 6px 8px 6px 0; gap: 5px; }
 .gb {
-  border: 2px solid #8d8d8d;
-  background: #3a3a3a;
+  border: 2px solid var(--k7);
+  background: var(--k3);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -120,16 +120,16 @@
 .bu .nm { display: none; }
 .bu { display: flex; flex-direction: column; align-items: center; }
 .bu .fx { top: 20%; }
-.dlg .bar.act { height: 3px; margin: 8px 6px 0; background: #555; border-radius: 2px; }
-.dlg .bar.act > i { background: #d8d8d8; }
-.hrow.busy { border-color: #8d8d8d; }
+.dlg .bar.act { height: 3px; margin: 8px 6px 0; background: var(--k5); border-radius: 2px; }
+.dlg .bar.act > i { background: var(--k9); }
+.hrow.busy { border-color: var(--k7); }
 .gb { width: 42px; height: 42px; }
 /* heroes list: no equipment icons, big class name + doctrine */
-.hrow.asc { border-color: #e2c565; background: #2d281c; }
-.hrow.asc .hpt { border-right-color: #e2c565; background: #3a3322; }
+.hrow.asc { border-color: var(--gold); background: var(--goldbg); }
+.hrow.asc .hpt { border-right-color: var(--gold); background: var(--goldbg); }
 .hmid strong {
   font-size: var(--fs-sub);
-  color: #ecd37c;
+  color: var(--gold);
   font-weight: 700;
   display: block;
   overflow: hidden;

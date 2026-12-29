@@ -55,12 +55,12 @@ function heroRow(a, attrs = "", gear = false, mode = 0, pos = 0, total = 0) {
   let hasDoc = hasWay(a) && a.doctrine.cls !== "EmptyDoctrine",
     pts = hasDoc ? Math.max(0, ctx.game.doctrinePoints(a)) : 0,
     chev = (d, up) =>
-      `<span class="rmv" ${(d < 0 ? pos === 0 : pos === total - 1) ? "hidden" : ""} data-act="hmove" data-id="${a.id}" data-d="${d}" role="button"><svg viewBox="0 0 24 24"><path d="${up ? "M5 15l7-7 7 7" : "M5 9l7 7 7-7"}" fill="none" stroke="#eee" stroke-width="3"/></svg></span>`,
+      `<span class="rmv" ${(d < 0 ? pos === 0 : pos === total - 1) ? "hidden" : ""} data-act="hmove" data-id="${a.id}" data-d="${d}" role="button"><svg viewBox="0 0 24 24"><path d="${up ? "M5 15l7-7 7 7" : "M5 9l7 7 7-7"}" fill="none" stroke="var(--k10)" stroke-width="3"/></svg></span>`,
     ctl =
       mode === 1
         ? `<span class="rctl">${chev(-1, true)}${chev(1, false)}</span>`
         : mode === 2
-          ? `<span class="rctl"><span class="rmv no" data-act="dismiss" data-id="${a.id}" role="button"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="#e03a3a" stroke-width="3"/></svg></span></span>`
+          ? `<span class="rctl"><span class="rmv no" data-act="dismiss" data-id="${a.id}" role="button"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="var(--neg)" stroke-width="3"/></svg></span></span>`
           : "",
     icon = mode ? ctl : "",
     dbw = hasDoc
@@ -72,7 +72,7 @@ function heroRow(a, attrs = "", gear = false, mode = 0, pos = 0, total = 0) {
     <span class="hmid"><b class="cn"><span class="cnm">${esc(a.def.name)}</span></b><span class="hn">${esc(a.nick)}</span>${traits ? `<em>${esc(traits)}</em>` : ""}</span>${icon}${gear ? `<span class="hgear">${SLOTS.map(gb).join("")}</span>` : ""}</button>`;
 }
 var CHEV = (up) =>
-  `<svg viewBox="0 0 24 24" width="30" height="30"><path d="${up ? "M5 12l7-7 7 7M5 20l7-7 7 7" : "M5 4l7 7 7-7M5 12l7 7 7-7"}" fill="none" stroke="#e6e6e6" stroke-width="2.5"/></svg>`;
+  `<svg viewBox="0 0 24 24" width="30" height="30"><path d="${up ? "M5 12l7-7 7 7M5 20l7-7 7 7" : "M5 4l7 7 7-7M5 12l7 7 7-7"}" fill="none" stroke="var(--k10)" stroke-width="2.5"/></svg>`;
 function viewHeroes() {
   let g = ctx.game,
     mode = ui.hmode ?? 0,
@@ -283,7 +283,7 @@ var HERO_DLG = {
       <div class="slots">${SLOTS.map(slot).join("")}</div>${isG ? "" : `<button class="wide eqbest" data-act="equipBest" data-id="${a.id}">${esc(S2("equip_best"))}</button>`}
       <div class="row skr"><div class="skb hh ${ui.hh === "active" ? "sel" : ""}" data-act="hh" data-k="active">Active Skill<small>${esc(nm(String(a.def.active || "").toLowerCase() + "_name"))}</small></div><div class="skb hh ${ui.hh === "passive" ? "sel" : ""}" data-act="hh" data-k="passive">Passive Skill<small>${esc(nm(String(a.def.passive || "").toLowerCase() + "_name"))}</small></div></div>
       <div class="hpage">${pages[pg]}</div>
-      <div class="pnav">${pg > 0 ? '<button class="tri" data-act="hpage" data-d="-1"><svg viewBox="0 0 16 16"><path d="M11 2L4 8l7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}<span>${pg + 1}/2</span>${pg < 1 ? '<button class="tri" data-act="hpage" data-d="1"><svg viewBox="0 0 16 16"><path d="M5 2l7 6-7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}</div>
+      <div class="pnav">${pg > 0 ? '<button class="tri" data-act="hpage" data-d="-1"><svg viewBox="0 0 16 16"><path d="M11 2L4 8l7 6z" fill="var(--k9)"/></svg></button>' : '<i style="width:60px"></i>'}<span>${pg + 1}/2</span>${pg < 1 ? '<button class="tri" data-act="hpage" data-d="1"><svg viewBox="0 0 16 16"><path d="M5 2l7 6-7 6z" fill="var(--k9)"/></svg></button>' : '<i style="width:60px"></i>'}</div>
       <div class="desc">${esc(ht).replace(/\n/g, "<br>")}</div>
       `,
     };

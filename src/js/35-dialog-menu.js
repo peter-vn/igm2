@@ -1,19 +1,19 @@
-var svgI = (d) => `<svg viewBox="0 0 24 24" width="26" height="26" fill="#ddd" aria-hidden="true">${d}</svg>`;
+var svgI = (d) => `<svg viewBox="0 0 24 24" width="26" height="26" fill="var(--k9)" aria-hidden="true">${d}</svg>`;
 var MENU_ICON = {
   settings: svgI(
-    '<path d="M10 2h4l.6 2.6 2.2.9 2.3-1.4 2.8 2.8-1.4 2.3.9 2.2L24 12v0l-2.6.6-.9 2.2 1.4 2.3-2.8 2.8-2.3-1.4-2.2.9L14 22h-4l-.6-2.6-2.2-.9-2.3 1.4-2.8-2.8 1.4-2.3-.9-2.2L0 12l2.6-.6.9-2.2-1.4-2.3 2.8-2.8 2.3 1.4 2.2-.9z"/><circle cx="12" cy="12" r="4" fill="#2a2a2a"/>',
+    '<path d="M10 2h4l.6 2.6 2.2.9 2.3-1.4 2.8 2.8-1.4 2.3.9 2.2L24 12v0l-2.6.6-.9 2.2 1.4 2.3-2.8 2.8-2.3-1.4-2.2.9L14 22h-4l-.6-2.6-2.2-.9-2.3 1.4-2.8-2.8 1.4-2.3-.9-2.2L0 12l2.6-.6.9-2.2-1.4-2.3 2.8-2.8 2.3 1.4 2.2-.9z"/><circle cx="12" cy="12" r="4" fill="var(--k1)"/>',
   ),
   help: svgI(
-    '<path d="M4 3h7a3 3 0 0 1 1 .2V21a3 3 0 0 0-1-.2H4zM20 3h-7a3 3 0 0 0-1 .2V21a3 3 0 0 1 1-.2h7z"/><path d="M6 7h4M6 10h4M14 7h4M14 10h4" stroke="#2a2a2a" stroke-width="1.5"/>',
+    '<path d="M4 3h7a3 3 0 0 1 1 .2V21a3 3 0 0 0-1-.2H4zM20 3h-7a3 3 0 0 0-1 .2V21a3 3 0 0 1 1-.2h7z"/><path d="M6 7h4M6 10h4M14 7h4M14 10h4" stroke="var(--k1)" stroke-width="1.5"/>',
   ),
   redeem: svgI(
-    '<rect x="2" y="9" width="20" height="13" rx="1"/><rect x="1" y="6" width="22" height="4" rx="1"/><rect x="11" y="6" width="2" height="16" fill="#2a2a2a"/><path d="M12 6c-2-4-6-4-6-1.5S9 6 12 6zm0 0c2-4 6-4 6-1.5S15 6 12 6z"/>',
+    '<rect x="2" y="9" width="20" height="13" rx="1"/><rect x="1" y="6" width="22" height="4" rx="1"/><rect x="11" y="6" width="2" height="16" fill="var(--k1)"/><path d="M12 6c-2-4-6-4-6-1.5S9 6 12 6zm0 0c2-4 6-4 6-1.5S15 6 12 6z"/>',
   ),
   data: svgI(
     '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 7v4c0 1.7 3.6 3 8 3s8-1.3 8-3V7c0 1.7-3.6 3-8 3S4 8.7 4 7zm0 6v4c0 1.7 3.6 3 8 3s8-1.3 8-3v-4c0 1.7-3.6 3-8 3s-8-1.3-8-3z"/>',
   ),
   save: svgI(
-    '<path d="M3 3h15l3 3v15H3z"/><rect x="6" y="3" width="10" height="6" fill="#2a2a2a"/><rect x="12" y="4" width="3" height="4"/><rect x="6" y="13" width="12" height="7" fill="#2a2a2a"/>',
+    '<path d="M3 3h15l3 3v15H3z"/><rect x="6" y="3" width="10" height="6" fill="var(--k1)"/><rect x="12" y="4" width="3" height="4"/><rect x="6" y="13" width="12" height="7" fill="var(--k1)"/>',
   ),
 };
 var MENU_DLG = {
