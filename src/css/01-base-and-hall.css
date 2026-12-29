@@ -9,48 +9,8 @@
   --fs-lg: 1.286rem;
   --fs-xl: 1.429rem;
   --fs-xxl: 1.857rem;
-  color-scheme: light;
+  color-scheme: dark;
   accent-color: var(--org);
-  --k0: #8fbfcd;
-  --k1: #f3e8cc;
-  --k2: #fbf3dd;
-  --k3: #f3e6c6;
-  --k4: #f8eed4;
-  --k5: #efe0bb;
-  --k6: #e2cf9f;
-  --k7: #9a815b;
-  --k8: #6b5637;
-  --k9: #4f3f2a;
-  --k10: #33281d;
-  --track: #dccba0;
-  --halo: 0 0 2px #fbf3dd, 0 0 2px #fbf3dd, 0 0 3px #fbf3dd, 0 0 4px #fbf3dd;
-  --org: #ad4119;
-  --orange: #d9763a;
-  --gold: #7d5600;
-  --goldbg: #f6dc98;
-  --pos: #246b2c;
-  --green: #58a24f;
-  --neg: #b0251a;
-  --red: #c8402f;
-  --negbg: #ecc0ad;
-  --posbg: #cfe3b0;
-  --postx: #2b5a20;
-  --yel: #7a5900;
-  --pri: #a5d0dc;
-  --prib: #4d8fa3;
-  --blue: #2f7f9c;
-  --purple: #7a4fb0;
-  --bg: var(--k0);
-  --panel: var(--k2);
-  --panel2: var(--k3);
-  --line: var(--k7);
-  --txt: var(--k10);
-  --dim: var(--k8);
-  --fs-title: var(--fs-xl);
-  --fs-sub: var(--fs-md);
-}
-/* the header, the tabs and the notes over a picture keep the dark sea colors */
-.top, .tabs, .pane-h, .toast, .chest {
   --k0: #0c2430;
   --k1: #133544;
   --k2: #17404f;
@@ -62,11 +22,32 @@
   --k8: #b4cbd0;
   --k9: #dde6e0;
   --k10: #fbf3dd;
+  --track: #0a1e28;
+  --halo: 0 1px 2px #000, 0 0 3px #000;
   --org: #ffc861;
+  --orange: #ffb547;
+  --gold: #f3cf62;
+  --goldbg: #4c4a2c;
+  --pos: #7fdc8a;
+  --green: #6cc97a;
   --neg: #ff8d7a;
-  --txt: var(--k10);
+  --red: #f0705f;
+  --negbg: #6d3a3a;
+  --posbg: #1f5a45;
+  --postx: #bdeec4;
+  --yel: #ffe07a;
+  --pri: #2d7f95;
+  --prib: #59a9bd;
+  --blue: #6cc3dd;
+  --purple: #c3a6f0;
+  --bg: var(--k0);
+  --panel: var(--k2);
+  --panel2: var(--k3);
   --line: var(--k7);
-  color: var(--txt);
+  --txt: var(--k10);
+  --dim: var(--k8);
+  --fs-title: var(--fs-xl);
+  --fs-sub: var(--fs-md);
 }
 @media (min-width: 640px) {
   :root { --col: 640px; }

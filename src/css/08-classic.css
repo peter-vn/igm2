@@ -226,7 +226,7 @@ body:not(.desk) .hmenu { border-radius: 12px 12px 0 0; }
 .hcmd { padding: 10px 0 12px; }
 body:not(.desk) main:has(.hbar) { padding-bottom: calc(var(--tabh, 64px) + 44px); }
 body:not(.desk) main:has(.hcmd) { padding-bottom: calc(var(--tabh, 64px) + 116px); }
-.pbox.hm img { filter: brightness(0) opacity(.8); }
+.pbox.hm img { filter: invert(1) brightness(1.1); }
 .hcmd .wide { flex: 0 1 11rem; width: auto; text-align: center; justify-content: center; }
 /* 1.2.6: header icon buttons: the image sits exactly in the middle of the square (the inline span left a text line gap above it) */
 .top .sq { display: grid; place-items: center; padding: 0; line-height: 0; }

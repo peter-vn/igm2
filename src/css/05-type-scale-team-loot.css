@@ -130,7 +130,7 @@
   padding: 0;
 }
 .qb .plus { position: relative; width: 28px; height: 28px; }
-.qb svg { filter: brightness(0) opacity(.8); }
+.qb svg { filter: brightness(0) invert(.85); }
 .qb .plus::before { content: ""; position: absolute; background: var(--org); left: 0; right: 0; top: 12px; height: 4px; }
 .qb .plus::after { content: ""; position: absolute; background: var(--org); top: 0; bottom: 0; left: 12px; width: 4px; }
 .qrange { width: 86%; accent-color: var(--org); height: 36px; touch-action: pan-y; }

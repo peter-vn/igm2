@@ -135,8 +135,8 @@
   font-size: var(--fs-xl);
 }
 .dri .dic { width: 32px; display: grid; place-items: center; font-size: 1.714rem; }
-.dri .dic img { width: 32px; height: 32px; image-rendering: pixelated; filter: brightness(0) opacity(.75); }
-.dri .dic svg:not([aria-hidden]) { filter: brightness(0) opacity(.75); }
+.dri .dic img { width: 32px; height: 32px; image-rendering: pixelated; filter: brightness(0) invert(.85); }
+.dri .dic svg:not([aria-hidden]) { filter: brightness(0) invert(.85); }
 .dri.spd button {
   padding: 4px 10px;
   margin-left: 4px;

@@ -23,48 +23,8 @@
   --fs-lg: 1.286rem;
   --fs-xl: 1.429rem;
   --fs-xxl: 1.857rem;
-  color-scheme: light;
+  color-scheme: dark;
   accent-color: var(--org);
-  --k0: #8fbfcd;
-  --k1: #f3e8cc;
-  --k2: #fbf3dd;
-  --k3: #f3e6c6;
-  --k4: #f8eed4;
-  --k5: #efe0bb;
-  --k6: #e2cf9f;
-  --k7: #9a815b;
-  --k8: #6b5637;
-  --k9: #4f3f2a;
-  --k10: #33281d;
-  --track: #dccba0;
-  --halo: 0 0 2px #fbf3dd, 0 0 2px #fbf3dd, 0 0 3px #fbf3dd, 0 0 4px #fbf3dd;
-  --org: #ad4119;
-  --orange: #d9763a;
-  --gold: #7d5600;
-  --goldbg: #f6dc98;
-  --pos: #246b2c;
-  --green: #58a24f;
-  --neg: #b0251a;
-  --red: #c8402f;
-  --negbg: #ecc0ad;
-  --posbg: #cfe3b0;
-  --postx: #2b5a20;
-  --yel: #7a5900;
-  --pri: #a5d0dc;
-  --prib: #4d8fa3;
-  --blue: #2f7f9c;
-  --purple: #7a4fb0;
-  --bg: var(--k0);
-  --panel: var(--k2);
-  --panel2: var(--k3);
-  --line: var(--k7);
-  --txt: var(--k10);
-  --dim: var(--k8);
-  --fs-title: var(--fs-xl);
-  --fs-sub: var(--fs-md);
-}
-/* the header, the tabs and the notes over a picture keep the dark sea colors */
-.top, .tabs, .pane-h, .toast, .chest {
   --k0: #0c2430;
   --k1: #133544;
   --k2: #17404f;
@@ -76,11 +36,32 @@
   --k8: #b4cbd0;
   --k9: #dde6e0;
   --k10: #fbf3dd;
+  --track: #0a1e28;
+  --halo: 0 1px 2px #000, 0 0 3px #000;
   --org: #ffc861;
+  --orange: #ffb547;
+  --gold: #f3cf62;
+  --goldbg: #4c4a2c;
+  --pos: #7fdc8a;
+  --green: #6cc97a;
   --neg: #ff8d7a;
-  --txt: var(--k10);
+  --red: #f0705f;
+  --negbg: #6d3a3a;
+  --posbg: #1f5a45;
+  --postx: #bdeec4;
+  --yel: #ffe07a;
+  --pri: #2d7f95;
+  --prib: #59a9bd;
+  --blue: #6cc3dd;
+  --purple: #c3a6f0;
+  --bg: var(--k0);
+  --panel: var(--k2);
+  --panel2: var(--k3);
   --line: var(--k7);
-  color: var(--txt);
+  --txt: var(--k10);
+  --dim: var(--k8);
+  --fs-title: var(--fs-xl);
+  --fs-sub: var(--fs-md);
 }
 @media (min-width: 640px) {
   :root { --col: 640px; }
@@ -796,8 +777,8 @@ main { margin: 0 auto; padding: 12px 12px 88px; max-width: 640px; }
   font-size: var(--fs-xl);
 }
 .dri .dic { width: 32px; display: grid; place-items: center; font-size: 1.714rem; }
-.dri .dic img { width: 32px; height: 32px; image-rendering: pixelated; filter: brightness(0) opacity(.75); }
-.dri .dic svg:not([aria-hidden]) { filter: brightness(0) opacity(.75); }
+.dri .dic img { width: 32px; height: 32px; image-rendering: pixelated; filter: brightness(0) invert(.85); }
+.dri .dic svg:not([aria-hidden]) { filter: brightness(0) invert(.85); }
 .dri.spd button {
   padding: 4px 10px;
   margin-left: 4px;
@@ -1138,7 +1119,7 @@ body.cb .red { color: #9a5800; }
   padding: 0;
 }
 .qb .plus { position: relative; width: 28px; height: 28px; }
-.qb svg { filter: brightness(0) opacity(.8); }
+.qb svg { filter: brightness(0) invert(.85); }
 .qb .plus::before { content: ""; position: absolute; background: var(--org); left: 0; right: 0; top: 12px; height: 4px; }
 .qb .plus::after { content: ""; position: absolute; background: var(--org); top: 0; bottom: 0; left: 12px; width: 4px; }
 .qrange { width: 86%; accent-color: var(--org); height: 36px; touch-action: pan-y; }
@@ -1958,7 +1939,7 @@ body:not(.desk) .hmenu { border-radius: 12px 12px 0 0; }
 .hcmd { padding: 10px 0 12px; }
 body:not(.desk) main:has(.hbar) { padding-bottom: calc(var(--tabh, 64px) + 44px); }
 body:not(.desk) main:has(.hcmd) { padding-bottom: calc(var(--tabh, 64px) + 116px); }
-.pbox.hm img { filter: brightness(0) opacity(.8); }
+.pbox.hm img { filter: invert(1) brightness(1.1); }
 .hcmd .wide { flex: 0 1 11rem; width: auto; text-align: center; justify-content: center; }
 /* 1.2.6: header icon buttons: the image sits exactly in the middle of the square (the inline span left a text line gap above it) */
 .top .sq { display: grid; place-items: center; padding: 0; line-height: 0; }
@@ -2185,7 +2166,7 @@ ds"}).onfinish=()=>e.remove()}o.spr.animate([{filter:"none"},{filter:"drop-shado
         ${done?'<div class="rgr"><span>Color</span><b>Complete</b></div>':`<div class="rgr"><span>Next step</span><b>${bonusText(r,1)}</b></div><div class="rgr ${have>=cost?"ok":"no"}"><span>${esc(r.colorName)}</span><b>${have}/${cost}</b></div><div class="rgr ${a.maxProgress>=deep?"ok":"no"}"><span>Depth needed</span><b>${deep}</b></div><button class="wide eqbest" data-act="colorRegion" data-id="${r.id}" ${ready?"":"disabled"}>Color this region</button>`}
         ${raids.length?`<div class="rgr"><span>Raids here</span><b>${raids.map(([id])=>esc(g.areas[id].def.name)).join(", ")}</b></div>`:""}
         <p class="idesc">Bottles come from Ink Shadows. They steal colors, and they appear at random once the region is explored to depth ${SHADOW_FROM}.</p>
-        <div class="egrid">${shadows.map(e=>g.seenEnemies.includes(e)?`<button class="etile" data-open="enemy" data-id="${e}">${sprite(D.enemies[e].image,D.enemies[e].name)}</button>`:`<span class="etile unk">${pic("unknown")||"?"}</span>`).join("")}</div></div>`}}},WEB_VERSION="2.2.0 (2026-12-29)",GUIDE=[["Playing",["A fallen hero loses 20% of the experience collected toward the next level. Novices and level 50 heroes lose nothing.","There is no offline limit: the whole time away is played out when you come back (it can take a few seconds per day away).","Raids: one free attempt per day. Extra attempts cost gems (15 for The Torn Kingdom, The Dream Page and The Long Gallery, 30 for the others).","An Epic Raid opens again 7 days after you clear it. Unique items come only from Epic Raids."]],["Gear",["Every hero has six slots: Weapon, Helmet, Armor, Gloves, Boots and Accessory (shields, books, rings, charms).","Each slot gives one stat: Weapon Attack, Helmet HP, Armor both Defenses, Gloves critical chance, Boots Speed, Accessory Strength, Dexterity or Intelligence. Some rare items add a special effect.","Guards wear heavy armor, Weather Mages and Support classes wear light armor, all the others wear medium armor. A Novice can wear any armor.","Heavy armor is best against physical hits, light armor is best against magic, medium armor is in the middle.","Equip Best picks the strongest gear for fighting from your Storage. It never takes gear from another hero, and it ignores bonus experience.","Dune Spear, Boomerang, Thorn Javelin and Volcano Glaive can hit flying enemies.","Four Red, Blue or Green Threads make a Thread armor. Five Strange Cogs turn it into its Master version."]],["Growing",["Every hero starts as a Novice. Level 10 opens a line (Guard, Melee, Ranged, Support), level 20 a branch, level 30 a final class. There are 16 final classes, 4 in each line.","A class change keeps the level and every attribute. Only the skills change.","Experience to the next level is 100 x 1.15 for each level. The top level is 50.","A Way opens at level 30. Quest points of a Way are shared by every hero on that Way.","A Potion of Starting Over turns a hero back into a Novice of the same level, so you can choose again."]],["Fighting",["Strength gives 10 HP and 0.5 Physical Defense. Dexterity gives 0.2 Speed and 0.2% critical chance. Intelligence makes the Active Skill 1% stronger and gives 0.5 Magic Defense.","Attack = (main attribute + half of the second) x class factor + weapon.","Damage = Attack x Attack / (Attack + Defense), 10% up or down. A critical hit deals 50% more.","Magic attacks are stopped by Magic Defense, all other attacks by Physical Defense.","Dodge chance = 5% + Speed of the target - Speed of the attacker, from 0% to 30%. The fastest unit acts first.","Active Skills need no mana. Each one comes back after a number of turns.","Flying enemies that are frozen or stunned fall down and can be hit in melee.","Stun, Freeze, Petrify, Silence and Terrify from the same turn run at the same time. If 3 of them land before the unit acts again, they all end after that turn.","Healers attack when the whole team is healthy.","The songs of a Bard do not add up, so one Bard in a team is enough."]],["The Island",["The map shows how far each region is explored (depth 250 is the end) and how much of its color is back.","Ink Shadows steal colors. They appear at random in a region that is explored to depth 25, and each one you beat leaves a bottle of that region's color.","Each region has 5 color steps. They cost 1, 2, 3, 4 and 5 bottles, and each step needs another 50 of depth.","Every color step makes the whole guild a little stronger, forever."]],["Trade",["You get 30 gems a day. A Geode holds 1 to 100 gems, about 4 on average.","The Market and the Workshop work at the same time."]],["Codes",["Redeem Code (menu) accepts speed30, GEM2K, GOLD1, UPGHER and Mango7d."]]],HELP_DLG={help(){let sec=([h,items])=>`<h3>${esc(h)}</h3><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;return{title:"Help",body:`<div class="help"><p class="dim">Version ${esc(WEB_VERSION)}</p>
+        <div class="egrid">${shadows.map(e=>g.seenEnemies.includes(e)?`<button class="etile" data-open="enemy" data-id="${e}">${sprite(D.enemies[e].image,D.enemies[e].name)}</button>`:`<span class="etile unk">${pic("unknown")||"?"}</span>`).join("")}</div></div>`}}},WEB_VERSION="2.3.0 (2026-12-29)",GUIDE=[["Playing",["A fallen hero loses 20% of the experience collected toward the next level. Novices and level 50 heroes lose nothing.","There is no offline limit: the whole time away is played out when you come back (it can take a few seconds per day away).","Raids: one free attempt per day. Extra attempts cost gems (15 for The Torn Kingdom, The Dream Page and The Long Gallery, 30 for the others).","An Epic Raid opens again 7 days after you clear it. Unique items come only from Epic Raids."]],["Gear",["Every hero has six slots: Weapon, Helmet, Armor, Gloves, Boots and Accessory (shields, books, rings, charms).","Each slot gives one stat: Weapon Attack, Helmet HP, Armor both Defenses, Gloves critical chance, Boots Speed, Accessory Strength, Dexterity or Intelligence. Some rare items add a special effect.","Guards wear heavy armor, Weather Mages and Support classes wear light armor, all the others wear medium armor. A Novice can wear any armor.","Heavy armor is best against physical hits, light armor is best against magic, medium armor is in the middle.","Equip Best picks the strongest gear for fighting from your Storage. It never takes gear from another hero, and it ignores bonus experience.","Dune Spear, Boomerang, Thorn Javelin and Volcano Glaive can hit flying enemies.","Four Red, Blue or Green Threads make a Thread armor. Five Strange Cogs turn it into its Master version."]],["Growing",["Every hero starts as a Novice. Level 10 opens a line (Guard, Melee, Ranged, Support), level 20 a branch, level 30 a final class. There are 16 final classes, 4 in each line.","A class change keeps the level and every attribute. Only the skills change.","Experience to the next level is 100 x 1.15 for each level. The top level is 50.","A Way opens at level 30. Quest points of a Way are shared by every hero on that Way.","A Potion of Starting Over turns a hero back into a Novice of the same level, so you can choose again."]],["Fighting",["Strength gives 10 HP and 0.5 Physical Defense. Dexterity gives 0.2 Speed and 0.2% critical chance. Intelligence makes the Active Skill 1% stronger and gives 0.5 Magic Defense.","Attack = (main attribute + half of the second) x class factor + weapon.","Damage = Attack x Attack / (Attack + Defense), 10% up or down. A critical hit deals 50% more.","Magic attacks are stopped by Magic Defense, all other attacks by Physical Defense.","Dodge chance = 5% + Speed of the target - Speed of the attacker, from 0% to 30%. The fastest unit acts first.","Active Skills need no mana. Each one comes back after a number of turns.","Flying enemies that are frozen or stunned fall down and can be hit in melee.","Stun, Freeze, Petrify, Silence and Terrify from the same turn run at the same time. If 3 of them land before the unit acts again, they all end after that turn.","Healers attack when the whole team is healthy.","The songs of a Bard do not add up, so one Bard in a team is enough."]],["The Island",["The map shows how far each region is explored (depth 250 is the end) and how much of its color is back.","Ink Shadows steal colors. They appear at random in a region that is explored to depth 25, and each one you beat leaves a bottle of that region's color.","Each region has 5 color steps. They cost 1, 2, 3, 4 and 5 bottles, and each step needs another 50 of depth.","Every color step makes the whole guild a little stronger, forever."]],["Trade",["You get 30 gems a day. A Geode holds 1 to 100 gems, about 4 on average.","The Market and the Workshop work at the same time."]],["Codes",["Redeem Code (menu) accepts speed30, GEM2K, GOLD1, UPGHER and Mango7d."]]],HELP_DLG={help(){let sec=([h,items])=>`<h3>${esc(h)}</h3><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;return{title:"Help",body:`<div class="help"><p class="dim">Version ${esc(WEB_VERSION)}</p>
       ${GUIDE.map(sec).join("")}</div>`}}},EXPEDITION_DLG={area(){let g=ctx.game,a=g.areas[ui.oid];if(!a)return ui.dlg=null,{title:"",body:""};let name=a.def.name;if(a.exploringIds.length)return{title:name,foot:`<button class="tx" data-act="recall" data-id="${a.id}">RETREAT</button>`,body:`<div id="area-${a.id}"><div class="live">${areaLive(a)}</div></div>`};let max=a.def.adventurersNumber??4,raid2=a.def.kind==="raid",sel=ui.sel[a.id]??(ui.sel[a.id]=new Set);for(let id of[...sel])(!g.advs.some(x=>x.id===id)||g.busyIds().has(id))&&sel.delete(id);let pet=g.pets.find(p=>p.id===ui.pet?.[a.id]&&!g.petBusy(p.id)),ids=[...sel],slots=Array.from({length:max},(_,k)=>{let m=g.advs.find(x=>x.id===ids[k]);return m?heroRow(m,`data-act="slotDel" data-area="${a.id}" data-id="${m.id}"`,!0).replace('</span><span class="hgear">',()=>{let back=rowOf(m)==="back";return`<span class="rowb ${back?"r-1":"r0"}" role="button" data-act="rowSet" data-id="${m.id}" data-row="${back?"front":"back"}" aria-label="${back?"Back":"Front"} row, tap to switch">${back?"BACK":"FRONT"}</span></span><span class="hgear">`}):`<button class="slotadd" data-open="teampick" data-id="${a.id}" aria-label="Add adventurer"><span class="plus"></span></button>`}).join(""),petBtn=`<div class="petslot"><button class="slotadd sq" data-open="petpick" data-id="${a.id}" aria-label="Pet">${pet?sprite(D.pets[pet.cls].image,""):'<span class="plus"></span>'}</button></div>`;return{title:"TEAM COMPOSITION",foot:`<button class="tx" data-act="teamClear" data-id="${a.id}">CLEAR</button><button class="tx orange rgt" data-act="send" data-id="${a.id}" ${ids.length&&(!raid2||a.tries)&&!a.epicCleared?"":"disabled"}>SEND!</button>`,body:`<div class="team">${slots}</div>${petBtn}
         <div class="row tbtn"><button class="wide" data-act="teamLoad" data-id="${a.id}">LOAD TEAM</button><button class="wide" data-act="teamSave" data-id="${a.id}">SAVE TEAM</button></div>
         ${raid2?`<p class="dim rnote">${a.epicCleared?`Epic Raid cleared. It opens again in ${epicLeft(a)}.`:`One free attempt per day (refreshes at midnight).${a.tries?"":" No attempt left today."}`}</p>`:""}`}},loot(){let L=ui.loot;if(!L)return ui.dlg=null,{title:"",body:""};let name=D.areas[L.area]?.name??L.area,tiles=L.items.map(x=>{let it=D.items[x.id];return`<button class="itile" data-open="recipe" data-id="${x.id}" title="${esc(it?.name??x.id)}">${sprite(it?.image,it?.name??x.id)}<i>${x.n}</i></button>`}).join("");return{title:`${S2("loot_title").replace(/:$/,"")} - ${name}`,foot:`<button class="tx lft orange" data-open="report">${S2("report")}</button>`,body:`<div class="itiles loot">${tiles||'<p class="emp dim">Nothing was found.</p>'}</div>`}},report(){let L=ui.loot;if(!L)return ui.dlg=null,{title:"",body:""};let r=L.report,hrs=r.seconds/3600,row=(k,v)=>`<div class="rrow">${esc(S2(k))} <b class="orange">${v}</b></div>`,slain=Object.entries(r.slain??{}).sort((x,y)=>y[1]-x[1]).map(([cls,n])=>{let e=D.enemies[cls];return`<div class="itile" title="${esc(e?.name??cls)}">${sprite(e?.image,e?.name??cls)}<i>${n}</i></div>`}).join("");return{title:S2("report_area",D.areas[L.area]?.name??L.area),foot:"",body:`<p class="rdesc">${esc(S2("report_description"))}</p>${row("report_duration",clock(r.seconds))}${row("report_areas_cleared",r.rooms)}${row("report_team_wiped",r.wipes)}
