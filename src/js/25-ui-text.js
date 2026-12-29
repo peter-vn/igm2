@@ -33,6 +33,7 @@ var BASIC_ORDER = [
   ["attack", "attack_difference"],
   ["maxHp", "hp_difference"],
   ["defense", "defense_difference"],
+  ["magicDefense", "magic_defence_difference"],
   ["crit", "crit_difference"],
   ["speed", "speed_difference"],
   ["strength", "constitution_difference"],

@@ -3,7 +3,8 @@ var ehb = (k, inner, cls = "") =>
 var HELP_KEY = {
   HP: "help_hp",
   Strength: "help_strength",
-  Defense: "help_defense",
+  "Physical Defense": "help_defense",
+  "Magic Defense": "help_magic_defense",
   Dexterity: "help_dexterity",
   Intelligence: "help_intelligence",
   Speed: "help_speed",
@@ -106,7 +107,8 @@ var BESTIARY_DLG = {
       st = [
         ["HP", e.hp],
         ["Attack", e.atk],
-        ["Defense", e.def],
+        ["Physical Defense", e.def],
+        ["Magic Defense", e.mdef],
         ["Speed", e.spd],
         ["Crit chance", `${Math.round(e.crit * 100)}%`],
         ["Threat", e.threat ?? 1],
@@ -119,47 +121,6 @@ var BESTIARY_DLG = {
       title: e.name,
       foot: ui.back?.dlg === "area" ? "" : '<button class="tx lft" data-open="bestiary">BACK</button>',
       body: sheet(e.name, sprite(e.image, e.name), top, e.active, e.passive, st, D.strings[e.descKey] ?? e.desc ?? ""),
-    };
-  },
-  minion() {
-    let g = ctx.game,
-      id = Number(ui.oid),
-      m = Object.values(g.areas)
-        .flatMap((a) => a.party ?? [])
-        .find((u) => u.isMinion && u.id === id);
-    if (!m) {
-      ui.dlg = ui.back?.dlg ?? null;
-      ui.oid = ui.back?.oid ?? ui.oid;
-      ui.back = null;
-      return {
-        title: "",
-        body: "",
-      };
-    }
-    let d = m.def,
-      st = [
-        ["HP", `${m.hp}/${maxHp(m)}`],
-        ["Decay", `${decay(m)} per turn`],
-        ["Attack", stat(m, "atk")],
-        ["Defense", stat(m, "def")],
-        ["Speed", Math.round(stat(m, "spd"))],
-        ["Threat", threat(m)],
-      ],
-      who = m.summoner ? nameOf(m.summoner) : "a mage",
-      top = `<div class="eloot msum"><div class="msl"><small>Summoned by</small><b>${esc(who)}</b></div></div>`;
-    return {
-      title: d.name,
-      body: sheet(
-        d.name,
-        sprite(d.image, d.name),
-        top,
-        d.active,
-        d.passive,
-        st,
-        `It loses 25% of its max HP every turn and is three times as likely to be targeted.
-
-${d.desc ?? ""}`,
-      ),
     };
   },
 };

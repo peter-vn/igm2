@@ -22,19 +22,6 @@ var EVO_TRAITS = [
   "ALERT",
 ];
 var MAX_OFFLINE_SEC = 365 * 24 * 3600;
-var POTION_ITEMS = [
-  "PotionOfConstitution",
-  "PotionOfDexterity",
-  "PotionOfIntelligence",
-  "PotionOfHealth",
-  "PotionOfDefense",
-  "PotionOfMagicDefense",
-  "PotionOfPrecision",
-  "PotionOfViciousness",
-  "PotionOfDarkness",
-  "PotionOfImmunity",
-  "PotionOfAgility",
-];
 var AREA_MSGS = {
   TheDesert: [2],
   EternalBattlefield: [3],

@@ -88,17 +88,6 @@
   "desc": "regenerating"
  },
  {
-  "key": "CURSE",
-  "ordinal": 9,
-  "nameKey": "status_effect_curse",
-  "descKey": "status_effect_curse_description",
-  "icon": "icon_effect_curse",
-  "negative": true,
-  "serialized": false,
-  "name": "Black Mark",
-  "desc": "marked in black"
- },
- {
   "key": "BLEED",
   "ordinal": 13,
   "nameKey": "status_effect_bleed",
@@ -207,5 +196,16 @@
   "serialized": true,
   "name": "Freeze",
   "desc": "frozen"
+ },
+ {
+  "key": "SHELTER",
+  "ordinal": 25,
+  "nameKey": "status_effect_shelter",
+  "descKey": "status_effect_shelter_description",
+  "icon": "icon_effect_anointed",
+  "negative": false,
+  "serialized": true,
+  "name": "Shelter",
+  "desc": "sheltered"
  }
 ]

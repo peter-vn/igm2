@@ -72,7 +72,6 @@ var SFX = (() => {
     ["FROZEN", "frozen"],
     ["ABLAZE", "burning"],
     ["POISON", "poisoned"],
-    ["CURSE", "cursed"],
   ];
   const MARK = [
     ["STUN", "stunned"],
@@ -469,7 +468,7 @@ var SFX = (() => {
     o.lv = u.level;
     let types = [...u.neg, ...u.pos].map((e) => e.type),
       has = (k) => types.some((t) => t.includes(k)),
-      want = [TINT.find((x) => has(x[0]))?.[1], MARK.find((x) => has(x[0]))?.[1], has("EXALT") && "shield"].filter(
+      want = [TINT.find((x) => has(x[0]))?.[1], MARK.find((x) => has(x[0]))?.[1], (has("EXALT") || has("SHELTER")) && "shield"].filter(
         Boolean,
       ),
       sl = o.sl ?? (o.sl = {});
@@ -538,7 +537,7 @@ var SFX = (() => {
     o.spr.appendChild(e);
     e.addEventListener("animationend", () => e.remove());
   }
-  /* A unit that left the field dead (a foe, a minion) stays where it stood for a moment, so its hit and smoke are seen. */
+  /* A unit that left the field dead (a foe) stays where it stood for a moment, so its hit and smoke are seen. */
   function leave(field, gone) {
     let box = field.getBoundingClientRect(),
       dead = gone.map(

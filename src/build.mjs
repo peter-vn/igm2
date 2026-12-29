@@ -16,7 +16,7 @@ const only = (dir, pattern) => {
 };
 const fill = (template, values) => template.replace(/\{\{(\w+)\}\}/g, (_, key) => values[key]);
 
-const DATA_KEYS = ["skills", "enemies", "adventurers", "items", "areas", "status_effects", "end_of_turn_actions", "recipes", "potion_drinkers", "strings", "doctrines", "quests", "merchant_tables", "pets", "vectors"];
+const DATA_KEYS = ["skills", "enemies", "adventurers", "items", "areas", "status_effects", "end_of_turn_actions", "recipes", "island", "strings", "doctrines", "quests", "merchant_tables", "pets", "vectors"];
 const dataText = JSON.stringify(Object.fromEntries(DATA_KEYS.map((key) => [key, JSON.parse(read(`data/${key}.json`))])));
 const data = `data-${hash(dataText)}.json`;
 

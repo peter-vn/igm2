@@ -37,6 +37,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 133,
+   "magicDefense": 53,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
@@ -289,7 +290,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 71
+   "defense": 71,
+   "magicDefense": 28
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -345,7 +347,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 55
+   "defense": 55,
+   "magicDefense": 44
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -373,7 +376,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 36
+   "defense": 36,
+   "magicDefense": 64
   },
   "desc": "Dino hide from Crayon Valley. The color rubs off a little."
  },
@@ -435,7 +439,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 58
+   "defense": 58,
+   "magicDefense": 23
   },
   "desc": "Clockwork from Compass City. It ticks quietly."
  },
@@ -631,6 +636,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 39,
+   "magicDefense": 16,
    "onSelfHit": {
     "type": "REGENERATION",
     "turns": 1,
@@ -652,6 +658,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 128,
+   "magicDefense": 51,
    "onSelfHit": {
     "type": "REGENERATION",
     "turns": 1,
@@ -862,7 +869,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 37
+   "defense": 37,
+   "magicDefense": 30
   },
   "desc": "Made from Cinderback scales. It still smells of smoke."
  },
@@ -952,6 +960,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 53,
+   "magicDefense": 43,
    "livingCompanionBonusDamage": 50
   },
   "idEffect": "armor_medium_beastmaster_jacket_effect",
@@ -968,7 +977,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 13
+   "defense": 13,
+   "magicDefense": 11
   },
   "desc": "Made from the belts of the Town Watch."
  },
@@ -996,7 +1006,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 22
+   "defense": 22,
+   "magicDefense": 9
   },
   "desc": "Dark ship iron. Salt water cannot hurt it."
  },
@@ -1260,6 +1271,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 29,
+   "magicDefense": 52,
    "onSelfHit": {
     "type": "SILENCE",
     "turns": 2,
@@ -1345,7 +1357,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 48
+   "defense": 48,
+   "magicDefense": 19
   },
   "desc": "Brass from the measuring machines, bent into a better use."
  },
@@ -1515,6 +1528,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 95,
+   "magicDefense": 38,
    "counterattack": 0.4
   },
   "idEffect": "armor_heavy_champion_armor_effect",
@@ -1585,6 +1599,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 58,
+   "magicDefense": 104,
    "healingModifier": 0.25
   },
   "idEffect": "armor_light_chief_scientist_coat_effect",
@@ -1628,6 +1643,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 36,
+   "magicDefense": 65,
    "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_cloak_of_redemption_effect",
@@ -1657,7 +1673,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 5
+   "defense": 5,
+   "magicDefense": 9
   },
   "desc": "Soft Harbor cloth with deep pockets for books."
  },
@@ -1792,7 +1809,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 10
+   "defense": 10,
+   "magicDefense": 4
   },
   "desc": "Simple gear for the first week on the island."
  },
@@ -1972,6 +1990,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 8,
+   "magicDefense": 6,
    "bonusExperience": 35
   },
   "idEffect": "armor_medium_cottontail_jacket_effect",
@@ -2105,6 +2124,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 71,
+   "magicDefense": 57,
    "onTargetHit": {
     "type": "SILENCE",
     "turns": 1,
@@ -2126,6 +2146,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 44,
+   "magicDefense": 35,
    "onTargetHit": {
     "type": "SILENCE",
     "turns": 1,
@@ -2202,6 +2223,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 16,
+   "magicDefense": 13,
    "criticalDamage": 0.5
   },
   "idEffect": "armor_medium_cursed_jacket_effect",
@@ -2276,6 +2298,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 59,
+   "magicDefense": 47,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_medium_deep_sea_jacket_effect",
@@ -2293,6 +2316,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 39,
+   "magicDefense": 70,
    "immunityToStatus": 0.4
   },
   "idEffect": "armor_light_deep_sea_robe_effect",
@@ -2503,7 +2527,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 112
+   "defense": 112,
+   "magicDefense": 45
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2579,7 +2604,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 94
+   "defense": 94,
+   "magicDefense": 75
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2620,7 +2646,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 52
+   "defense": 52,
+   "magicDefense": 94
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
  },
@@ -2724,6 +2751,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 58,
+   "magicDefense": 23,
    "counterattack": 0.25
   },
   "idEffect": "armor_heavy_duelist_armor_effect",
@@ -2784,7 +2812,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 24
+   "defense": 24,
+   "magicDefense": 43
   },
   "desc": "Rubber skin that bends and never breaks."
  },
@@ -3108,7 +3137,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 11
+   "defense": 11,
+   "magicDefense": 19
   },
   "desc": "Trade velvet from a ship with no known port."
  },
@@ -3199,7 +3229,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 6
+   "defense": 6,
+   "magicDefense": 11
   },
   "desc": "Light, warm and a little ticklish."
  },
@@ -3252,6 +3283,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 39,
+   "magicDefense": 16,
    "flatDodgeChance": 0.12
   },
   "idEffect": "armor_heavy_fleetfoot_armor_effect",
@@ -3314,6 +3346,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 30,
+   "magicDefense": 24,
    "flatDodgeChance": 0.2
   },
   "idEffect": "armor_medium_fleetfoot_jacket_effect",
@@ -3331,6 +3364,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 29,
+   "magicDefense": 52,
    "flatDodgeChance": 0.24
   },
   "idEffect": "armor_light_fleetfoot_robe_effect",
@@ -3479,6 +3513,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 27,
+   "magicDefense": 11,
    "regeneration": 6
   },
   "idEffect": "armor_heavy_frostmetal_armor_effect",
@@ -3601,6 +3636,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 66,
+   "magicDefense": 27,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
@@ -3694,6 +3730,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 58,
+   "magicDefense": 23,
    "threat": 1
   },
   "idEffect": "armor_heavy_ghastly_cuirass_effect",
@@ -3749,6 +3786,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 8,
+   "magicDefense": 14,
    "bonusExperience": 35
   },
   "idEffect": "armor_light_ghost_rabbit_cloak_effect",
@@ -3932,7 +3970,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 18
+   "defense": 18,
+   "magicDefense": 7
   },
   "desc": "Covered in gold leaf, like everything in the city."
  },
@@ -4128,6 +4167,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 95,
+   "magicDefense": 38,
    "onSelfHit": {
     "type": "FROZEN",
     "turns": 1,
@@ -4433,7 +4473,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 12
+   "defense": 12,
+   "magicDefense": 5
   },
   "desc": "Plain iron, made well."
  },
@@ -4488,6 +4529,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 15,
+   "magicDefense": 12,
    "criticalChance": 0.12
   },
   "idEffect": "armor_medium_ivory_jacket_effect",
@@ -4522,6 +4564,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 58,
+   "magicDefense": 23,
    "darknessReduction": 20
   },
   "idEffect": "armor_heavy_kabelian_armor_effect",
@@ -4581,7 +4624,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 45
+   "defense": 45,
+   "magicDefense": 81
   },
   "desc": "The Torn King's guests wore these to dinner."
  },
@@ -4663,7 +4707,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 28
+   "defense": 28,
+   "magicDefense": 50
   },
   "desc": "Scholar cloth with notes written in every fold."
  },
@@ -4717,7 +4762,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 8
+   "defense": 8,
+   "magicDefense": 6
   },
   "desc": "Light, cheap and quick to repair."
  },
@@ -4910,6 +4956,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 21,
+   "magicDefense": 8,
    "retaliationPhysicalDamage": 10
   },
   "idEffect": "armor_heavy_metamorphic_armor_effect",
@@ -5136,7 +5183,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 17
+   "defense": 17,
+   "magicDefense": 14
   },
   "desc": "The Ship Monkeys give you strange looks."
  },
@@ -5151,7 +5199,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 20
+   "defense": 20,
+   "magicDefense": 37
   },
   "desc": "Woven from moth wings. The dust never fully comes out."
  },
@@ -5237,7 +5286,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 108
+   "defense": 108,
+   "magicDefense": 86
   },
   "desc": "Four kinds of skin, one good jacket."
  },
@@ -5301,7 +5351,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 25
+   "defense": 25,
+   "magicDefense": 20
   },
   "desc": "Soft batwing leather that makes no noise."
  },
@@ -5327,7 +5378,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 145
+   "defense": 145,
+   "magicDefense": 58
   },
   "desc": "There is nothing inside it that can be hurt."
  },
@@ -5417,7 +5469,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 32
+   "defense": 32,
+   "magicDefense": 13
   },
   "desc": "Black glass from the Charcoal Mines, sharp on every side."
  },
@@ -5533,7 +5586,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 124
+   "defense": 124,
+   "magicDefense": 50
   },
   "desc": "Sunmetal from the crown of the Torn Kingdom."
  },
@@ -5687,6 +5741,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 18,
+   "magicDefense": 7,
    "bonusExperience": 35
   },
   "idEffect": "armor_heavy_patrician_armor_effect",
@@ -5880,163 +5935,6 @@
   "desc": "Soft food for hard days."
  },
  {
-  "id": "PotionOfAgility",
-  "name": "Potion of Agility",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_agility_name",
-  "descKey": "consumable_potion_of_agility_description",
-  "image": "potion_of_agility",
-  "price": 10,
-  "sources": [
-   "dungeon_name_the_southern_grove"
-  ],
-  "potionType": 10,
-  "desc": "Permanently increases Dodge Chance by 1% (additive)."
- },
- {
-  "id": "PotionOfClumsiness",
-  "name": "Potion of Heavy Feet",
-  "type": "consumable",
-  "nameKey": "consumable_potion_of_clumsiness_name",
-  "descKey": "consumable_potion_of_clumsiness_description",
-  "image": "potion_of_clumsiness",
-  "price": 10000,
-  "sources": [
-   "raid_name_kaunis"
-  ],
-  "consumable": true,
-  "desc": "Takes away all the Potions of Agility that an adventurer has drunk. This cannot be undone."
- },
- {
-  "id": "PotionOfConstitution",
-  "name": "Potion of Strength",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_constitution_name",
-  "descKey": "consumable_potion_of_constitution_description",
-  "image": "potion_of_constitution",
-  "price": 100,
-  "sources": [
-   "dungeon_name_eternal_battlefield",
-   "raid_name_ancient_grave_digging"
-  ],
-  "potionType": 0,
-  "desc": "Permanently increases Strength by 1."
- },
- {
-  "id": "PotionOfDarkness",
-  "name": "Potion of Darkness",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_darkness_name",
-  "descKey": "consumable_potion_of_darkness_description",
-  "image": "potion_of_darkness",
-  "price": 10,
-  "sources": [
-   "dungeon_name_obsidian_mines",
-   "raid_name_the_lost_expedition"
-  ],
-  "potionType": 8,
-  "desc": "Permanently increases damage by [0.1 × Darkness] %."
- },
- {
-  "id": "PotionOfDefense",
-  "name": "Potion of Defense",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_defense_name",
-  "descKey": "consumable_potion_of_defense_description",
-  "image": "potion_of_defense",
-  "price": 10,
-  "sources": [
-   "raid_name_the_cultist_rebels"
-  ],
-  "potionType": 4,
-  "desc": "Permanently increases Defense by 1."
- },
- {
-  "id": "PotionOfDexterity",
-  "name": "Potion of Dexterity",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_dexterity_name",
-  "descKey": "consumable_potion_of_dexterity_description",
-  "image": "potion_of_dexterity",
-  "price": 10,
-  "sources": [
-   "dungeon_name_blackwater_port"
-  ],
-  "potionType": 1,
-  "desc": "Permanently increases Dexterity by 1."
- },
- {
-  "id": "PotionOfHealth",
-  "name": "Potion of Health",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_health_name",
-  "descKey": "consumable_potion_of_health_description",
-  "image": "potion_of_health",
-  "price": 10,
-  "sources": [
-   "dungeon_name_frostbite_peaks"
-  ],
-  "potionType": 3,
-  "desc": "Permanently increases HP by 5."
- },
- {
-  "id": "PotionOfImmunity",
-  "name": "Potion of Immunity",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_immunity_name",
-  "descKey": "consumable_potion_of_immunity_description",
-  "image": "potion_of_immunity",
-  "price": 10,
-  "sources": [
-   "raid_name_the_slime_pond"
-  ],
-  "potionType": 9,
-  "desc": "Permanently increases Status Immunity by 1%."
- },
- {
-  "id": "PotionOfIntelligence",
-  "name": "Potion of Intelligence",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_intelligence_name",
-  "descKey": "consumable_potion_of_intelligence_description",
-  "image": "potion_of_intelligence",
-  "price": 10,
-  "sources": [
-   "dungeon_name_the_golden_city",
-   "raid_name_imperial_rescue"
-  ],
-  "potionType": 2,
-  "desc": "Permanently increases Intelligence by 1."
- },
- {
-  "id": "PotionOfMagicDefense",
-  "name": "Potion of Speed",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_magic_defense_name",
-  "descKey": "consumable_potion_of_magic_defense_description",
-  "image": "potion_of_magic_defense",
-  "price": 10,
-  "sources": [
-   "raid_name_the_cultist_rebels"
-  ],
-  "potionType": 5,
-  "desc": "Permanently increases Speed by 0.5."
- },
- {
-  "id": "PotionOfPrecision",
-  "name": "Potion of Precision",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_precision_name",
-  "descKey": "consumable_potion_of_precision_description",
-  "image": "potion_of_precision",
-  "price": 10,
-  "sources": [
-   "dungeon_name_the_desert"
-  ],
-  "potionType": 6,
-  "desc": "Permanently increases Critical Hit Chance by 1%."
- },
- {
   "id": "PotionOfRejuvenation",
   "name": "Potion of Starting Over",
   "type": "consumable",
@@ -6046,21 +5944,7 @@
   "price": 26,
   "sources": [],
   "consumable": true,
-  "desc": "Sends an adventurer back to Novice, so you can choose their classes again. The level, the experience and the potions stay."
- },
- {
-  "id": "PotionOfViciousness",
-  "name": "Potion of Viciousness",
-  "type": "potion",
-  "nameKey": "consumable_potion_of_viciousness_name",
-  "descKey": "consumable_potion_of_viciousness_description",
-  "image": "potion_of_viciousness",
-  "price": 10,
-  "sources": [
-   "raid_name_ancient_grave_digging"
-  ],
-  "potionType": 7,
-  "desc": "Permanently increases Critical Damage by 2%."
+  "desc": "Sends an adventurer back to Novice, so you can choose their classes again. The level and the experience stay."
  },
  {
   "id": "PrehistoricMixture",
@@ -6086,7 +5970,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 115
+   "defense": 115,
+   "magicDefense": 46
   },
   "desc": "One scale of the Old Worm made all of this."
  },
@@ -6155,7 +6040,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 98
+   "defense": 98,
+   "magicDefense": 39
   },
   "desc": "Three colors keep three kinds of trouble away."
  },
@@ -6251,6 +6137,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 59,
+   "magicDefense": 47,
    "immunityToStatus": 0.3,
    "regeneration": 40
   },
@@ -6409,7 +6296,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 53
+   "defense": 53,
+   "magicDefense": 95
   },
   "desc": "The hem always points north."
  },
@@ -6427,6 +6315,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 64,
+   "magicDefense": 115,
    "lifesteal": 25
   },
   "idEffect": "armor_light_robe_of_the_lich_effect",
@@ -6506,6 +6395,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 58,
+   "magicDefense": 23,
    "bonusExperience": 60
   },
   "idEffect": "armor_heavy_sage_armor_effect",
@@ -6523,6 +6413,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 29,
+   "magicDefense": 52,
    "bonusExperience": 60
   },
   "idEffect": "armor_light_sage_cloak_effect",
@@ -6540,6 +6431,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 44,
+   "magicDefense": 35,
    "bonusExperience": 60
   },
   "idEffect": "armor_medium_sage_jacket_effect",
@@ -6649,6 +6541,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 172,
+   "magicDefense": 138,
    "criticalChance": 0.21,
    "criticalDamage": 0.21
   },
@@ -6678,6 +6571,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 121,
+   "magicDefense": 97,
    "criticalChance": 0.18
   },
   "idEffect": "armor_medium_scarlet_veil_effect",
@@ -7086,6 +6980,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 69,
+   "magicDefense": 27,
    "immunityToStatus": 0.3
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
@@ -7119,6 +7014,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 45,
+   "magicDefense": 36,
    "immunityToStatus": 0.3
   },
   "idEffect": "armor_heavy_shielding_cuirass_effect",
@@ -7182,7 +7078,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 9
+   "defense": 9,
+   "magicDefense": 16
   },
   "desc": "Smooth silk from old city curtains."
  },
@@ -7297,7 +7194,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 30
+   "defense": 30,
+   "magicDefense": 12
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7312,7 +7210,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 22
+   "defense": 22,
+   "magicDefense": 18
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7345,7 +7244,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 11
+   "defense": 11,
+   "magicDefense": 19
   },
   "desc": "Dipped in green paint that never dries. Blows slide off."
  },
@@ -7407,7 +7307,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 8
+   "defense": 8,
+   "magicDefense": 14
   },
   "desc": "Faded cloth from the old battle. It weighs nothing."
  },
@@ -7451,7 +7352,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 44
+   "defense": 44,
+   "magicDefense": 35
   },
   "desc": "The small signs on it move when you are in danger."
  },
@@ -7532,7 +7434,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 16
+   "defense": 16,
+   "magicDefense": 29
   },
   "desc": "Spider silk, stronger than rope and lighter than hair."
  },
@@ -7619,7 +7522,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 30
+   "defense": 30,
+   "magicDefense": 24
   },
   "desc": "Green scales that sit close together."
  },
@@ -7882,6 +7786,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 105,
+   "magicDefense": 42,
    "retaliationMagicalDamage": 100
   },
   "idEffect": "armor_heavy_swarmkeeper_armor_effect",
@@ -8106,7 +8011,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 39
+   "defense": 39,
+   "magicDefense": 16
   },
   "desc": "Cut from a tortoise shell as thick as a door."
  },
@@ -8198,6 +8104,7 @@
   "armorKind": "medium",
   "stats": {
    "defense": 20,
+   "magicDefense": 16,
    "regeneration": 6
   },
   "idEffect": "armor_medium_trollskin_jacket_effect",
@@ -8239,6 +8146,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 29,
+   "magicDefense": 52,
    "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_tunica_ignis_effect",
@@ -8256,6 +8164,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 54,
+   "magicDefense": 97,
    "onFireBonusDamage": 2
   },
   "idEffect": "armor_light_tunica_infernalis_effect",
@@ -8288,7 +8197,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 15
+   "defense": 15,
+   "magicDefense": 6
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8345,7 +8255,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 11
+   "defense": 11,
+   "magicDefense": 9
   },
   "desc": "Found on the Ash Field, cleaned twice."
  },
@@ -8437,6 +8348,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 58,
+   "magicDefense": 23,
    "retaliationMagicalDamage": 15
   },
   "idEffect": "armor_heavy_unholy_cuirass_effect",
@@ -8465,6 +8377,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 66,
+   "magicDefense": 27,
    "retaliationMagicalDamage": 60
   },
   "idEffect": "armor_heavy_unholy_spellcage_effect",
@@ -8872,7 +8785,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 118
+   "defense": 118,
+   "magicDefense": 47
   },
   "desc": "Spells fall in and do not come out."
  },
@@ -9127,7 +9041,8 @@
   "sources": [],
   "armorKind": "light",
   "stats": {
-   "defense": 14
+   "defense": 14,
+   "magicDefense": 25
   },
   "desc": "Made for the Whitecap Peaks. Your breath freezes, you do not."
  },
@@ -9379,7 +9294,8 @@
   "sources": [],
   "armorKind": "medium",
   "stats": {
-   "defense": 9
+   "defense": 9,
+   "magicDefense": 7
   },
   "desc": "Made from worm scales. Sand slides right off."
  },
@@ -9409,6 +9325,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 10,
+   "magicDefense": 18,
    "healingModifier": 0.15
   },
   "idEffect": "armor_light_wyvern_cape_effect",
@@ -9451,7 +9368,8 @@
   "sources": [],
   "armorKind": "heavy",
   "stats": {
-   "defense": 198
+   "defense": 198,
+   "magicDefense": 79
   },
   "desc": "One of the three great threads runs through it."
  },
@@ -9467,6 +9385,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 76,
+   "magicDefense": 136,
    "healingModifier": 0.25
   },
   "desc": "One of the three great threads runs through it."
@@ -9483,6 +9402,7 @@
   "armorKind": "heavy",
   "stats": {
    "defense": 230,
+   "magicDefense": 92,
    "counterattack": 0.3
   },
   "desc": "The island itself would have to push you over.",
@@ -9500,6 +9420,7 @@
   "armorKind": "light",
   "stats": {
    "defense": 115,
+   "magicDefense": 207,
    "healingModifier": 0.32,
    "immunityToStatus": 0.25
   },
@@ -9951,5 +9872,148 @@
    "dexterity": 14
   },
   "desc": "Made from things people dream about. You forget the feeling when you take it off."
+ },
+ {
+  "id": "ColorGreen",
+  "name": "Leaf Green",
+  "nameKey": "color_enchantedforest_name",
+  "descKey": "color_enchantedforest_description",
+  "image": "potion_of_dexterity",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Millbrook Woods lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorYellow",
+  "name": "Sand Yellow",
+  "nameKey": "color_thedesert_name",
+  "descKey": "color_thedesert_description",
+  "image": "potion_of_agility",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Dry Page Desert lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorGrey",
+  "name": "Silver Grey",
+  "nameKey": "color_eternalbattlefield_name",
+  "descKey": "color_eternalbattlefield_description",
+  "image": "potion_of_defense",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Ash Field lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorOrange",
+  "name": "Gold Orange",
+  "nameKey": "color_thegoldencity_name",
+  "descKey": "color_thegoldencity_description",
+  "image": "potion_of_precision",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Gold Leaf City lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorBlue",
+  "name": "Harbor Blue",
+  "nameKey": "color_blackwaterport_name",
+  "descKey": "color_blackwaterport_description",
+  "image": "potion_of_intelligence",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Inkwater Port lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorWhite",
+  "name": "Snow White",
+  "nameKey": "color_frostbitepeaks_name",
+  "descKey": "color_frostbitepeaks_description",
+  "image": "potion_of_immunity",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Whitecap Peaks lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorBlack",
+  "name": "Charcoal Black",
+  "nameKey": "color_obsidianmines_name",
+  "descKey": "color_obsidianmines_description",
+  "image": "potion_of_darkness",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Charcoal Mines lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorPink",
+  "name": "Berry Pink",
+  "nameKey": "color_thesoutherngrove_name",
+  "descKey": "color_thesoutherngrove_description",
+  "image": "potion_of_viciousness",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Bramble Reach lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorRed",
+  "name": "Ember Red",
+  "nameKey": "color_barrenwastelands_name",
+  "descKey": "color_barrenwastelands_description",
+  "image": "potion_of_constitution",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Cinder Plains lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorTeal",
+  "name": "Compass Teal",
+  "nameKey": "color_hiddencityoflarox_name",
+  "descKey": "color_hiddencityoflarox_description",
+  "image": "potion_of_magic_defense",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Compass City lost. Use it on the Island map."
+ },
+ {
+  "id": "ColorCoral",
+  "name": "Crayon Coral",
+  "nameKey": "color_lostlands_name",
+  "descKey": "color_lostlands_description",
+  "image": "potion_of_health",
+  "type": "color",
+  "price": 10,
+  "notSellable": true,
+  "sources": [],
+  "stats": null,
+  "desc": "A bottle of the color that Crayon Valley lost. Use it on the Island map."
  }
 ]

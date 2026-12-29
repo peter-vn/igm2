@@ -1,5 +1,5 @@
 defineMethods(Area, {
-  selectTargets(ent, mode) {
+  selectTargets(ent, mode, buff) {
     let adv = ent.kind === "adv",
       allies = () => (adv ? this.party : this.enemies),
       foes = () => (adv ? this.enemies : this.party),
@@ -28,6 +28,13 @@ defineMethods(Area, {
               ),
             ]
           : null;
+      }
+      if (mode.buff_allies) {
+        let rank = buff === "SHELTER" ? (e) => e.hp / maxHp(e) : (e) => -stat(e, "atk");
+        return allies()
+          .filter((e) => e.hp > 0)
+          .sort((a, b) => hasFx(a.pos, buff) - hasFx(b.pos, buff) || rank(a) - rank(b))
+          .slice(0, mode.buff_allies);
       }
       if (mode.random_allies) {
         return pick(others(), mode.random_allies);

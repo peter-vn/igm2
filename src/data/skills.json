@@ -300,7 +300,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 200% damage to a random enemy and set them ABLAZE.\n\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Deals 200% damage to a random enemy and set them ABLAZE.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "ACTIVE_ICE_TOMB",
@@ -329,7 +329,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 1000% damage to a random enemy. Then, FREEZES it for 10 turns.\n\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee."
+  "desc": "Deals 1000% damage to a random enemy. Then, FREEZES it for 10 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_FROZEN_BREATH",
@@ -358,7 +358,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 100% damage to all enemies. Then, FREEZES them for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee."
+  "desc": "Deals 100% damage to all enemies. Then, FREEZES them for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_ARCANE_BARRAGE",
@@ -437,7 +437,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 7777 damage to all enemies. Cannot be dodged."
+  "desc": "Deals 7777 magic damage to all enemies. Cannot be dodged."
  },
  {
   "key": "ACTIVE_PANDEMONIUM",
@@ -462,7 +462,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 75% damage to all enemies."
+  "desc": "Deals 75% physical damage to all enemies."
  },
  {
   "key": "ACTIVE_ARCANE_DIFFUSION",
@@ -487,7 +487,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 40% damage to all enemies. Applies on hit status effects."
+  "desc": "Deals 40% magic damage to all enemies. Applies on hit status effects."
  },
  {
   "key": "ACTIVE_FRAGMENTATION",
@@ -517,7 +517,7 @@
   "pre": [
    {
     "op": "damage_self",
-    "amount": 8810,
+    "amount": 7880,
     "min_hp": 1
    },
    {
@@ -526,7 +526,7 @@
    },
    {
     "op": "lifesteal_override",
-    "amount": 1760,
+    "amount": 1580,
     "note": "dealDamage đặt hút máu = 1000 cho kỹ năng này"
    }
   ],
@@ -629,7 +629,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 10% damage to all enemies and STUNS them for 2 turns.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Deals 10% magic damage to all enemies and STUNS them for 2 turns.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_FLEECE",
@@ -658,7 +658,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 35% damage to all enemies. Applies BLEED 40 on hit.\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
+  "desc": "Deals 35% physical damage to all enemies. Applies BLEED 40 on hit.\nBLEED: the target receives 1 damage at the start of its turn for every charge, then removes one charge"
  },
  {
   "key": "ACTIVE_DISASSEMBLE",
@@ -725,7 +725,7 @@
    {
     "op": "damage_enemy_class",
     "class": "MagicArmor",
-    "amount": 431,
+    "amount": 393,
     "min_hp": 1
    },
    {
@@ -733,7 +733,7 @@
     "key": "log_hidden_city_of_larox_overdrive"
    }
   ],
-  "desc": "If a Clockwork Armor is present, deals 300 damage to it and throws its parts at the enemies, stunning them for 1 turn and dealing 70% damage. The Clockwork Armor HP cannot be reduced below 1.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "If a Clockwork Armor is present, deals 300 damage to it and throws its parts at the enemies, stunning them for 1 turn and dealing 70% magic damage. The Clockwork Armor HP cannot be reduced below 1.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_RAYS_OF_DESTRUCTION",
@@ -816,7 +816,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Reads a page aloud. All enemies have a chance to STUN them equal to the amount of darkness. Then, deals 15% damage to them.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "Reads a page aloud. All enemies have a chance to STUN them equal to the amount of darkness. Then, deals 15% magic damage to them.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "ACTIVE_FIRE_DANCE",
@@ -833,7 +833,7 @@
     "note": "event.progress = min(100, progress + 1 + int(random()*5)); tự gắn ABLAZE 3 lượt"
    }
   ],
-  "desc": "Sets itself ABLAZE for 3 turns. Advances the fire dance progress by 1.\n\nABLAZE: takes 5% max hp at the start of its turn."
+  "desc": "Sets itself ABLAZE for 3 turns. Advances the fire dance progress by 1.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
  {
   "key": "ACTIVE_DREAM_FORGE",
@@ -863,7 +863,7 @@
   "pre": [
    {
     "op": "heal_self",
-    "amount": 15700,
+    "amount": 16000,
     "log": true
    }
   ],
@@ -1000,7 +1000,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 20% damage to all enemies and sets them ABLAZE for 4 turns.\n\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Deals 20% damage to all enemies and sets them ABLAZE for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "ACTIVE_TABULA_RASA",
@@ -1029,7 +1029,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 50% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Deals 50% damage to all enemies and sets them ABLAZE for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "ACTIVE_BOUNCE",
@@ -1089,7 +1089,7 @@
     "reviveProbability": 0
    }
   ],
-  "desc": "Deals 20% damage to all enemies, then TERRIFIES them for 1 turn.\n\nTERRIFY: The unit skips its turn and takes 20% max hp."
+  "desc": "Deals 20% damage to all enemies, then TERRIFIES them for 1 turn.\n\nTERRIFY: The unit skips its turn and takes 20% max hp as magic damage."
  },
  {
   "key": "PASSIVE_NONE",
@@ -1143,7 +1143,7 @@
   "descKey": "passive_red_hot_description",
   "name": "Hot Paint",
   "kind": "passive",
-  "desc": "Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "PASSIVE_POSITIVE_CHARGE",
@@ -1161,7 +1161,7 @@
   "descKey": "passive_sub_zero_description",
   "name": "Freezing Cold",
   "kind": "passive",
-  "desc": "Melee attacks to and from this target FREEZE the attacker for 4 turns.\n\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee."
+  "desc": "Melee attacks to and from this target FREEZE the attacker for 4 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_VOID_PULL",
@@ -1170,7 +1170,7 @@
   "descKey": "passive_void_pull_description",
   "name": "Empty Paint",
   "kind": "passive",
-  "desc": "Melee attacks deal 33 damage to the attacker."
+  "desc": "Melee attacks deal 33 magic damage to the attacker."
  },
  {
   "key": "PASSIVE_DISSOLVE_BY_DECREE",
@@ -1179,7 +1179,7 @@
   "descKey": "passive_dissolve_by_decree_description",
   "name": "All Colors at Once",
   "kind": "passive",
-  "desc": "50% immunity to status effects.\nAttacks from this unit can't be dodged, and have 70% chance of inflicting each of the following statuses for 3 turns: POISON, SILENCE, FREEZE, ABLAZE, STUN.\n\nPOISON: damage reduced by 20%\nSILENCE: the unit cannot use its Active Skill\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "50% immunity to status effects.\nAttacks from this unit can't be dodged, and have 70% chance of inflicting each of the following statuses for 3 turns: POISON, SILENCE, FREEZE, ABLAZE, STUN.\n\nPOISON: damage reduced by 20%\nSILENCE: the unit cannot use its Active Skill\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_ENHANCED_IMMUNITY",
@@ -1242,7 +1242,7 @@
   "descKey": "passive_incorporeal_description",
   "name": "Only Light",
   "kind": "passive",
-  "desc": "Very high Defense."
+  "desc": "Every physical damage is reduced to 1."
  },
  {
   "key": "PASSIVE_DEFLECT_MAGIC",
@@ -1251,7 +1251,7 @@
   "descKey": "passive_deflect_magic_description",
   "name": "Glass Skin",
   "kind": "passive",
-  "desc": "Very high Defense."
+  "desc": "Very high Magic Defense."
  },
  {
   "key": "PASSIVE_MASSIVE",
@@ -1341,7 +1341,7 @@
   "descKey": "passive_elemental_duality_description",
   "name": "Two Brushes",
   "kind": "passive",
-  "desc": "Attacks from this enemy FREEZE and set ABLAZE for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp at the start of its turn."
+  "desc": "Attacks from this enemy FREEZE and set ABLAZE for 2 turns.\n\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
  {
   "key": "PASSIVE_STATIC_AFFINITY",
@@ -1377,7 +1377,7 @@
   "descKey": "passive_lesser_psyonic_description",
   "name": "Strange Mind",
   "kind": "passive",
-  "desc": "Melee attacks deal 20 damage to the attacker."
+  "desc": "Melee attacks deal 20 magic damage to the attacker."
  },
  {
   "key": "PASSIVE_PURIFIER",
@@ -1386,7 +1386,7 @@
   "descKey": "passive_purifier_description",
   "name": "Burn the Page",
   "kind": "passive",
-  "desc": "Attacks twice. Attacks set ABLAZE for 3 turns.\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Attacks twice. Attacks set ABLAZE for 3 turns.\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "PASSIVE_INORGANIC",
@@ -1404,7 +1404,7 @@
   "descKey": "passive_flying_fortress_description",
   "name": "Flying Fort",
   "kind": "passive",
-  "desc": "Can't be hit by melee attacks or abilities. After its basic attack, it fires a barrage of 5 cannonballs at random enemies, each dealing 90 damage."
+  "desc": "Can't be hit by melee attacks or abilities. After its basic attack, it fires a barrage of 5 cannonballs at random enemies, each dealing 90 physical damage."
  },
  {
   "key": "PASSIVE_TERRITORIAL",
@@ -1440,7 +1440,7 @@
   "descKey": "passive_animated_guardian_description",
   "name": "Iron Guard",
   "kind": "passive",
-  "desc": "This unit has a 2× chance of being targeted by enemies. Deals 105 damage to any melee attacker."
+  "desc": "This unit has a 2× chance of being targeted by enemies. Deals 105 magic damage to any melee attacker."
  },
  {
   "key": "PASSIVE_REVERSE_ENTROPY",
@@ -1458,7 +1458,7 @@
   "descKey": "passive_elemental_control_description",
   "name": "The Needle Decides",
   "kind": "passive",
-  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 2 turns.\n\nABLAZE: takes 5% max hp at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 2 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_ELEMENTAL_MASTERY",
@@ -1467,7 +1467,7 @@
   "descKey": "passive_elemental_mastery_description",
   "name": "The Needle Obeys",
   "kind": "passive",
-  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 4 turns.\n\nABLAZE: takes 5% max hp at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
+  "desc": "On hit, applies a random effect between ABLAZE, FREEZE and STUN for 4 turns.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn.\nFREEZE: This unit can't dodge and takes 10 physical damage each turn. A frozen flying unit falls and can be hit in melee.\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee."
  },
  {
   "key": "PASSIVE_WICKED_APPETITE",
@@ -1557,7 +1557,7 @@
   "descKey": "passive_fire_giant_description",
   "name": "Made of Fire",
   "kind": "passive",
-  "desc": "Immune to ABLAZE. Melee attacks directed at this target set ABLAZE for 1 turn.\n\nABLAZE: takes 5% max hp at the start of its turn."
+  "desc": "Immune to ABLAZE. Melee attacks directed at this target set ABLAZE for 1 turn.\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn."
  },
  {
   "key": "PASSIVE_BIOENHANCED",
@@ -1638,7 +1638,7 @@
   "descKey": "passive_ablaze_description",
   "name": "On Fire",
   "kind": "passive",
-  "desc": "Can't be set ABLAZE. Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp at the start of its turn"
+  "desc": "Can't be set ABLAZE. Melee attacks to and from this target set ABLAZE for 3 turns\n\nABLAZE: takes 5% max hp as magic damage at the start of its turn"
  },
  {
   "key": "PASSIVE_TRUE_LIFESTEAL",
@@ -1683,7 +1683,7 @@
   "descKey": "passive_inscrutable_description",
   "name": "Nothing There",
   "kind": "passive",
-  "desc": "Immune to TAUNT, SILENCE, STUN, BLACK MARK.\nStarts the fight first."
+  "desc": "Immune to TAUNT, SILENCE, STUN.\nStarts the fight first."
  },
  {
   "key": "PASSIVE_BEND_REALITY",
@@ -1702,6 +1702,334 @@
   "name": "First Move",
   "kind": "passive",
   "desc": "This unit starts the fight first"
+ },
+ {
+  "key": "ACTIVE_SHADOW_HEAVY_LINE",
+  "name": "Heavy Line",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits a hero for 160% damage.",
+  "steps": [
+   {
+    "target": "random_enemy",
+    "damageAmp": 1.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_heavy_line_name",
+  "descKey": "active_shadow_heavy_line_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_DRY_BONES",
+  "name": "Dry Bones",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits every hero for 50% damage and POISONS them for 2 turns.",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_dry_bones_name",
+  "descKey": "active_shadow_dry_bones_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_LAST_LINE",
+  "name": "Last Line",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits a hero for 150% damage, and up to 2 heroes next to it for 75%.",
+  "steps": [
+   {
+    "target": {
+     "cleave": 2
+    },
+    "damageAmp": 1.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.75
+   }
+  ],
+  "nameKey": "active_shadow_last_line_name",
+  "descKey": "active_shadow_last_line_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_INK_RAIN",
+  "name": "Ink Rain",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Throws 5 drops of ink at random heroes, 55% damage each.",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 5
+    },
+    "damageAmp": 0.55,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_ink_rain_name",
+  "descKey": "active_shadow_ink_rain_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_ACID_RAIN",
+  "name": "Acid Arrows",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits every hero for 60% damage and POISONS them for 3 turns.",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.6,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "POISON",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_acid_rain_name",
+  "descKey": "active_shadow_acid_rain_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_COLD_SILENCE",
+  "name": "Cold Silence",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits every hero for 55% damage, with a 40% chance to SILENCE them for 2 turns.",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.55,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "SILENCE",
+     "turns": 2,
+     "prob": 0.4
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_cold_silence_name",
+  "descKey": "active_shadow_cold_silence_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_FIRE_WHIP",
+  "name": "Crack of the Whip",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits every hero for 65% damage, with a 50% chance to set them ABLAZE for 2 turns.",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.65,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 0.5
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_fire_whip_name",
+  "descKey": "active_shadow_fire_whip_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_RED_LINES",
+  "name": "Red Lines",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Cuts 4 random heroes for 65% damage each and makes them BLEED for 8 turns.",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 4
+    },
+    "damageAmp": 0.65,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "BLEED",
+     "turns": 8,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_red_lines_name",
+  "descKey": "active_shadow_red_lines_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_ROYAL_FIRE",
+  "name": "Royal Fire",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits a hero for 150% damage, and up to 3 heroes next to it for 75%. Sets them ABLAZE for 2 turns.",
+  "steps": [
+   {
+    "target": {
+     "cleave": 3
+    },
+    "damageAmp": 1.5,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "sideAmp": 0.75
+   }
+  ],
+  "nameKey": "active_shadow_royal_fire_name",
+  "descKey": "active_shadow_royal_fire_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_DARK_VERDICT",
+  "name": "Too Much Ink",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits 3 random heroes for 100% damage each, with a 35% chance to STUN them for 1 turn.",
+  "steps": [
+   {
+    "target": {
+     "random_distinct_enemies": 3
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": false,
+    "status": {
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.35
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_dark_verdict_name",
+  "descKey": "active_shadow_dark_verdict_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_LIGHTS_OUT",
+  "name": "Lights Out",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits the weakest hero for 230% damage.",
+  "steps": [
+   {
+    "target": "lowest_relative_enemy",
+    "damageAmp": 2.3,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_lights_out_name",
+  "descKey": "active_shadow_lights_out_description"
+ },
+ {
+  "key": "ACTIVE_SHADOW_DRINK_COLOR",
+  "name": "Drink the Color",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "Hits every hero for 75% damage and heals for a part of it.",
+  "steps": [
+   {
+    "target": "all_enemies",
+    "damageAmp": 0.75,
+    "critAmp": 1,
+    "healing": false,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_shadow_drink_color_name",
+  "descKey": "active_shadow_drink_color_description"
  },
  {
   "key": "ACTIVE_SHIELD_BASH",
@@ -1780,15 +2108,17 @@
   "name": "Raise the Flag",
   "kind": "active",
   "cooldown": 4,
-  "desc": "INSPIRES every ally for 2 turns.\n\nINSPIRE: +25% damage.",
+  "desc": "Gives SHELTER to up to 4 allies for 2 turns, the weakest first.\n\nSHELTER: takes 20% less damage.",
   "steps": [
    {
-    "target": "all_allies",
+    "target": {
+     "buff_allies": 4
+    },
     "damageAmp": 1,
     "critAmp": 1,
     "healing": true,
     "status": {
-     "type": "INSPIRE",
+     "type": "SHELTER",
      "turns": 2,
      "prob": 1
     },
@@ -1861,13 +2191,13 @@
   "name": "Three Perfect Cuts",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Strikes 3 times at random enemies, 115% damage each. Each strike has a 40% chance to TAUNT for 1 turn.\n\nTAUNT: the unit can only target whoever taunted it.",
+  "desc": "Strikes 3 times at random enemies, 120% damage each. Each strike has a 40% chance to TAUNT for 1 turn.\n\nTAUNT: the unit can only target whoever taunted it.",
   "steps": [
    {
     "target": {
      "random_distinct_enemies": 3
     },
-    "damageAmp": 1.15,
+    "damageAmp": 1.2,
     "critAmp": 1,
     "healing": false,
     "status": {
@@ -1898,16 +2228,18 @@
   "key": "ACTIVE_FOR_THE_KING",
   "name": "For the King",
   "kind": "active",
-  "cooldown": 5,
-  "desc": "EXALTS every ally for 3 turns.\n\nEXALT: +25% damage and 10% less damage taken.",
+  "cooldown": 4,
+  "desc": "Gives SHELTER to up to 4 allies for 3 turns, the weakest first.\n\nSHELTER: takes 20% less damage.",
   "steps": [
    {
-    "target": "all_allies",
+    "target": {
+     "buff_allies": 4
+    },
     "damageAmp": 1,
     "critAmp": 1,
     "healing": true,
     "status": {
-     "type": "EXALT",
+     "type": "SHELTER",
      "turns": 3,
      "prob": 1
     },
@@ -1936,11 +2268,11 @@
   "name": "Judgement",
   "kind": "active",
   "cooldown": 4,
-  "desc": "Hits every enemy for 115% damage and SILENCES them for 2 turns.\n\nSILENCE: the unit cannot use its Active Skill.",
+  "desc": "Hits every enemy for 110% damage and SILENCES them for 2 turns.\n\nSILENCE: the unit cannot use its Active Skill.",
   "steps": [
    {
     "target": "all_enemies",
-    "damageAmp": 1.15,
+    "damageAmp": 1.1,
     "critAmp": 1,
     "healing": false,
     "status": {
@@ -2004,13 +2336,13 @@
   "name": "Wide Swing",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits an enemy for 150% damage, and up to 2 enemies next to it for 75%.",
+  "desc": "Hits an enemy for 155% damage, and up to 2 enemies next to it for 80%.",
   "steps": [
    {
     "target": {
      "cleave": 2
     },
-    "damageAmp": 1.5,
+    "damageAmp": 1.55,
     "critAmp": 1,
     "healing": false,
     "status": null,
@@ -2020,7 +2352,7 @@
     "recastOnKill": false,
     "noLog": false,
     "reviveProbability": 0,
-    "sideAmp": 0.75
+    "sideAmp": 0.8
    }
   ],
   "nameKey": "active_wide_swing_name",
@@ -2035,15 +2367,15 @@
   "descKey": "passive_battle_thirst_description"
  },
  {
-  "key": "ACTIVE_BACK_CUT",
-  "name": "Back Cut",
+  "key": "ACTIVE_COIN_TRICK",
+  "name": "Coin Trick",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits the weakest enemy for 190% damage. Critical hits with this skill deal 30% more.",
+  "desc": "Hits the weakest enemy for 180% damage. Critical hits with this skill deal 30% more.",
   "steps": [
    {
     "target": "lowest_relative_enemy",
-    "damageAmp": 1.9,
+    "damageAmp": 1.8,
     "critAmp": 1.3,
     "healing": false,
     "status": null,
@@ -2055,8 +2387,8 @@
     "reviveProbability": 0
    }
   ],
-  "nameKey": "active_back_cut_name",
-  "descKey": "active_back_cut_description"
+  "nameKey": "active_coin_trick_name",
+  "descKey": "active_coin_trick_description"
  },
  {
   "key": "PASSIVE_LIGHT_FEET",
@@ -2071,11 +2403,11 @@
   "name": "World Cut",
   "kind": "active",
   "cooldown": 4,
-  "desc": "Hits every enemy for 190% damage.",
+  "desc": "Hits every enemy for 155% damage.",
   "steps": [
    {
     "target": "all_enemies",
-    "damageAmp": 1.9,
+    "damageAmp": 1.55,
     "critAmp": 1,
     "healing": false,
     "status": null,
@@ -2099,23 +2431,23 @@
   "descKey": "passive_wide_axe_description"
  },
  {
-  "key": "ACTIVE_BLACK_CURSE",
-  "name": "Black Mark",
+  "key": "ACTIVE_CAPTAINS_CHARGE",
+  "name": "Captain's Charge",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits an enemy for 315% damage, and up to 2 enemies next to it for 160%. Puts a BLACK MARK on each of them for 4 turns. One Stick Figure at a time.\n\nBLACK MARK: if the unit falls, a Stick Figure gets up and fights for your team. It loses 25% of its max HP each turn.",
+  "desc": "Hits an enemy for 230% damage, and up to 2 enemies next to it for 115%. Each one has a 25% chance to be STUNNED for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
   "steps": [
    {
     "target": {
      "cleave": 2
     },
-    "damageAmp": 3.15,
+    "damageAmp": 2.3,
     "critAmp": 1,
     "healing": false,
     "status": {
-     "type": "CURSE",
-     "turns": 4,
-     "prob": 1
+     "type": "STUN",
+     "turns": 1,
+     "prob": 0.25
     },
     "applyEffectOnDodge": false,
     "forceRanged": null,
@@ -2123,70 +2455,78 @@
     "recastOnKill": false,
     "noLog": false,
     "reviveProbability": 0,
-    "sideAmp": 1.6
+    "sideAmp": 1.15
    }
   ],
-  "nameKey": "active_black_curse_name",
-  "descKey": "active_black_curse_description"
+  "nameKey": "active_captains_charge_name",
+  "descKey": "active_captains_charge_description"
  },
  {
-  "key": "PASSIVE_DRINK_THE_INK",
-  "name": "Drink the Ink",
+  "key": "PASSIVE_PARADE_FORM",
+  "name": "Parade Form",
   "kind": "passive",
-  "desc": "+15% critical chance.\nHeals for 25% of the damage it deals.\nDeals 0.5% more damage for each point of Darkness.",
-  "nameKey": "passive_drink_the_ink_name",
-  "descKey": "passive_drink_the_ink_description"
+  "desc": "+12% critical chance.\nHeals for 15% of the damage it deals.\n25% chance to strike back when hit in melee.",
+  "nameKey": "passive_parade_form_name",
+  "descKey": "passive_parade_form_description"
  },
  {
-  "key": "ACTIVE_NIGHT_CUT",
-  "name": "Night Cut",
+  "key": "ACTIVE_HALL_OF_MIRRORS",
+  "name": "Hall of Mirrors",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits the weakest enemy for 355% damage. If it is then below 15% HP, it falls.",
+  "desc": "Every reflection strikes: 6 hits at random enemies, 55% damage each. Then takes a READY STANCE.\n\nREADY STANCE: blocks the next hit.",
   "steps": [
    {
-    "target": "lowest_relative_enemy",
-    "damageAmp": 3.55,
-    "critAmp": 1.3,
+    "target": {
+     "random_distinct_enemies": 6
+    },
+    "damageAmp": 0.55,
+    "critAmp": 1,
     "healing": false,
     "status": null,
     "applyEffectOnDodge": false,
     "forceRanged": null,
-    "executionThreshold": 0.15,
+    "executionThreshold": 0,
     "recastOnKill": false,
     "noLog": false,
     "reviveProbability": 0
    }
   ],
-  "nameKey": "active_night_cut_name",
-  "descKey": "active_night_cut_description"
+  "pre": [
+   {
+    "op": "apply_status_self",
+    "type": "DEFENSIVE_STANCE",
+    "turns": 999,
+    "prob": 1
+   }
+  ],
+  "nameKey": "active_hall_of_mirrors_name",
+  "descKey": "active_hall_of_mirrors_description"
  },
  {
-  "key": "PASSIVE_NIGHT_EYES",
-  "name": "Night Eyes",
+  "key": "PASSIVE_REFLECTION",
+  "name": "Reflection",
   "kind": "passive",
-  "desc": "+8% dodge chance and +8% critical chance.\nSees in the dark and can disarm traps.\nDeals 1% more damage for each point of Darkness.",
-  "nameKey": "passive_night_eyes_name",
-  "descKey": "passive_night_eyes_description"
+  "desc": "+12% dodge chance.\nSees in the dark and can disarm traps.\nEvery basic attack is repeated by a reflection on another enemy for 60% damage.",
+  "nameKey": "passive_reflection_name",
+  "descKey": "passive_reflection_description"
  },
  {
-  "key": "ACTIVE_MANY_SMALL_CUTS",
-  "name": "Many Small Cuts",
+  "key": "ACTIVE_BIG_FIRE_BARREL",
+  "name": "Big Barrel",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Cuts 4 random enemies for 90% damage each and makes them BLEED for 1 turn per 10 damage.\n\nBLEED: loses 1 HP per turn left, every turn.",
+  "desc": "Hits every enemy for 90% damage, with a 40% chance to set them ABLAZE for 2 turns.\n\nABLAZE: loses 5% of max HP every turn.",
   "steps": [
    {
-    "target": {
-     "random_distinct_enemies": 4
-    },
+    "target": "all_enemies",
     "damageAmp": 0.9,
     "critAmp": 1,
     "healing": false,
     "status": {
-     "type": "BLEED",
-     "turns": 1,
-     "prob": 1
+     "type": "ABLAZE",
+     "turns": 2,
+     "prob": 0.4
     },
     "applyEffectOnDodge": false,
     "forceRanged": null,
@@ -2196,17 +2536,16 @@
     "reviveProbability": 0
    }
   ],
-  "bleedPer": 10,
-  "nameKey": "active_many_small_cuts_name",
-  "descKey": "active_many_small_cuts_description"
+  "nameKey": "active_big_fire_barrel_name",
+  "descKey": "active_big_fire_barrel_description"
  },
  {
-  "key": "PASSIVE_RED_LINE",
-  "name": "Red Line",
+  "key": "PASSIVE_SHORT_FUSE",
+  "name": "Short Fuse",
   "kind": "passive",
-  "desc": "+8% dodge chance and +30% critical damage.\nSees in the dark and can disarm traps.\nEvery melee turn ends with a scratch that adds 6 turns of BLEED.",
-  "nameKey": "passive_red_line_name",
-  "descKey": "passive_red_line_description"
+  "desc": "+8% dodge chance and +25% critical damage.\nSees in the dark and can disarm traps.\nEvery basic attack has a 25% chance to set the enemy ABLAZE for 2 turns.\n\nABLAZE: loses 5% of max HP every turn.",
+  "nameKey": "passive_short_fuse_name",
+  "descKey": "passive_short_fuse_description"
  },
  {
   "key": "ACTIVE_DOUBLE_SHOT",
@@ -2247,13 +2586,13 @@
   "name": "Arrow Fan",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Shoots 4 arrows at random enemies, 65% damage each.",
+  "desc": "Shoots 4 arrows at random enemies, 45% damage each.",
   "steps": [
    {
     "target": {
      "random_distinct_enemies": 4
     },
-    "damageAmp": 0.65,
+    "damageAmp": 0.45,
     "critAmp": 1,
     "healing": false,
     "status": null,
@@ -2277,55 +2616,17 @@
   "descKey": "passive_sharp_eyes_description"
  },
  {
-  "key": "ACTIVE_NETTLE_ARROWS",
-  "name": "Nettle Arrows",
-  "kind": "active",
-  "cooldown": 3,
-  "desc": "Shoots 3 arrows at random enemies, 70% damage each, and POISONS them for 2 turns.\n\nPOISON: deals 20% less damage.",
-  "steps": [
-   {
-    "target": {
-     "random_distinct_enemies": 3
-    },
-    "damageAmp": 0.7,
-    "critAmp": 1,
-    "healing": false,
-    "status": {
-     "type": "POISON",
-     "turns": 2,
-     "prob": 1
-    },
-    "applyEffectOnDodge": false,
-    "forceRanged": null,
-    "executionThreshold": 0,
-    "recastOnKill": false,
-    "noLog": false,
-    "reviveProbability": 0
-   }
-  ],
-  "nameKey": "active_nettle_arrows_name",
-  "descKey": "active_nettle_arrows_description"
- },
- {
-  "key": "PASSIVE_BOOK_AND_BOW",
-  "name": "Book and Bow",
-  "kind": "passive",
-  "desc": "+15% skill power.",
-  "nameKey": "passive_book_and_bow_name",
-  "descKey": "passive_book_and_bow_description"
- },
- {
   "key": "ACTIVE_ENDLESS_ARROWS",
   "name": "Endless Arrows",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Shoots 8 arrows at random enemies, 35% damage each.",
+  "desc": "Shoots 8 arrows at random enemies, 30% damage each.",
   "steps": [
    {
     "target": {
      "random_distinct_enemies": 8
     },
-    "damageAmp": 0.35,
+    "damageAmp": 0.3,
     "critAmp": 1,
     "healing": false,
     "status": null,
@@ -2353,11 +2654,11 @@
   "name": "One Good Arrow",
   "kind": "active",
   "cooldown": 4,
-  "desc": "Hits the enemy with the most HP for 295% damage. Critical hits with this skill deal 30% more.",
+  "desc": "Hits the enemy with the most HP for 230% damage. Critical hits with this skill deal 30% more.",
   "steps": [
    {
     "target": "highest_absolute_enemy",
-    "damageAmp": 2.95,
+    "damageAmp": 2.3,
     "critAmp": 1.3,
     "healing": false,
     "status": null,
@@ -2379,78 +2680,6 @@
   "desc": "+12% critical chance and +25% critical damage.\nAttacks always hit.",
   "nameKey": "passive_long_aim_name",
   "descKey": "passive_long_aim_description"
- },
- {
-  "key": "ACTIVE_ELEMENTAL_BOLT",
-  "name": "Three Colors",
-  "kind": "active",
-  "cooldown": 3,
-  "desc": "Hits every enemy for 55% damage. Each one is set ABLAZE, STUNNED or FROZEN for 1 turn, with a 50% chance.\n\nABLAZE: loses 5% of max HP every turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.\n\nFREEZE: cannot dodge and loses 10 HP every turn. A frozen flying unit falls and can be hit in melee.",
-  "steps": [
-   {
-    "target": "all_enemies",
-    "damageAmp": 0.55,
-    "critAmp": 1,
-    "healing": false,
-    "status": {
-     "type": "RANDOM_ELEMENT",
-     "turns": 1,
-     "prob": 0.5
-    },
-    "applyEffectOnDodge": false,
-    "forceRanged": null,
-    "executionThreshold": 0,
-    "recastOnKill": false,
-    "noLog": false,
-    "reviveProbability": 0
-   }
-  ],
-  "nameKey": "active_elemental_bolt_name",
-  "descKey": "active_elemental_bolt_description"
- },
- {
-  "key": "PASSIVE_OPEN_BOTTLES",
-  "name": "Open Bottles",
-  "kind": "passive",
-  "desc": "+25% skill power.\nEvery basic attack has a 25% chance to set the enemy ABLAZE for 2 turns.\n\nABLAZE: loses 5% of max HP every turn.",
-  "nameKey": "passive_open_bottles_name",
-  "descKey": "passive_open_bottles_description"
- },
- {
-  "key": "ACTIVE_ACID_RAIN",
-  "name": "Acid Rain",
-  "kind": "active",
-  "cooldown": 3,
-  "desc": "Hits every enemy for 65% damage and POISONS them for 3 turns.\n\nPOISON: deals 20% less damage.",
-  "steps": [
-   {
-    "target": "all_enemies",
-    "damageAmp": 0.65,
-    "critAmp": 1,
-    "healing": false,
-    "status": {
-     "type": "POISON",
-     "turns": 3,
-     "prob": 1
-    },
-    "applyEffectOnDodge": false,
-    "forceRanged": null,
-    "executionThreshold": 0,
-    "recastOnKill": false,
-    "noLog": false,
-    "reviveProbability": 0
-   }
-  ],
-  "nameKey": "active_acid_rain_name",
-  "descKey": "active_acid_rain_description"
- },
- {
-  "key": "PASSIVE_ACID_HANDS",
-  "name": "Acid Hands",
-  "kind": "passive",
-  "desc": "+15% skill power.\nIgnores 40% of the target's Defense.\nCannot be POISONED.",
-  "nameKey": "passive_acid_hands_name",
-  "descKey": "passive_acid_hands_description"
  },
  {
   "key": "ACTIVE_HEAL_FIRST_AID",
@@ -2521,11 +2750,11 @@
   "name": "Hailstorm",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits every enemy for 145% damage.",
+  "desc": "Hits every enemy for 60% damage.",
   "steps": [
    {
     "target": "all_enemies",
-    "damageAmp": 1.45,
+    "damageAmp": 0.6,
     "critAmp": 1,
     "healing": false,
     "status": null,
@@ -2544,20 +2773,153 @@
   "key": "PASSIVE_WEATHER_SENSE",
   "name": "Weather Sense",
   "kind": "passive",
-  "desc": "Attacks, and does not heal.\n+10% skill power.",
+  "desc": "+10% skill power.\nAttacks are magic.",
   "nameKey": "passive_weather_sense_name",
   "descKey": "passive_weather_sense_description"
+ },
+ {
+  "key": "ACTIVE_MARCHING_SONG",
+  "name": "Marching Song",
+  "kind": "active",
+  "cooldown": 3,
+  "desc": "INSPIRES up to 4 allies for 2 turns, the strongest first.\n\nINSPIRE: +40% damage. Does not add up with EXALT.",
+  "steps": [
+   {
+    "target": {
+     "buff_allies": 4
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "statusOnly": true
+   }
+  ],
+  "nameKey": "active_marching_song_name",
+  "descKey": "active_marching_song_description"
+ },
+ {
+  "key": "PASSIVE_LUTE_IN_HAND",
+  "name": "Lute in Hand",
+  "kind": "passive",
+  "desc": "Attacks instead of healing, for 65% of normal damage.\n+8% dodge chance.",
+  "nameKey": "passive_lute_in_hand_name",
+  "descKey": "passive_lute_in_hand_description"
+ },
+ {
+  "key": "ACTIVE_HEAL_GRAND_CHORUS",
+  "name": "Grand Chorus",
+  "kind": "active",
+  "cooldown": 4,
+  "desc": "EXALTS up to 4 allies for 3 turns, the strongest first, and heals each of them for 60% of a normal heal.\n\nEXALT: +40% damage and 10% less damage taken. Does not add up with INSPIRE.",
+  "steps": [
+   {
+    "target": {
+     "buff_allies": 4
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "EXALT",
+     "turns": 3,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "statusOnly": true
+   },
+   {
+    "target": {
+     "weakest_allies": 4
+    },
+    "damageAmp": 0.6,
+    "critAmp": 1,
+    "healing": true,
+    "status": null,
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": true,
+    "reviveProbability": 0
+   }
+  ],
+  "nameKey": "active_heal_grand_chorus_name",
+  "descKey": "active_heal_grand_chorus_description"
+ },
+ {
+  "key": "PASSIVE_CLEAR_VOICE",
+  "name": "Clear Voice",
+  "kind": "passive",
+  "desc": "Attacks instead of healing, for 80% of normal damage.\n+30% immunity to negative status effects.",
+  "nameKey": "passive_clear_voice_name",
+  "descKey": "passive_clear_voice_description"
+ },
+ {
+  "key": "ACTIVE_DOUBLE_TIME",
+  "name": "Double Time",
+  "kind": "active",
+  "cooldown": 3,
+  "desc": "INSPIRES up to 4 allies for 2 turns, the strongest first. Their Active Skills come back 1 turn sooner.\n\nINSPIRE: +40% damage. Does not add up with EXALT.",
+  "steps": [
+   {
+    "target": {
+     "buff_allies": 4
+    },
+    "damageAmp": 1,
+    "critAmp": 1,
+    "healing": true,
+    "status": {
+     "type": "INSPIRE",
+     "turns": 2,
+     "prob": 1
+    },
+    "applyEffectOnDodge": false,
+    "forceRanged": null,
+    "executionThreshold": 0,
+    "recastOnKill": false,
+    "noLog": false,
+    "reviveProbability": 0,
+    "statusOnly": true,
+    "quicken": 1
+   }
+  ],
+  "nameKey": "active_double_time_name",
+  "descKey": "active_double_time_description"
+ },
+ {
+  "key": "PASSIVE_NEVER_STOPS",
+  "name": "Never Stops",
+  "kind": "passive",
+  "desc": "Attacks instead of healing, for 105% of normal damage.\n+8% dodge chance.",
+  "nameKey": "passive_never_stops_name",
+  "descKey": "passive_never_stops_description"
  },
  {
   "key": "ACTIVE_HEAL_HARBOR_LIGHT",
   "name": "Harbor Light",
   "kind": "active",
   "cooldown": 4,
-  "desc": "Heals every ally for 115% of a normal heal. Fallen allies have a 25% chance to get up again.",
+  "desc": "Heals every ally for 75% of a normal heal. Fallen allies have a 25% chance to get up again.",
   "steps": [
    {
     "target": "all_allies",
-    "damageAmp": 1.15,
+    "damageAmp": 0.75,
     "critAmp": 1,
     "healing": true,
     "status": null,
@@ -2585,11 +2947,11 @@
   "name": "Morning Hymn",
   "kind": "active",
   "cooldown": 4,
-  "desc": "Heals every ally for 95% of a normal heal and gives them REGENERATION for 3 turns.\n\nREGENERATION: heals 6% of max HP every turn.",
+  "desc": "Heals every ally for 140% of a normal heal and gives them REGENERATION for 3 turns.\n\nREGENERATION: heals 6% of max HP every turn.",
   "steps": [
    {
     "target": "all_allies",
-    "damageAmp": 0.95,
+    "damageAmp": 1.4,
     "critAmp": 1,
     "healing": true,
     "status": {
@@ -2621,11 +2983,11 @@
   "name": "Long Winter",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Hits every enemy for 145% damage, with a 40% chance to FREEZE them for 1 turn.\n\nFREEZE: cannot dodge and loses 10 HP every turn. A frozen flying unit falls and can be hit in melee.",
+  "desc": "Hits every enemy for 90% damage, with a 40% chance to FREEZE them for 1 turn.\n\nFREEZE: cannot dodge and loses 10 HP every turn. A frozen flying unit falls and can be hit in melee.",
   "steps": [
    {
     "target": "all_enemies",
-    "damageAmp": 1.45,
+    "damageAmp": 0.9,
     "critAmp": 1,
     "healing": false,
     "status": {
@@ -2648,7 +3010,7 @@
   "key": "PASSIVE_THIN_ICE",
   "name": "Thin Ice",
   "kind": "passive",
-  "desc": "Attacks, and does not heal.\n+15% skill power.\nEnemies it has FROZEN take 30% more damage from everyone.",
+  "desc": "+15% skill power.\nAttacks are magic.\nEnemies it has FROZEN take 30% more damage from everyone.",
   "nameKey": "passive_thin_ice_name",
   "descKey": "passive_thin_ice_description"
  },
@@ -2657,13 +3019,13 @@
   "name": "Jumping Lightning",
   "kind": "active",
   "cooldown": 3,
-  "desc": "Strikes 5 random enemies for 75% damage each, with a 15% chance to STUN for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
+  "desc": "Strikes 5 random enemies for 50% damage each, with a 15% chance to STUN for 1 turn.\n\nSTUN: the unit skips its turn. A stunned flying unit falls and can be hit in melee.",
   "steps": [
    {
     "target": {
      "random_distinct_enemies": 5
     },
-    "damageAmp": 0.75,
+    "damageAmp": 0.5,
     "critAmp": 1,
     "healing": false,
     "status": {
@@ -2686,7 +3048,7 @@
   "key": "PASSIVE_JUMPING_SPARKS",
   "name": "Jumping Sparks",
   "kind": "passive",
-  "desc": "Attacks, and does not heal.\n+15% skill power.\nEvery basic attack also hits another enemy for 60% damage.",
+  "desc": "+15% skill power.\nAttacks are magic.\nEvery basic attack also hits another enemy for 60% damage.",
   "nameKey": "passive_jumping_sparks_name",
   "descKey": "passive_jumping_sparks_description"
  }

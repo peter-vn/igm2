@@ -1,4 +1,5 @@
 var SYS_DLG = {
+  ...ISLAND_DLG,
   ...MENU_DLG,
   ...HELP_DLG,
   ...BESTIARY_DLG,
@@ -81,12 +82,14 @@ var VIEWS = {
   heroes: viewHeroes,
   dungeons: () => viewDungeons(false),
   raids: () => viewDungeons(true),
+  island: viewIsland,
 };
 var TITLES = {
   hq: "Harbor",
   heroes: "Adventurers",
   dungeons: "Dungeons",
   raids: "Raids",
+  island: "Island",
   workshop: "Workshop",
   market: "Market",
   tavern: "Tavern",

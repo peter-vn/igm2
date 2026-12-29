@@ -211,7 +211,7 @@ var HQ_DLG = {
         weapons: ["weapon"],
         armors: ["armor", "helmet", "gloves", "boots"],
         accessories: ["accessory"],
-        consumables: ["food", "potion", "consumable", "egg", "upgrade"],
+        consumables: ["food", "potion", "color", "consumable", "egg", "upgrade"],
         materials: ["material"],
       },
       P = (id) => D.items[id].price,

@@ -1,4 +1,4 @@
-/* 04-heroes-battlefield.css: heroes list rows, battlefield square, hero list tweaks. Files load in the order of _order.txt; a later file wins over an earlier one. */
+/* 04-heroes-battlefield.css: heroes list rows, battlefield, hero list tweaks. Files load in the order of _order.txt; a later file wins over an earlier one. */
 /* ===== heroes list (rows like the original) ===== */
 .hlist { display: grid; gap: 10px; grid-template-columns: 1fr; }
 .hrow {

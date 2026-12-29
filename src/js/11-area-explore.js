@@ -102,12 +102,7 @@ defineMethods(Area, {
     } else if (r < 0.9) {
       type = "FROZEN";
     } else {
-      type = "CURSE";
-      for (let a of this.party) {
-        if (a.hp > 0 && (!cause || stat(a, "int") > stat(cause, "int"))) {
-          cause = a;
-        }
-      }
+      type = "STUN";
     }
     let fx = newFx(type, cause, ps.statusTurns, ps.statusChance / 100),
       tgt;
@@ -117,7 +112,7 @@ defineMethods(Area, {
       }
       tgt = this.enemies[Math.floor(rnd() * this.enemies.length)];
     } else {
-      let l = this.party.filter((a) => !a.isMinion && a.hp > 0);
+      let l = this.party.filter((a) => a.hp > 0);
       if (!l.length) {
         return;
       }
@@ -170,6 +165,12 @@ defineMethods(Area, {
     let gate = this.def.encounterGate;
     if (gate != null && r >= gate) {
       return [];
+    }
+    let shadows = this.def.enemyPool.filter((id) => D.enemies[id]?.shadow);
+    if (shadows.length && this.maxProgress >= SHADOW_FROM && rnd() < SHADOW_CHANCE) {
+      let s = makeEnemy(shadows[Math.floor(rnd() * shadows.length)]);
+      this.log(`An Ink Shadow steps off the page: ${s.def.name}!`, "o");
+      return [s];
     }
     let tables = this.def.enemyTables.filter((t) => t.rows);
     if (!tables.length) {
@@ -349,7 +350,7 @@ defineMethods(Area, {
           return;
         }
       } else {
-        let d = applyDamage(p, a.damage, a.magic ? this.magicAmp() : 1);
+        let d = applyDamage(p, a.damage, a.magic ? this.magicAmp() : 1, 0, a.magic);
         (this.log(
           String(T("log_trap_not_avoided"))
             .replace(/^"|"$/g, "")
@@ -416,7 +417,7 @@ defineMethods(Area, {
       alive = Math.max(1, this.alive()),
       each = total / alive;
     for (let a of this.party) {
-      if (a.hp > 0 && !a.isMinion) {
+      if (a.hp > 0) {
         let xp = Math.round(each * expMultiplier(a) * (this.ps ? 1 + this.ps.experience / 100 : 1) * 10) / 10;
         if (expMultiplier(a) >= 1.5) {
           this.quest("fastLearner", 1);

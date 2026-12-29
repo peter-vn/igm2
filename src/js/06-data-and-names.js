@@ -13,7 +13,7 @@ var D = {
   status: {},
   eot: {},
   traits: {},
-  potion: null,
+  island: null,
 };
 function setData(raw) {
   let by = (arr, k = "id") => Object.fromEntries(arr.map((x) => [x[k], x]));
@@ -25,7 +25,7 @@ function setData(raw) {
   D.status = by(raw.status_effects, "key");
   D.eot = by(raw.end_of_turn_actions, "key");
   D.recipes = by(raw.recipes, "result");
-  D.potion = raw.potion_drinkers;
+  D.island = raw.island;
   D.strings = raw.strings ?? {};
   LOG_KIND.clear();
   for (let [k, kind] of Object.entries(LOG_TYPES)) {

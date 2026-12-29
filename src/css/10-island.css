@@ -1,0 +1,52 @@
+/* 10-island.css: the island map tab and the region sheet */
+.island { max-width: 560px; margin: 0 auto; }
+.isle { display: block; width: 100%; height: auto; border: 2px solid #bdbdbd; border-radius: 14px; background: #7fb4c9; }
+.isle .rg, .isle .rd, .isle .hb { cursor: pointer; }
+.isle .edge { fill: none; stroke: #4b3d2e; stroke-width: 1.1; stroke-dasharray: none; opacity: .75; }
+.isle .blank .edge { stroke-dasharray: 3 4; opacity: .4; }
+.isle use { --f: #fffaf0; }
+.isle use.lit { --f: var(--c); }
+.gf { fill: var(--f); stroke: #4b3d2e; stroke-width: 1.1; stroke-linejoin: round; }
+.gp { fill: #fffaf0; stroke: #4b3d2e; stroke-width: 1.1; stroke-linejoin: round; }
+.gs { fill: none; stroke: #4b3d2e; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.gk { fill: #4b3d2e; }
+.isle text { font-family: Georgia, "Times New Roman", serif; text-anchor: middle; pointer-events: none; }
+.isle .nm { font-size: 11.5px; font-weight: 700; font-style: italic; fill: #33281d; stroke: #fffaf0; stroke-width: 3.2px; paint-order: stroke; stroke-linejoin: round; }
+.isle .q { font-size: 20px; fill: #4b3d2e; opacity: .35; }
+.isle .hb circle { fill: #9c3b2a; stroke: #fffaf0; stroke-width: 2; }
+.isle .hb path { fill: none; stroke: #fffaf0; stroke-width: 2; stroke-linecap: round; }
+.isle .rd circle { fill: #fffaf0; stroke: #4b3d2e; stroke-width: 1.3; }
+.isle .rd path { fill: #9c3b2a; stroke: #9c3b2a; stroke-width: 1.3; stroke-linejoin: round; }
+.isle .rd.done circle { fill: #f3cf62; }
+.isle .tm { pointer-events: none; }
+.isle .tm ellipse { fill: #000; opacity: .25; }
+.isle .tm image { image-rendering: pixelated; }
+.isle .rose { pointer-events: none; }
+.isle .rose circle { fill: none; stroke: #f4ead0; stroke-width: 1; opacity: .8; }
+.isle .rose path { fill: #f4ead0; stroke: #4b3d2e; stroke-width: .8; }
+.isle .rose .n { fill: #e2b35a; }
+.isle .rose text { font-size: 10px; font-weight: 700; fill: #f4ead0; }
+.ims { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 2px 10px; }
+.im { display: flex; flex-wrap: wrap; justify-content: space-between; font-size: var(--fs-sub); }
+.im i { flex: 0 0 100%; height: 7px; margin-top: 4px; background: #000; border-radius: 4px; overflow: hidden; }
+.im u { display: block; height: 100%; }
+.ibs { display: grid; gap: 8px; margin-top: 12px; }
+.ib { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 12px; text-align: left; color: inherit; background: #303030; border: 2px solid #5c5c5c; border-radius: 12px; font: inherit; }
+.ib img, .rgt img { width: 34px; height: 34px; image-rendering: pixelated; }
+.ib > :first-child { flex: none; width: 46px; }
+.ib > span:not(:first-child) { flex: 1; min-width: 0; }
+.ib b, .ib small { display: block; }
+.ib small { color: #c9c9c9; }
+.ib em, .rgt .pp { display: flex; gap: 4px; }
+.ib em i, .rgt .pp i { width: 11px; height: 11px; border: 1px solid #9a9a9a; border-radius: 50%; }
+.rgt { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.rgt img { width: 52px; height: 52px; }
+.rgt b, .rgt small { display: block; }
+.rgt .pp { margin: 5px 0; }
+.rgr { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-top: 1px solid #5c5c5c; }
+.rgr b { text-align: right; }
+.rgr.ok b { color: #8fd47c; }
+.rgr.no b { color: #ff8d7a; }
+.rgn .wide { margin: 10px 0 12px; }
+.rgn .idesc { margin: 10px 0; }
+.rgn .egrid { grid-template-columns: repeat(4, 68px); }

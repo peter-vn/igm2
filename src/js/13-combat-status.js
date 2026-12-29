@@ -4,7 +4,7 @@ defineMethods(Area, {
       return;
     }
     if (u.def.passive === "PASSIVE_BEND_REALITY") {
-      if (["TAUNT", "CURSE"].includes(fx.type)) {
+      if (fx.type === "TAUNT") {
         return;
       }
       if (fx.cause) {
@@ -132,7 +132,7 @@ defineMethods(Area, {
       }
     }
     if (dpps > 0) {
-      let x = applyDamage(e, dpps, this.magicAmp());
+      let x = applyDamage(e, dpps, this.magicAmp(), 0, true);
       this.fl("log_arcane_suppression", [nameOf(e), x, T("doctrine_ability_arcane_suppression_name")]);
       hurt = true;
     }
@@ -189,20 +189,6 @@ defineMethods(Area, {
       this.fl("log_enemy_death", [u.def.name]);
       this.trigger("kill_" + u.cls);
       this.healingNova();
-      this.reanimate(u);
-    } else if (u.isMinion) {
-      this.party = this.party.filter((e) => e !== u);
-      if (u === this.acting) {
-        let i = this.fighting.indexOf(u);
-        ((this.acting = this.fighting[(i === 0 ? this.fighting.length : i) - 1]), (this.turnEndRequested = !0));
-      }
-      this.fighting = this.fighting.filter((e) => e !== u);
-      for (let a of this.party) {
-        if (a.minion === u) {
-          a.minion = this.party.find((x) => x.isMinion && x.summoner === a) ?? null;
-          break;
-        }
-      }
     } else {
       if (u.accessory?.id === "AmuletOfResurrection" && rnd() < 0.4) {
         u.hp = maxHp(u);
@@ -220,10 +206,6 @@ defineMethods(Area, {
       if (this.isDungeon) {
         u.exp -= lost;
         this.recap.expLost += lost;
-      }
-      if (u.minion) {
-        u.minion.hp = 0;
-        this.checkDeath(u.minion);
       }
       u.pos = [];
       u.neg = [];
@@ -252,41 +234,5 @@ defineMethods(Area, {
       );
     }
   },
-  reanimate(enemy) {
-    let owner = enemy.neg.find((e) => e.type === "CURSE")?.cause;
-    if (!owner || owner.hp <= 0) {
-      return;
-    }
-    let drop = (x) => {
-        this.party = this.party.filter((a) => a !== x);
-        this.fighting = this.fighting.filter((a) => a !== x);
-        if (x.summoner?.minion === x) {
-          x.summoner.minion = this.party.find((a) => a.isMinion && a.summoner === x.summoner) ?? null;
-        }
-      },
-      own = this.party.find((a) => a.isMinion && a.summoner === owner);
-    if (own) {
-      drop(own);
-    }
-    let cap2 = this.isDungeon ? MINION_CAP.dungeon : MINION_CAP.raid;
-    for (
-      let mins = this.party.filter((a) => a.isMinion);
-      mins.length >= cap2;
-      mins = this.party.filter((a) => a.isMinion)
-    ) {
-      drop(mins[0]);
-    }
-    this.minionSeq = (this.minionSeq ?? 0) + 1;
-    let m = makeAdv("Skeleton", {
-      id: -100 - this.minionSeq,
-      nick: D.advs.Skeleton.name,
-      level: owner.level,
-    });
-    owner.minion = m;
-    m.summoner = owner;
-    let i = this.fighting.indexOf(owner);
-    this.fighting.splice(i + 1, 0, m);
-    this.party.push(m);
-    this.fl("log_reanimate_corpse", [m.nick, nameOf(owner)]);
-  },
+
 });

@@ -46,22 +46,9 @@ var offer = (id, n, price, gems) => ({
   price,
   gems,
 });
-function rollPotion() {
-  let P = [
-      ["PotionOfConstitution", 80],
-      ["PotionOfDexterity", 80],
-      ["PotionOfIntelligence", 80],
-      ["PotionOfHealth", 80],
-      ["PotionOfDefense", 110],
-      ["PotionOfMagicDefense", 100],
-      ["PotionOfPrecision", 80],
-      ["PotionOfViciousness", 80],
-      ["PotionOfDarkness", 80],
-      ["PotionOfImmunity", 70],
-      ["PotionOfAgility", 80],
-    ],
-    [id, price] = P[Math.min(P.length - 1, Math.floor(rnd() * P.length))];
-  return offer(id, 1, price, true);
+function rollColor(g) {
+  let open = D.island.regions.filter((r) => g.areas[r.id]?.unlocked && g.colorStep(r.id) < COLOR_STEPS);
+  return open.length ? offer(open[Math.floor(rnd() * open.length)].color, 1, 80, true) : null;
 }
 function rollFoods() {
   let F2 = [
@@ -128,7 +115,10 @@ function rollMerchant(g) {
     }
   }
   for (let i = 0; i < 3; i++) {
-    special.push(rollPotion());
+    let c = rollColor(g);
+    if (c) {
+      special.push(c);
+    }
   }
   special.push(...rollFoods(), ...rollUpgrades(g));
   return {

@@ -91,7 +91,8 @@ function viewHeroes() {
 var GAIN_STATS = [
   ["attack", "Atk"],
   ["maxHp", "HP"],
-  ["defense", "Def"],
+  ["defense", "PDef"],
+  ["magicDefense", "MDef"],
   ["crit", "Crit"],
   ["speed", "Spd"],
   ["strength", "Str"],
@@ -147,19 +148,6 @@ function equipPicker(a, slot) {
     body: `${top}<div class="glist eqlist">${rows || `<span class="dim">${esc(S2("no_equipments"))}</span>`}</div>`,
   };
 }
-var POT_HELP = {
-  0: "constitution",
-  1: "dexterity",
-  2: "intelligence",
-  3: "health",
-  4: "defense",
-  5: "speed",
-  6: "precision",
-  7: "viciousness",
-  8: "darkness",
-  9: "immunity",
-  10: "agility",
-};
 var eqHelp = (it) => {
   if (!it) {
     return "";
@@ -209,7 +197,7 @@ function heroHelp(a, k) {
       if (SLOTS.includes(k)) {
         return eqHelp(a[k]);
       }
-      return k.startsWith("pot") ? S2("help_potion_" + POT_HELP[Number(k.slice(3))]) : S2("help_" + k);
+      return S2("help_" + k);
   }
 }
 var hhb = (k, cls, inner) =>
@@ -254,7 +242,8 @@ var HERO_DLG = {
       P1 = [
         ["hp", `HP: ${maxHp(a)}`],
         ["attack", `Attack: ${stat(a, "atk")}`],
-        ["defense", `Defense: ${stat(a, "def")}`],
+        ["defense", `Phys. Defense: ${stat(a, "def")}`],
+        ["magic_defense", `Magic Defense: ${stat(a, "mdef")}`],
         ["speed", `Speed: ${Math.round(stat(a, "spd") * 10) / 10}`],
         ["crit_chance", `Crit chance: ${Math.round(critChance(a) * 100)}%`],
         ["skill_power", `Skill power: ${Math.round(skillPower(a) * 100)}%`],
@@ -282,16 +271,6 @@ var HERO_DLG = {
     let pages = [
         `<div class="sgrid">${P1.map(([k, t]) => c(k, t)).join("")}</div>`,
         `<div class="sgrid">${P2.map(([k, t]) => c(k, t)).join("")}</div>`,
-        `<div class="pgrid">${POTION_CELLS.map(([i, col]) => {
-          let mxp = potionMax(a, i),
-            cur = a.potions[i] ?? 0,
-            im = IMGS()[D.items[POTION_ITEMS[i]]?.image];
-          return hhb(
-            "pot" + i,
-            "pc",
-            `${im ? `<img class="pimg" src="${im}" alt="">` : ""}<b class="orange">${cur}/${mxp}</b>`,
-          );
-        }).join("")}</div>`,
       ],
       hk = ui.hh ?? "img",
       ht = heroHelp(a, hk);
@@ -304,7 +283,7 @@ var HERO_DLG = {
       <div class="slots">${SLOTS.map(slot).join("")}</div>${isG ? "" : `<button class="wide eqbest" data-act="equipBest" data-id="${a.id}">${esc(S2("equip_best"))}</button>`}
       <div class="row skr"><div class="skb hh ${ui.hh === "active" ? "sel" : ""}" data-act="hh" data-k="active">Active Skill<small>${esc(nm(String(a.def.active || "").toLowerCase() + "_name"))}</small></div><div class="skb hh ${ui.hh === "passive" ? "sel" : ""}" data-act="hh" data-k="passive">Passive Skill<small>${esc(nm(String(a.def.passive || "").toLowerCase() + "_name"))}</small></div></div>
       <div class="hpage">${pages[pg]}</div>
-      <div class="pnav">${pg > 0 ? '<button class="tri" data-act="hpage" data-d="-1"><svg viewBox="0 0 16 16"><path d="M11 2L4 8l7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}<span>${pg + 1}/3</span>${pg < 2 ? '<button class="tri" data-act="hpage" data-d="1"><svg viewBox="0 0 16 16"><path d="M5 2l7 6-7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}</div>
+      <div class="pnav">${pg > 0 ? '<button class="tri" data-act="hpage" data-d="-1"><svg viewBox="0 0 16 16"><path d="M11 2L4 8l7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}<span>${pg + 1}/2</span>${pg < 1 ? '<button class="tri" data-act="hpage" data-d="1"><svg viewBox="0 0 16 16"><path d="M5 2l7 6-7 6z" fill="#ddd"/></svg></button>' : '<i style="width:60px"></i>'}</div>
       <div class="desc">${esc(ht).replace(/\n/g, "<br>")}</div>
       `,
     };

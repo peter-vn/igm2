@@ -2,7 +2,7 @@ var fxOK = () => ctx.game.speed <= 5 && set.fx !== false;
 function unitNode(u, hero) {
   let root = document.createElement("div");
   if (hero) {
-    root.dataset.open = u.isMinion ? "minion" : "hero";
+    root.dataset.open = "hero";
     root.dataset.id = u.id;
   } else if (D.enemies[u.cls]) {
     root.dataset.open = "enemy";
@@ -61,6 +61,7 @@ function shake(el, ms) {
     end nearer to the middle; the fuller the row, the stronger the slant. A crowded side shrinks and splits into more columns. */
 var rowOf = (u) => u.row ?? (isRanged(u) || isMagic(u) ? "back" : "front"); /* chosen in Team Composition; looks only */
 var UNIT = 1.1;
+var FIELD_RATIO = 1.6; /* width / height of the battle picture; places are counted on the old square, from the bottom up */
 var FORM = {
   floor: 74,
   mid: 84,
@@ -202,7 +203,7 @@ function layoutSide(f, key, dir) {
     let p = old.get(o.u),
       st = o.root.style;
     st.left = (p.x - p.w / 2).toFixed(2) + "%";
-    st.bottom = (100 - p.y).toFixed(2) + "%";
+    st.bottom = ((100 - p.y) * FIELD_RATIO).toFixed(2) + "%";
     st.zIndex = Math.round(p.y);
     st.setProperty("--us", p.s.toFixed(2));
   }

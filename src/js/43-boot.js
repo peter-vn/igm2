@@ -78,7 +78,7 @@ async function boot() {
       "status_effects",
       "end_of_turn_actions",
       "recipes",
-      "potion_drinkers",
+      "island",
       "strings",
       "doctrines",
       "quests",

@@ -32,15 +32,8 @@ var ACHIEVEMENTS = [
   ["EXPERT", "Expert", "Bring an adventurer to a final class.", (g) => tierMax(g) > 3],
   ["VETERAN", "Veteran", "Reach level 40 with an adventurer.", (g) => g.advs.some((a) => a.level >= 40)],
   ["DIVINE", "Top of the World", "Reach level 50 with an adventurer.", (g) => g.advs.some((a) => a.level >= MAX_LEVEL)],
-  [
-    "HEAVY_DRINKER",
-    "Heavy Drinker",
-    "Drink every potion to its limit on one adventurer.",
-    (g) =>
-      g.advs.some(
-        (a) => a.def.tier > 1 && [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].every((i) => (a.potions[i] ?? 0) >= potionMax(a, i)),
-      ),
-  ],
+  ["COLORIST", "Colorist", "Finish the color of one region of the island.", (g) => coloredRegions(g) > 0],
+  ["FULL_COLOR", "Full Color", "Finish the color of every region of the island.", (g) => coloredRegions(g) === D.island.regions.length],
   [
     "JACK_OF_ONE_TRADE",
     "Jack of One Trade",

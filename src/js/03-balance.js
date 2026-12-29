@@ -2,6 +2,9 @@ var MAX_LEVEL = 50;
 var WAY_LEVEL = 30;
 var START_STAT = 10;
 var HEAL_FACTOR = 1.2;
+var SHADOW_CHANCE = 0.02;
+var SHADOW_FROM = 25;
+var COLOR_STEPS = 5;
 var HOUSE_RATE = 0.7;
 var EPIC_RESET_MS = 7 * 864e5;
 var ENCOUNTER_SCALE = {
@@ -27,7 +30,3 @@ var STORE_EXTRA = {
 var STORE_RISING = {};
 var storePrice = (g, id) =>
   Math.round((STORE_EXTRA[id] * (STORE_RISING[id] ? Math.pow(1.5, g.shopBought?.[id] ?? 0) : 1)) / 10) * 10;
-var MINION_CAP = {
-  dungeon: 2,
-  raid: 3,
-};

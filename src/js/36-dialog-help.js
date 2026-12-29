@@ -1,4 +1,4 @@
-var WEB_VERSION = "2.0.0 (2026-12-28)";
+var WEB_VERSION = "2.1.0 (2026-12-29)";
 var GUIDE = [
   [
     "Playing",
@@ -13,8 +13,9 @@ var GUIDE = [
     "Gear",
     [
       "Every hero has six slots: Weapon, Helmet, Armor, Gloves, Boots and Accessory (shields, books, rings, charms).",
-      "Each slot gives one stat: Weapon Attack, Helmet HP, Armor Defense, Gloves critical chance, Boots Speed, Accessory Strength, Dexterity or Intelligence. Some rare items add a special effect.",
-      "Guards wear heavy armor, Melee and Ranged classes wear medium armor, Support classes wear light armor. A Novice can wear any armor.",
+      "Each slot gives one stat: Weapon Attack, Helmet HP, Armor both Defenses, Gloves critical chance, Boots Speed, Accessory Strength, Dexterity or Intelligence. Some rare items add a special effect.",
+      "Guards wear heavy armor, Weather Mages and Support classes wear light armor, all the others wear medium armor. A Novice can wear any armor.",
+      "Heavy armor is best against physical hits, light armor is best against magic, medium armor is in the middle.",
       "Equip Best picks the strongest gear for fighting from your Storage. It never takes gear from another hero, and it ignores bonus experience.",
       "Dune Spear, Boomerang, Thorn Javelin and Volcano Glaive can hit flying enemies.",
       "Four Red, Blue or Green Threads make a Thread armor. Five Strange Cogs turn it into its Master version."
@@ -33,14 +34,25 @@ var GUIDE = [
   [
     "Fighting",
     [
-      "Strength gives 10 HP and 0.5 Defense. Dexterity gives 0.2 Speed and 0.2% critical chance. Intelligence makes the Active Skill 1% stronger.",
+      "Strength gives 10 HP and 0.5 Physical Defense. Dexterity gives 0.2 Speed and 0.2% critical chance. Intelligence makes the Active Skill 1% stronger and gives 0.5 Magic Defense.",
       "Attack = (main attribute + half of the second) x class factor + weapon.",
       "Damage = Attack x Attack / (Attack + Defense), 10% up or down. A critical hit deals 50% more.",
+      "Magic attacks are stopped by Magic Defense, all other attacks by Physical Defense.",
       "Dodge chance = 5% + Speed of the target - Speed of the attacker, from 0% to 30%. The fastest unit acts first.",
       "Active Skills need no mana. Each one comes back after a number of turns.",
       "Flying enemies that are frozen or stunned fall down and can be hit in melee.",
       "Stun, Freeze, Petrify, Silence and Terrify from the same turn run at the same time. If 3 of them land before the unit acts again, they all end after that turn.",
-      "Healers attack when the whole team is healthy."
+      "Healers attack when the whole team is healthy.",
+      "The songs of a Bard do not add up, so one Bard in a team is enough."
+    ]
+  ],
+  [
+    "The Island",
+    [
+      "The map shows how far each region is explored (depth 250 is the end) and how much of its color is back.",
+      "Ink Shadows steal colors. They appear at random in a region that is explored to depth 25, and each one you beat leaves a bottle of that region's color.",
+      "Each region has 5 color steps. They cost 1, 2, 3, 4 and 5 bottles, and each step needs another 50 of depth.",
+      "Every color step makes the whole guild a little stronger, forever."
     ]
   ],
   [

@@ -249,11 +249,11 @@ document.addEventListener("click", (e) => {
     if (b.dataset.open === "feedpick") {
       ui.feedAll = true;
     }
-    if (["enemy", "minion"].includes(b.dataset.open)) {
+    if (b.dataset.open === "enemy") {
       ui.eh = null;
     }
     ui.back =
-      ui.dlg === "area" && ["hero", "minion", "enemy", "teampick", "petpick", "pet"].includes(b.dataset.open)
+      ui.dlg === "area" && ["hero", "enemy", "teampick", "petpick", "pet"].includes(b.dataset.open)
         ? {
             dlg: "area",
             oid: ui.oid,

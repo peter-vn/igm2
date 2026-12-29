@@ -159,11 +159,6 @@ var Area = class {
     this.petId = null;
     this.ps = null;
     this.pet = null;
-    for (let a of this.party) {
-      if (!a.isMinion) {
-        a.minion = null;
-      }
-    }
     this.party = [];
     this.enemies = [];
     this.corpses = [];
@@ -193,11 +188,6 @@ var Area = class {
     }
     this.resumeAt = null;
     this.refreshPet();
-    for (let a of this.party) {
-      if (!a.isMinion) {
-        a.minion = null;
-      }
-    }
     let all = this.world.advs();
     this.party = this.exploringIds.map((id) => all.find((a) => a.id === id)).filter(Boolean);
   }
@@ -223,7 +213,7 @@ var Area = class {
     }
   }
   alive() {
-    return this.party.filter((a) => a.hp > 0 && !a.isMinion).length;
+    return this.party.filter((a) => a.hp > 0).length;
   }
   performAction() {
     let raid2 = !this.isDungeon,

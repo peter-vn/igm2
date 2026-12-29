@@ -444,7 +444,7 @@ var SCRIPTS = {
       if (a.event.key === 1) {
         let dex = 0,
           n = 0;
-        for (let p of a.party) p.hp > 0 && !p.isMinion && ((dex += stat(p, "dex")), n++);
+        for (let p of a.party) p.hp > 0 && ((dex += stat(p, "dex")), n++);
         let avg = uround(dex / Math.max(1, n)),
           step = Math.max(14, 300 - avg);
         a.event.progress += step;

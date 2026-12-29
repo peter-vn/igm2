@@ -46,7 +46,7 @@ function viewDungeons(raid2 = ctx.tab === "raids") {
               .map(
                 (x) =>
                   `<span class="pm ${x.def.tier === 4 ? "asc" : ""}">${sprite(x.def.image, x.def.name)}<i class="php"><b style="transform:scaleX(${(() => {
-                    let u = a.party.find((q) => q.id === x.id && !q.isMinion) ?? x;
+                    let u = a.party.find((q) => q.id === x.id) ?? x;
                     return Math.max(0, Math.min(1, u.hp / maxHp(u)));
                   })()})"></b></i></span>`,
               )

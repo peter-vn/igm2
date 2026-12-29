@@ -7,19 +7,6 @@ var itemTypeLabel = (it) => {
         : "";
   return (k && D.strings[k]) || String(it.type).toUpperCase();
 };
-var POTION_CELLS = [
-  [3, "#f77"],
-  [4, "#bbb"],
-  [10, "#ee3"],
-  [0, "#d22"],
-  [5, "#3cd"],
-  [9, "#fff"],
-  [1, "#3c3"],
-  [6, "#f90"],
-  [8, "#555"],
-  [2, "#36e"],
-  [7, "#e3c"],
-];
 var clock = (s) => {
   s = Math.trunc(s);
   let p = (x) => String(x).padStart(2, "0");
@@ -53,11 +40,7 @@ function itemBody(id, n, o = {}) {
       o.offer || o.gone || !from.length
         ? ""
         : `<button class="pbox hm" data-act="craftopen" data-id="${id}" ${canCraft && !g.workshopFull() ? "" : "disabled"}>${pic("hammer") || "Craft"}</button>`,
-    isPot =
-      !o.offer &&
-      ((it.type === "potion" && POTION_ITEMS.includes(id)) ||
-        id === "PotionOfClumsiness" ||
-        id === "PotionOfRejuvenation"),
+    isPot = !o.offer && id === "PotionOfRejuvenation",
     isUse = !o.offer && ["Evo01Vial", "Evo12Vial", "Evo23Vial", "Evo23Vial2"].includes(id),
     drink = o.gone
       ? ""
@@ -273,8 +256,7 @@ var ITEM_DLG = {
     let g = ctx.game,
       id = ui.oid,
       it = D.items[id],
-      n = g.items[id] ?? 0,
-      pi = POTION_ITEMS.indexOf(id);
+      n = g.items[id] ?? 0;
     if (!it) {
       ui.dlg = "storage";
       return {
@@ -282,18 +264,10 @@ var ITEM_DLG = {
         body: "",
       };
     }
-    let rows = (id === "PotionOfClumsiness" ? g.advs.filter((a) => (a.potions[10] ?? 0) !== 0) : g.advs)
+    let rows = g.advs
       .map((a) => {
-        let val =
-            pi >= 0
-              ? `${a.potions[pi] ?? 0}/${potionMax(a, pi)}`
-              : id === "PotionOfClumsiness"
-                ? `${a.potions[10] ?? 0}`
-                : `L${a.level}`,
-          full = pi >= 0 && (a.potions[pi] ?? 0) >= potionMax(a, pi),
-          ex = false;
-        return `<button class="grow ${a.def.tier === 4 ? "asc" : ""} ${full || ex ? "dis" : ""}" data-act="drink" data-adv="${a.id}"><span class="gp">${sprite(a.def.image, a.def.name)}<i>${a.level}</i></span>
-      <span class="gnm"><b>${esc(a.nick)}</b><small>${esc(a.def.name)}</small><small class="orange">${esc(heroTraits(a).join(", "))}</small></span><span class="gct ${full ? "orange" : ""}">${val}${ex ? "<small>Exploring</small>" : ""}</span></button>`;
+        return `<button class="grow ${a.def.tier === 4 ? "asc" : ""}" data-act="drink" data-adv="${a.id}"><span class="gp">${sprite(a.def.image, a.def.name)}<i>${a.level}</i></span>
+      <span class="gnm"><b>${esc(a.nick)}</b><small>${esc(a.def.name)}</small><small class="orange">${esc(heroTraits(a).join(", "))}</small></span><span class="gct">L${a.level}</span></button>`;
       })
       .join("");
     return {

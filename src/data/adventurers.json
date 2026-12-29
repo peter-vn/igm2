@@ -24,7 +24,6 @@
   "active": "ACTIVE_NONE",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "NONE",
   "nextClasses": [
    "Guard",
    "Warrior",
@@ -59,7 +58,6 @@
   "active": "ACTIVE_SHIELD_BASH",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [
    "IronWarden",
    "Banneret"
@@ -93,7 +91,6 @@
   "active": "ACTIVE_COME_HERE",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [
    "EternalFortress",
    "DivineChampion"
@@ -127,7 +124,6 @@
   "active": "ACTIVE_RAISE_THE_FLAG",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [
    "Warcrown",
    "AngelOfWar"
@@ -162,7 +158,6 @@
   "active": "ACTIVE_IRON_GATE",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 3,
   "damageCut": 0.24,
@@ -194,7 +189,6 @@
   "active": "ACTIVE_THREE_PERFECT_CUTS",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 3,
   "damageCut": 0.14,
@@ -231,7 +225,6 @@
   "active": "ACTIVE_FOR_THE_KING",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 3,
   "damageCut": 0.14,
@@ -264,7 +257,6 @@
   "active": "ACTIVE_JUDGEMENT",
   "weaponType": "type_sword",
   "armorType": "type_armor_heavy",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 3,
   "damageCut": 0.14,
@@ -297,10 +289,9 @@
   "active": "ACTIVE_HEAVY_SWING",
   "weaponType": "type_sword",
   "armorType": "type_armor_medium",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [
    "Cleaver",
-   "Assassin"
+   "Trickster"
   ],
   "threat": 2,
   "critBonus": 5,
@@ -331,10 +322,9 @@
   "active": "ACTIVE_WIDE_SWING",
   "weaponType": "type_sword",
   "armorType": "type_armor_medium",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [
    "Worldsplitter",
-   "BlackRegent"
+   "RoyalCaptain"
   ],
   "threat": 2,
   "critBonus": 5,
@@ -342,11 +332,11 @@
   "desc": "Used to cut trees. The trees here cut back, so nothing much has changed."
  },
  {
-  "id": "Assassin",
-  "name": "Assassin",
-  "nameKey": "adventurer_assassin_name",
-  "descKey": "adventurer_assassin_description",
-  "image": "unit_assassin",
+  "id": "Trickster",
+  "name": "Trickster",
+  "nameKey": "adventurer_trickster_name",
+  "descKey": "adventurer_trickster_description",
+  "image": "unit_trickster",
   "level": 20,
   "tier": 3,
   "main": "dex",
@@ -363,19 +353,18 @@
    0
   ],
   "passive": "PASSIVE_LIGHT_FEET",
-  "active": "ACTIVE_BACK_CUT",
+  "active": "ACTIVE_COIN_TRICK",
   "weaponType": "type_dagger",
   "armorType": "type_armor_medium",
-  "potionDrinker": "THIEF",
   "nextClasses": [
-   "NightLament",
-   "SpiritEngraver"
+   "EternalEcho",
+   "Blastmaster"
   ],
   "threat": 2,
   "flatDodgeChance": 0.08,
   "nightVision": true,
   "saboteur": true,
-  "desc": "You did not hear anything. That was the point."
+  "desc": "Shows you one hand. The other one is already behind the monster."
  },
  {
   "id": "Worldsplitter",
@@ -402,7 +391,6 @@
   "active": "ACTIVE_WORLD_CUT",
   "weaponType": "type_sword",
   "armorType": "type_armor_medium",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 2,
   "critBonus": 5,
@@ -412,11 +400,11 @@
   "desc": "One swing reaches from edge to edge of the page."
  },
  {
-  "id": "BlackRegent",
-  "name": "Lord of Black Ink",
-  "nameKey": "adventurer_black_regent_name",
-  "descKey": "adventurer_black_regent_description",
-  "image": "unit_black_regent",
+  "id": "RoyalCaptain",
+  "name": "Crown Captain",
+  "nameKey": "adventurer_royal_captain_name",
+  "descKey": "adventurer_royal_captain_description",
+  "image": "unit_royal_captain",
   "level": 30,
   "tier": 4,
   "main": "str",
@@ -432,24 +420,23 @@
    0,
    0
   ],
-  "passive": "PASSIVE_DRINK_THE_INK",
-  "active": "ACTIVE_BLACK_CURSE",
+  "passive": "PASSIVE_PARADE_FORM",
+  "active": "ACTIVE_CAPTAINS_CHARGE",
   "weaponType": "type_sword",
   "armorType": "type_armor_medium",
-  "potionDrinker": "WARRIOR",
   "nextClasses": [],
   "threat": 2,
-  "critBonus": 15,
-  "baseLifesteal": 25,
-  "darknessDamageAmplification": 0.005,
-  "desc": "Black ink was made to undo white ink. This is what it looks like when it walks."
+  "critBonus": 12,
+  "baseLifesteal": 15,
+  "counterattack": 0.25,
+  "desc": "Asked for volunteers, then went first. The others had to run to keep up."
  },
  {
-  "id": "NightLament",
-  "name": "Last Night",
-  "nameKey": "adventurer_night_lament_name",
-  "descKey": "adventurer_night_lament_description",
-  "image": "unit_night_lament",
+  "id": "EternalEcho",
+  "name": "Endless Mirror",
+  "nameKey": "adventurer_eternal_echo_name",
+  "descKey": "adventurer_eternal_echo_description",
+  "image": "unit_eternal_echo",
   "level": 30,
   "tier": 4,
   "main": "dex",
@@ -465,26 +452,25 @@
    0,
    0
   ],
-  "passive": "PASSIVE_NIGHT_EYES",
-  "active": "ACTIVE_NIGHT_CUT",
+  "passive": "PASSIVE_REFLECTION",
+  "active": "ACTIVE_HALL_OF_MIRRORS",
   "weaponType": "type_dagger",
   "armorType": "type_armor_medium",
-  "potionDrinker": "THIEF",
   "nextClasses": [],
   "threat": 2,
-  "flatDodgeChance": 0.08,
-  "critBonus": 8,
+  "flatDodgeChance": 0.12,
   "nightVision": true,
   "saboteur": true,
-  "darknessDamageAmplification": 0.01,
-  "desc": "The last thing an enemy sees is nothing at all."
+  "staticChain": 0.6,
+  "chainKey": "MIRROR",
+  "desc": "One of them is real. Even she has to check sometimes."
  },
  {
-  "id": "SpiritEngraver",
-  "name": "Red Engraver",
-  "nameKey": "adventurer_spirit_engraver_name",
-  "descKey": "adventurer_spirit_engraver_description",
-  "image": "unit_spirit_engraver",
+  "id": "Blastmaster",
+  "name": "Blast Captain",
+  "nameKey": "adventurer_blastmaster_name",
+  "descKey": "adventurer_blastmaster_description",
+  "image": "unit_blastmaster",
   "level": 30,
   "tier": 4,
   "main": "dex",
@@ -500,19 +486,22 @@
    0,
    0
   ],
-  "passive": "PASSIVE_RED_LINE",
-  "active": "ACTIVE_MANY_SMALL_CUTS",
+  "passive": "PASSIVE_SHORT_FUSE",
+  "active": "ACTIVE_BIG_FIRE_BARREL",
   "weaponType": "type_dagger",
   "armorType": "type_armor_medium",
-  "potionDrinker": "THIEF",
   "nextClasses": [],
   "threat": 2,
   "flatDodgeChance": 0.08,
-  "criticalDamage": 1.8,
+  "criticalDamage": 1.75,
   "nightVision": true,
   "saboteur": true,
-  "endOfTurnAction": "BLEED_RED",
-  "desc": "Signs every fight with one thin red line."
+  "onTargetHit": {
+   "type": "ABLAZE",
+   "turns": 2,
+   "prob": 0.25
+  },
+  "desc": "Count to five. Or three. It was three."
  },
  {
   "id": "Archer",
@@ -539,10 +528,9 @@
   "active": "ACTIVE_DOUBLE_SHOT",
   "weaponType": "type_bow",
   "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
   "nextClasses": [
    "Marksman",
-   "PoisonBow"
+   "Elementalist"
   ],
   "threat": 1,
   "critBonus": 5,
@@ -573,7 +561,6 @@
   "active": "ACTIVE_ARROW_FAN",
   "weaponType": "type_bow",
   "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
   "nextClasses": [
    "CelestialRain",
    "Starpiercer"
@@ -582,40 +569,6 @@
   "critBonus": 5,
   "alwaysHits": true,
   "desc": "Never misses twice. Rarely misses once."
- },
- {
-  "id": "PoisonBow",
-  "name": "Arcane Archer",
-  "nameKey": "adventurer_poison_bow_name",
-  "descKey": "adventurer_poison_bow_description",
-  "image": "unit_poison_bow",
-  "level": 20,
-  "tier": 3,
-  "main": "dex",
-  "second": "int",
-  "factor": 1.1,
-  "grow": [
-   0.5,
-   1.3,
-   1.0
-  ],
-  "join": [
-   0,
-   0,
-   5
-  ],
-  "passive": "PASSIVE_BOOK_AND_BOW",
-  "active": "ACTIVE_NETTLE_ARROWS",
-  "weaponType": "type_bow",
-  "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
-  "nextClasses": [
-   "EldritchAlchemist",
-   "CorrosiveWraith"
-  ],
-  "threat": 1,
-  "skillPower": 0.15,
-  "desc": "Dips every arrow in something. It is never the same something."
  },
  {
   "id": "CelestialRain",
@@ -642,7 +595,6 @@
   "active": "ACTIVE_ENDLESS_ARROWS",
   "weaponType": "type_bow",
   "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
   "nextClasses": [],
   "threat": 1,
   "critBonus": 5,
@@ -675,84 +627,12 @@
   "active": "ACTIVE_ONE_GOOD_ARROW",
   "weaponType": "type_bow",
   "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
   "nextClasses": [],
   "threat": 1,
   "critBonus": 12,
   "criticalDamage": 1.75,
   "alwaysHits": true,
   "desc": "One star is missing from the sky. This archer will not talk about it."
- },
- {
-  "id": "EldritchAlchemist",
-  "name": "Master of Colors",
-  "nameKey": "adventurer_eldritch_alchemist_name",
-  "descKey": "adventurer_eldritch_alchemist_description",
-  "image": "unit_eldritch_alchemist",
-  "level": 30,
-  "tier": 4,
-  "main": "dex",
-  "second": "int",
-  "factor": 1.1,
-  "grow": [
-   0.5,
-   1.3,
-   1.0
-  ],
-  "join": [
-   0,
-   0,
-   0
-  ],
-  "passive": "PASSIVE_OPEN_BOTTLES",
-  "active": "ACTIVE_ELEMENTAL_BOLT",
-  "weaponType": "type_bow",
-  "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
-  "nextClasses": [],
-  "threat": 1,
-  "skillPower": 0.25,
-  "onTargetHit": {
-   "type": "ABLAZE",
-   "turns": 2,
-   "prob": 0.25
-  },
-  "desc": "Falls once, and paints the whole field on the way down."
- },
- {
-  "id": "CorrosiveWraith",
-  "name": "Acid Archer",
-  "nameKey": "adventurer_corrosive_wraith_name",
-  "descKey": "adventurer_corrosive_wraith_description",
-  "image": "unit_corrosive_wraith",
-  "level": 30,
-  "tier": 4,
-  "main": "dex",
-  "second": "int",
-  "factor": 1.1,
-  "grow": [
-   0.5,
-   1.3,
-   1.0
-  ],
-  "join": [
-   0,
-   0,
-   0
-  ],
-  "passive": "PASSIVE_ACID_HANDS",
-  "active": "ACTIVE_ACID_RAIN",
-  "weaponType": "type_bow",
-  "armorType": "type_armor_medium",
-  "potionDrinker": "ARCHER",
-  "nextClasses": [],
-  "threat": 1,
-  "skillPower": 0.15,
-  "ignoreArmor": 0.4,
-  "statusImmunities": [
-   "POISON"
-  ],
-  "desc": "The arrows leave holes in monsters, armor and the map."
  },
  {
   "id": "LightDisciple",
@@ -779,10 +659,9 @@
   "active": "ACTIVE_HEAL_FIRST_AID",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [
    "Cleric",
-   "Elementalist"
+   "Bard"
   ],
   "threat": 1,
   "healer": true,
@@ -814,7 +693,6 @@
   "active": "ACTIVE_HEAL_FOR_ALL",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [
    "Archangel",
    "Lightbringer"
@@ -844,13 +722,12 @@
   "join": [
    0,
    0,
-   3
+   12
   ],
   "passive": "PASSIVE_WEATHER_SENSE",
   "active": "ACTIVE_BLIZZARD_HAIL",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [
    "FrostSovereign",
    "StormSovereign"
@@ -858,6 +735,102 @@
   "threat": 1,
   "skillPower": 0.1,
   "desc": "Asked the rain a question. The rain answered."
+ },
+ {
+  "id": "Bard",
+  "name": "Bard",
+  "nameKey": "adventurer_bard_name",
+  "descKey": "adventurer_bard_description",
+  "image": "unit_bard",
+  "level": 20,
+  "tier": 3,
+  "main": "int",
+  "second": null,
+  "factor": 1.6,
+  "grow": [
+   0.6,
+   0.6,
+   1.5
+  ],
+  "join": [
+   0,
+   0,
+   8
+  ],
+  "passive": "PASSIVE_LUTE_IN_HAND",
+  "active": "ACTIVE_MARCHING_SONG",
+  "weaponType": "type_staff",
+  "armorType": "type_armor_light",
+  "nextClasses": [
+   "HeavenlyCantor",
+   "Eidolon"
+  ],
+  "threat": 1,
+  "ownDamage": 0.65,
+  "flatDodgeChance": 0.08,
+  "desc": "Knows forty songs. Thirty of them are about lunch."
+ },
+ {
+  "id": "HeavenlyCantor",
+  "name": "Grand Singer",
+  "nameKey": "adventurer_heavenly_cantor_name",
+  "descKey": "adventurer_heavenly_cantor_description",
+  "image": "unit_heavenly_cantor",
+  "level": 30,
+  "tier": 4,
+  "main": "int",
+  "second": null,
+  "factor": 1.6,
+  "grow": [
+   0.6,
+   0.6,
+   1.5
+  ],
+  "join": [
+   0,
+   0,
+   0
+  ],
+  "passive": "PASSIVE_CLEAR_VOICE",
+  "active": "ACTIVE_HEAL_GRAND_CHORUS",
+  "weaponType": "type_staff",
+  "armorType": "type_armor_light",
+  "nextClasses": [],
+  "threat": 1,
+  "ownDamage": 0.8,
+  "immunityToStatus": 0.3,
+  "desc": "When she sings, even the empty parts of the map go quiet and listen."
+ },
+ {
+  "id": "Eidolon",
+  "name": "Living Song",
+  "nameKey": "adventurer_eidolon_name",
+  "descKey": "adventurer_eidolon_description",
+  "image": "unit_eidolon",
+  "level": 30,
+  "tier": 4,
+  "main": "int",
+  "second": null,
+  "factor": 1.6,
+  "grow": [
+   0.6,
+   0.6,
+   1.5
+  ],
+  "join": [
+   0,
+   0,
+   0
+  ],
+  "passive": "PASSIVE_NEVER_STOPS",
+  "active": "ACTIVE_DOUBLE_TIME",
+  "weaponType": "type_staff",
+  "armorType": "type_armor_light",
+  "nextClasses": [],
+  "threat": 1,
+  "ownDamage": 1.05,
+  "flatDodgeChance": 0.08,
+  "desc": "Nobody wrote it down. It just kept walking and picked up a lute."
  },
  {
   "id": "Archangel",
@@ -884,7 +857,6 @@
   "active": "ACTIVE_HEAL_HARBOR_LIGHT",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [],
   "threat": 1,
   "healer": true,
@@ -918,7 +890,6 @@
   "active": "ACTIVE_HEAL_MORNING_HYMN",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [],
   "threat": 1,
   "healer": true,
@@ -952,7 +923,6 @@
   "active": "ACTIVE_BLIZZARD",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [],
   "threat": 1,
   "skillPower": 0.15,
@@ -984,43 +954,11 @@
   "active": "ACTIVE_LIGHTNING_JUMP",
   "weaponType": "type_staff",
   "armorType": "type_armor_light",
-  "potionDrinker": "MAGE",
   "nextClasses": [],
   "threat": 1,
   "skillPower": 0.15,
   "staticChain": 0.6,
   "chainKey": "STATIC",
   "desc": "The storm took one look and bowed."
- },
- {
-  "id": "Skeleton",
-  "name": "Stick Figure",
-  "nameKey": "summoned_skeleton_name",
-  "descKey": "summoned_skeleton_description",
-  "image": "unit_skeleton",
-  "level": 1,
-  "tier": 1,
-  "main": "str",
-  "second": "dex",
-  "factor": 2.0,
-  "grow": [
-   1.0,
-   0.8,
-   0.1
-  ],
-  "join": [
-   0,
-   0,
-   0
-  ],
-  "passive": "PASSIVE_NONE",
-  "active": "ACTIVE_NONE",
-  "weaponType": "type_sword",
-  "armorType": "type_armor_heavy",
-  "potionDrinker": "NONE",
-  "nextClasses": [],
-  "threat": 3,
-  "summonedMinion": true,
-  "desc": "A simple drawing with a simple wish: to help. It fades fast."
  }
 ]

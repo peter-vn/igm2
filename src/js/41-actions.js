@@ -149,28 +149,16 @@ var HERO_ACTIONS = {
     ui.hmode = Number(b.dataset.m);
     render();
   },
+  colorRegion: (b, id, g, advId, e, act) => {
+    let r = g.colorRegion(id);
+    res(r, "The color is back.");
+    render();
+  },
   hmove: (b, id, g, advId, e, act) => {
     res(g.moveAdv(advId, Number(b.dataset.d)));
     render();
   },
   drink: (b, id, g, advId, e, act) => {
-    if (ui.oid === "PotionOfClumsiness") {
-      let adv = Number(b.dataset.adv),
-        ad = g.advs.find((x) => x.id === adv);
-      ask(
-        S2("dialog_clumsiness_confirm", ad?.def.name ?? ""),
-        () => {
-          res(g.drinkPotion(adv, "PotionOfClumsiness"));
-          if (!(g.items.PotionOfClumsiness > 0)) {
-            ui.dlg = "storage";
-          }
-          render();
-        },
-        S2("yes"),
-        S2("confirm"),
-      );
-      return;
-    }
     if (ui.oid === "PotionOfRejuvenation") {
       let adv = Number(b.dataset.adv),
         ad = g.advs.find((x) => x.id === adv),
@@ -178,7 +166,7 @@ var HERO_ACTIONS = {
       ask(
         `Make ${ad?.nick ?? ""} a Novice again? The level stays, and you choose the classes again.`,
         () => {
-          res(g.drinkPotion(adv, it));
+          res(g.startOver(adv));
           if (!(g.items[it] > 0)) {
             ui.dlg = "storage";
           }
@@ -211,12 +199,6 @@ var HERO_ACTIONS = {
       );
       return;
     }
-    let r = g.drinkPotion(Number(b.dataset.adv), ui.oid);
-    res(r);
-    if (!(g.items[ui.oid] > 0)) {
-      ui.dlg = "storage";
-    }
-    render();
   },
   recallAdv: (b, id, g, advId, e, act) => {
     res(g.recallAdv(Number(b.dataset.i)), "Recalled.");

@@ -30,6 +30,8 @@ var Game = class {
       shelter: 0,
       shelterAutofeed: 0,
     };
+    this.colors = {};
+    this.countColors();
     this.pets = [];
     this.market = [];
     this.sold = [];
@@ -262,7 +264,6 @@ var Game = class {
       ...bySlot((s) => a[s]?.id ?? null),
       traitCommon: a.traitCommon,
       traitRare: a.traitRare,
-      potions: a.potions,
       hp: a.hp,
       cd: a.cd,
       doctrine: a.doctrine,
@@ -322,6 +323,7 @@ var Game = class {
       redeemed: this.redeemed,
       expCut: this.expCut,
       upgrades: this.upgrades,
+      colors: this.colors,
       merchant: this.merchant,
       shopBought: this.shopBought,
       geodeDay: this.geodeDay ?? null,
@@ -334,7 +336,10 @@ var Game = class {
     if (!s || s.version !== 2) {
       return false;
     }
+    s = migrateSave(s);
     this.reset();
+    this.colors = s.colors ?? {};
+    this.countColors();
     let mk = (o) => makeAdv(o.cls, o);
     this.money = s.money;
     this.items = s.items;

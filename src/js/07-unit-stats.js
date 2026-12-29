@@ -42,20 +42,20 @@ function addExperience(u, xp) {
   return u.level - start;
 }
 var afterDefense = (atk, def) => (atk > 0 ? (atk * atk) / (atk + def) : 0);
+var islandBonus = (u, key) => (u.kind === "adv" ? (ctx.game?.colorBonus?.[key] ?? 0) : 0);
 function damageCut(u) {
   let k = 1 - dnum(u, "damageCut");
-  if (hasFx(u.pos, "EXALT")) {
+  if (hasFx(u.pos, "SHELTER")) {
+    k *= 0.8;
+  } else if (hasFx(u.pos, "EXALT")) {
     k *= 0.9;
   }
-  if (rare(u, "DRAGON_BLOOD")) {
-    k *= 0.92;
-  }
-  return k * (1 - dv(u, "bonusDamageCut") * 0.01);
+  return rare(u, "DRAGON_BLOOD") ? k * 0.92 : k;
 }
-function applyDamage(u, atk, mult = 1, ignoreDef = 0) {
+function applyDamage(u, atk, mult = 1, ignoreDef = 0, magic = false) {
   let final = 1;
   if (!u.def.oneDamage) {
-    let dmg = afterDefense(atk, stat(u, "def") * (1 - ignoreDef)) * mult * damageCut(u);
+    let dmg = afterDefense(atk, stat(u, magic ? "mdef" : "def") * (1 - ignoreDef)) * mult * damageCut(u);
     if (u.kind === "adv" && QA?.ps) {
       dmg -= QA.ps.barrier;
     }
@@ -260,7 +260,7 @@ function attribute(u, s) {
     gear += u.accessory?.stats?.[EQ_KEY[s]] ?? 0;
   }
   let m = (TRAIT_MULT[u.traitCommon]?.[s] ?? 1) * (TRAIT_MULT[u.traitRare]?.[s] ?? 1);
-  return uround((classStat(u, s) + u.potions[STAT_IDX[s]] + dv(u, DOC_STAT[s]) + gear) * m);
+  return uround((classStat(u, s) + dv(u, DOC_STAT[s]) + gear) * m);
 }
 function stat(u, s) {
   if (u.kind === "enemy") {
@@ -268,11 +268,20 @@ function stat(u, s) {
   }
   switch (s) {
     case "hp":
-      return attribute(u, "str") * 10 + esum(u, "maxHp") + u.potions[3] * 5 + dv(u, "bonusHp");
+      return uround(
+        (attribute(u, "str") * 10 + esum(u, "maxHp") + dv(u, "bonusHp")) * (1 + islandBonus(u, "hp") * 0.01),
+      );
     case "def":
-      return uround(attribute(u, "str") * 0.5 + esum(u, "defense") + u.potions[4] + dv(u, "bonusDefense"));
+      return uround(
+        (attribute(u, "str") * 0.5 + esum(u, "defense") + dv(u, "bonusDefense")) * (1 + islandBonus(u, "def") * 0.01),
+      );
+    case "mdef":
+      return uround(
+        (attribute(u, "int") * 0.5 + esum(u, "magicDefense") + dv(u, "bonusMagicDefense")) *
+          (1 + islandBonus(u, "mdef") * 0.01),
+      );
     case "spd":
-      return 5 + attribute(u, "dex") * 0.2 + esum(u, "speed") + u.potions[5] * 0.5;
+      return 5 + attribute(u, "dex") * 0.2 + esum(u, "speed") + islandBonus(u, "spd");
     case "atk":
       return attackPower(u);
     default:
@@ -291,9 +300,9 @@ function attackPower(u) {
   if (u.weapon?.id === "SerpentBite") {
     v *= threat(u);
   }
-  return uround(v);
+  return uround(v * (1 + islandBonus(u, "atk") * 0.01));
 }
-var skillPower = (u) => (u.kind === "adv" ? 1 + attribute(u, "int") * 0.01 + dnum(u, "skillPower") + esum(u, "skillPower") : 1);
+var skillPower = (u) => (u.kind === "adv" ? 1 + attribute(u, "int") * 0.01 + dnum(u, "skillPower") + esum(u, "skillPower") + islandBonus(u, "skill") * 0.01 : 1);
 var hasWay = (u) => u.level >= WAY_LEVEL;
 var maxHp = (u) => stat(u, "hp");
 var isRanged = (u) => (u.kind === "adv" ? (u.weapon ? weaponProp(u.weapon, "ranged") : false) : !!u.def.ranged);
@@ -331,7 +340,6 @@ function critChance(u) {
     attribute(u, "dex") * 0.2 +
     esum(u, "crit") +
     dnum(u, "critBonus") +
-    u.potions[6] +
     esum(u, "criticalChance") * 100 +
     dv(u, "bonusCritChance");
   return Math.min(CRIT_MAX, c * 0.01);
@@ -341,14 +349,13 @@ function critDamage(u) {
     return dnum(u, "criticalDamage", 1.5);
   }
   let v =
-    dnum(u, "criticalDamage", 1.5) + u.potions[7] * 0.02 + esum(u, "criticalDamage") + dv(u, "bonusCritDamage") * 0.01;
+    dnum(u, "criticalDamage", 1.5) + islandBonus(u, "critDmg") * 0.01 + esum(u, "criticalDamage") + dv(u, "bonusCritDamage") * 0.01;
   return rare(u, "RUTHLESS") ? v * 1.2 : v;
 }
 function flatDodge(u) {
   return u.kind === "enemy"
     ? dnum(u, "flatDodgeChance")
     : dnum(u, "flatDodgeChance") +
-        u.potions[10] * 0.01 +
         esum(u, "flatDodgeChance") +
         (rare(u, "NIMBLE") ? 0.08 : 0) +
         dv(u, "bonusDodgeChance") * 0.01;
@@ -357,7 +364,6 @@ function immunity(u) {
   return u.kind === "enemy"
     ? dnum(u, "immunityToStatus")
     : dnum(u, "immunityToStatus") +
-        u.potions[9] * 0.01 +
         esum(u, "immunityToStatus") +
         (rare(u, "MINDFUL") ? 0.1 : 0) +
         dv(u, "bonusStatusImmunity") * 0.01;
@@ -366,18 +372,16 @@ function healingMod(u) {
   if (u.kind === "enemy") {
     return dnum(u, "healingModifier", 1);
   }
-  let v = dnum(u, "healingModifier", 1) + esum(u, "healingModifier") + dv(u, "bonusHealingModifier") * 0.01;
+  let v = dnum(u, "healingModifier", 1) + esum(u, "healingModifier") + (dv(u, "bonusHealingModifier") + islandBonus(u, "heal")) * 0.01;
   return rare(u, "EMPATHETIC") ? v * 1.2 : v;
 }
 function lifesteal(u) {
   if (u.kind === "enemy") {
     return dnum(u, "baseLifesteal");
   }
-  let withMinion = u.minion ? esum(u, "lifestealWithMinion") : 0;
   return (
     dnum(u, "baseLifesteal") +
     esum(u, "lifesteal") +
-    withMinion +
     (rare(u, "CURSED") ? 15 : 0) +
     dv(u, "bonusLifesteal")
   );
@@ -396,7 +400,6 @@ function darknessAmp(u) {
   return u.kind === "enemy"
     ? dnum(u, "darknessDamageAmplification")
     : dnum(u, "darknessDamageAmplification") +
-        u.potions[8] * 0.001 +
         esum(u, "darknessDamageAmplification") +
         (rare(u, "NOCTURNAL") ? 0.005 : 0) +
         dv(u, "darknessDamageIncrease") * 0.001;
@@ -410,21 +413,14 @@ var retaliation = (u) =>
   (dv(u, "addsDefensesToRetaliate") ? uround(stat(u, "def") * 0.5) : 0);
 var retMag = (u) => dnum(u, "retaliationMagicalDamage") + esum(u, "retaliationMagicalDamage");
 var bonus = (u, k) => dnum(u, k) + esum(u, k);
-var expMultiplier = (u) => esum(u, "bonusExperience") / 100 + 1;
+var expMultiplier = (u) => (esum(u, "bonusExperience") + islandBonus(u, "exp")) / 100 + 1;
 function decay(u) {
   let mh = maxHp(u),
     d = esum(u, "decay");
-  if (u.isMinion) {
-    d = Math.max(1, d + mh * 0.25);
-  }
   if (rare(u, "CURSED")) {
     d = Math.max(1, d + mh * 0.04);
   }
   return uround(d);
-}
-function potionMax(a, i) {
-  let t = D.potion.types[a.def.potionDrinker] ?? D.potion.types.NONE;
-  return Math.trunc((t[D.potion.potionIndex[i]] ?? 0) * a.level * D.potion.STANDARD_STEP + 1e-9);
 }
 // Fighting power used by Equip Best: damage x toughness, with rough weights for special effects.
 function gearScore(u) {
@@ -439,7 +435,7 @@ function gearScore(u) {
       (alwaysHits(u) && !isHealer(u) ? 1.1 : 1) *
       (isHealer(u) ? Math.max(0.1, healingMod(u)) : 1),
     hp =
-      ((maxHp(u) * (atk + stat(u, "def"))) / atk) *
+      ((maxHp(u) * (atk + stat(u, "def") * 0.65 + stat(u, "mdef") * 0.35)) / atk) *
       (1 + Math.min(1, immunity(u)) * 0.2) *
       (1 + lifesteal(u) / 100 + regeneration(u) / 100) *
       (1 + stat(u, "spd") * 0.01 + flatDodge(u) * 0.8);
@@ -483,15 +479,12 @@ function makeAdv(cls, o = {}) {
     traitCommon: o.traitCommon ?? null,
     traitRare: o.traitRare ?? null,
     row: o.row,
-    potions: o.potions ?? new Array(11).fill(0),
     hp: 0,
     cd: o.cd ?? 0,
     shield: 0,
     pos: [],
     neg: [],
-    minion: null,
     team: 0,
-    isMinion: !!def.summonedMinion,
   };
   u.hp = o.hp ?? maxHp(u);
   return u;
@@ -511,7 +504,6 @@ function makeEnemy(cls) {
     pos: [],
     neg: [],
     team: def.team ?? 0,
-    isMinion: false,
   };
   u.hp = maxHp(u);
   return u;

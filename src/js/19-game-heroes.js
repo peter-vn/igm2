@@ -230,34 +230,19 @@ defineMethods(Game, {
     [this.advs[i], this.advs[j]] = [this.advs[j], this.advs[i]];
     return ok();
   },
-  drinkPotion(advId, itemId) {
+  startOver(advId) {
     let a = this.advs.find((x) => x.id === advId);
     if (!a) {
       return fail("Adventurer not found.");
     }
-    if ((this.items[itemId] ?? 0) < 1) {
+    if (!(this.items.PotionOfRejuvenation > 0)) {
       return fail("You do not have this potion.");
     }
-    if (itemId === "PotionOfClumsiness") {
-      if (a.potions[10]) {
-        a.potions[10] = 0;
-        this.removeItem(itemId, 1);
-        return ok();
-      }
-      return fail("No Potion of Agility has been drunk.");
-    }
-    if (itemId === "PotionOfRejuvenation") {
-      this.changeClass(a, "Footman");
-      a.hp = maxHp(a);
-      this.removeItem(itemId, 1);
-      return ok();
-    }
-    let i = POTION_ITEMS.indexOf(itemId);
-    return i < 0
-      ? fail("Not a potion.")
-      : (a.potions[i] ?? 0) >= potionMax(a, i)
-        ? fail("The limit for this potion type has been reached.")
-        : (a.potions[i]++, this.removeItem(itemId, 1), (a.hp = Math.min(a.hp + (i === 3 ? 5 : 0), maxHp(a))), ok());
+    this.interruptExploration(a.id);
+    this.changeClass(a, "Footman");
+    a.hp = maxHp(a);
+    this.removeItem("PotionOfRejuvenation", 1);
+    return ok();
   },
   interruptExploration(advId) {
     let z = Object.values(this.areas).find((x) => x.exploringIds.includes(advId));

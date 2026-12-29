@@ -49,7 +49,7 @@ defineMethods(Area, {
   },
   holdHeal(a) {
     let steps = D.skills[a.def.active]?.steps ?? [],
-      revive = dv(a, "bonusResurrectionChance") > 0 && this.party.some((u) => u.hp <= 0 && !u.isMinion);
+      revive = dv(a, "bonusResurrectionChance") > 0 && this.party.some((u) => u.hp <= 0);
     if (!steps.length || revive || !steps.every((s) => s.healing && !s.status && !s.reviveProbability)) {
       return false;
     }
@@ -219,7 +219,7 @@ defineMethods(Area, {
           }
         : null,
       power = step.statusOnly ? 1 : skillPower(caster);
-    if (status && (status.type === "INSPIRE" || status.type === "EXALT")) {
+    if (status && ["INSPIRE", "EXALT", "SHELTER"].includes(status.type)) {
       status.turns += esum(caster, "exaltInspireBonusTurns");
     }
     if (status && typeof status.prob == "object") {
@@ -238,7 +238,7 @@ defineMethods(Area, {
       reviveProbability: step.reviveProbability ?? 0,
       noLog: step.noLog,
     };
-    let targets = this.selectTargets(caster, step.target);
+    let targets = this.selectTargets(caster, step.target, status?.type);
     if (!targets) {
       return null;
     }
@@ -262,6 +262,9 @@ defineMethods(Area, {
           this.quest("miracle", 1);
         }
         this.fl("log_revive", [nameOf(t), nameOf(caster)]);
+      }
+      if (step.quicken && t !== caster) {
+        this.coolDown(t);
       }
       if (t.hp > 0) {
         let fx = skill.status
@@ -366,13 +369,13 @@ defineMethods(Area, {
         let back = dv(tgt, "damageOnFalseLifeRemoval");
         if (back > 0 && att.hp > 0 && !ranged) {
           this.quest("activeDeterrent", 1);
-          let d = applyDamage(att, back, this.magicAmp(), dv(tgt, "ignoreArmorPercentage") * 0.01);
+          let d = applyDamage(att, back, this.magicAmp(), dv(tgt, "ignoreArmorPercentage") * 0.01, true);
           (this.fl("log_damage_received_retaliation", [nameOf(att), d], "v"), this.checkDeath(att));
         }
       }
     } else {
       let flat = !!eot?.flatDamage,
-        amp = skill ? skill.damageAmp : 1;
+        amp = (skill ? skill.damageAmp : 1) * dnum(att, "ownDamage", 1);
       if (eot?.fromLivingCompanion) {
         amp = 1 + bonus(att, "livingCompanionBonusDamage") * 0.01;
       }
@@ -385,9 +388,12 @@ defineMethods(Area, {
           st *= 2;
         } else if (e.type === "FRENZY") {
           st *= 1.3;
-        } else if (e.type === "ANOINTED" || e.type === "INSPIRE" || e.type === "EXALT") {
+        } else if (e.type === "ANOINTED") {
           st *= 1.25;
         }
+      }
+      if (hasFx(att.pos, "INSPIRE") || hasFx(att.pos, "EXALT")) {
+        st *= 1.4;
       }
       if (hasFx(tgt.neg, "PETRIFY")) {
         st = 1.1;
@@ -417,7 +423,8 @@ defineMethods(Area, {
         tgt,
         atk,
         roll * crit * amp * dark * st * (magic ? this.magicAmp() : 1),
-        Math.min(1, dnum(att, "ignoreArmor") + dv(att, "ignoreArmorPercentage") * 0.01),
+        dv(att, "ignoreArmorPercentage") * 0.01,
+        magic,
       );
       HOOK.dmg?.(att, tgt, dmg);
       HOOK.hit?.(att, tgt, crit > 1, ranged, magic, skill);
@@ -491,7 +498,7 @@ defineMethods(Area, {
         this.fl("log_damage_received_retaliation", [nameOf(att), x], "v");
       }
       if (mag > 0) {
-        let x = applyDamage(att, mag, this.magicAmp(), dv(def, "ignoreArmorPercentage") * 0.01);
+        let x = applyDamage(att, mag, this.magicAmp(), dv(def, "ignoreArmorPercentage") * 0.01, true);
         if (def.kind === "adv") {
           this.quest("spiky", x);
           this.quest("activeDeterrent", 1);

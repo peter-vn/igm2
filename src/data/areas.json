@@ -214,7 +214,8 @@
    "Oculus",
    "CelestialLancer",
    "CelestialDestroyer",
-   "Banshee"
+   "Banshee",
+   "ShadowInfernalPrince"
   ],
   "merchantRegular": [
    {
@@ -525,7 +526,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 28,
-     "damage": 81,
+     "damage": 67,
      "magic": false
     }
    },
@@ -536,7 +537,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 7,
-     "damage": 264,
+     "damage": 239,
      "magic": false
     }
    },
@@ -547,7 +548,7 @@
      "op": "trap",
      "stat": "strength",
      "difficulty": 14,
-     "damage": 106,
+     "damage": 87,
      "magic": true
     }
    },
@@ -558,7 +559,7 @@
      "op": "trap",
      "stat": "intelligence",
      "difficulty": 14,
-     "damage": 116,
+     "damage": 99,
      "magic": false
     }
    },
@@ -591,7 +592,8 @@
    "PirateLieutenant",
    "PirateCaptain",
    "MysteriousTentacle",
-   "Mimic"
+   "Mimic",
+   "ShadowCorrosiveWraith"
   ],
   "merchantRegular": [
    {
@@ -917,7 +919,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 7,
-     "damage": 30,
+     "damage": 23,
      "magic": false
     }
    },
@@ -946,7 +948,8 @@
    "Centaur",
    "Ent",
    "GoldenRabbit",
-   "ForestSpirit"
+   "ForestSpirit",
+   "ShadowDarkKnight"
   ],
   "merchantRegular": [
    {
@@ -1276,7 +1279,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 5,
-     "damage": 159,
+     "damage": 145,
      "magic": false
     }
    },
@@ -1287,7 +1290,7 @@
      "op": "trap",
      "stat": "intelligence",
      "difficulty": 15,
-     "damage": 61,
+     "damage": 49,
      "magic": true
     }
    },
@@ -1321,7 +1324,8 @@
    "UndeadWarlord",
    "WillOWisp",
    "Ghoul",
-   "Abomination"
+   "Abomination",
+   "ShadowDeathKnight"
   ],
   "merchantRegular": [
    {
@@ -1606,7 +1610,7 @@
      "op": "trap",
      "stat": "strength",
      "difficulty": 25,
-     "damage": 124,
+     "damage": 110,
      "magic": false
     }
    },
@@ -1634,7 +1638,8 @@
    "TrollWarrior",
    "TrollShaman",
    "IceElemental",
-   "SnowWyvern"
+   "SnowWyvern",
+   "ShadowAncientLich"
   ],
   "merchantRegular": [
    {
@@ -1910,7 +1915,7 @@
      "op": "trap",
      "stat": "intelligence",
      "difficulty": 35,
-     "damage": 141,
+     "damage": 109,
      "magic": true
     }
    },
@@ -1955,7 +1960,8 @@
    "NexusResearcher",
    "WizardOfLarox",
    "ArchmageOfLarox",
-   "WickedTribute"
+   "WickedTribute",
+   "ShadowBlackIdol"
   ],
   "merchantRegular": [
    {
@@ -2185,7 +2191,9 @@
    "Terrorsaurus",
    "Pterodactyl",
    "StoneShaman",
-   "SmolderingTitan"
+   "SmolderingTitan",
+   "ShadowNightLament",
+   "ShadowBlackRegent"
   ],
   "merchantRegular": [
    {
@@ -2468,7 +2476,8 @@
    "ObsidianGolem",
    "Beholder",
    "LostMiner",
-   "PaleHermit"
+   "PaleHermit",
+   "ShadowBalrog"
   ],
   "merchantRegular": [
    {
@@ -2820,7 +2829,8 @@
    "ShahuriArcher",
    "ShahuriMage",
    "Djinn",
-   "SandStatue"
+   "SandStatue",
+   "ShadowNecromancer"
   ],
   "merchantRegular": [
    {
@@ -3187,7 +3197,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 14,
-     "damage": 97,
+     "damage": 85,
      "magic": false
     }
    },
@@ -3286,7 +3296,8 @@
    "CityWarden",
    "ImperialGuard",
    "ImperialMage",
-   "ArcaneAssassin"
+   "ArcaneAssassin",
+   "ShadowDarkSorcerer"
   ],
   "merchantRegular": [
    {
@@ -3536,7 +3547,7 @@
      "op": "trap",
      "stat": "dexterity",
      "difficulty": 35,
-     "damage": 128,
+     "damage": 105,
      "magic": false
     }
    },
@@ -3547,7 +3558,7 @@
      "op": "trap",
      "stat": "intelligence",
      "difficulty": 28,
-     "damage": 138,
+     "damage": 108,
      "magic": true
     }
    },
@@ -3579,7 +3590,8 @@
    "GreenSpitfang",
    "Dryad",
    "AncientEnt",
-   "PrimevalWurm"
+   "PrimevalWurm",
+   "ShadowSpiritEngraver"
   ],
   "merchantRegular": [
    {
